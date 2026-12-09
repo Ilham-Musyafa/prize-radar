@@ -413,6 +413,72 @@ def build_indonesian_summary(item: dict[str, Any], prize_type: str, raw_text: st
     return f"{s1} {s2} {s3}"
 
 
+def estimate_difficulty(item: dict[str, Any], text: str) -> tuple[str, str]:
+    """Estimate competition difficulty: Easy (Pemula), Medium (Lanjut), or Hard (Pro)."""
+    title = (item.get("title") or "").lower()
+    tags = " ".join(item.get("tags") or []).lower()
+    platform = (item.get("platform") or "").lower()
+    cat = item.get("category") or ""
+    prize = float(item.get("prize_usd") or 0)
+    blob = f" {title} {tags} {platform} {text} ".lower()
+
+    score = 0
+    reasons_easy: list[str] = []
+    reasons_hard: list[str] = []
+
+    # Easy / Beginner-friendly signals
+    if "beginner friendly" in blob or "no-code" in blob or "no coding" in blob or "vibe coding" in blob:
+        score -= 3
+        reasons_easy.append("berlabel ramah pemula / no-code")
+    if any(k in blob for k in ("x thread", "article", "writing", "drawing challenge", "prompt battle", "meme", "share our")):
+        score -= 3
+        reasons_easy.append("format konten kreatif / tulisan / prompt tanpa coding berat")
+    if any(k in blob for k in ("high school", "teen", "student")) and prize < 30_000:
+        score -= 2
+        reasons_easy.append("ditujukan untuk pelajar/mahasiswa")
+    if prize <= 1_500 and not any(k in blob for k in ("smart contract", "zk", "protocol", "mainnet")):
+        score -= 1
+
+    # Hard / Pro signals
+    if any(k in blob for k in ("kaggle", "quantum", "qnx", "embedded", "firmware", "zero-knowledge", " zk ", "mainnet", "perps", "pre-seed", "accelerator", "autonomous capital", "trading engine")):
+        score += 3
+        reasons_hard.append("membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks)")
+    if any(k in blob for k in ("smart contract", "multi-agent", "production", "enterprise", "defi", "onchain", "nas", "agent harness", "generalist gaming agent")):
+        score += 2
+        reasons_hard.append("mencakup arsitektur produksi / smart contract / multi-agent")
+    if prize >= 100_000:
+        score += 2
+        reasons_hard.append(f"prize pool besar (${prize:,.0f}) dengan persaingan global ketat")
+    elif prize >= 50_000:
+        score += 1
+
+    # Classify
+    if score <= -2:
+        reason = (
+            f"Cocok untuk pemula: {', '.join(reasons_easy[:2])}."
+            if reasons_easy
+            else "Cocok untuk pemula dengan ruang lingkup tugas yang ringan dan cepat dikerjakan."
+        )
+        return "Easy", reason
+
+    if score >= 3:
+        reason = (
+            f"Tingkat Pro: {', '.join(reasons_hard[:2])}."
+            if reasons_hard
+            else "Tingkat Pro karena kompleksitas teknis tinggi dan persaingan internasional yang ketat."
+        )
+        return "Hard", reason
+
+    # Medium default
+    if cat == "Video Contest":
+        reason = "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
+    elif cat == "Crypto":
+        reason = "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    else:
+        reason = "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    return "Medium", reason
+
+
 def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, Any]:
     url = item.get("url") or ""
     x_url = item.get("x_url") or ""
@@ -448,9 +514,12 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
     deliverables = extract_deliverables(item, combined_text)
     key_dates = extract_key_dates(item, combined_text)
     summary = build_indonesian_summary(item, prize_type, combined_text, detail_status)
+    difficulty, difficulty_reason = estimate_difficulty(item, combined_text)
 
     return {
         "summary": summary,
+        "difficulty": difficulty,
+        "difficulty_reason": difficulty_reason,
         "prize_type": prize_type,
         "prize_breakdown": breakdown,
         "requirements": requirements,
@@ -477,16 +546,40 @@ def save_cache(cache: dict[str, Any]) -> None:
 
 def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
     enriched_count = 0
+    cache_updated = False
     for item in payload.get("items") or []:
         det = cache.get(item["id"])
         if det:
+            # Backfill difficulty into cached entries without re-fetching network
+            if not det.get("difficulty"):
+                blob = " ".join([
+                    det.get("summary", ""),
+                    " ".join(det.get("requirements") or []),
+                    " ".join(det.get("deliverables") or []),
+                    item.get("description", ""),
+                ])
+                diff, diff_reason = estimate_difficulty(item, blob)
+                det["difficulty"] = diff
+                det["difficulty_reason"] = diff_reason
+                cache_updated = True
+            item["difficulty"] = det["difficulty"]
             item["details"] = det
             # Upgrade t.co / short URL if resolved cleanly
             res_u = det.get("resolved_url") or ""
             if res_u and "t.co/" in (item.get("url") or "") and "t.co/" not in res_u:
                 item["url"] = res_u
             enriched_count += 1
+        else:
+            diff, _ = estimate_difficulty(item, item.get("description", ""))
+            item["difficulty"] = diff
+    if cache_updated:
+        save_cache(cache)
     payload.setdefault("stats", {})["enriched_count"] = enriched_count
+    payload["stats"]["by_difficulty"] = {
+        "Easy": sum(1 for x in (payload.get("items") or []) if x.get("difficulty") == "Easy"),
+        "Medium": sum(1 for x in (payload.get("items") or []) if x.get("difficulty") == "Medium"),
+        "Hard": sum(1 for x in (payload.get("items") or []) if x.get("difficulty") == "Hard"),
+    }
     json_str = json.dumps(payload, indent=2, ensure_ascii=False)
     DATA_JSON_PATH.write_text(json_str, encoding="utf-8")
     DATA_JS_PATH.write_text(f"window.PRIZE_RADAR_DATA = {json_str};\n", encoding="utf-8")

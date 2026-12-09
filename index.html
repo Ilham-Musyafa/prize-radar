@@ -603,6 +603,24 @@
       border: 1px solid #fde047;
     }
 
+    .badge-diff-easy {
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .badge-diff-medium {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    .badge-diff-hard {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+    }
+
     .badge-status-target { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
     .badge-status-progress { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
     .badge-status-submitted { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
@@ -1014,6 +1032,13 @@
           />
         </div>
 
+        <select id="difficulty-filter" class="sort-select" aria-label="Filter berdasarkan tingkat kesulitan">
+          <option value="all">Kesulitan: Semua</option>
+          <option value="Easy">Easy (Pemula)</option>
+          <option value="Medium">Medium (Tingkat Lanjut)</option>
+          <option value="Hard">Hard (Pro)</option>
+        </select>
+
         <select id="deadline-filter" class="sort-select" aria-label="Filter berdasarkan rentang deadline">
           <option value="all">Deadline: Semua</option>
           <option value="3d">Deadline: Mendesak (&le; 3 hari)</option>
@@ -1091,6 +1116,10 @@
       </div>
       <div class="drawer-col">
         <section class="drawer-section">
+          <h3>Perkiraan Tingkat Kesulitan</h3>
+          <p id="drawer-difficulty-reason"></p>
+        </section>
+        <section class="drawer-section">
           <h3>Syarat &amp; Ketentuan</h3>
           <ul class="drawer-list" id="drawer-requirements"></ul>
         </section>
@@ -1147,6 +1176,7 @@
         category: "All",
         onlyNew: false,
         showHidden: false,
+        difficultyFilter: "all",
         deadlineFilter: "all",
         query: "",
         sort: "deadline-asc",
@@ -1169,6 +1199,7 @@
       const elEmpty = document.getElementById("empty-state");
       const elStatus = document.getElementById("status-announcer");
       const elSearch = document.getElementById("search-input");
+      const elDifficultyFilter = document.getElementById("difficulty-filter");
       const elDeadlineFilter = document.getElementById("deadline-filter");
       const elSort = document.getElementById("sort-select");
       const elOnlyNew = document.getElementById("only-new-toggle");
@@ -1210,6 +1241,17 @@
           .replace(/"/g, "&quot;");
       }
 
+      function difficultyBadgeHtml(diff) {
+        if (!diff) return "";
+        const map = {
+          "Easy": { cls: "badge-diff-easy", label: "Easy · Pemula" },
+          "Medium": { cls: "badge-diff-medium", label: "Medium · Lanjut" },
+          "Hard": { cls: "badge-diff-hard", label: "Hard · Pro" },
+        };
+        const cfg = map[diff] || { cls: "badge-diff-medium", label: diff };
+        return `<span class="badge ${cfg.cls}">${escapeHtml(cfg.label)}</span>`;
+      }
+
       function statusBadgeHtml(st) {
         if (!st) return "";
         const map = {
@@ -1229,6 +1271,7 @@
 
         const cd = formatCountdown(item.deadline_iso);
         const srcLabel = (item.sources || ["Web"]).join(" + ");
+        const diff = item.difficulty || (item.details && item.details.difficulty) || "";
         const pType = item.details && item.details.prize_type ? item.details.prize_type : "";
         const uStatus = state.userStatus[item.id] || "";
         const xBtn = item.x_url
@@ -1240,6 +1283,7 @@
             <div class="badges">
               ${item.is_new ? '<span class="badge badge-new">NEW</span>' : ""}
               <span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>
+              ${difficultyBadgeHtml(diff)}
               ${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}
               <span class="badge badge-source">${escapeHtml(srcLabel)} · ${escapeHtml(item.platform)}</span>
               <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
@@ -1355,9 +1399,11 @@
         cdEl.className = `countdown ${cd.cls}`;
         cdEl.textContent = cd.text;
 
+        const diff = item.difficulty || det.difficulty || "";
         const badgesHtml = [
           item.is_new ? '<span class="badge badge-new">NEW</span>' : "",
           `<span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>`,
+          difficultyBadgeHtml(diff),
           det.prize_type ? `<span class="badge badge-prize-type">${escapeHtml(det.prize_type)}</span>` : "",
           `<span class="badge badge-source">${escapeHtml(srcLabel)}</span>`,
           det.detail_status === "partial" ? '<span class="badge badge-partial" title="Detail sebagian dari ringkasan post; cek halaman resmi">Partial</span>' : "",
@@ -1366,6 +1412,8 @@
 
         document.getElementById("drawer-summary").textContent =
           det.summary || item.description || "Ringkasan belum tersedia. Jalankan enrich_details.py untuk mengisi detail.";
+        document.getElementById("drawer-difficulty-reason").textContent =
+          det.difficulty_reason || `Estimasi tingkat kesulitan: ${diff || "Medium"}.`;
 
         renderListItems("drawer-prize-breakdown", det.prize_breakdown, `Total hadiah: ${item.prize_display || formatUSD(item.prize_usd)}`);
         renderListItems("drawer-requirements", det.requirements, "Lihat syarat & ketentuan lengkap pada halaman resmi kompetisi.");
@@ -1433,6 +1481,10 @@
           if (isHidden && !state.showHidden) return false;
           if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
+          if (state.difficultyFilter !== "all") {
+            const diff = item.difficulty || (item.details && item.details.difficulty) || "Medium";
+            if (diff !== state.difficultyFilter) return false;
+          }
 
           if (state.deadlineFilter !== "all") {
             const dMs = parseDeadlineMs(item.deadline_iso);
@@ -1583,6 +1635,11 @@
 
       elSearch.addEventListener("input", () => {
         state.query = elSearch.value;
+        applyView();
+      });
+
+      elDifficultyFilter.addEventListener("change", () => {
+        state.difficultyFilter = elDifficultyFilter.value;
         applyView();
       });
 

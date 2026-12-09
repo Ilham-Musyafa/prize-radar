@@ -18,7 +18,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Lakshy_x/status/2130182282464096611",
-    "enriched_at": "2026-12-09T19:36:41.360514+00:00"
+    "enriched_at": "2026-12-09T19:36:41.360514+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "2d72f564f5203f": {
     "summary": "SafeSpace Hacks - Judges Needed adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh SafeSpace (via Devpost) dengan total hadiah $280 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Cybersecurity, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -44,7 +46,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://safespace-hacks.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:42.810188+00:00"
+    "enriched_at": "2026-12-09T19:36:42.810188+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "229ff02b0e2e6e": {
     "summary": "TechArenaX Vibe Coding Challenge — Season 01 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh TecharenaX (via Devpost) dengan total hadiah $50 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -93,7 +97,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://ai-openbuild.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:45.833625+00:00"
+    "enriched_at": "2026-12-09T19:36:45.833625+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "4e280c8f03419e": {
     "summary": "Green Shift Hacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackathonForEveryone (via Devpost) dengan total hadiah $125 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -117,7 +123,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://green-shift-hacks.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:47.282725+00:00"
+    "enriched_at": "2026-12-09T19:36:47.282725+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "155842da55c500": {
     "summary": "The Raenest Global Bounty - Writing, Video & Animation Bounty adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Raenest (via Superteam Earn) dengan total hadiah $13,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | Raenest is seeking freelancers and builders to work on The Raenest Global Bounty - Writing, Video & Animation Bounty\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -140,7 +148,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
-    "enriched_at": "2026-12-09T19:36:47.650332+00:00"
+    "enriched_at": "2026-12-09T19:36:47.650332+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "09976d471df216": {
     "summary": "We're extending the deadline for the $500,000 Higgsfield RUN:TIME Hackathon adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @higgsfield_ai (via X (@higgsfield_ai)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"We're extending the deadline for the $500,000 Higgsfield RUN:TIME Hackathon.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -167,7 +177,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/higgsfield_ai/status/2130467672802644406",
-    "enriched_at": "2026-12-09T19:36:47.650873+00:00"
+    "enriched_at": "2026-12-09T19:36:47.650873+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat."
   },
   "0b589e67674388": {
     "summary": "Write the Best X Thread or Article About Corium adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Corium (via Superteam Earn) dengan total hadiah $350 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | Corium is seeking freelancers and builders to work on Write the Best X Thread or Article About Corium\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -190,7 +202,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
-    "enriched_at": "2026-12-09T19:36:51.697734+00:00"
+    "enriched_at": "2026-12-09T19:36:51.697734+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat."
   },
   "ea8105f64629db": {
     "summary": "Create an Engaging X Thread Introducing Anna AI Messenger adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Anna (via Superteam Earn) dengan total hadiah $250 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | Anna is seeking freelancers and builders to work on Create an Engaging X Thread Introducing Anna AI Messenger\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -211,7 +225,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
-    "enriched_at": "2026-12-09T19:36:52.489924+00:00"
+    "enriched_at": "2026-12-09T19:36:52.489924+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat."
   },
   "aa200d7f52be99": {
     "summary": "THIS IS MORE THAN A VIDEO CONTEST adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @samsom32450 (via X (@samsom32450)) dengan total hadiah $65,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"THIS IS MORE THAN A VIDEO CONTEST. CASCADE WANTS TO GREENLIGHT THE NEXT FILM PROJECT. 👇\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -234,7 +250,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/samsom32450/status/2130495355020070992",
-    "enriched_at": "2026-12-09T19:36:52.490390+00:00"
+    "enriched_at": "2026-12-09T19:36:52.490390+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "68cd32638555ae": {
     "summary": "QNX Global Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh QNX (via Devpost) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"IoT, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -265,7 +283,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://qnx.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:53.939626+00:00"
+    "enriched_at": "2026-12-09T19:36:53.939626+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "edd71db4bbb1ea": {
     "summary": "Silicon Valley Buildathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Silicon Hacks Team (via Devpost) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Open Ended, Beginner Friendly, Low/No Code\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -294,7 +314,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://silicon-valley-buildathon.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:55.382082+00:00"
+    "enriched_at": "2026-12-09T19:36:55.382082+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "9bde41002b45c2": {
     "summary": "Long Tail: Seeker Mobile Apps with Coingecko Data adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Coingecko (via Superteam Earn) dengan total hadiah $125,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Hackathon on Superteam Earn | Coingecko is seeking freelancers and builders to work on Long Tail: Seeker Mobile Apps with Coingecko Data\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -321,7 +343,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data",
-    "enriched_at": "2026-12-09T19:36:56.088829+00:00"
+    "enriched_at": "2026-12-09T19:36:56.088829+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($125,000) dengan persaingan global ketat."
   },
   "b18706ce4008bc": {
     "summary": "UGREEN Hackathon 2026 on AI NAS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh UGREEN (via Devpost) dengan total hadiah $46,000 (Cash). Fokus utama tantangan ini meliputi: \"Lifehacks, Machine Learning/AI, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -345,7 +369,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://ugreenhackathon.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:57.570644+00:00"
+    "enriched_at": "2026-12-09T19:36:57.570644+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "5be7fe4286997e": {
     "summary": "Top 10 hackathons you can still apply rn as a builder adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @nex_ify (via X (@nex_ify)) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"some have deadlines in the next few days, so don't wait too long.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -372,7 +398,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://mhcp-game-build.devpost.com/",
-    "enriched_at": "2026-12-09T19:36:59.033964+00:00"
+    "enriched_at": "2026-12-09T19:36:59.033964+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat."
   },
   "1120578038bc39": {
     "summary": "Hack4Service: AcessHack adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack4Service (via Devpost) dengan total hadiah $35 (Cash). Fokus utama tantangan ini meliputi: \"Design, Education, Health\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -396,7 +424,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://hack4service-neurohack.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:00.416570+00:00"
+    "enriched_at": "2026-12-09T19:37:00.416570+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "fbeffa7cad8ad6": {
     "summary": "STEM For Tomorrow adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh GlobalInnovationLeague (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Beginner Friendly, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -427,7 +457,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://stem-for-tomorrow.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:01.869630+00:00"
+    "enriched_at": "2026-12-09T19:37:01.869630+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "50028bbb9c8670": {
     "summary": "AccessED Hacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AccessEDnpo (via Devpost) dengan total hadiah $225 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -455,7 +487,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://accessed-hacks.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:03.349304+00:00"
+    "enriched_at": "2026-12-09T19:37:03.349304+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
   },
   "350dfc5f4b83c3": {
     "summary": "Hackstead: Winterfest adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hackstead (via Devpost) dengan total hadiah $2,930 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -485,7 +519,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://hackstead.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:04.800116+00:00"
+    "enriched_at": "2026-12-09T19:37:04.800116+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "74c6f5b11c8326": {
     "summary": "Global Perceive Drawing Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Perceive (via Devpost) dengan total hadiah $50 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Music/Art\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -507,7 +543,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://perceive-drawing-challenge.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:06.138625+00:00"
+    "enriched_at": "2026-12-09T19:37:06.138625+00:00",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat."
   },
   "48ae72d79f7d40": {
     "summary": "few more for the dec hack list adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @mittalparth_ (via X (@mittalparth_)) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"- @FireworksAI_HQ ultra-fast buildathon, up to $100k, closes dec 21, online\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -531,7 +569,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/mittalparth_/status/2130681520549658755",
-    "enriched_at": "2026-12-09T19:37:06.139580+00:00"
+    "enriched_at": "2026-12-09T19:37:06.139580+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "58ee0b9e1154cb": {
     "summary": "Arbiter Hacks V1 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Arbiter (via Devpost) dengan total hadiah $7,800 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -557,7 +597,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://arbiter-hacks-v1.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:07.629278+00:00"
+    "enriched_at": "2026-12-09T19:37:07.629278+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "117c637927670f": {
     "summary": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh OOBE Protocol (via Superteam Earn) dengan total hadiah $500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | OOBE Protocol is seeking freelancers and builders to work on Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -579,7 +621,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-    "enriched_at": "2026-12-09T19:37:08.294141+00:00"
+    "enriched_at": "2026-12-09T19:37:08.294141+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "5282a043493cf6": {
     "summary": "SLAY HACKS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh cite & slayy (via Devpost) dengan total hadiah $4,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -607,7 +651,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://slayy-hacks.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:09.752800+00:00"
+    "enriched_at": "2026-12-09T19:37:09.752800+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "aaba1d56befb84": {
     "summary": "ConstructEd 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh LeapOn (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Education, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -633,7 +679,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://constructed-2026.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:11.173670+00:00"
+    "enriched_at": "2026-12-09T19:37:11.173670+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "be95673ffed268": {
     "summary": "HackTheFashion Global'26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI SKILLS LAB KIET (via Devpost) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AR/VR, Beginner Friendly, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -658,7 +706,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://hackthefashion-global-26.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:12.598432+00:00"
+    "enriched_at": "2026-12-09T19:37:12.598432+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "1e4f6a4e60ccd2": {
     "summary": "$20,000 AI video challenge 🎬 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $20,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"🏆 $20,000 prize pool, plus 200,000 credits\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -679,7 +729,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/shelleymaeph/status/2130508297266737161",
-    "enriched_at": "2026-12-09T19:37:12.598748+00:00"
+    "enriched_at": "2026-12-09T19:37:12.598748+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "f43e8447181764": {
     "summary": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh MultiHopper (via Superteam Earn) dengan total hadiah $5,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by MultiHopper\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -703,7 +755,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
-    "enriched_at": "2026-12-09T19:37:12.792622+00:00"
+    "enriched_at": "2026-12-09T19:37:12.792622+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "cc7f5004f0155e": {
     "summary": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cloud9 (via Devpost) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Databases, Gaming, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -731,7 +785,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://cloud9.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:14.177637+00:00"
+    "enriched_at": "2026-12-09T19:37:14.177637+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "636854ec9828f3": {
     "summary": "Build Station: Winter Challenge | Race Updates adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam Vietnam (via Superteam Earn) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Superteam Vietnam\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -759,7 +815,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
-    "enriched_at": "2026-12-09T19:37:14.368758+00:00"
+    "enriched_at": "2026-12-09T19:37:14.368758+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "40922a9e280ca5": {
     "summary": "Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @EntrepreneursAI (via X (@EntrepreneursAI)) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon. Google lets you turn a sketch into a playable game. New remote AI gigs pay $30–$120/h\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -780,7 +838,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/EntrepreneursAI/status/2130663036339757106",
-    "enriched_at": "2026-12-09T19:37:14.369894+00:00"
+    "enriched_at": "2026-12-09T19:37:14.369894+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "f177f39c6120ff": {
     "summary": "Build with AI - PICO Space Program adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh XR Bootcamp (via Devpost) dengan total hadiah $51,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -809,7 +869,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://pico-space-program.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:15.879288+00:00"
+    "enriched_at": "2026-12-09T19:37:15.879288+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "26c5fa630e9ddd": {
     "summary": "HackOut! 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BranchOut! (via Devpost) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"Quantum, Beginner Friendly, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -837,7 +899,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://hackout-branchout.devpost.com/",
-    "enriched_at": "2026-12-09T19:37:17.346887+00:00"
+    "enriched_at": "2026-12-09T19:37:17.346887+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "771dbe36ffdb09": {
     "summary": "Enter the Arena adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Colosseum (via Colosseum) dengan total hadiah $250,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Create an account or sign in, finish your Arena profile, then start your 4-week Eternal sprint.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -857,7 +921,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://colosseum.com/signup?entry=eternal",
-    "enriched_at": "2026-12-09T19:37:18.191414+00:00"
+    "enriched_at": "2026-12-09T19:37:18.191414+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "73c700fb9792a8": {
     "summary": "💰 BiFu AI Video Contest | Prize Pool Update adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @BifuGlobal (via X (@BifuGlobal)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"💰 BiFu AI Video Contest | Prize Pool Update!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -878,7 +944,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/BifuGlobal/status/2130656267723215086",
-    "enriched_at": "2026-12-09T19:37:18.191757+00:00"
+    "enriched_at": "2026-12-09T19:37:18.191757+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat."
   },
   "194a0aeef7f559": {
     "summary": "Free $10 funded account, no deposit needed adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @PoorWhale0x (via X (@PoorWhale0x)) dengan total hadiah $450,000 (Cash). Fokus utama tantangan ini meliputi: \"Free $10 funded account, no deposit needed.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -898,7 +966,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/PoorWhale0x/status/2130644093089022403",
-    "enriched_at": "2026-12-09T19:37:18.192933+00:00"
+    "enriched_at": "2026-12-09T19:37:18.192933+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($450,000) dengan persaingan global ketat."
   },
   "436e9790d6ed29": {
     "summary": "AI developers and college students, here's an opportunity worth exploring adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @Vivek_khudaniya (via X (@Vivek_khudaniya)) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Architect, deploy, and scale next generation AI agents and autonomous SaaS.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -970,7 +1040,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Kling_ai/status/2130564119715856493",
-    "enriched_at": "2026-12-09T19:37:19.894533+00:00"
+    "enriched_at": "2026-12-09T19:37:19.894533+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "970ab4aa2caae4": {
     "summary": ".ai Daily ↔️12.9 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @CrypticEngr (via X (@CrypticEngr)) dengan total hadiah $60,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"What moved in the Binance Agent ID ecosystem in the last 24 hours\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -991,7 +1063,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/CrypticEngr/status/2130547084600156395",
-    "enriched_at": "2026-12-09T19:37:19.894798+00:00"
+    "enriched_at": "2026-12-09T19:37:19.894798+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "4bbe2546f58580": {
     "summary": "🗳️ The People's Vote is LIVE adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @0xstormx (via X (@0xstormx)) dengan total hadiah $100,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"🗳️ The People's Vote is LIVE! X Layer × TapeOut Accelerate ✅ 300+ projects entered 💰 100,000 USDT prize pool 🪙 5 $BEM = 1 vote (max 10) How to vote in 5 steps 👇 web3.okx.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1011,7 +1085,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/0xstormx/status/2130530583403282789",
-    "enriched_at": "2026-12-09T19:37:19.895981+00:00"
+    "enriched_at": "2026-12-09T19:37:19.895981+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($100,000) dengan persaingan global ketat."
   },
   "16b6caba15b605": {
     "summary": "Three doors left this week adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @ilo24h (via X (@ilo24h)) dengan total hadiah $64,000 (Cash). Fokus utama tantangan ini meliputi: \"LHoFT's Catapult: Inclusion SE Asia bootcamp. Closes tomorrow\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1031,7 +1107,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/ilo24h/status/2130528039717257643",
-    "enriched_at": "2026-12-09T19:37:19.896201+00:00"
+    "enriched_at": "2026-12-09T19:37:19.896201+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "fac6345dc85b50": {
     "summary": "$26K in prizes up for grabs in Teen Safe Driving Video Contest newbritainherald.com/news/26k-in-pr… via @NewBritHer adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @NewBritHerald (via X (@NewBritHerald)) dengan total hadiah $26,000 (Cash). Fokus utama tantangan ini meliputi: \"$26K in prizes up for grabs in Teen Safe Driving Video Contest newbritainherald.com/news/26k-in-pr… via @NewBritHerald\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1052,7 +1130,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.newbritainherald.com/news/26k-in-prizes-up-for-grabs-in-teen-safe-driving-video-contest/article_67fdd22a-6075-4696-ab56-ef051faaa934.html?utm_medium=social&utm_source=twitter&utm_campaign=user-share",
-    "enriched_at": "2026-12-09T19:37:20.663904+00:00"
+    "enriched_at": "2026-12-09T19:37:20.663904+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "59986527416941": {
     "summary": "MagicBlock will launch Solana Blitz v11 on December 15, with a $1,000 prize pool 🧙♂️ adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @_MiReTu_ (via X (@_MiReTu_)) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"For those who don't know, Solana Blitz is a one-week hackathon for builders creating applications in the Entertainment Finance category.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1073,7 +1153,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/_MiReTu_/status/2130380306947649934",
-    "enriched_at": "2026-12-09T19:37:20.664372+00:00"
+    "enriched_at": "2026-12-09T19:37:20.664372+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "39eb76c7507e81": {
     "summary": "🏆 Hold $PAPER adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Paperusdc (via X (@Paperusdc)) dengan total hadiah $100 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"🏆 Hold $PAPER. Boost Your Score. Compete for USDC.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1093,7 +1175,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Paperusdc/status/2130329292689055928",
-    "enriched_at": "2026-12-09T19:37:20.664650+00:00"
+    "enriched_at": "2026-12-09T19:37:20.664650+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "ebf557cee69957": {
     "summary": "We're paying $500,000 for the hardest video prompts adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @higgsfield_ai (via X (@higgsfield_ai)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"We're paying $500,000 for the hardest video prompts.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1145,7 +1229,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://higgsfield.ai/community/contests",
-    "enriched_at": "2026-12-09T19:50:54.457249+00:00"
+    "enriched_at": "2026-12-09T19:50:54.457249+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "ce54b1fb8aa5a6": {
     "summary": "FLUX: In Production closes this Friday adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @encodeclub (via X (@encodeclub)) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"FLUX: In Production closes this Friday!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1165,7 +1251,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/encodeclub/status/2130300339366871417",
-    "enriched_at": "2026-12-09T19:50:54.457639+00:00"
+    "enriched_at": "2026-12-09T19:50:54.457639+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "ca350f567f76e8": {
     "summary": "$4,100 AI Christmas video contest 🎄 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $4,100 (Cash). Fokus utama tantangan ini meliputi: \"🏅 12 winners get $341 each + 3 months of Premium (3 per category)\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1187,7 +1275,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/shelleymaeph/status/2130725928498299243",
-    "enriched_at": "2026-12-09T19:50:54.458140+00:00"
+    "enriched_at": "2026-12-09T19:50:54.458140+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "578d44eb0deccd": {
     "summary": "$50,000 AI film contest 🎬 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Create a 15–60 second AI film using Kling 4.0 inside Magnific.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1212,7 +1302,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/shelleymaeph/status/2129874622141301028",
-    "enriched_at": "2026-12-09T19:50:54.458550+00:00"
+    "enriched_at": "2026-12-09T19:50:54.458550+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "20d8938f1d88e8": {
     "summary": "Crypto is dead adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Truunik (via X (@Truunik)) dengan total hadiah $200,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"200,000 USDT prize pool, open until 6 Jan\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1232,7 +1324,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Truunik/status/2129301110749856034",
-    "enriched_at": "2026-12-09T19:50:54.458907+00:00"
+    "enriched_at": "2026-12-09T19:50:54.458907+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($200,000) dengan persaingan global ketat."
   },
   "a5fb72e7a24bd8": {
     "summary": "if you’ve been waiting for a reason to start building, this is it adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @heywole (via X (@heywole)) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"join these top hackathons, including the ones in the quoted post\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1254,7 +1348,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/the-bags-hackathon/detail",
-    "enriched_at": "2026-12-09T19:50:54.566223+00:00"
+    "enriched_at": "2026-12-09T19:50:54.566223+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "7cca2b28a9bbdb": {
     "summary": "half a milli in funding opportunities for early RWA builders adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @HarryTran_RWA (via X (@HarryTran_RWA)) dengan total hadiah $120,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"1) ongoing hackathons with rwa tracks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1274,7 +1370,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/mantleturingtesthackathon2026/qa",
-    "enriched_at": "2026-12-09T19:50:54.639575+00:00"
+    "enriched_at": "2026-12-09T19:50:54.639575+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($120,000) dengan persaingan global ketat."
   },
   "70ed6a6286af66": {
     "summary": "The clock is ticking.⏳ adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Ag_impact_ (via X (@Ag_impact_)) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"Only 10 days left to build confidential DeFi with Nox.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1294,7 +1392,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/wtf-hackathon/detail",
-    "enriched_at": "2026-12-09T19:50:54.700495+00:00"
+    "enriched_at": "2026-12-09T19:50:54.700495+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "faf7a91cb258db": {
     "summary": "Flare Network hackathon is live adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Shashwat_web3 (via X (@Shashwat_web3)) dengan total hadiah $12,000 (Cash). Fokus utama tantangan ini meliputi: \"Build real products across interoperable\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1314,7 +1414,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "http://dorahacks.io/hackathon/flaresummersignal/detail",
-    "enriched_at": "2026-12-09T19:50:54.737423+00:00"
+    "enriched_at": "2026-12-09T19:50:54.737423+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "a954ffc8f3713f": {
     "summary": "Creditcoin is running BUIDL CTC Season 2 with a $15K prize pool across DeFi, RWA, DePIN, Gaming, and AI adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @corelia_edu (via X (@corelia_edu)) dengan total hadiah $15,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Creditcoin is running BUIDL CTC Season 2 with a $15K prize pool across DeFi, RWA, DePIN, Gaming, and AI.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1334,7 +1436,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/buidl-ctc-2026-fall/detail",
-    "enriched_at": "2026-12-09T19:50:54.807803+00:00"
+    "enriched_at": "2026-12-09T19:50:54.807803+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "8c3779eedcc872": {
     "summary": "NEMTUS Hackathon HACK+ 2026 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $3,000 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1354,7 +1458,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://app.akindo.io/hackathons/wKGl6O4EDU84OjND7",
-    "enriched_at": "2026-12-09T19:50:54.931210+00:00"
+    "enriched_at": "2026-12-09T19:50:54.931210+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "ee3b7a9d49b015": {
     "summary": "Voice AI Hackathon in Tokyo adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $100 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1374,7 +1480,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://app.akindo.io/hackathons/OVj10nn7puQ948Xl",
-    "enriched_at": "2026-12-09T19:50:55.026786+00:00"
+    "enriched_at": "2026-12-09T19:50:55.026786+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "9d0acd80af10ce": {
     "summary": "東京AI祭ハッカソン2025 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $10,000 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1394,7 +1502,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://app.akindo.io/hackathons/VwZ1pL0xpTr9lNX6",
-    "enriched_at": "2026-12-09T19:50:55.132187+00:00"
+    "enriched_at": "2026-12-09T19:50:55.132187+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "e5343d9189f7c7": {
     "summary": "XRPL Japan adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1414,7 +1524,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://app.akindo.io/hackathons/27WABBdmRUvvOr1m",
-    "enriched_at": "2026-12-09T19:50:55.227097+00:00"
+    "enriched_at": "2026-12-09T19:50:55.227097+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "c8a9cfbd0ceecd": {
     "summary": "AI developers and college students, here's an opportunity worth exploring adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @Vivek_khudaniya (via X (@Vivek_khudaniya)) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"AI developers and college students, here's an opportunity worth exploring.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1435,7 +1547,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Vivek_khudaniya/status/2130625505699237962",
-    "enriched_at": "2026-12-09T19:50:55.227358+00:00"
+    "enriched_at": "2026-12-09T19:50:55.227358+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "70f8e34f119ac1": {
     "summary": "JUST IN: 🚨 Arbitrum and Robinhood Chain launch São Paulo buildathon with massive prizes adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @popmemecoin (via X (@popmemecoin)) dengan total hadiah $335,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"JUST IN: 🚨 Arbitrum and Robinhood Chain launch São Paulo buildathon with massive prizes.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1455,7 +1569,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/popmemecoin/status/2130337095793135641",
-    "enriched_at": "2026-12-09T19:50:55.228551+00:00"
+    "enriched_at": "2026-12-09T19:50:55.228551+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "250b3aaf0535ed": {
     "summary": "$335K in prizes and grants up for grabs at Arbitrum Open House São Paulo in collaboration with Robinhood Chain adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @arbitrum (via X (@arbitrum)) dengan total hadiah $335,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Arbitrum Open House São Paulo in collaboration with Robinhood Chain: build online in the 3 week Buildathon, then join founders in person at Founder House. Advance from th\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1476,7 +1592,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://openhouse.arbitrum.io/?utm_source=twitter&utm_medium=social&utm_campaign=oh-sao-paulo-buildathon",
-    "enriched_at": "2026-12-09T19:50:55.428600+00:00"
+    "enriched_at": "2026-12-09T19:50:55.428600+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($335,000) dengan persaingan global ketat."
   },
   "a06720d524bf6a": {
     "summary": "Free $100 OpenAI API credits adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @chakerboy (via X (@chakerboy)) dengan total hadiah $1,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Free $100 OpenAI API credits? Quick heads-up for builders 👇\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1496,7 +1614,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/chakerboy/status/2130285371934273975",
-    "enriched_at": "2026-12-09T19:50:55.428904+00:00"
+    "enriched_at": "2026-12-09T19:50:55.428904+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
   },
   "da39a3ee5e6b4b": {
     "summary": "𝟖 𝐂𝐑𝐄𝐀𝐓𝐎𝐑 𝐎𝐏𝐏𝐎𝐑𝐓𝐔𝐍𝐈𝐓𝐈𝐄𝐒 🚨 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Mapemaofweb3 (via X (@Mapemaofweb3)) dengan total hadiah $976,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Over $976,000 in advertised prizes and creator rewards are up for grabs!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1516,7 +1636,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Mapemaofweb3/status/2130280053258834343",
-    "enriched_at": "2026-12-09T19:50:55.429168+00:00"
+    "enriched_at": "2026-12-09T19:50:55.429168+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($976,000) dengan persaingan global ketat."
   },
   "2089c1f9ab654f": {
     "summary": "⏳Closing this week: 4 crypto and AI deadlines in the next 7 days adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @dappingHQ (via X (@dappingHQ)) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Free six-week online Encode Club program with Concordium: give an existing agent a verified human owner, x402 payments and an audit trail on Concordium…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1537,7 +1659,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://dapp.ing/hackathons/concordium-trusted-agents-hackathon",
-    "enriched_at": "2026-12-09T19:50:55.750571+00:00"
+    "enriched_at": "2026-12-09T19:50:55.750571+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "64031aecdda670": {
     "summary": "GET $50,000 IN 3 DAYS ON PREDICTION MARKETS WITHOUT TRADING ON THEM adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @mirnowq (via X (@mirnowq)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"and no, this isn't clickbait, i found another way to make money on prediction markets - a new solana hackathon with @world_xyz, @PhoenixTrade and @solflare\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1558,7 +1682,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/mirnowq/status/2129228358617567490",
-    "enriched_at": "2026-12-09T19:50:55.752486+00:00"
+    "enriched_at": "2026-12-09T19:50:55.752486+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "6de0d7d9739577": {
     "summary": "Another hackathon added on the calendar adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @SuperteamUK (via X (@SuperteamUK)) dengan total hadiah $125,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"From Bitcoin to tokenized stocks: build on Solana with data that covers the long tail. $125,000+ in prizes across five tracks.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1579,7 +1705,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/hackathon/long-tail",
-    "enriched_at": "2026-12-09T19:50:55.993172+00:00"
+    "enriched_at": "2026-12-09T19:50:55.993172+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($125,000) dengan persaingan global ketat."
   },
   "12b81f96ae6abf": {
     "summary": "SOLANA WEEKLY DIGEST adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @SolanaSensei (via X (@SolanaSensei)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"- @solana Builder Epoch//01 lands in San Francisco March 9–10 at The Midway. Two days of AI, hands-on engineering, and workshops for builders and founders.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1600,7 +1728,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/SolanaSensei/status/2129130165905297796",
-    "enriched_at": "2026-12-09T19:50:55.993457+00:00"
+    "enriched_at": "2026-12-09T19:50:55.993457+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "7a9cd2dc9be776": {
     "summary": "🚨Pi Network Launches AI Developer Console With $200K Hackathon Rewards adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @coin_gabbar_ (via X (@coin_gabbar_)) dengan total hadiah $200,000 (Cash). Fokus utama tantangan ini meliputi: \"🚨Pi Network Launches AI Developer Console With $200K Hackathon Rewards!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1620,7 +1750,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/coin_gabbar_/status/2129067557344981191",
-    "enriched_at": "2026-12-09T19:50:55.993737+00:00"
+    "enriched_at": "2026-12-09T19:50:55.993737+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($200,000) dengan persaingan global ketat."
   },
   "d47bfca0b74501": {
     "summary": "AGENTIC MARKETS STARTS NOW 🤖 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @ETHGlobal (via X (@ETHGlobal)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Join Kartik Talwar, Co-founder and CEO of ETHGlobal, for the Opening Ceremonies of Agentic Markets 2026!_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ *ETHOnline 2...\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1640,7 +1772,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://www.youtube.com/watch?v=Yyd6BGh3c-E&feature=youtu.be",
-    "enriched_at": "2026-12-09T19:50:56.800383+00:00"
+    "enriched_at": "2026-12-09T19:50:56.800383+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
   },
   "30ed8069df1bc6": {
     "summary": "🤖 Agentic Markets Partner: @Particle_CS | $1,750 in prizes adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @ETHGlobal (via X (@ETHGlobal)) dengan total hadiah $1,750 (Cash). Fokus utama tantangan ini meliputi: \"Go beyond a single bot holding one key. Build agentic apps on Bloxchain Protocol where agents and humans share authority under on-chain guardrails.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1660,7 +1794,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://ethglobal.com/events/agenticmarkets?ref=JTZ10RAGSB",
-    "enriched_at": "2026-12-09T19:50:57.187833+00:00"
+    "enriched_at": "2026-12-09T19:50:57.187833+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "036b5499656c6a": {
     "summary": "You're not late adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @AsankaKasum (via X (@AsankaKasum)) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"We're building Gno.land, set to become the leading open-source smart contract platform, using Gno, an interpreted and fully deterministic variation of the Go…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1683,7 +1819,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://gno.land/",
-    "enriched_at": "2026-12-09T19:50:58.445426+00:00"
+    "enriched_at": "2026-12-09T19:50:58.445426+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "489eb151d1fad5": {
     "summary": "The Gnome Tavern Hackathon is open adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @emnxmd (via X (@emnxmd)) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"The Gnome Tavern Hackathon is open. $20,000 in prizes, paid in GNOT.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1703,7 +1841,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/gnom",
-    "enriched_at": "2026-12-09T19:50:58.515103+00:00"
+    "enriched_at": "2026-12-09T19:50:58.515103+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "9da91641236b55": {
     "summary": "Are you a seasoned dev in the house, here is an opportunity for you adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @0xJeribond (via X (@0xJeribond)) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Are you a seasoned dev in the house, here is an opportunity for you!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1723,7 +1863,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/even-realities/detail",
-    "enriched_at": "2026-12-09T19:50:58.576056+00:00"
+    "enriched_at": "2026-12-09T19:50:58.576056+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "a18dc4224a7503": {
     "summary": "Thanks @DoraHacks for featuring us 🙌 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @QDayOfficial (via X (@QDayOfficial)) dengan total hadiah $1,500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Aevum Builder Challenge #1: ship a stablecoin payment app on the Aevum testnet using tUSD8.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1743,7 +1885,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/qday/detail",
-    "enriched_at": "2026-12-09T19:50:58.638650+00:00"
+    "enriched_at": "2026-12-09T19:50:58.638650+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "71b918532d0bd9": {
     "summary": "More time to build adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @CMonvivek (via X (@CMonvivek)) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"More time to build! Deadline extended.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1763,7 +1907,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/hskchainindia/detail",
-    "enriched_at": "2026-12-09T19:50:58.926338+00:00"
+    "enriched_at": "2026-12-09T19:50:58.926338+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "e6074b35709d95": {
     "summary": "Web3 Aligarh is officially a Media Partner for the Horizon Hackathon · India by @HSKChain adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Web3Aligarh (via X (@Web3Aligarh)) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Web3 Aligarh is officially a Media Partner for the Horizon Hackathon · India by @HSKChain! 🤝\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1783,7 +1929,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/hskchainindia/detail",
-    "enriched_at": "2026-12-09T19:50:58.985448+00:00"
+    "enriched_at": "2026-12-09T19:50:58.985448+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "27c049b273dbb3": {
     "summary": "$5,200 in prizes across 5 tracks adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @PortaldotL0 (via X (@PortaldotL0)) dengan total hadiah $5,200 (Cash). Fokus utama tantangan ini meliputi: \"The Portaldot Hacker House prize pool is structured to recognize standout projects across each track, from overall excellence to ecosystem contributions.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1803,7 +1951,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/portaldot-hacker-house-2026/detail",
-    "enriched_at": "2026-12-09T19:50:59.053112+00:00"
+    "enriched_at": "2026-12-09T19:50:59.053112+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "9df170ea2f022a": {
     "summary": "Open Web3 + AI hackathons worth shipping in right now adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $1,227,800 (Cash). Fokus utama tantangan ini meliputi: \"An online hackathon bringing together builders and founders across blockchain ecosystems to launch breakout startups.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1826,7 +1976,9 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://colosseum.com/worldsfair",
-    "enriched_at": "2026-12-09T19:51:00.841519+00:00"
+    "enriched_at": "2026-12-09T19:51:00.841519+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,227,800) dengan persaingan global ketat."
   },
   "795de240b0b0a4": {
     "summary": "Last call. 🚨 Registration for the Tether Developers Cup closes today. Build with Pears, @qvac, or @WDK_tether, comp adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Pears_p2p (via X (@Pears_p2p)) dengan total hadiah $8,000 (Cash). Fokus utama tantangan ini meliputi: \"Registration for the Tether Developers Cup closes today.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1846,7 +1998,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/tether-developers-cup",
-    "enriched_at": "2026-12-09T19:51:00.911705+00:00"
+    "enriched_at": "2026-12-09T19:51:00.911705+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "b90f69f8a0247b": {
     "summary": "Developer Hackathon Opportunities adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @ArewaGadgetPlug (via X (@ArewaGadgetPlug)) dengan total hadiah $150,000 (Cash). Fokus utama tantangan ini meliputi: \"If you’re a developer who enjoys participating in hackathons, check out these opportunities.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1866,7 +2020,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "http://dorahacks.io/hackathon/casp",
-    "enriched_at": "2026-12-09T19:51:00.955665+00:00"
+    "enriched_at": "2026-12-09T19:51:00.955665+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($150,000) dengan persaingan global ketat."
   },
   "06c9ad3d7c2bda": {
     "summary": "hsk chain horizon hackathon japan is calling builders working on ai and defi adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @HackClubNITK (via X (@HackClubNITK)) dengan total hadiah $12,000 (Cash). Fokus utama tantangan ini meliputi: \"hsk chain horizon hackathon japan is calling builders working on ai and defi. prize: $12,000 usd. dates: june 18 to july 14, 2026.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1886,7 +2042,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/HackClubNITK/status/2068035822150946984",
-    "enriched_at": "2026-12-09T19:51:00.955838+00:00"
+    "enriched_at": "2026-12-09T19:51:00.955838+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "8937771f033a3a": {
     "summary": "The $36,000 isn't all you leave with the BNB Hack adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @BNBChainDevs (via X (@BNBChainDevs)) dengan total hadiah $36,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"The $36,000 isn't all you leave with the BNB Hack.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1907,7 +2065,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "http://dorahacks.io/hackathon/bnbhack-twt-cmc",
-    "enriched_at": "2026-12-09T19:51:01.003967+00:00"
+    "enriched_at": "2026-12-09T19:51:01.003967+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "7545fd8c464188": {
     "summary": "croo agent hackathon is calling all ai and web3 builders adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @HackClubNITK (via X (@HackClubNITK)) dengan total hadiah $10,200 (Cash). Fokus utama tantangan ini meliputi: \"croo agent hackathon is calling all ai and web3 builders! a $10,200 prize pool awaits. build and ship your agents between june 9 to july 12, 2026.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1927,7 +2087,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/HackClubNITK/status/2061140596618830234",
-    "enriched_at": "2026-12-09T19:51:01.004145+00:00"
+    "enriched_at": "2026-12-09T19:51:01.004145+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "2c26105201b79c": {
     "summary": "Can your Claude Code beat the House Agents adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @CreatorBid (via X (@CreatorBid)) dengan total hadiah $2,500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Can your Claude Code beat the House Agents?\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1947,7 +2109,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/bid-protocol",
-    "enriched_at": "2026-12-09T19:51:01.076075+00:00"
+    "enriched_at": "2026-12-09T19:51:01.076075+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
   },
   "7cc9c69d1bac20": {
     "summary": "🔥 Mantle AI Builder Meetup Shanghai | Happening Now adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @OpenBuildxyz (via X (@OpenBuildxyz)) dengan total hadiah $120,000 (Cash). Fokus utama tantangan ini meliputi: \"Amazing vibes on site! Developers & builders gather to explore AI Agent + On-chain Ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1967,7 +2131,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/mantleturingtesthackathon2026/detail",
-    "enriched_at": "2026-12-09T19:51:01.136504+00:00"
+    "enriched_at": "2026-12-09T19:51:01.136504+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($120,000) dengan persaingan global ketat."
   },
   "ead6aef567370b": {
     "summary": "⏳ Final 24h to ship your apps at @initia Initiate Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @DoraHacks (via X (@DoraHacks)) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"The Initia Stack and the tooling help you ship a great app in days, not months.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1987,7 +2153,9 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/DoraHacks/status/2047520426549449128",
-    "enriched_at": "2026-12-09T19:51:01.136786+00:00"
+    "enriched_at": "2026-12-09T19:51:01.136786+00:00",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
   },
   "0f6bb077938bf6": {
     "summary": "new hackathon alert: $120,000 prize pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @HackClubNITK (via X (@HackClubNITK)) dengan total hadiah $120,000 (Cash). Fokus utama tantangan ini meliputi: \"new hackathon alert: $120,000 prize pool!\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -2007,6 +2175,8 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/the-turing-test-hackathon-2026/detail",
-    "enriched_at": "2026-12-09T19:51:01.211822+00:00"
+    "enriched_at": "2026-12-09T19:51:01.211822+00:00",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($120,000) dengan persaingan global ketat."
   }
 }
