@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prize Radar — Global USD Hackathons, AI Video & Crypto Contests</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --focus: #2563eb;
+
+      --cat-ai-bg: #eef2ff;
+      --cat-ai-fg: #3730a3;
+      --cat-video-bg: #fdf2f8;
+      --cat-video-fg: #9d174d;
+      --cat-crypto-bg: #ecfdf5;
+      --cat-crypto-fg: #065f46;
+
+      --new-bg: #fef3c7;
+      --new-fg: #92400e;
+      --urgent-bg: #fef2f2;
+      --urgent-fg: #b91c1c;
+      --soon-bg: #fffbeb;
+      --soon-fg: #b45309;
+      --safe-bg: #f0fdf4;
+      --safe-fg: #15803d;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.07);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.15rem;
+      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 2px 0 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .updated-pill {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .upload-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #bfdbfe;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .upload-label:hover {
+      background: #dbeafe;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+    }
+
+    .stat-value {
+      margin-top: 6px;
+      font-size: clamp(1.55rem, 2.8vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .stat-card.highlight .stat-value {
+      color: #059669;
+    }
+
+    .stat-card.new-card .stat-value {
+      color: #d97706;
+    }
+
+    .stat-sub {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+    }
+
+    /* Controls */
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .pill-btn[aria-pressed="true"] {
+      background: var(--text);
+      border-color: var(--text);
+      color: #fff;
+    }
+
+    .pill-count {
+      font-size: 0.76rem;
+      opacity: 0.8;
+      background: rgba(148, 163, 184, 0.22);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    /* Accessible Switch (Modern Web Guidance) */
+    .switch-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+
+    input[type="checkbox"][switch] {
+      accent-color: #d97706;
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"][switch]:focus-visible,
+    .pill-btn:focus-visible,
+    .search-input:focus-visible,
+    .sort-select:focus-visible,
+    .cta-btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .search-sort-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font: inherit;
+      font-size: 0.94rem;
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-soft);
+      pointer-events: none;
+    }
+
+    .sort-select {
+      padding: 10px 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .view-btn {
+      border: 0;
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 9px 13px;
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .view-btn[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Notice Banner */
+    .notice-banner {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+      display: none;
+    }
+
+    /* Results Grid */
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      view-transition-name: match-element;
+      content-visibility: auto;
+      contain-intrinsic-size: 260px;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .card:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .card[hidden], tr[hidden] {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-new {
+      background: var(--new-bg);
+      color: var(--new-fg);
+      border: 1px solid #fcd34d;
+    }
+
+    .badge-ai {
+      background: var(--cat-ai-bg);
+      color: var(--cat-ai-fg);
+    }
+
+    .badge-video {
+      background: var(--cat-video-bg);
+      color: var(--cat-video-fg);
+    }
+
+    .badge-crypto {
+      background: var(--cat-crypto-bg);
+      color: var(--cat-crypto-fg);
+    }
+
+    .badge-source {
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      font-weight: 600;
+    }
+
+    .prize-tag {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #059669;
+      white-space: nowrap;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.04rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .card-org {
+      font-size: 0.84rem;
+      color: var(--text-soft);
+      margin-top: -6px;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .countdown {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .countdown.urgent { background: var(--urgent-bg); color: var(--urgent-fg); }
+    .countdown.soon { background: var(--soon-bg); color: var(--soon-fg); }
+    .countdown.safe { background: var(--safe-bg); color: var(--safe-fg); }
+    .countdown.unknown { background: var(--surface-subtle); color: var(--text-soft); }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .x-link {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 6px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .x-link:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Table View */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+      white-space: nowrap;
+    }
+
+    tbody tr {
+      cursor: pointer;
+    }
+
+    tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .badge-prize-type {
+      background: #f0f9ff;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+
+    .badge-partial {
+      background: #fefce8;
+      color: #854d0e;
+      border: 1px solid #fde047;
+    }
+
+    .badge-status-target { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+    .badge-status-progress { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+    .badge-status-submitted { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+    .badge-status-hide { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+
+    /* Centered Large Modal (Modern Web Guidance: native <dialog> + closedby="any" + scroll containment) */
+    dialog.drawer {
+      margin: auto;
+      padding: 0;
+      width: 92vw;
+      max-width: 960px;
+      max-height: 90vh;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+      overflow: hidden;
+    }
+
+    dialog.drawer[open] {
+      display: flex;
+      flex-direction: column;
+      animation: modalFadeIn 0.18s ease-out;
+    }
+
+    dialog.drawer:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog.drawer::backdrop {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    @keyframes modalFadeIn {
+      from { transform: translateY(12px) scale(0.985); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .drawer-header {
+      padding: 22px 26px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .drawer-header-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .drawer-title {
+      margin: 0;
+      font-size: clamp(1.22rem, 2.2vw, 1.48rem);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .drawer-close {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      font-size: 1.2rem;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+    }
+
+    .drawer-close:hover {
+      background: #e2e8f0;
+      color: var(--text);
+    }
+
+    .drawer-close:focus-visible,
+    .status-btn:focus-visible,
+    .btn-x-primary:focus-visible,
+    .btn-x-secondary:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .drawer-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .drawer-prize {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #059669;
+    }
+
+    .drawer-body {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 20px 26px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .drawer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    @media (max-width: 767px) {
+      .drawer-body {
+        grid-template-columns: 1fr;
+        padding: 16px 18px 20px;
+      }
+      .drawer-header, .drawer-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+
+    .drawer-section {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+    }
+
+    .drawer-section h3 {
+      margin: 0 0 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+    }
+
+    .drawer-section p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text);
+      line-height: 1.62;
+    }
+
+    .drawer-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .drawer-footer {
+      padding: 14px 26px 18px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-x-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #0f172a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-x-primary:hover {
+      background: #1e293b;
+    }
+
+    .btn-x-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 8px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-x-secondary:hover {
+      background: var(--surface-subtle);
+      border-color: var(--text-soft);
+    }
+
+    .status-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-soft);
+      text-transform: uppercase;
+      margin-right: 4px;
+    }
+
+    .status-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .status-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    .status-btn[aria-pressed="true"][data-status="Target"] {
+      background: #2563eb; border-color: #2563eb; color: #fff;
+    }
+    .status-btn[aria-pressed="true"][data-status="On Progress"] {
+      background: #d97706; border-color: #d97706; color: #fff;
+    }
+    .status-btn[aria-pressed="true"][data-status="Submitted"] {
+      background: #059669; border-color: #059669; color: #fff;
+    }
+    .status-btn[aria-pressed="true"][data-status="Hide"] {
+      background: #475569; border-color: #475569; color: #fff;
+    }
+
+    .drawer-cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .drawer-cta-row .cta-btn {
+      padding: 10px 18px;
+      font-size: 0.92rem;
+    }
+
+    .hidden-toggle-btn {
+      appearance: none;
+      border: 1px dashed var(--border-strong);
+      background: var(--surface);
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .hidden-toggle-btn[aria-pressed="true"] {
+      background: var(--surface-subtle);
+      color: var(--text);
+      border-style: solid;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      color: var(--text-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-group(*),
+      ::view-transition-old(*),
+      ::view-transition-new(*) {
+        animation: none;
+      }
+      .card { transition: none; }
+      dialog.drawer[open] { animation: none; }
+    }
+
+    @media (max-width: 640px) {
+      .results-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">PR</div>
+        <div>
+          <h1>Prize Radar</h1>
+          <p class="subtitle">Global USD Hackathons, AI Video Contests &amp; Crypto Bounties</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="updated-pill" id="updated-at">Memuat data...</span>
+        <label class="upload-label" title="Pilih file data.json manual jika diperlukan">
+          Muat data.json
+          <input type="file" id="json-file-input" accept=".json,application/json" hidden />
+        </label>
+      </div>
+    </header>
+
+    <div id="x-notice" class="notice-banner" role="note"></div>
+
+    <section class="stats-grid" aria-label="Ringkasan Statistik">
+      <div class="stat-card">
+        <div class="stat-label">Total Lomba Aktif</div>
+        <div class="stat-value" id="stat-total">0</div>
+        <div class="stat-sub" id="stat-showing">Menampilkan 0 lomba</div>
+      </div>
+      <div class="stat-card new-card">
+        <div class="stat-label">Lomba Baru (NEW)</div>
+        <div class="stat-value" id="stat-new">0</div>
+        <div class="stat-sub">Pertama kali terdeteksi di run terakhir</div>
+      </div>
+      <div class="stat-card highlight">
+        <div class="stat-label">Total Estimasi Prize Pool</div>
+        <div class="stat-value" id="stat-prize">$0</div>
+        <div class="stat-sub">Akumulasi hadiah aktif (USD)</div>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="Filter dan Pencarian">
+      <div class="controls-row">
+        <div class="filter-pills" role="group" aria-label="Filter Kategori">
+          <button type="button" class="pill-btn" data-cat="All" aria-pressed="true">
+            All <span class="pill-count" id="cnt-all">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="AI Build" aria-pressed="false">
+            AI Build <span class="pill-count" id="cnt-ai">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Video Contest" aria-pressed="false">
+            Video Contest <span class="pill-count" id="cnt-video">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Crypto" aria-pressed="false">
+            Crypto <span class="pill-count" id="cnt-crypto">0</span>
+          </button>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="show-hidden-btn" class="hidden-toggle-btn" aria-pressed="false" hidden>
+            Tersembunyi (<span id="cnt-hidden">0</span>)
+          </button>
+          <label class="switch-wrap" for="only-new-toggle">
+            <input id="only-new-toggle" type="checkbox" switch />
+            Hanya NEW
+          </label>
+        </div>
+      </div>
+
+      <div class="search-sort-row">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Cari nama lomba, platform (Devpost, Superteam, Higgsfield), atau keyword..."
+            aria-label="Cari lomba"
+          />
+        </div>
+
+        <select id="sort-select" class="sort-select" aria-label="Urutkan berdasarkan">
+          <option value="deadline">Urutkan: Deadline Terdekat</option>
+          <option value="prize">Urutkan: Hadiah Terbesar</option>
+        </select>
+
+        <div class="view-toggle" role="group" aria-label="Mode Tampilan">
+          <button type="button" class="view-btn" data-view="grid" aria-pressed="true">Kartu</button>
+          <button type="button" class="view-btn" data-view="table" aria-pressed="false">Tabel</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="status-announcer" role="status" class="visually-hidden"></p>
+
+    <main>
+      <div id="cards-container" class="results-grid"></div>
+      <div id="table-container" class="table-wrap" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th>Nama Lomba</th>
+              <th>Kategori</th>
+              <th>Total Hadiah</th>
+              <th>Countdown Deadline</th>
+              <th>Sumber</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+      <div id="empty-state" class="empty-state" hidden>
+        <strong>Tidak ada lomba yang cocok dengan filter saat ini.</strong>
+        <p>Coba ubah kata kunci pencarian, kategori, atau matikan filter Hanya NEW.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Slide-over Detail Drawer (Modern Web Guidance: closedby="any" + showModal + light-dismiss fallback) -->
+  <dialog id="detail-drawer" class="drawer" closedby="any" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <div class="drawer-header-top">
+        <div class="badges" id="drawer-badges"></div>
+        <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="Tutup detail">&times;</button>
+      </div>
+      <h2 class="drawer-title" id="drawer-title">Detail Kompetisi</h2>
+      <div class="card-org" id="drawer-org"></div>
+      <div class="drawer-meta-bar">
+        <div class="drawer-prize" id="drawer-prize">$0</div>
+        <span class="countdown unknown" id="drawer-countdown"></span>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="drawer-body">
+      <div class="drawer-col">
+        <section class="drawer-section">
+          <h3>Ringkasan</h3>
+          <p id="drawer-summary"></p>
+        </section>
+        <section class="drawer-section">
+          <h3>Rincian Hadiah</h3>
+          <ul class="drawer-list" id="drawer-prize-breakdown"></ul>
+        </section>
+      </div>
+      <div class="drawer-col">
+        <section class="drawer-section">
+          <h3>Syarat &amp; Ketentuan</h3>
+          <ul class="drawer-list" id="drawer-requirements"></ul>
+        </section>
+        <section class="drawer-section">
+          <h3>Yang Harus Dikumpulkan</h3>
+          <ul class="drawer-list" id="drawer-deliverables"></ul>
+        </section>
+        <section class="drawer-section">
+          <h3>Jadwal Penting</h3>
+          <ul class="drawer-list" id="drawer-dates"></ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="status-group" role="group" aria-label="Status Personal">
+        <span class="status-label">Status:</span>
+        <button type="button" class="status-btn" data-status="Target" aria-pressed="false">Target</button>
+        <button type="button" class="status-btn" data-status="On Progress" aria-pressed="false">On Progress</button>
+        <button type="button" class="status-btn" data-status="Submitted" aria-pressed="false">Submitted</button>
+        <button type="button" class="status-btn" data-status="Hide" aria-pressed="false">Hide</button>
+      </div>
+      <div class="drawer-cta-row">
+        <a id="drawer-x-link" class="btn-x-primary" href="#" target="_blank" rel="noopener noreferrer">Lihat di X &#8599;</a>
+        <a id="drawer-official-link" class="cta-btn" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi &rarr;</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Zero-CORS local fallback generated alongside data.json -->
+  <script src="data.js"></script>
+  <script>
+    (() => {
+      const STORAGE_KEY = "prize_radar_status_v1";
+
+      function loadUserStatuses() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveUserStatuses(map) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+        } catch (_) {}
+      }
+
+      const state = {
+        items: [],
+        itemsById: new Map(),
+        stats: {},
+        category: "All",
+        onlyNew: false,
+        showHidden: false,
+        query: "",
+        sort: "deadline",
+        view: "grid",
+        activeDrawerId: null,
+        userStatus: loadUserStatuses(),
+        cardNodes: new Map(),
+        rowNodes: new Map(),
+      };
+
+      const elTotal = document.getElementById("stat-total");
+      const elShowing = document.getElementById("stat-showing");
+      const elNew = document.getElementById("stat-new");
+      const elPrize = document.getElementById("stat-prize");
+      const elUpdated = document.getElementById("updated-at");
+      const elNotice = document.getElementById("x-notice");
+      const elCards = document.getElementById("cards-container");
+      const elTableWrap = document.getElementById("table-container");
+      const elTableBody = document.getElementById("table-body");
+      const elEmpty = document.getElementById("empty-state");
+      const elStatus = document.getElementById("status-announcer");
+      const elSearch = document.getElementById("search-input");
+      const elSort = document.getElementById("sort-select");
+      const elOnlyNew = document.getElementById("only-new-toggle");
+      const elShowHidden = document.getElementById("show-hidden-btn");
+      const elCntHidden = document.getElementById("cnt-hidden");
+      const elDrawer = document.getElementById("detail-drawer");
+      const elDrawerClose = document.getElementById("drawer-close-btn");
+
+      function formatUSD(val) {
+        if (!val || isNaN(val)) return "$0";
+        if (val >= 1_000_000) return "$" + (val / 1_000_000).toFixed(2).replace(/\.00$/, "") + "M";
+        return "$" + Math.round(val).toLocaleString("en-US");
+      }
+
+      function catClass(cat) {
+        if (cat === "Video Contest") return "badge-video";
+        if (cat === "Crypto") return "badge-crypto";
+        return "badge-ai";
+      }
+
+      function formatCountdown(isoStr) {
+        if (!isoStr) return { text: "Tanggal belum pasti", cls: "unknown" };
+        const diffMs = new Date(isoStr).getTime() - Date.now();
+        if (isNaN(diffMs)) return { text: "Tanggal belum pasti", cls: "unknown" };
+        if (diffMs <= 0) return { text: "Berakhir hari ini", cls: "urgent" };
+        const days = Math.floor(diffMs / 86400000);
+        const hours = Math.floor((diffMs % 86400000) / 3600000);
+        const dateLabel = new Date(isoStr).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
+        if (days < 3) return { text: `${days}h ${hours}j lagi (${dateLabel})`, cls: "urgent" };
+        if (days <= 10) return { text: `${days} hari lagi (${dateLabel})`, cls: "soon" };
+        return { text: `${days} hari lagi (${dateLabel})`, cls: "safe" };
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function statusBadgeHtml(st) {
+        if (!st) return "";
+        const map = {
+          "Target": "badge-status-target",
+          "On Progress": "badge-status-progress",
+          "Submitted": "badge-status-submitted",
+          "Hide": "badge-status-hide",
+        };
+        return `<span class="badge ${map[st] || ""}" data-personal-badge>${escapeHtml(st)}</span>`;
+      }
+
+      function buildCardNode(item) {
+        const card = document.createElement("article");
+        card.className = "card";
+        card.dataset.id = item.id;
+        card.tabIndex = 0;
+
+        const cd = formatCountdown(item.deadline_iso);
+        const srcLabel = (item.sources || ["Web"]).join(" + ");
+        const pType = item.details && item.details.prize_type ? item.details.prize_type : "";
+        const uStatus = state.userStatus[item.id] || "";
+        const xBtn = item.x_url
+          ? `<a class="x-link" href="${escapeHtml(item.x_url)}" target="_blank" rel="noopener noreferrer">Post X</a>`
+          : "";
+
+        card.innerHTML = `
+          <div class="card-top">
+            <div class="badges">
+              ${item.is_new ? '<span class="badge badge-new">NEW</span>' : ""}
+              <span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>
+              ${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}
+              <span class="badge badge-source">${escapeHtml(srcLabel)} · ${escapeHtml(item.platform)}</span>
+              <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
+            </div>
+            <div class="prize-tag">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</div>
+          </div>
+          <h2 class="card-title">${escapeHtml(item.title)}</h2>
+          <div class="card-org">${escapeHtml(item.organizer || item.platform)} · ${escapeHtml(item.location || "Online")}</div>
+          ${item.description ? `<p class="card-desc">${escapeHtml(item.description)}</p>` : ""}
+          <div class="card-footer">
+            <span class="countdown ${cd.cls}">${escapeHtml(cd.text)}</span>
+            <div class="card-actions">
+              ${xBtn}
+              <a class="cta-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar &rarr;</a>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener("click", (ev) => {
+          if (ev.target.closest("a, button")) return;
+          openDrawer(item.id);
+        });
+        card.addEventListener("keydown", (ev) => {
+          if (ev.target !== card) return;
+          if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            openDrawer(item.id);
+          }
+        });
+        return card;
+      }
+
+      function buildRowNode(item) {
+        const tr = document.createElement("tr");
+        tr.dataset.id = item.id;
+        const cd = formatCountdown(item.deadline_iso);
+        const srcLabel = (item.sources || ["Web"]).join(" + ");
+        const uStatus = state.userStatus[item.id] || "";
+        tr.innerHTML = `
+          <td>
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+              ${item.is_new ? '<span class="badge badge-new">NEW</span>' : ""}
+              <strong>${escapeHtml(item.title)}</strong>
+              <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
+            </div>
+            <div style="font-size:0.8rem;color:var(--text-soft);margin-top:2px;">${escapeHtml(item.organizer || item.platform)}</div>
+          </td>
+          <td><span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span></td>
+          <td><strong style="color:#059669;">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</strong></td>
+          <td><span class="countdown ${cd.cls}">${escapeHtml(cd.text)}</span></td>
+          <td><span class="badge badge-source">${escapeHtml(srcLabel)} · ${escapeHtml(item.platform)}</span></td>
+          <td><a class="cta-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar &rarr;</a></td>
+        `;
+        tr.addEventListener("click", (ev) => {
+          if (ev.target.closest("a, button")) return;
+          openDrawer(item.id);
+        });
+        return tr;
+      }
+
+      function renderListItems(elId, arr, fallbackText) {
+        const ul = document.getElementById(elId);
+        const list = Array.isArray(arr) && arr.length ? arr : [fallbackText];
+        ul.innerHTML = list.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
+      }
+
+      function syncPersonalBadge(itemId) {
+        const st = state.userStatus[itemId] || "";
+        const html = statusBadgeHtml(st);
+        const card = state.cardNodes.get(itemId);
+        if (card) {
+          const slot = card.querySelector(".personal-slot");
+          if (slot) slot.innerHTML = html;
+        }
+        const row = state.rowNodes.get(itemId);
+        if (row) {
+          const slot = row.querySelector(".personal-slot");
+          if (slot) slot.innerHTML = html;
+        }
+      }
+
+      function syncDrawerStatusButtons(itemId) {
+        const current = state.userStatus[itemId] || "";
+        elDrawer.querySelectorAll(".status-btn").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.status === current));
+        });
+      }
+
+      function updateHiddenCounter() {
+        const hiddenCount = state.items.filter((it) => state.userStatus[it.id] === "Hide").length;
+        elCntHidden.textContent = hiddenCount;
+        elShowHidden.hidden = hiddenCount === 0;
+        if (hiddenCount === 0 && state.showHidden) {
+          state.showHidden = false;
+          elShowHidden.setAttribute("aria-pressed", "false");
+        }
+      }
+
+      function openDrawer(itemId) {
+        const item = state.itemsById.get(itemId);
+        if (!item) return;
+        state.activeDrawerId = itemId;
+
+        const det = item.details || {};
+        const cd = formatCountdown(item.deadline_iso);
+        const srcLabel = (item.sources || ["Web"]).join(" + ");
+
+        document.getElementById("drawer-title").textContent = item.title;
+        document.getElementById("drawer-org").textContent = `${item.organizer || item.platform} · ${item.location || "Online"}`;
+        document.getElementById("drawer-prize").textContent = item.prize_display || formatUSD(item.prize_usd);
+
+        const cdEl = document.getElementById("drawer-countdown");
+        cdEl.className = `countdown ${cd.cls}`;
+        cdEl.textContent = cd.text;
+
+        const badgesHtml = [
+          item.is_new ? '<span class="badge badge-new">NEW</span>' : "",
+          `<span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>`,
+          det.prize_type ? `<span class="badge badge-prize-type">${escapeHtml(det.prize_type)}</span>` : "",
+          `<span class="badge badge-source">${escapeHtml(srcLabel)}</span>`,
+          det.detail_status === "partial" ? '<span class="badge badge-partial" title="Detail sebagian dari ringkasan post; cek halaman resmi">Partial</span>' : "",
+        ].filter(Boolean).join("");
+        document.getElementById("drawer-badges").innerHTML = badgesHtml;
+
+        document.getElementById("drawer-summary").textContent =
+          det.summary || item.description || "Ringkasan belum tersedia. Jalankan enrich_details.py untuk mengisi detail.";
+
+        renderListItems("drawer-prize-breakdown", det.prize_breakdown, `Total hadiah: ${item.prize_display || formatUSD(item.prize_usd)}`);
+        renderListItems("drawer-requirements", det.requirements, "Lihat syarat & ketentuan lengkap pada halaman resmi kompetisi.");
+        renderListItems("drawer-deliverables", det.deliverables, "Lihat daftar materi yang wajib dikumpulkan di halaman resmi.");
+        renderListItems("drawer-dates", det.key_dates, item.deadline_raw || "Cek jadwal terbaru pada halaman resmi.");
+
+        const officialLink = document.getElementById("drawer-official-link");
+        officialLink.href = det.resolved_url || item.url;
+
+        const xLink = document.getElementById("drawer-x-link");
+        if (item.x_url) {
+          xLink.href = item.x_url;
+          xLink.className = "btn-x-primary";
+          xLink.textContent = "Lihat di X \u2197";
+        } else {
+          xLink.href = `https://x.com/search?q=${encodeURIComponent(item.title)}&f=live`;
+          xLink.className = "btn-x-secondary";
+          xLink.textContent = "Cari di X \u2197";
+        }
+
+        syncDrawerStatusButtons(itemId);
+        document.getElementById("drawer-body").scrollTop = 0;
+
+        if (!elDrawer.open) {
+          elDrawer.showModal();
+        }
+      }
+
+      // Modern Web Guidance: reorder existing DOM nodes with moveBefore() + append() fallback
+      function reorderNodes(container, orderedNodes) {
+        const move = Object.hasOwn(Element.prototype, "moveBefore")
+          ? (node) => container.moveBefore(node, null)
+          : (node) => container.append(node);
+        for (const node of orderedNodes) move(node);
+      }
+
+      function reorderWithTransition(container, orderedNodes) {
+        const update = () => reorderNodes(container, orderedNodes);
+        if (orderedNodes.length > 200) {
+          update();
+          return;
+        }
+        if (typeof container.startViewTransition === "function") {
+          container.startViewTransition(update);
+        } else if (typeof document.startViewTransition === "function") {
+          document.startViewTransition(update);
+        } else {
+          update();
+        }
+      }
+
+      function computeFilteredAndSorted() {
+        const q = state.query.trim().toLowerCase();
+        const visible = state.items.filter((item) => {
+          const isHidden = state.userStatus[item.id] === "Hide";
+          if (isHidden && !state.showHidden) return false;
+          if (state.category !== "All" && item.category !== state.category) return false;
+          if (state.onlyNew && !item.is_new) return false;
+          if (q) {
+            const det = item.details || {};
+            const hay = `${item.title} ${item.platform} ${item.organizer} ${item.category} ${item.description} ${det.summary || ""} ${det.prize_type || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        visible.sort((a, b) => {
+          if (state.sort === "prize") {
+            return (b.prize_usd || 0) - (a.prize_usd || 0);
+          }
+          // Default: nearest deadline first, no-deadline at bottom sorted by newest posted_at
+          const aHas = Boolean(a.deadline_iso);
+          const bHas = Boolean(b.deadline_iso);
+          if (aHas && bHas) return a.deadline_iso.localeCompare(b.deadline_iso);
+          if (aHas) return -1;
+          if (bHas) return 1;
+          return (b.posted_at || "").localeCompare(a.posted_at || "");
+        });
+        return visible;
+      }
+
+      function applyView() {
+        const visible = computeFilteredAndSorted();
+        const visibleIds = new Set(visible.map((x) => x.id));
+
+        for (const [id, node] of state.cardNodes.entries()) {
+          node.hidden = !visibleIds.has(id);
+        }
+        for (const [id, node] of state.rowNodes.entries()) {
+          node.hidden = !visibleIds.has(id);
+        }
+
+        const orderedCards = visible.map((x) => state.cardNodes.get(x.id)).filter(Boolean);
+        const orderedRows = visible.map((x) => state.rowNodes.get(x.id)).filter(Boolean);
+
+        if (state.view === "grid") {
+          elCards.hidden = visible.length === 0;
+          elTableWrap.hidden = true;
+          reorderWithTransition(elCards, orderedCards);
+        } else {
+          elCards.hidden = true;
+          elTableWrap.hidden = visible.length === 0;
+          reorderWithTransition(elTableBody, orderedRows);
+        }
+
+        elEmpty.hidden = visible.length > 0;
+        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length} lomba`;
+        const sortLabel = state.sort === "prize" ? "Hadiah Terbesar" : "Deadline Terdekat";
+        elStatus.textContent = `Menampilkan ${visible.length} lomba, diurutkan berdasarkan ${sortLabel}.`;
+      }
+
+      function hydrate(payload) {
+        state.items = Array.isArray(payload.items) ? payload.items : [];
+        state.itemsById = new Map(state.items.map((it) => [it.id, it]));
+        state.stats = payload.stats || {};
+
+        elCards.innerHTML = "";
+        elTableBody.innerHTML = "";
+        state.cardNodes.clear();
+        state.rowNodes.clear();
+
+        for (const item of state.items) {
+          const card = buildCardNode(item);
+          const row = buildRowNode(item);
+          state.cardNodes.set(item.id, card);
+          state.rowNodes.set(item.id, row);
+          elCards.append(card);
+          elTableBody.append(row);
+        }
+
+        updateHiddenCounter();
+
+        const totalActive = state.items.length;
+        const newCount = state.items.filter((x) => x.is_new).length;
+        const totalPrize = state.items.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
+
+        elTotal.textContent = totalActive.toLocaleString("id-ID");
+        elNew.textContent = newCount.toLocaleString("id-ID");
+        elPrize.textContent = formatUSD(totalPrize);
+
+        document.getElementById("cnt-all").textContent = totalActive;
+        document.getElementById("cnt-ai").textContent = state.items.filter((x) => x.category === "AI Build").length;
+        document.getElementById("cnt-video").textContent = state.items.filter((x) => x.category === "Video Contest").length;
+        document.getElementById("cnt-crypto").textContent = state.items.filter((x) => x.category === "Crypto").length;
+
+        if (payload.generated_at) {
+          const d = new Date(payload.generated_at);
+          elUpdated.textContent = "Update: " + d.toLocaleString("id-ID", { dateStyle: "medium", timeStyle: "short" });
+        }
+
+        if (state.stats.x_auth_required || (state.stats.raw_x_count === 0 && !state.stats.x_fetched_at)) {
+          elNotice.style.display = "block";
+          elNotice.innerHTML =
+            "<strong>Info Jalur B (Radar X):</strong> Data X belum ditarik karena X memerlukan login. " +
+            "Jalankan <code>python fetch_x.py --login</code> sekali di terminal lalu <code>python run_radar.py</code> untuk menggabungkan tweet terbaru.";
+        } else {
+          elNotice.style.display = "none";
+        }
+
+        applyView();
+      }
+
+      // Wire events
+      document.querySelectorAll(".pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".pill-btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
+          btn.setAttribute("aria-pressed", "true");
+          state.category = btn.dataset.cat;
+          applyView();
+        });
+      });
+
+      document.querySelectorAll(".view-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".view-btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
+          btn.setAttribute("aria-pressed", "true");
+          state.view = btn.dataset.view;
+          applyView();
+        });
+      });
+
+      elOnlyNew.addEventListener("change", () => {
+        state.onlyNew = elOnlyNew.checked;
+        applyView();
+      });
+
+      elSearch.addEventListener("input", () => {
+        state.query = elSearch.value;
+        applyView();
+      });
+
+      elSort.addEventListener("change", () => {
+        state.sort = elSort.value;
+        applyView();
+      });
+
+      elShowHidden.addEventListener("click", () => {
+        state.showHidden = !state.showHidden;
+        elShowHidden.setAttribute("aria-pressed", String(state.showHidden));
+        applyView();
+      });
+
+      elDrawerClose.addEventListener("click", () => {
+        elDrawer.close();
+      });
+
+      // Modern Web Guidance mandatory fallback for browsers without <dialog closedby="any">
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        elDrawer.addEventListener("click", (ev) => {
+          if (ev.target !== elDrawer) return;
+          const rect = elDrawer.getBoundingClientRect();
+          const inside =
+            rect.top <= ev.clientY &&
+            ev.clientY <= rect.top + rect.height &&
+            rect.left <= ev.clientX &&
+            ev.clientX <= rect.left + rect.width;
+          if (!inside) elDrawer.close();
+        });
+      }
+
+      elDrawer.querySelectorAll(".status-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = state.activeDrawerId;
+          if (!id) return;
+          const chosen = btn.dataset.status;
+          if (state.userStatus[id] === chosen) {
+            delete state.userStatus[id];
+          } else {
+            state.userStatus[id] = chosen;
+          }
+          saveUserStatuses(state.userStatus);
+          syncDrawerStatusButtons(id);
+          syncPersonalBadge(id);
+          updateHiddenCounter();
+          applyView();
+          if (state.userStatus[id] === "Hide" && !state.showHidden) {
+            elDrawer.close();
+          }
+        });
+      });
+
+      document.getElementById("json-file-input").addEventListener("change", (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            hydrate(JSON.parse(reader.result));
+          } catch (e) {
+            alert("File JSON tidak valid: " + e.message);
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      async function boot() {
+        try {
+          const resp = await fetch("./data.json", { cache: "no-store" });
+          if (resp.ok) {
+            hydrate(await resp.json());
+            return;
+          }
+        } catch (_) {
+          // Expected under file:// protocol; fall back to data.js
+        }
+        if (window.PRIZE_RADAR_DATA) {
+          hydrate(window.PRIZE_RADAR_DATA);
+        } else {
+          elUpdated.textContent = "Data belum tersedia — jalankan run_radar.py";
+          elEmpty.hidden = false;
+        }
+      }
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

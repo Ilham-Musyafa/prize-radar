@@ -1,0 +1,575 @@
+"""
+Prize Radar — Filter, Deduplikasi, Klasifikasi & History Tracking (process_data.py)
+
+Combines raw_web.json and raw_x.json, applies strict USD & global-only filtering,
+classifies into [AI Build | Video Contest | Crypto], deduplicates across Web & X,
+tracks new items via history.json ("is_new": true), sorts by nearest deadline,
+and writes data.json + data.js (for zero-CORS local file:// dashboard loading).
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+from dateutil import parser as dateparser
+
+BASE_DIR = Path(__file__).resolve().parent
+RAW_WEB_PATH = BASE_DIR / "raw_web.json"
+RAW_X_PATH = BASE_DIR / "raw_x.json"
+HISTORY_PATH = BASE_DIR / "history.json"
+DATA_JSON_PATH = BASE_DIR / "data.json"
+DATA_JS_PATH = BASE_DIR / "data.js"
+
+NOW_UTC = datetime.now(timezone.utc)
+
+# Conservative USD reference rates for token/foreign prize estimation
+TOKEN_TO_USD = {
+    "USD": 1.0,
+    "USDC": 1.0,
+    "USDT": 1.0,
+    "USDG": 1.0,
+    "PYUSD": 1.0,
+    "DAI": 1.0,
+    "EUR": 1.08,
+    "GBP": 1.27,
+    "SOL": 150.0,
+    "ETH": 2500.0,
+    "BTC": 90000.0,
+}
+
+# Patterns that MUST be excluded (Indonesian local competitions)
+INDONESIA_REJECT_PATTERNS = [
+    r"\b(?:rp\.?\s*\d|idr\s*\d|\d+\s*idr|\d+\s*rupiah|rupiah)\b",
+    r"\b(?:khusus\s+wni|warga\s+negara\s+indonesia|mahasiswa\s+indonesia|pelajar\s+indonesia)\b",
+    r"\b(?:se-?indonesia|nasional\s+indonesia|lomba\s+nasional|kompetisi\s+nasional)\b",
+    r"\b(?:kemkominfo|kominfo|kemdikbud|bumn|bem\s+[a-z]+|hima\s+[a-z]+)\b",
+    r"\b(?:universitas\s+indonesia|institut\s+teknologi\s+bandung|ugm|binus|telkom\s+university|unpad|undip|ub\s+malang)\b",
+    r"\b(?:hadiah\s+jutaan|total\s+hadiah\s+rp|pendaftaran\s+gratis\s+wni)\b",
+]
+
+# Patterns for spam / non-active competition tweets
+SPAM_OR_INACTIVE_PATTERNS = [
+    r"\bwinners?\s+(?:are\s+)?announced\b",
+    r"\b(?:meet|presenting|announce)\s+the\s+winners?\b",
+    r"\bthe\s+winners?\s+of\s+(?:the\s+)?\b",
+    r"\bcongrat(?:s|ulations)\s+to\s+(?:all\s+)?(?:the\s+)?winners?\b",
+    r"\b(?:i|we)\s+(?:just\s+)?(?:won|submitted|built\s+this\s+for|sent\s+in)\b",
+    r"\brecently\s+won\b",
+    r"\bplaced\s+(?:1st|2nd|3rd)\b",
+    r"\bcheck\s+out\s+(?:my|our)\s+(?:submission|entry|project)\b",
+    r"\b(?:retweet|rt)\s+(?:and|&)\s+(?:follow|like)\b",
+    r"\b(?:claim\s+your\s+airdrop|free\s+airdrop|presale\s+live|whitelist\s+spot|mint\s+now)\b",
+    r"\b(?:throwback|recap\s+of\s+last|was\s+a\s+huge\s+success)\b",
+    r"\b(?:top\s+\d+\s+crypto\s*&\s*web3\s+updates|morning\s+money\s+roundup|i['’]m\s+thinking\s+about\s+organizing)\b",
+    r"\b(?:colosseum\s+fund\s+i|products\s+launched|powers\s+crypto['’]s\s+premier)\b",
+]
+
+MAX_REALISTIC_PRIZE_USD = 25_000_000.0  # Reject obvious fake/spam prize numbers like $15B
+
+VIDEO_KEYWORDS = [
+    "video contest", "video challenge", "ai film", "film contest", "film festival",
+    "short film", "higgsfield", "runway", "kling", "sora", "veo", "luma", "pika",
+    "prompt battle", "cinema", "filmmaker", "commercial contest", "music video",
+    "animation contest", "animation bounty", "video & animation", "creative challenge",
+    "elevenlabs",
+]
+
+CRYPTO_KEYWORDS = [
+    "solana", "ethereum", "web3", "defi", "onchain", "on-chain", "blockchain",
+    "smart contract", "superteam", "dorahacks", "ethglobal", "colosseum",
+    "taikai", "akindo", "encode club",
+    "usdc", "usdt", "usdg", "sol ", " eth ", "zk", "sui", "aptos", "starknet",
+    "arbitrum", "optimism", "polygon", "base chain", "monad", "ton ", "crypto",
+    "nft", "dao", "dapp", "bounty", "protocol",
+]
+
+STOPWORDS = {
+    "the", "and", "for", "with", "from", "this", "that", "your", "our", "are",
+    "join", "now", "open", "new", "global", "official", "2025", "2026", "2027",
+    "hackathon", "contest", "challenge", "competition", "prize", "pool",
+}
+
+
+def parse_prize_usd(prize_raw: str, fallback_text: str = "", explicit_usd: float | None = None, currency: str = "USD") -> tuple[float, str]:
+    """Extract estimated USD prize value and clean display string."""
+    if explicit_usd and explicit_usd > 0:
+        disp = f"${explicit_usd:,.0f}" if currency.upper() in ("USD", "USDC", "USDT", "USDG") else f"${explicit_usd:,.0f} ({prize_raw})"
+        return float(explicit_usd), disp
+
+    combined = f"{prize_raw} {fallback_text}"
+
+    # 1. Explicit dollar sign: $120,000 / $50K / $1.5M
+    dollar_matches = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)\s*([kKmM])?", combined)
+    best_usd = 0.0
+    best_raw = ""
+    for num_s, mult in dollar_matches:
+        try:
+            val = float(num_s.replace(",", ""))
+            if mult.lower() == "k":
+                val *= 1_000
+            elif mult.lower() == "m":
+                val *= 1_000_000
+            if val > best_usd:
+                best_usd = val
+                best_raw = f"${val:,.0f}"
+        except ValueError:
+            continue
+
+    # 2. Token / currency amounts: 13,000 USDC / 50 SOL / 10 ETH / 25,000 USD
+    token_matches = re.findall(
+        r"\b([\d,]+(?:\.\d+)?)\s*([kKmM])?\s*(USD|USDC|USDT|USDG|PYUSD|DAI|SOL|ETH|EUR|GBP)\b",
+        combined,
+        flags=re.I,
+    )
+    for num_s, mult, tok in token_matches:
+        try:
+            val = float(num_s.replace(",", ""))
+            if mult.lower() == "k":
+                val *= 1_000
+            elif mult.lower() == "m":
+                val *= 1_000_000
+            tok_u = tok.upper()
+            rate = TOKEN_TO_USD.get(tok_u, 1.0)
+            usd_est = val * rate
+            if usd_est > best_usd:
+                best_usd = usd_est
+                if tok_u in ("USD", "USDC", "USDT", "USDG", "PYUSD", "DAI"):
+                    best_raw = f"${val:,.0f} {tok_u}" if tok_u != "USD" else f"${val:,.0f}"
+                else:
+                    best_raw = f"{val:,.0f} {tok_u} (~${usd_est:,.0f})"
+        except ValueError:
+            continue
+
+    return best_usd, (best_raw or prize_raw.strip())
+
+
+def is_indonesian_local(text: str, location: str = "") -> bool:
+    blob = f"{text} {location}".lower()
+    for pat in INDONESIA_REJECT_PATTERNS:
+        if re.search(pat, blob, flags=re.I):
+            return True
+    # Reject if explicitly located in Indonesia AND mentions Indonesian-only terms
+    if "indonesia" in location.lower() and any(w in blob for w in ("jakarta", "bandung", "surabaya", "mahasiswa", "nasional")):
+        return True
+    return False
+
+
+def is_spam_or_inactive(text: str, source_type: str) -> bool:
+    low = text.lower()
+    for pat in SPAM_OR_INACTIVE_PATTERNS:
+        if re.search(pat, low, flags=re.I):
+            return True
+    if source_type == "X":
+        # Must look like an actual competition/bounty/hackathon/contest announcement
+        if not re.search(r"\b(hackathon|buildathon|contest|challenge|bounty|festival|prize\s*pool|prizes|grant|award|submit|apply|register)\b", low):
+            return True
+    return False
+
+
+def classify_category(title: str, description: str, tags: list[str], source_site: str, default_cat: str) -> str:
+    blob = f" {title} {description} {' '.join(tags)} {source_site} ".lower()
+
+    # Strong site-based Video Contest signals
+    if source_site in ("Higgsfield", "Runway"):
+        return "Video Contest"
+    if any(kw in blob for kw in VIDEO_KEYWORDS):
+        # Distinguish ElevenLabs developer hackathons vs video/creative challenges
+        if "elevenlabs" in blob and "hackathon" in blob and not any(v in blob for v in ("video", "film", "creative")):
+            return "AI Build"
+        return "Video Contest"
+
+    # Strong Crypto signals
+    if source_site in ("Superteam Earn", "ETHGlobal", "Colosseum"):
+        return "Crypto"
+    if any(kw in blob for kw in CRYPTO_KEYWORDS):
+        return "Crypto"
+
+    if default_cat in ("AI Build", "Video Contest", "Crypto"):
+        return default_cat
+    return "AI Build"
+
+
+def canonicalize_url(url: str) -> str:
+    if not url:
+        return ""
+    try:
+        p = urlparse(url.strip())
+        host = p.netloc.lower().removeprefix("www.")
+        path = re.sub(r"/(detail|overview|register)/?$", "", p.path.rstrip("/"))
+        return f"{host}{path}"
+    except Exception:
+        return url.strip().lower()
+
+
+def title_tokens(title: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]{3,}", title.lower())
+    return {w for w in words if w not in STOPWORDS}
+
+
+def extract_deadline_from_text(text: str) -> str | None:
+    """Try to find a deadline date mentioned in tweet or description text."""
+    patterns = [
+        r"(?:deadline|ends?|closes?|due|submit\s+by|until)\s*[:\-]?\s*([A-Z][a-z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*202\d)?)",
+        r"(?:deadline|ends?|closes?|due|submit\s+by|until)\s*[:\-]?\s*(\d{1,2}\s+[A-Z][a-z]{2,8}(?:,?\s*202\d)?)",
+    ]
+    for pat in patterns:
+        m = re.search(pat, text, flags=re.I)
+        if m:
+            try:
+                dt = dateparser.parse(m.group(1), default=datetime(NOW_UTC.year, 1, 1, 23, 59, tzinfo=timezone.utc), fuzzy=True)
+                if dt:
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    # If date appears to be in the past by > 60 days, maybe it's next year
+                    if (NOW_UTC - dt).days > 60:
+                        dt = dt.replace(year=dt.year + 1)
+                    return dt.isoformat()
+            except Exception:
+                continue
+    return None
+
+
+def make_stable_id(url: str, title: str) -> str:
+    canon = canonicalize_url(url)
+    base = canon if canon and "x.com/" not in canon else re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80]
+    return hashlib.sha1(base.encode("utf-8")).hexdigest()[:14]
+
+
+def normalize_web_item(raw: dict[str, Any]) -> dict[str, Any] | None:
+    title = (raw.get("title") or "").strip()
+    url = (raw.get("url") or "").strip()
+    if not title or not url:
+        return None
+    desc = (raw.get("description") or "").strip()
+    loc = (raw.get("location") or "Online").strip()
+    full_text = f"{title} {desc} {raw.get('organizer', '')} {raw.get('prize_raw', '')}"
+
+    if is_indonesian_local(full_text, loc):
+        return None
+    if is_spam_or_inactive(full_text, "Web"):
+        return None
+
+    prize_usd, prize_display = parse_prize_usd(
+        raw.get("prize_raw", ""),
+        fallback_text=desc,
+        explicit_usd=raw.get("prize_usd"),
+        currency=raw.get("currency", "USD"),
+    )
+    if prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
+        return None
+
+    deadline_iso = raw.get("deadline_iso")
+    if deadline_iso:
+        try:
+            dt = dateparser.parse(deadline_iso)
+            if dt:
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                if dt < NOW_UTC:
+                    return None
+                deadline_iso = dt.isoformat()
+        except Exception:
+            deadline_iso = None
+
+    category = classify_category(
+        title, desc, raw.get("tags") or [], raw.get("source_site", ""), raw.get("default_category", "")
+    )
+
+    return {
+        "id": make_stable_id(url, title),
+        "title": title,
+        "category": category,
+        "prize_usd": round(prize_usd, 2),
+        "prize_display": prize_display,
+        "deadline_iso": deadline_iso,
+        "deadline_raw": raw.get("deadline_raw", ""),
+        "status": raw.get("status", "open"),
+        "url": url,
+        "canonical_url": canonicalize_url(url),
+        "organizer": raw.get("organizer") or raw.get("source_site") or "",
+        "platform": raw.get("source_site") or "Web",
+        "sources": ["Web"],
+        "x_url": None,
+        "description": desc[:320],
+        "tags": (raw.get("tags") or [])[:6],
+        "location": loc,
+        "posted_at": raw.get("posted_at") or NOW_UTC.isoformat(),
+    }
+
+
+def normalize_x_item(raw: dict[str, Any]) -> dict[str, Any] | None:
+    raw_text = (raw.get("text") or "").strip()
+    text = re.sub(r"\s+", " ", raw_text).strip()
+    tweet_url = (raw.get("tweet_url") or "").strip()
+    username = (raw.get("username") or "").strip()
+    if not text or not tweet_url:
+        return None
+
+    # Split main tweet from [Quoted]: so unrelated quoted job posts don't pollute prize parsing
+    main_part, _, quoted_part = raw_text.partition("[Quoted]:")
+    main_clean = re.sub(r"\s+", " ", main_part).strip()
+
+    if is_indonesian_local(text):
+        return None
+    if is_spam_or_inactive(main_clean or text, "X"):
+        return None
+
+    # Prefer prize found in main tweet; only fall back to quoted text if main tweet has none
+    prize_usd, prize_display = parse_prize_usd("", fallback_text=main_clean)
+    if prize_usd <= 0 and quoted_part:
+        prize_usd, prize_display = parse_prize_usd("", fallback_text=quoted_part)
+    if prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
+        return None
+
+    # Prefer external registration link over tweet link if present
+    ext_links = [u for u in (raw.get("external_links") or []) if u and not any(x in u.lower() for x in ("pic.twitter", "x.com", "twitter.com"))]
+    primary_url = ext_links[0] if ext_links else tweet_url
+
+    # Derive a clean title from the first sentence/line of the tweet
+    first_chunk = re.split(r"(?:\n|[.!?]\s+)", main_part.strip() or raw_text)[0]
+    first_chunk = re.sub(r"https?://\S+", "", first_chunk).strip(" -|:#")
+    title = first_chunk[:115] if len(first_chunk) >= 10 else main_clean[:115]
+
+    deadline_iso = extract_deadline_from_text(main_clean) or extract_deadline_from_text(text)
+    if deadline_iso:
+        try:
+            if dateparser.parse(deadline_iso) < NOW_UTC:
+                return None
+        except Exception:
+            deadline_iso = None
+
+    category = classify_category(title, text, [], "X", raw.get("default_category", ""))
+
+    return {
+        "id": make_stable_id(primary_url, title),
+        "title": title,
+        "category": category,
+        "prize_usd": round(prize_usd, 2),
+        "prize_display": prize_display,
+        "deadline_iso": deadline_iso,
+        "deadline_raw": "",
+        "status": "open",
+        "url": primary_url,
+        "canonical_url": canonicalize_url(primary_url),
+        "organizer": username or "X",
+        "platform": f"X ({username})" if username else "X",
+        "sources": ["X"],
+        "x_url": tweet_url,
+        "description": main_clean[:320] if main_clean else text[:320],
+        "tags": [raw.get("query_label", "X Radar")],
+        "location": "Online",
+        "posted_at": raw.get("posted_at") or NOW_UTC.isoformat(),
+    }
+
+
+def completeness_score(item: dict[str, Any]) -> int:
+    score = 0
+    if "Web" in item["sources"]:
+        score += 5
+    if item.get("deadline_iso"):
+        score += 4
+    if item.get("prize_usd", 0) > 0:
+        score += 3
+    if item.get("description"):
+        score += 1
+    if "x.com/" not in (item.get("url") or ""):
+        score += 2
+    return score
+
+
+def event_signature(item: dict[str, Any]) -> str | None:
+    """Detect well-known multi-tweet recurring campaign signatures so multiple X posts merge cleanly."""
+    blob = f"{item.get('title', '')} {item.get('description', '')}".lower()
+    known_patterns = [
+        ("higgsfield_runtime", r"higgsfield.*run:?time|run:?time.*hackathon"),
+        ("higgsfield_prompt_battle", r"higgsfield.*prompt\s*battle|prompt\s*battle.*higgsfield"),
+        ("coingecko_long_tail", r"long\s*tail.*coingecko|coingecko.*long\s*tail"),
+        ("fireworks_buildathon", r"fireworks.*buildathon|ultra-?fast\s*buildathon"),
+        ("bifu_video_r2", r"bifu\s*ai\s*video\s*contest"),
+        ("teen_safe_driving", r"teen\s*safe\s*driving\s*video\s*contest"),
+        ("tapeout_accelerate", r"tapeout\s*accelerate"),
+        ("raenest_bounty", r"raenest\s*global\s*(?:creator\s*)?bounty"),
+        ("twilio_voice_ai", r"twilio\s*voice\s*ai\s*hackathon"),
+    ]
+    for sig, pat in known_patterns:
+        if re.search(pat, blob, flags=re.I):
+            return sig
+    return None
+
+
+def deduplicate(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    merged: list[dict[str, Any]] = []
+    for item in items:
+        toks = title_tokens(item["title"])
+        sig = event_signature(item)
+        matched_idx = None
+        for idx, existing in enumerate(merged):
+            # 1. Same canonical URL
+            if item["canonical_url"] and item["canonical_url"] == existing["canonical_url"]:
+                matched_idx = idx
+                break
+            # 2. Same known campaign signature (merges multiple tweets & Web+X entries for the same event)
+            if sig and sig == event_signature(existing):
+                matched_idx = idx
+                break
+            # 3. High title token overlap (e.g., X post announcing a Devpost/DoraHacks hackathon)
+            ex_toks = title_tokens(existing["title"])
+            if toks and ex_toks and len(toks) >= 2 and len(ex_toks) >= 2:
+                inter = len(toks & ex_toks)
+                union = len(toks | ex_toks)
+                if inter >= 2 and (inter / union) >= 0.65:
+                    matched_idx = idx
+                    break
+
+        if matched_idx is None:
+            merged.append(item)
+        else:
+            existing = merged[matched_idx]
+            winner, loser = (
+                (item, existing) if completeness_score(item) > completeness_score(existing) else (existing, item)
+            )
+            # Merge sources & fill missing fields — NEVER drop x_url during deduplication
+            combined_sources = sorted(set(winner["sources"]) | set(loser["sources"]))
+            winner["sources"] = combined_sources
+            preserved_x = winner.get("x_url") or loser.get("x_url")
+            if not preserved_x:
+                for cand_u in (winner.get("url") or "", loser.get("url") or ""):
+                    if "x.com/" in cand_u.lower() or "twitter.com/" in cand_u.lower():
+                        preserved_x = cand_u
+                        break
+            winner["x_url"] = preserved_x
+            if not winner.get("deadline_iso") and loser.get("deadline_iso"):
+                winner["deadline_iso"] = loser["deadline_iso"]
+                winner["deadline_raw"] = loser.get("deadline_raw", "")
+            if loser.get("prize_usd", 0) > winner.get("prize_usd", 0):
+                winner["prize_usd"] = loser["prize_usd"]
+                winner["prize_display"] = loser["prize_display"]
+            merged[matched_idx] = winner
+    return merged
+
+
+def apply_history(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    history: dict[str, Any] = {}
+    if HISTORY_PATH.exists():
+        try:
+            history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            history = {}
+
+    now_str = NOW_UTC.isoformat()
+    for item in items:
+        iid = item["id"]
+        if iid not in history:
+            item["is_new"] = True
+            history[iid] = {
+                "first_seen": now_str,
+                "last_seen": now_str,
+                "title": item["title"],
+                "url": item["url"],
+            }
+        else:
+            item["is_new"] = False
+            history[iid]["last_seen"] = now_str
+
+    HISTORY_PATH.write_text(json.dumps(history, indent=2, ensure_ascii=False), encoding="utf-8")
+    return items
+
+
+def sort_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    with_deadline = [x for x in items if x.get("deadline_iso")]
+    without_deadline = [x for x in items if not x.get("deadline_iso")]
+
+    with_deadline.sort(key=lambda x: x["deadline_iso"])
+    without_deadline.sort(key=lambda x: x.get("posted_at") or "", reverse=True)
+    return with_deadline + without_deadline
+
+
+def process() -> dict[str, Any]:
+    web_raw = []
+    x_raw = []
+    web_fetched_at = None
+    x_fetched_at = None
+    x_auth_required = False
+
+    if RAW_WEB_PATH.exists():
+        w_data = json.loads(RAW_WEB_PATH.read_text(encoding="utf-8"))
+        web_raw = w_data.get("items") or []
+        web_fetched_at = w_data.get("fetched_at")
+
+    if RAW_X_PATH.exists():
+        x_data = json.loads(RAW_X_PATH.read_text(encoding="utf-8"))
+        x_raw = x_data.get("items") or []
+        x_fetched_at = x_data.get("fetched_at")
+        x_auth_required = bool(x_data.get("auth_required"))
+
+    normalized: list[dict[str, Any]] = []
+    for r in web_raw:
+        item = normalize_web_item(r)
+        if item:
+            normalized.append(item)
+    for r in x_raw:
+        item = normalize_x_item(r)
+        if item:
+            normalized.append(item)
+
+    deduped = deduplicate(normalized)
+    tracked = apply_history(deduped)
+    ordered = sort_items(tracked)
+
+    # Remove internal helper key before output
+    for it in ordered:
+        it.pop("canonical_url", None)
+
+    total_prize_usd = round(sum(x["prize_usd"] for x in ordered), 2)
+    new_count = sum(1 for x in ordered if x.get("is_new"))
+    cat_counts = {
+        "AI Build": sum(1 for x in ordered if x["category"] == "AI Build"),
+        "Video Contest": sum(1 for x in ordered if x["category"] == "Video Contest"),
+        "Crypto": sum(1 for x in ordered if x["category"] == "Crypto"),
+    }
+
+    output = {
+        "generated_at": NOW_UTC.isoformat(),
+        "stats": {
+            "total_active": len(ordered),
+            "new_count": new_count,
+            "total_prize_usd": total_prize_usd,
+            "by_category": cat_counts,
+            "raw_web_count": len(web_raw),
+            "raw_x_count": len(x_raw),
+            "web_fetched_at": web_fetched_at,
+            "x_fetched_at": x_fetched_at,
+            "x_auth_required": x_auth_required,
+        },
+        "items": ordered,
+    }
+
+    json_str = json.dumps(output, indent=2, ensure_ascii=False)
+    DATA_JSON_PATH.write_text(json_str, encoding="utf-8")
+    DATA_JS_PATH.write_text(f"window.PRIZE_RADAR_DATA = {json_str};\n", encoding="utf-8")
+
+    print(
+        f"[Process] Done! {len(ordered)} active USD competitions "
+        f"({new_count} NEW | Total Prize Pool: ${total_prize_usd:,.0f})"
+    )
+    print(f"          Categories: {cat_counts}")
+    print(f"          Written -> {DATA_JSON_PATH.name} & {DATA_JS_PATH.name}")
+
+    # Automatically enrich any uncached competitions and merge cached details into data.json & data.js
+    try:
+        import enrich_details
+        enrich_details.enrich_all()
+    except Exception as exc:
+        print(f"[Process] Enricher warning: {exc}")
+
+    return output
+
+
+if __name__ == "__main__":
+    process()

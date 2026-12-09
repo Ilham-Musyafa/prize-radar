@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.chrome-profile/
+raw_web.json
+raw_x.json

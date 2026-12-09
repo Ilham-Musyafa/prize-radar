@@ -1,0 +1,887 @@
+"""
+Jalur A — Prize Radar Web & API Scraper (fetch_web.py)
+Collects Open / Upcoming competitions with USD ($) prizes from:
+  - AI Build: devpost.com, lablab.ai (starfieldlabs.ai), mlh.io, hacklist.io
+  - Video Contest: higgsfield.ai/contests, ElevenLabs (hacks.elevenlabs.io), Runway (aif.runwayml.com)
+  - Crypto: earn.superteam.fun (superteam.fun/earn), dorahacks.io, ethglobal.com, colosseum.org (colosseum.com)
+
+Uses direct JSON APIs where available (Devpost, Superteam Earn, DoraHacks via Chrome Network)
+and falls back to Chrome/Playwright DOM extraction for SPA/SSR pages.
+Outputs raw_web.json.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+from urllib.parse import urljoin
+
+import requests
+from bs4 import BeautifulSoup
+from dateutil import parser as dateparser
+from playwright.sync_api import BrowserContext, sync_playwright
+
+BASE_DIR = Path(__file__).resolve().parent
+RAW_WEB_PATH = BASE_DIR / "raw_web.json"
+
+HTTP_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/html;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+NOW_UTC = datetime.now(timezone.utc)
+
+
+def clean_html(text: str | None) -> str:
+    if not text:
+        return ""
+    return BeautifulSoup(str(text), "html.parser").get_text(" ", strip=True)
+
+
+def parse_end_date_from_range(range_str: str | None) -> str | None:
+    """Parse end date from strings like 'Oct 27 - Dec 22, 2026', 'Dec 01 - 31, 2026', or 'Nov 03, 2026 - Feb 01, 2027'."""
+    if not range_str:
+        return None
+    s = re.sub(r"\s+", " ", range_str).strip()
+    # Remove trailing parentheticals like '(22 days left)'
+    s = re.sub(r"\([^)]*\)", "", s).strip()
+    parts = re.split(r"\s*(?:-|–|—|\bto\b)\s*", s, maxsplit=1)
+    start_part = parts[0].strip() if parts else s
+    end_part = parts[-1].strip() if parts else s
+
+    # If end_part starts with a day number without a month (e.g. '31, 2026'), borrow month from start_part
+    if re.match(r"^\d{1,2}\b", end_part):
+        month_m = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\b", start_part, flags=re.I)
+        if month_m:
+            end_part = f"{month_m.group(0)} {end_part}"
+
+    # Extract year from end_part first, else whole string
+    year_match = re.search(r"\b(202[5-9]|203\d)\b", end_part) or re.search(r"\b(202[5-9]|203\d)\b", s)
+    default_dt = datetime(
+        int(year_match.group(1)) if year_match else NOW_UTC.year,
+        1,
+        1,
+        23,
+        59,
+        59,
+        tzinfo=timezone.utc,
+    )
+    try:
+        dt = dateparser.parse(end_part, default=default_dt, fuzzy=True)
+        if dt:
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.isoformat()
+    except Exception:
+        pass
+    return None
+
+
+def make_item(
+    *,
+    source_site: str,
+    title: str,
+    url: str,
+    prize_raw: str = "",
+    prize_usd: float | None = None,
+    currency: str = "USD",
+    deadline_iso: str | None = None,
+    deadline_raw: str = "",
+    status: str = "open",
+    organizer: str = "",
+    description: str = "",
+    tags: list[str] | None = None,
+    default_category: str = "",
+    posted_at: str | None = None,
+    location: str = "Online",
+) -> dict[str, Any]:
+    return {
+        "source_type": "Web",
+        "source_site": source_site,
+        "title": title.strip(),
+        "url": url.strip(),
+        "prize_raw": str(prize_raw or "").strip(),
+        "prize_usd": prize_usd,
+        "currency": currency,
+        "deadline_iso": deadline_iso,
+        "deadline_raw": str(deadline_raw or "").strip(),
+        "status": status.lower(),
+        "organizer": organizer.strip(),
+        "description": description.strip()[:600],
+        "tags": tags or [],
+        "default_category": default_category,
+        "posted_at": posted_at or NOW_UTC.isoformat(),
+        "location": location.strip(),
+    }
+
+
+# ---------------------------------------------------------------------------
+# 1. DEVPOST (Direct JSON API)
+# ---------------------------------------------------------------------------
+def fetch_devpost(max_pages: int = 6) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[int] = set()
+    for page in range(1, max_pages + 1):
+        url = (
+            "https://devpost.com/api/hackathons"
+            f"?open_to[]=public&status[]=open&status[]=upcoming&page={page}"
+        )
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
+        resp.raise_for_status()
+        data = resp.json()
+        hacks = data.get("hackathons") or []
+        if not hacks:
+            break
+        for h in hacks:
+            hid = h.get("id")
+            if hid in seen_ids:
+                continue
+            seen_ids.add(hid)
+            open_state = (h.get("open_state") or "").lower()
+            if open_state not in ("open", "upcoming") or h.get("winners_announced"):
+                continue
+            prize_raw = clean_html(h.get("prize_amount"))
+            sub_dates = h.get("submission_period_dates") or ""
+            deadline_iso = parse_end_date_from_range(sub_dates)
+            themes = [t.get("name", "") for t in (h.get("themes") or []) if t.get("name")]
+            loc = (h.get("displayed_location") or {}).get("location", "Online")
+            items.append(
+                make_item(
+                    source_site="Devpost",
+                    title=h.get("title", ""),
+                    url=h.get("url", ""),
+                    prize_raw=prize_raw,
+                    deadline_iso=deadline_iso,
+                    deadline_raw=f"{sub_dates} ({h.get('time_left_to_submission', '')})".strip(),
+                    status=open_state,
+                    organizer=h.get("organization_name") or "Devpost",
+                    description=", ".join(themes),
+                    tags=themes,
+                    default_category="AI Build",
+                    location=loc,
+                )
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 2. SUPERTEAM EARN (Direct JSON API)
+# ---------------------------------------------------------------------------
+def fetch_superteam() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    endpoints = [
+        "https://superteam.fun/api/listings?context=all&tab=all&category=All&status=open&sortBy=Date&order=asc&take=100",
+        "https://superteam.fun/api/listings?context=all&tab=bounties&category=All&status=open&sortBy=Date&order=asc&take=100",
+        "https://superteam.fun/api/listings?context=all&tab=projects&category=All&status=open&sortBy=Date&order=asc&take=100",
+        "https://superteam.fun/api/listings?context=all&tab=hackathons&category=All&status=open&sortBy=Date&order=asc&take=100",
+    ]
+    for ep in endpoints:
+        try:
+            resp = requests.get(ep, headers=HTTP_HEADERS, timeout=20)
+            if resp.status_code != 200:
+                continue
+            rows = resp.json()
+            if not isinstance(rows, list):
+                continue
+            for r in rows:
+                rid = str(r.get("id") or r.get("slug") or "")
+                if not rid or rid in seen_ids:
+                    continue
+                seen_ids.add(rid)
+                if r.get("isWinnersAnnounced") or (r.get("status") or "").upper() not in ("OPEN", "UPCOMING", ""):
+                    continue
+                reward = r.get("rewardAmount")
+                token = (r.get("token") or "USDC").upper()
+                prize_raw = f"{reward:,} {token}" if isinstance(reward, (int, float)) and reward else ""
+                if not prize_raw and r.get("maxRewardAsk"):
+                    prize_raw = f"Up to {r['maxRewardAsk']:,} {token}"
+                slug = r.get("slug") or ""
+                listing_url = f"https://superteam.fun/earn/listing/{slug}" if slug else "https://superteam.fun/earn/all"
+                sponsor = (r.get("sponsor") or {}).get("name") or "Superteam Earn"
+                ltype = r.get("type") or "bounty"
+                items.append(
+                    make_item(
+                        source_site="Superteam Earn",
+                        title=r.get("title", ""),
+                        url=listing_url,
+                        prize_raw=prize_raw,
+                        prize_usd=float(reward) if isinstance(reward, (int, float)) and token in ("USD", "USDC", "USDT", "USDG", "PYUSD") else None,
+                        currency=token,
+                        deadline_iso=r.get("deadline"),
+                        deadline_raw=r.get("deadline") or "",
+                        status="open",
+                        organizer=sponsor,
+                        description=f"Superteam Earn {ltype} by {sponsor}",
+                        tags=["Solana", "Web3", ltype, token],
+                        default_category="Crypto",
+                    )
+                )
+        except Exception as exc:
+            print(f"  [Superteam] endpoint warning: {exc}")
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 3. DORAHACKS (API via Chrome Network context)
+# ---------------------------------------------------------------------------
+def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    page = context.new_page()
+    captured: list[dict[str, Any]] = []
+
+    def on_response(resp):
+        if "/api/v1/hub/hackathons" in resp.url and resp.status == 200:
+            try:
+                captured.append(resp.json())
+            except Exception:
+                pass
+
+    page.on("response", on_response)
+    try:
+        page.goto("https://dorahacks.io/hackathon", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(4000)
+
+        # Fetch pages 1..max_pages directly from the hub hackathons endpoint
+        for p_num in range(1, max_pages + 1):
+            res = page.evaluate(
+                """async (pNum) => {
+                    try {
+                        const r = await fetch(`/api/v1/hub/hackathons?page=${pNum}&page_size=24`);
+                        if (r.ok) return await r.json();
+                    } catch (e) {}
+                    return null;
+                }""",
+                p_num,
+            )
+            if res and res.get("results"):
+                captured.append(res)
+
+        for payload in captured:
+            for h in payload.get("results") or []:
+                hid = h.get("id") or h.get("uname")
+                if not hid or hid in seen_ids:
+                    continue
+                seen_ids.add(hid)
+                status = str(h.get("status") or "").lower()
+                # DoraHacks status codes/names: 1/ongoing/open, 0/upcoming; skip ended/2
+                if status in ("ended", "closed", "2", "finished"):
+                    continue
+                end_ts = h.get("end_time") or h.get("submission_end_time")
+                deadline_iso = None
+                if isinstance(end_ts, (int, float)) and end_ts > 1_000_000_000:
+                    dt = datetime.fromtimestamp(end_ts / 1000 if end_ts > 10_000_000_000 else end_ts, tz=timezone.utc)
+                    if dt < NOW_UTC:
+                        continue
+                    deadline_iso = dt.isoformat()
+                elif isinstance(end_ts, str) and end_ts:
+                    try:
+                        dt = dateparser.parse(end_ts)
+                        if dt:
+                            if dt.tzinfo is None:
+                                dt = dt.replace(tzinfo=timezone.utc)
+                            if dt < NOW_UTC:
+                                continue
+                            deadline_iso = dt.isoformat()
+                    except Exception:
+                        pass
+
+                prize_val = (
+                    h.get("prize_pool")
+                    or h.get("total_prize")
+                    or h.get("prize")
+                    or h.get("bounty")
+                    or h.get("bonus")
+                    or h.get("reward")
+                    or ""
+                )
+                token = h.get("token") or "USD"
+                prize_usd = None
+                prize_raw = ""
+                if isinstance(prize_val, (int, float)) and prize_val > 0:
+                    prize_raw = f"${prize_val:,.0f}" if str(token).upper() in ("USD", "USDC", "USDT", "") else f"{prize_val:,.0f} {token}"
+                    if str(token).upper() in ("USD", "USDC", "USDT", ""):
+                        prize_usd = float(prize_val)
+                elif isinstance(prize_val, str) and prize_val.strip():
+                    prize_raw = prize_val.strip()
+
+                uname = h.get("uname") or ""
+                url = f"https://dorahacks.io/hackathon/{uname}/detail" if uname else "https://dorahacks.io/hackathon"
+                tags = []
+                for tf in (h.get("field") or [], h.get("tags") or []):
+                    if isinstance(tf, list):
+                        tags.extend([str(x) for x in tf if x])
+                    elif isinstance(tf, str) and tf:
+                        tags.append(tf)
+
+                items.append(
+                    make_item(
+                        source_site="DoraHacks",
+                        title=h.get("title") or uname,
+                        url=url,
+                        prize_raw=prize_raw,
+                        prize_usd=prize_usd,
+                        currency=str(token or "USD"),
+                        deadline_iso=deadline_iso,
+                        deadline_raw=str(end_ts or ""),
+                        status="upcoming" if status in ("upcoming", "0") else "open",
+                        organizer=h.get("org_name") or h.get("organization") or "DoraHacks",
+                        description=clean_html(h.get("description") or h.get("short_desc") or ""),
+                        tags=tags,
+                        default_category="Crypto",
+                        location=h.get("venue_name") or "Online",
+                    )
+                )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 4. HIGGSFIELD CONTESTS (DOM + datetime-settings API)
+# ---------------------------------------------------------------------------
+def fetch_higgsfield(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    datetime_map: dict[str, dict[str, Any]] = {}
+
+    def on_resp(resp):
+        if "datetime-settings" in resp.url and resp.status == 200:
+            try:
+                for entry in resp.json():
+                    src = (entry.get("source") or "").lower()
+                    if src:
+                        datetime_map[src] = entry.get("datetimes") or {}
+            except Exception:
+                pass
+
+    page.on("response", on_resp)
+    try:
+        page.goto("https://higgsfield.ai/contests", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(5000)
+        cards = page.evaluate(
+            """() => {
+                const results = [];
+                const seen = new Set();
+                const links = Array.from(document.querySelectorAll('a[href]'));
+                for (const a of links) {
+                    const href = a.href || '';
+                    if (!href.includes('higgsfield.ai')) continue;
+                    const text = (a.innerText || '').trim();
+                    if (!text || text.length < 8 || text.length > 500) continue;
+                    if (!/(contest|battle|hackathon|challenge|prize|\\$)/i.test(text + ' ' + href)) continue;
+                    const key = href + '|' + text.slice(0, 60);
+                    if (seen.has(key)) continue;
+                    seen.add(key);
+                    results.push({ href, text });
+                }
+                // Also inspect card containers around headings
+                const headings = Array.from(document.querySelectorAll('h1,h2,h3'));
+                for (const h of headings) {
+                    const t = (h.innerText || '').trim();
+                    if (!/(prize|contest|battle|hackathon|wcc)/i.test(t)) continue;
+                    const card = h.closest('a, section, article, div[class*="card"], div');
+                    const linkEl = h.closest('a') || (card ? card.querySelector('a[href]') : null);
+                    const href = linkEl ? linkEl.href : window.location.href;
+                    const fullText = card ? (card.innerText || t).trim().slice(0, 400) : t;
+                    const key = 'H|' + t.slice(0, 60);
+                    if (seen.has(key)) continue;
+                    seen.add(key);
+                    results.push({ href, text: fullText, heading: t });
+                }
+                return results;
+            }"""
+        )
+
+        seen_titles: set[str] = set()
+        for c in cards:
+            text = re.sub(r"\s+", " ", c.get("text", "")).strip()
+            low = text.lower()
+            if any(x in low for x in ("winners announced", "ended", "past contest", "closed", "win awards and credits")):
+                continue
+            if low in ("contests", "contest"):
+                continue
+            heading = re.sub(r"\s+", " ", c.get("heading") or text.split("\n")[0]).strip()
+            # Clean title if it contains prize pool inline
+            title = re.sub(r"\$[\d,]+(?:\s*k|\s*m)?\s*prize\s*pool", "", heading, flags=re.I).strip(" -|:")
+            if not title or len(title) < 4 or title.lower() in seen_titles:
+                continue
+            prize_match = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", text)
+            if not prize_match and "contest" not in low and "hackathon" not in low:
+                continue
+            seen_titles.add(title.lower())
+
+            # Match deadline from datetime_map if available
+            deadline_iso = None
+            for k, dt_obj in datetime_map.items():
+                if any(w in k for w in title.lower().split() if len(w) >= 4):
+                    deadline_iso = dt_obj.get("ends_at")
+                    break
+
+            items.append(
+                make_item(
+                    source_site="Higgsfield",
+                    title=f"Higgsfield {title}" if "higgsfield" not in title.lower() else title,
+                    url=c.get("href") or "https://higgsfield.ai/community/contests",
+                    prize_raw=prize_match.group(1) if prize_match else "",
+                    deadline_iso=deadline_iso,
+                    status="open",
+                    organizer="Higgsfield AI",
+                    description=text[:300],
+                    tags=["AI Video", "Higgsfield", "Contest"],
+                    default_category="Video Contest",
+                )
+            )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 5. LABLAB.AI / STARFIELD LABS (DOM Scraper)
+# ---------------------------------------------------------------------------
+def fetch_lablab(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    try:
+        page.goto("https://lablab.ai/event", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(4500)
+        cards = page.evaluate(
+            """() => {
+                const out = [];
+                const seen = new Set();
+                const anchors = Array.from(document.querySelectorAll('a[href]'));
+                for (const a of anchors) {
+                    const href = a.href || '';
+                    if (!/(event|hackathon)/i.test(href)) continue;
+                    const text = (a.innerText || '').trim();
+                    if (!text || text.length < 10 || seen.has(href)) continue;
+                    seen.add(href);
+                    out.push({ href, text: text.slice(0, 500) });
+                }
+                return out;
+            }"""
+        )
+        for c in cards:
+            lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
+            if not lines:
+                continue
+            full = " ".join(lines)
+            if any(x in full.lower() for x in ("ended", "completed", "past event", "winners announced")):
+                continue
+            title = max(lines[:3], key=len)
+            if title.lower() in ("ai hackathons", "hackathons", "view all", "learn more"):
+                continue
+            prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", full)
+            date_m = re.search(r"([A-Z][a-z]{2,8}\s+\d{1,2}(?:\s*[-–]\s*(?:[A-Z][a-z]{2,8}\s+)?\d{1,2})?,?\s*202\d)", full)
+            items.append(
+                make_item(
+                    source_site="lablab.ai",
+                    title=title,
+                    url=c["href"],
+                    prize_raw=prize_m.group(1) if prize_m else "",
+                    deadline_iso=parse_end_date_from_range(date_m.group(1)) if date_m else None,
+                    deadline_raw=date_m.group(1) if date_m else "",
+                    status="open",
+                    organizer="lablab.ai / Starfield Labs",
+                    description=full[:350],
+                    tags=["AI", "Hackathon"],
+                    default_category="AI Build",
+                )
+            )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 6. MLH SEASONS (HTML/DOM Scraper)
+# ---------------------------------------------------------------------------
+def fetch_mlh(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    try:
+        # Check current + next MLH season year
+        season_year = NOW_UTC.year + 1 if NOW_UTC.month >= 7 else NOW_UTC.year
+        url = f"https://www.mlh.com/seasons/{season_year}/events"
+        page.goto(url, wait_until="domcontentloaded", timeout=25000)
+        page.wait_for_timeout(3000)
+        events = page.evaluate(
+            """() => {
+                const out = [];
+                // Upcoming events appear before "Past Events" heading
+                const cards = Array.from(document.querySelectorAll('.event, [class*="event-wrapper"], a.event-link'));
+                for (const el of cards) {
+                    const text = (el.innerText || '').trim();
+                    const a = el.tagName === 'A' ? el : el.querySelector('a[href]');
+                    if (!a || !text) continue;
+                    const titleEl = el.querySelector('h3, h4, .event-name');
+                    const dateEl = el.querySelector('.event-date, [class*="date"]');
+                    const locEl = el.querySelector('.event-location, [class*="location"]');
+                    out.push({
+                        title: titleEl ? titleEl.innerText.trim() : text.split('\\n')[0],
+                        url: a.href,
+                        date: dateEl ? dateEl.innerText.trim() : '',
+                        location: locEl ? locEl.innerText.trim() : 'Online',
+                        text: text.slice(0, 300),
+                    });
+                }
+                return out;
+            }"""
+        )
+        for ev in events[:40]:
+            d_iso = parse_end_date_from_range(ev.get("date"))
+            if d_iso:
+                try:
+                    if dateparser.parse(d_iso) < NOW_UTC:
+                        continue
+                except Exception:
+                    pass
+            items.append(
+                make_item(
+                    source_site="MLH",
+                    title=ev["title"],
+                    url=ev["url"],
+                    prize_raw="",  # MLH listing rarely shows $ directly; processor filters USD unless specified
+                    deadline_iso=d_iso,
+                    deadline_raw=ev.get("date", ""),
+                    status="upcoming",
+                    organizer="Major League Hacking",
+                    description=ev.get("text", ""),
+                    tags=["MLH", "Hackathon"],
+                    default_category="AI Build",
+                    location=ev.get("location", "Online"),
+                )
+            )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 7. KAGGLE COMPETITIONS (Active USD Prize Competitions via Chrome Network/DOM)
+# ---------------------------------------------------------------------------
+def fetch_kaggle(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    api_comps: list[dict[str, Any]] = []
+
+    def on_resp(resp):
+        if "ListCompetitions" in resp.url and resp.status == 200:
+            try:
+                data = resp.json()
+                comps = data.get("competitions") or []
+                if isinstance(comps, list):
+                    api_comps.extend(comps)
+            except Exception:
+                pass
+
+    page.on("response", on_resp)
+    try:
+        page.goto("https://www.kaggle.com/competitions?listOption=active", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(5000)
+
+        seen_urls: set[str] = set()
+        for c in api_comps:
+            reward_qty = c.get("rewardQuantity") or 0
+            reward_type = str(c.get("rewardTypeName") or c.get("rewardDisplay") or "")
+            if not (isinstance(reward_qty, (int, float)) and reward_qty > 0 and ("usd" in reward_type.lower() or "$" in reward_type or reward_type == "")):
+                continue
+            title = c.get("competitionTitle") or c.get("title") or ""
+            comp_url = c.get("competitionUrl") or ""
+            if comp_url and not comp_url.startswith("http"):
+                comp_url = f"https://www.kaggle.com{comp_url}"
+            if not title or not comp_url or comp_url in seen_urls:
+                continue
+            seen_urls.add(comp_url)
+            deadline = c.get("deadline")
+            items.append(
+                make_item(
+                    source_site="Kaggle",
+                    title=title,
+                    url=comp_url,
+                    prize_raw=f"${reward_qty:,.0f}",
+                    prize_usd=float(reward_qty),
+                    currency="USD",
+                    deadline_iso=deadline,
+                    deadline_raw=str(deadline or ""),
+                    status="open",
+                    organizer=c.get("organizationName") or "Kaggle",
+                    description=clean_html(c.get("briefDescription") or ""),
+                    tags=["Kaggle", "AI", "Machine Learning"],
+                    default_category="AI Build",
+                )
+            )
+
+        # DOM fallback if API response wasn't intercepted
+        if not items:
+            cards = page.evaluate(
+                """() => {
+                    const out = [];
+                    const seen = new Set();
+                    for (const a of document.querySelectorAll('a[href*="/competitions/"]')) {
+                        const href = a.href || '';
+                        if (seen.has(href) || /\\/competitions\\/?(\\?|$)/.test(href)) continue;
+                        const box = a.closest('li, div[role="listitem"], div') || a;
+                        const text = (box.innerText || a.innerText || '').trim();
+                        if (!/\\$[\\d,]+/.test(text)) continue;
+                        seen.add(href);
+                        out.push({ href, text: text.slice(0, 400) });
+                    }
+                    return out.slice(0, 35);
+                }"""
+            )
+            for c in cards:
+                lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
+                if not lines:
+                    continue
+                prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", c["text"])
+                if not prize_m:
+                    continue
+                title = lines[0][:120]
+                items.append(
+                    make_item(
+                        source_site="Kaggle",
+                        title=title,
+                        url=c["href"],
+                        prize_raw=prize_m.group(1),
+                        status="open",
+                        organizer="Kaggle",
+                        description=" ".join(lines[1:4])[:320],
+                        tags=["Kaggle", "AI", "Machine Learning"],
+                        default_category="AI Build",
+                    )
+                )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 8. GENERIC DOM SCRAPER FOR HACKLIST, COLOSSEUM, ELEVENLABS, RUNWAY, ETHGLOBAL,
+#    TAIKAI, ENCODE CLUB, AKINDO
+# ---------------------------------------------------------------------------
+def fetch_generic_dom(
+    context: BrowserContext,
+    *,
+    source_site: str,
+    url: str,
+    default_category: str,
+    organizer: str,
+) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    try:
+        page.goto(url, wait_until="domcontentloaded", timeout=25000)
+        page.wait_for_timeout(4000)
+        title_page = page.title()
+        if "just a moment" in title_page.lower() or "attention required" in title_page.lower():
+            print(f"  [{source_site}] Skipped: anti-bot verification page detected (no bypass).")
+            return []
+
+        blocks = page.evaluate(
+            """() => {
+                const out = [];
+                const seen = new Set();
+                const els = Array.from(document.querySelectorAll('a[href], article, section, [class*="card"], [class*="event"], [class*="hackathon"]'));
+                for (const el of els) {
+                    const text = (el.innerText || '').trim();
+                    if (!text || text.length < 15 || text.length > 700) continue;
+                    if (!/(\\$[\\d,]+|prize|hackathon|contest|challenge|festival|bounty|grant|award|buildathon)/i.test(text)) continue;
+                    const a = el.tagName === 'A' ? el : el.querySelector('a[href]');
+                    const href = a ? a.href : window.location.href;
+                    const key = href + '|' + text.slice(0, 60);
+                    if (seen.has(key)) continue;
+                    seen.add(key);
+                    const h = el.querySelector('h1,h2,h3,h4');
+                    out.push({
+                        title: h ? h.innerText.trim() : text.split('\\n')[0].trim(),
+                        href,
+                        text,
+                    });
+                }
+                return out.slice(0, 40);
+            }"""
+        )
+        seen_t: set[str] = set()
+        for b in blocks:
+            title = re.sub(r"\s+", " ", b["title"]).strip()
+            text = re.sub(r"\s+", " ", b["text"]).strip()
+            low = text.lower()
+            if not title or len(title) < 5 or len(title) > 140:
+                continue
+            if any(x in low for x in ("winners announced", "past event", "ended", "cookie", "privacy policy", "sign in")):
+                continue
+            if title.lower() in seen_t:
+                continue
+            prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?|\d[\d,]*\s*(?:USDC|USDT|USD|SOL|ETH))", text, re.I)
+            if not prize_m:
+                continue
+            seen_t.add(title.lower())
+            date_m = re.search(r"([A-Z][a-z]{2,8}\s+\d{1,2}(?:\s*[-–]\s*(?:[A-Z][a-z]{2,8}\s+)?\d{1,2})?,?\s*202\d)", text)
+            items.append(
+                make_item(
+                    source_site=source_site,
+                    title=title,
+                    url=b["href"] or url,
+                    prize_raw=prize_m.group(1),
+                    deadline_iso=parse_end_date_from_range(date_m.group(1)) if date_m else None,
+                    deadline_raw=date_m.group(1) if date_m else "",
+                    status="open",
+                    organizer=organizer,
+                    description=text[:350],
+                    tags=[source_site, default_category],
+                    default_category=default_category,
+                )
+            )
+    finally:
+        page.close()
+    return items
+
+
+def run_all() -> dict[str, Any]:
+    all_items: list[dict[str, Any]] = []
+    summary: dict[str, Any] = {}
+
+    print("[Jalur A] Starting Web & API Scraper...")
+
+    # Fast direct APIs first
+    for name, fn in [
+        ("Devpost", fetch_devpost),
+        ("Superteam Earn", fetch_superteam),
+    ]:
+        try:
+            res = fn()
+            all_items.extend(res)
+            summary[name] = {"count": len(res), "status": "ok"}
+            print(f"  [OK] {name}: {len(res)} items")
+        except Exception as exc:
+            summary[name] = {"count": 0, "status": f"error: {exc}"}
+            print(f"  [ERR] {name}: {exc}")
+
+    # Shared Chrome Playwright session for API-intercept + DOM sites
+    with sync_playwright() as p:
+        browser = p.chromium.launch(channel="chrome", headless=True)
+        context = browser.new_context(user_agent=HTTP_HEADERS["User-Agent"])
+        try:
+            browser_jobs = [
+                ("DoraHacks", lambda: fetch_dorahacks(context, max_pages=4)),
+                ("Kaggle", lambda: fetch_kaggle(context)),
+                ("Higgsfield", lambda: fetch_higgsfield(context)),
+                ("lablab.ai", lambda: fetch_lablab(context)),
+                ("MLH", lambda: fetch_mlh(context)),
+                (
+                    "Taikai",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="Taikai",
+                        url="https://taikai.network/hackathons",
+                        default_category="Crypto",
+                        organizer="Taikai",
+                    ),
+                ),
+                (
+                    "Encode Club",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="Encode Club",
+                        url="https://www.encode.club/hackathons",
+                        default_category="AI Build",
+                        organizer="Encode Club",
+                    ),
+                ),
+                (
+                    "AKINDO",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="AKINDO",
+                        url="https://app.akindo.io/hackathons",
+                        default_category="Crypto",
+                        organizer="AKINDO",
+                    ),
+                ),
+                (
+                    "HackList",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="HackList",
+                        url="https://hacklist.io/",
+                        default_category="AI Build",
+                        organizer="HackList",
+                    ),
+                ),
+                (
+                    "Colosseum",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="Colosseum",
+                        url="https://colosseum.com/",
+                        default_category="Crypto",
+                        organizer="Colosseum",
+                    ),
+                ),
+                (
+                    "ElevenLabs",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="ElevenLabs",
+                        url="https://hacks.elevenlabs.io/",
+                        default_category="Video Contest",
+                        organizer="ElevenLabs",
+                    ),
+                ),
+                (
+                    "Runway",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="Runway",
+                        url="https://aif.runwayml.com/",
+                        default_category="Video Contest",
+                        organizer="Runway",
+                    ),
+                ),
+                (
+                    "ETHGlobal",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="ETHGlobal",
+                        url="https://ethglobal.com/events",
+                        default_category="Crypto",
+                        organizer="ETHGlobal",
+                    ),
+                ),
+            ]
+            for name, fn in browser_jobs:
+                try:
+                    res = fn()
+                    all_items.extend(res)
+                    summary[name] = {"count": len(res), "status": "ok"}
+                    print(f"  [OK] {name}: {len(res)} items")
+                except Exception as exc:
+                    summary[name] = {"count": 0, "status": f"error: {exc}"}
+                    print(f"  [ERR] {name}: {exc}")
+        finally:
+            browser.close()
+
+    output = {
+        "fetched_at": NOW_UTC.isoformat(),
+        "total_raw": len(all_items),
+        "sources_summary": summary,
+        "items": all_items,
+    }
+    RAW_WEB_PATH.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[Jalur A] Saved {len(all_items)} raw web items -> {RAW_WEB_PATH.name}")
+    return output
+
+
+if __name__ == "__main__":
+    run_all()
