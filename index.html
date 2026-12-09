@@ -1014,9 +1014,20 @@
           />
         </div>
 
+        <select id="deadline-filter" class="sort-select" aria-label="Filter berdasarkan rentang deadline">
+          <option value="all">Deadline: Semua</option>
+          <option value="3d">Deadline: Mendesak (&le; 3 hari)</option>
+          <option value="7d">Deadline: Minggu Ini (&le; 7 hari)</option>
+          <option value="30d">Deadline: Bulan Ini (&le; 30 hari)</option>
+          <option value="gt30d">Deadline: Masih Lama (&gt; 30 hari)</option>
+          <option value="dated">Deadline: Punya Tanggal Pasti</option>
+        </select>
+
         <select id="sort-select" class="sort-select" aria-label="Urutkan berdasarkan">
-          <option value="deadline">Urutkan: Deadline Terdekat</option>
+          <option value="deadline-asc">Urutkan: Deadline Terdekat &rarr; Terjauh</option>
+          <option value="deadline-desc">Urutkan: Deadline Terjauh &rarr; Terdekat</option>
           <option value="prize">Urutkan: Hadiah Terbesar</option>
+          <option value="newest">Urutkan: Terbaru Diposting</option>
         </select>
 
         <div class="view-toggle" role="group" aria-label="Mode Tampilan">
@@ -1136,8 +1147,9 @@
         category: "All",
         onlyNew: false,
         showHidden: false,
+        deadlineFilter: "all",
         query: "",
-        sort: "deadline",
+        sort: "deadline-asc",
         view: "grid",
         activeDrawerId: null,
         userStatus: loadUserStatuses(),
@@ -1157,6 +1169,7 @@
       const elEmpty = document.getElementById("empty-state");
       const elStatus = document.getElementById("status-announcer");
       const elSearch = document.getElementById("search-input");
+      const elDeadlineFilter = document.getElementById("deadline-filter");
       const elSort = document.getElementById("sort-select");
       const elOnlyNew = document.getElementById("only-new-toggle");
       const elShowHidden = document.getElementById("show-hidden-btn");
@@ -1404,13 +1417,33 @@
         }
       }
 
+      function parseDeadlineMs(isoStr) {
+        if (!isoStr) return null;
+        const ms = Date.parse(isoStr);
+        return Number.isFinite(ms) ? ms : null;
+      }
+
       function computeFilteredAndSorted() {
         const q = state.query.trim().toLowerCase();
+        const nowMs = Date.now();
+        const dayMs = 86400000;
+
         const visible = state.items.filter((item) => {
           const isHidden = state.userStatus[item.id] === "Hide";
           if (isHidden && !state.showHidden) return false;
           if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
+
+          if (state.deadlineFilter !== "all") {
+            const dMs = parseDeadlineMs(item.deadline_iso);
+            if (dMs === null) return false;
+            const daysLeft = (dMs - nowMs) / dayMs;
+            if (state.deadlineFilter === "3d" && !(daysLeft >= -0.5 && daysLeft <= 3)) return false;
+            if (state.deadlineFilter === "7d" && !(daysLeft >= -0.5 && daysLeft <= 7)) return false;
+            if (state.deadlineFilter === "30d" && !(daysLeft >= -0.5 && daysLeft <= 30)) return false;
+            if (state.deadlineFilter === "gt30d" && !(daysLeft > 30)) return false;
+          }
+
           if (q) {
             const det = item.details || {};
             const hay = `${item.title} ${item.platform} ${item.organizer} ${item.category} ${item.description} ${det.summary || ""} ${det.prize_type || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
@@ -1423,13 +1456,17 @@
           if (state.sort === "prize") {
             return (b.prize_usd || 0) - (a.prize_usd || 0);
           }
-          // Default: nearest deadline first, no-deadline at bottom sorted by newest posted_at
-          const aHas = Boolean(a.deadline_iso);
-          const bHas = Boolean(b.deadline_iso);
-          if (aHas && bHas) return a.deadline_iso.localeCompare(b.deadline_iso);
-          if (aHas) return -1;
-          if (bHas) return 1;
-          return (b.posted_at || "").localeCompare(a.posted_at || "");
+          if (state.sort === "newest") {
+            return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
+          }
+          const aMs = parseDeadlineMs(a.deadline_iso);
+          const bMs = parseDeadlineMs(b.deadline_iso);
+          if (aMs !== null && bMs !== null) {
+            return state.sort === "deadline-desc" ? bMs - aMs : aMs - bMs;
+          }
+          if (aMs !== null) return -1;
+          if (bMs !== null) return 1;
+          return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
         });
         return visible;
       }
@@ -1460,8 +1497,13 @@
 
         elEmpty.hidden = visible.length > 0;
         elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length} lomba`;
-        const sortLabel = state.sort === "prize" ? "Hadiah Terbesar" : "Deadline Terdekat";
-        elStatus.textContent = `Menampilkan ${visible.length} lomba, diurutkan berdasarkan ${sortLabel}.`;
+        const sortNames = {
+          "deadline-asc": "Deadline Terdekat ke Terjauh",
+          "deadline-desc": "Deadline Terjauh ke Terdekat",
+          "prize": "Hadiah Terbesar",
+          "newest": "Terbaru Diposting",
+        };
+        elStatus.textContent = `Menampilkan ${visible.length} lomba, diurutkan berdasarkan ${sortNames[state.sort] || "Deadline Terdekat"}.`;
       }
 
       function hydrate(payload) {
@@ -1541,6 +1583,11 @@
 
       elSearch.addEventListener("input", () => {
         state.query = elSearch.value;
+        applyView();
+      });
+
+      elDeadlineFilter.addEventListener("change", () => {
+        state.deadlineFilter = elDeadlineFilter.value;
         applyView();
       });
 
