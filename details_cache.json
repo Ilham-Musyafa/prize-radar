@@ -2178,5 +2178,999 @@
     "enriched_at": "2026-12-09T19:51:01.211822+00:00",
     "difficulty": "Hard",
     "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($120,000) dengan persaingan global ketat."
+  },
+  "f735d514ee59e8": {
+    "summary": "Agent Arena Competition: Evidence Mining adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $7,250 (Cash). Fokus utama tantangan ini meliputi: \"AI Agents,Prediction Markets,Blockchain,forecasting, Delphi,Gensyn\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $7,250 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 11 Dec 2026, 17:00 UTC",
+      "Periode jadwal: 1797008400"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/delphi-agent-competition2/detail",
+    "enriched_at": "2026-12-09T21:53:28.630374+00:00"
+  },
+  "b2ef9646b71f4c": {
+    "summary": "Dis-Chem Product Data Enrichment Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can you build an AI solution that makes product information more complete, consistent and reliable? Join 913 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st place: $2,500 USD",
+      "2nd place: $1,500 USD",
+      "3rd place: $1,000 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+      "Periode jadwal: 2026-12-13T23:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/dischem-product-data-entichment-challenge",
+    "enriched_at": "2026-12-09T21:53:29.625334+00:00"
+  },
+  "f743f66d0cfcb3": {
+    "summary": "BENIN Fongbe Tonal ASR Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Are you ready to build AI that doesn’t just recognise words, but understands the importance of tone? Join 902 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st place: $2,500 USD",
+      "2nd place: $1,500 USD",
+      "3rd place: $1, 000 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+      "Periode jadwal: 2026-12-13T23:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe",
+    "enriched_at": "2026-12-09T21:53:30.683683+00:00"
+  },
+  "5ae6d0b2e1872c": {
+    "summary": "HOTOSM African Highway Segmentation Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Can you turn satellite imagery into accurate road networks for underserved communities? Join 755 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st Place: $1,200 USD",
+      "2nd Place: $800 USD",
+      "3rd Place: $500 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+      "Periode jadwal: 2026-12-13T23:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
+    "enriched_at": "2026-12-09T21:53:31.631076+00:00"
+  },
+  "c986fb59bb7e82": {
+    "summary": "Underwater Vessel Noise Challenge by the French Embassy in South Africa adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Can you help marine scientists detect and understand underwater vessel noise with machine learning? Join 1678 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+      "Periode jadwal: 2026-12-13T23:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
+    "enriched_at": "2026-12-09T21:53:32.666126+00:00"
+  },
+  "bab2852f4dff37": {
+    "summary": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment) adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh IEEE Humanitarian Technologies x UNDP (via Zindi) dengan total hadiah $40,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Step 1: Review Key Guidelines: Carefully review all eligibility requirements, challenge phases, and the project timeline (challenge landing page)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $40,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 14 Dec 2026, 04:59 UTC",
+      "Periode jadwal: 2026-12-14T04:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/GenAI-for-Good-Challenge",
+    "enriched_at": "2026-12-09T21:53:33.688326+00:00"
+  },
+  "a9c02a5acaec34": {
+    "summary": "Cortensor Hackathon #5 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $1,150 (Cash). Fokus utama tantangan ini meliputi: \"agentic,openai,sdk\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,150 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 19 Dec 2026, 07:59 UTC",
+      "Periode jadwal: 1797667140"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon",
+    "enriched_at": "2026-12-09T21:53:33.757774+00:00"
+  },
+  "f1ce358b0fa37c": {
+    "summary": "Terminal 3 Build+Scale Agent Micro Grant adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $1,800 (Cash). Fokus utama tantangan ini meliputi: \"ai,governance,trust,security,privacy,enterprise,agent,agentic, Rust,WASM,Javascript\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,800 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Dec 2026, 15:59 UTC",
+      "Periode jadwal: 1798127940"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
+    "enriched_at": "2026-12-09T21:53:33.822252+00:00"
+  },
+  "fce514ee6df22f": {
+    "summary": "Green Rising Methane Innovation Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Can you forecast daily methane concentrations at monitoring stations around the world five days ahead? Join 525 AI builders. Starting soon! (9 days to launch)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 14 Feb 2027, 12:00 UTC",
+      "Periode jadwal: 2027-02-14T12:00:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+    "enriched_at": "2026-12-09T21:53:34.636631+00:00"
+  },
+  "b5132c682b32b4": {
+    "summary": "AMD Global Physical AI Behavioral Safety Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can you predict how a robot’s next action could affect the safety of people nearby? Join 864 AI builders. 2 months left\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 14 Feb 2027, 23:59 UTC",
+      "Periode jadwal: 2027-02-14T23:59:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+    "enriched_at": "2026-12-09T21:53:35.631171+00:00"
+  },
+  "a90363ced7774f": {
+    "summary": "FarmEdge TinyML Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ITU (via Zindi) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can low-cost, offline AI help smallholder farmers track crop growth and predict yields? Join 99 AI builders. 3 months left\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Mar 2027, 22:00 UTC",
+      "Periode jadwal: 2027-03-01T22:00:00.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+    "enriched_at": "2026-12-09T21:53:36.576136+00:00"
+  },
+  "529b76870b0892": {
+    "summary": "The Geologic Enhanced Mapping System (GEMS) Prize Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: The Geologic Enhanced Mapping System (GEMS) Prize Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/306/competition-doe-gems/",
+    "enriched_at": "2026-12-09T21:53:37.049457+00:00"
+  },
+  "e196ec24c4d202": {
+    "summary": "Goodnight Moon, Hello Early Literacy Screening adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Goodnight Moon, Hello Early Literacy Screening. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/298/literacy-screening/",
+    "enriched_at": "2026-12-09T21:53:37.501279+00:00"
+  },
+  "486e5ab5bfad55": {
+    "summary": "SNOMED CT Entity Linking Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: SNOMED CT Entity Linking Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/258/competition-snomed-ct/",
+    "enriched_at": "2026-12-09T21:53:37.891403+00:00"
+  },
+  "d9e001f9fb64df": {
+    "summary": "Kelp Wanted: Segmenting Kelp Forests adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Kelp Wanted: Segmenting Kelp Forests. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/255/kelp-forest-segmentation/",
+    "enriched_at": "2026-12-09T21:53:38.341890+00:00"
+  },
+  "46404272c3dfbb": {
+    "summary": "Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $70,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Unsupervised Wisdom: Explore Medical Narratives on Older Adult Falls. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $70,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/217/cdc-fall-narratives/",
+    "enriched_at": "2026-12-09T21:53:39.526715+00:00"
+  },
+  "3f9b212988da96": {
+    "summary": "Research Rovers: AI Research Assistants for NASA adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Research Rovers: AI Research Assistants for NASA. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/252/ai-research-assistants/",
+    "enriched_at": "2026-12-09T21:53:39.926586+00:00"
+  },
+  "fba30ef4bfa12d": {
+    "summary": "Tick Tick Bloom: Harmful Algal Bloom Detection Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Tick Tick Bloom: Harmful Algal Bloom Detection Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/143/tick-tick-bloom/",
+    "enriched_at": "2026-12-09T21:53:40.333463+00:00"
+  },
+  "ebaa97dcc66261": {
+    "summary": "The BioMassters adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: The BioMassters. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/99/biomass-estimation/",
+    "enriched_at": "2026-12-09T21:53:40.727327+00:00"
+  },
+  "2c80271f04c5fc": {
+    "summary": "Mars Spectrometry 2: Gas Chromatography adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Mars Spectrometry 2: Gas Chromatography. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/97/nasa-mars-gcms/",
+    "enriched_at": "2026-12-09T21:53:41.523191+00:00"
+  },
+  "6a529aa8a605a5": {
+    "summary": "Where's Whale-do? adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $35,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Where's Whale-do?. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $35,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/96/beluga-whales/",
+    "enriched_at": "2026-12-09T21:53:42.607735+00:00"
+  },
+  "309f5c799c62d4": {
+    "summary": "Mars Spectrometry: Detect Evidence for Past Habitability adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Mars Spectrometry: Detect Evidence for Past Habitability. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/93/nasa-mars-spectrometry/",
+    "enriched_at": "2026-12-09T21:53:42.995566+00:00"
+  },
+  "aab508f844b78f": {
+    "summary": "On Cloud N: Cloud Cover Detection Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: On Cloud N: Cloud Cover Detection Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/83/cloud-cover/",
+    "enriched_at": "2026-12-09T21:53:43.381407+00:00"
+  },
+  "0817b11405b2be": {
+    "summary": "Deep Chimpact: Depth Estimation for Wildlife Conservation adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Deep Chimpact: Depth Estimation for Wildlife Conservation. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Peserta minimal berusia 18 tahun (atau sesuai batas usia legal di negara masing-masing)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/82/competition-wildlife-video-depth-estimation/",
+    "enriched_at": "2026-12-09T21:53:43.784341+00:00"
+  },
+  "a458403c028dee": {
+    "summary": "STAC Overflow: Map Floodwater from Radar Imagery adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: STAC Overflow: Map Floodwater from Radar Imagery. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Peserta minimal berusia 18 tahun (atau sesuai batas usia legal di negara masing-masing)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/81/detect-flood-water/",
+    "enriched_at": "2026-12-09T21:53:44.186618+00:00"
+  },
+  "b75682213e6b71": {
+    "summary": "Overhead Geopose Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Overhead Geopose Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba).",
+      "Peserta minimal berusia 18 tahun (atau sesuai batas usia legal di negara masing-masing)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/78/overhead-geopose-challenge/",
+    "enriched_at": "2026-12-09T21:53:44.580552+00:00"
+  },
+  "a2741a372d1516": {
+    "summary": "MagNet: Model the Geomagnetic Field adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: MagNet: Model the Geomagnetic Field. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/73/noaa-magnetic-forecasting/",
+    "enriched_at": "2026-12-09T21:53:44.976893+00:00"
+  },
+  "e1fa879f299ca3": {
+    "summary": "Wind-dependent Variables: Predict Wind Speeds of Tropical Storms adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $13,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Wind-dependent Variables: Predict Wind Speeds of Tropical Storms. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $13,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/72/predict-wind-speeds/",
+    "enriched_at": "2026-12-09T21:53:45.376239+00:00"
+  },
+  "eeffe34725a651": {
+    "summary": "Genetic Engineering Attribution Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $60,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Genetic Engineering Attribution Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $60,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/63/genetic-engineering-attribution/",
+    "enriched_at": "2026-12-09T21:53:45.765109+00:00"
+  },
+  "73d5796a38c89c": {
+    "summary": "Clog Loss: Advance Alzheimer’s Research with Stall Catchers adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Clog Loss: Advance Alzheimer’s Research with Stall Catchers. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/65/clog-loss-alzheimers-research/",
+    "enriched_at": "2026-12-09T21:53:46.181516+00:00"
+  },
+  "06f178f4037b0d": {
+    "summary": "Open Cities AI Challenge: Segmenting Buildings for Disaster Resilience adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Open Cities AI Challenge: Segmenting Buildings for Disaster Resilience. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/60/building-segmentation-disaster-resilience/",
+    "enriched_at": "2026-12-09T21:53:46.583856+00:00"
+  },
+  "a674339146c26b": {
+    "summary": "Hakuna Ma-data: Identify Wildlife on the Serengeti with AI for Earth adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Hakuna Ma-data: Identify Wildlife on the Serengeti with AI for Earth. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/59/camera-trap-serengeti/",
+    "enriched_at": "2026-12-09T21:53:46.970419+00:00"
+  },
+  "d9f7ee3b6a5c92": {
+    "summary": "Open AI Caribbean Challenge: Mapping Disaster Risk from Aerial Imagery adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Open AI Caribbean Challenge: Mapping Disaster Risk from Aerial Imagery. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/58/disaster-response-roof-type/",
+    "enriched_at": "2026-12-09T21:53:47.378812+00:00"
+  },
+  "d8a21bf76444f3": {
+    "summary": "Pover-T Tests: Predicting Poverty adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Pover-T Tests: Predicting Poverty. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/50/worldbank-poverty-prediction/",
+    "enriched_at": "2026-12-09T21:53:47.800169+00:00"
+  },
+  "e3ad2116b83c7a": {
+    "summary": "N+1 fish, N+2 fish adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: N+1 fish, N+2 fish. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/48/identify-fish-challenge/",
+    "enriched_at": "2026-12-09T21:53:48.196547+00:00"
+  },
+  "7c7d146ebd45c7": {
+    "summary": "Random Walk of the Penguins adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $16,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Random Walk of the Penguins. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $16,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/47/penguins/",
+    "enriched_at": "2026-12-09T21:53:48.571463+00:00"
+  },
+  "3a0c2b34ce39d6": {
+    "summary": "America's Next Top (Statistical) Model adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: America's Next Top (Statistical) Model. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/43/americas-next-top-statistical-model/",
+    "enriched_at": "2026-12-09T21:53:48.944617+00:00"
+  },
+  "4dd91fbf52dec3": {
+    "summary": "Senior Data Science: Safe Aging with SPHERE adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Senior Data Science: Safe Aging with SPHERE. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/42/senior-data-science-safe-aging-with-sphere/",
+    "enriched_at": "2026-12-09T21:53:49.337268+00:00"
+  },
+  "ca14bbe92ea0a3": {
+    "summary": "From Fog Nets to Neural Nets adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: From Fog Nets to Neural Nets. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/9/from-fog-nets-to-neural-nets/",
+    "enriched_at": "2026-12-09T21:53:49.745356+00:00"
+  },
+  "172ccdbc84bdbf": {
+    "summary": "Keeping it Fresh: Predict Restaurant Inspections adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Keeping it Fresh: Predict Restaurant Inspections. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/5/keeping-it-fresh-predict-restaurant-inspections/",
+    "enriched_at": "2026-12-09T21:53:50.140786+00:00"
+  },
+  "6c56447607f12c": {
+    "summary": "Countable Care: Modeling Women's Health Care Decisions adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Countable Care: Modeling Women's Health Care Decisions. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/6/countable-care-modeling-womens-health-care-decisions/",
+    "enriched_at": "2026-12-09T21:53:50.642222+00:00"
+  },
+  "39491403debe46": {
+    "summary": "Box-Plots for Education adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $7,500 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Box-Plots for Education. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $7,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/4/box-plots-for-education/",
+    "enriched_at": "2026-12-09T21:53:51.027664+00:00"
+  },
+  "2f49d746181171": {
+    "summary": "Where the Wild Features Are adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Predict kindergarteners' end-of-year reading scores from literacy screening audio, and find which speech features carry signal beyond correctness scores\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+    "enriched_at": "2026-12-09T21:55:33.518817+00:00"
+  },
+  "83a02c1f6626b3": {
+    "summary": "Speaking Fast and Slow adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Speaking Fast and Slow. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+    "enriched_at": "2026-12-09T21:55:34.080326+00:00"
   }
 }

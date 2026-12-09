@@ -231,6 +231,174 @@ def fetch_superteam() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# 2B. ZINDI AI COMPETITIONS (Direct JSON API)
+# ---------------------------------------------------------------------------
+def fetch_zindi(max_pages: int = 3) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for page_idx in range(max_pages):
+        url = f"https://api.zindi.world/v1/competitions?page={page_idx}&per_page=20&active=true"
+        resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+        if resp.status_code != 200:
+            break
+        rows = (resp.json() or {}).get("data") or []
+        if not rows:
+            break
+        for c in rows:
+            cid = str(c.get("id") or "")
+            if not cid or cid in seen_ids:
+                continue
+            seen_ids.add(cid)
+            if c.get("secret_code_required") or c.get("is_access_restricted") or not c.get("open", True):
+                continue
+            reward_raw = str(c.get("reward") or "").strip()
+            # Zindi formats like '$10 000 USD' -> '$10,000 USD'
+            reward_norm = re.sub(r"(\d)\s+(\d{3})\b", r"\1,\2", reward_raw)
+            if not re.search(r"(\$|USD)", reward_norm, re.I):
+                continue
+            tags = ["Zindi", "AI", "Machine Learning"]
+            if c.get("is_beginner_friendly"):
+                tags.append("Beginner Friendly")
+            org = c.get("organization")
+            org_name = org.get("name") if isinstance(org, dict) else (str(org) if org else "Zindi")
+            items.append(
+                make_item(
+                    source_site="Zindi",
+                    title=c.get("title") or cid,
+                    url=f"https://zindi.africa/competitions/{cid}",
+                    prize_raw=reward_norm,
+                    deadline_iso=c.get("end_time"),
+                    deadline_raw=str(c.get("end_time") or ""),
+                    status="open",
+                    organizer=org_name or "Zindi",
+                    description=clean_html(c.get("subtitle") or f"Zindi AI competition ({c.get('kind', 'competition')})"),
+                    tags=tags,
+                    default_category="AI Build",
+                )
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 2C. DRIVENDATA AI COMPETITIONS (Direct HTML Scraper)
+# ---------------------------------------------------------------------------
+def fetch_drivendata() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    resp = requests.get("https://www.drivendata.org/competitions/", headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+    resp.raise_for_status()
+    # Strictly keep only HTML BEFORE "Completed competitions" heading so past contests are never included
+    active_html = re.split(r"Completed\s+competitions", resp.text, maxsplit=1, flags=re.I)[0]
+    soup = BeautifulSoup(active_html, "html.parser")
+    seen_urls: set[str] = set()
+
+    for a in soup.select("a[href*='/competitions/']"):
+        href = a.get("href") or ""
+        if "/competitions/search/" in href or "/accounts/" in href or href.rstrip("/") == "/competitions":
+            continue
+        full_url = href if href.startswith("http") else f"https://www.drivendata.org{href}"
+        if full_url in seen_urls:
+            continue
+        card = a.find_parent(["div", "article", "li", "section"]) or a
+        text = clean_html(card.get_text(" ", strip=True))
+        low = text.lower()
+        if any(x in low for x in ("completed", "closed", "ended", "practice", "benchmark")):
+            continue
+        prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", text)
+        if not prize_m:
+            continue
+        title_el = card.select_one("h2, h3, h4, .title") or a
+        title = clean_html(title_el.get_text(" ", strip=True))
+        if not title or len(title) < 6 or title.lower() in ("view competition", "learn more", "competitions"):
+            continue
+        seen_urls.add(full_url)
+        items.append(
+            make_item(
+                source_site="DrivenData",
+                title=title[:130],
+                url=full_url,
+                prize_raw=prize_m.group(1),
+                status="open",
+                organizer="DrivenData",
+                description=text[:340],
+                tags=["DrivenData", "AI", "Data Science"],
+                default_category="AI Build",
+            )
+        )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 7B. HEROX CROWDSOURCING CHALLENGES (API via Chrome Network context)
+# ---------------------------------------------------------------------------
+def fetch_herox(context: BrowserContext, max_pages: int = 3) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    page = context.new_page()
+    captured: list[dict[str, Any]] = []
+
+    def on_resp(resp):
+        if "public/challenge/search" in resp.url and resp.status == 200:
+            try:
+                captured.append(resp.json())
+            except Exception:
+                pass
+
+    page.on("response", on_resp)
+    try:
+        page.goto("https://www.herox.com/crowdsourcing-projects?status=open", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(4500)
+        for p_num in range(1, max_pages + 1):
+            res = page.evaluate(
+                """async (pNum) => {
+                    try {
+                        const r = await fetch(`/async/api-internals/public/challenge/search?page=${pNum}&page_size=18&order=popularity&status=open`);
+                        if (r.ok) return await r.json();
+                    } catch (e) {}
+                    return null;
+                }""",
+                p_num,
+            )
+            if res and res.get("results"):
+                captured.append(res)
+
+        for payload in captured:
+            for ch in payload.get("results") or []:
+                cid = ch.get("id") or ch.get("slug")
+                if not cid or cid in seen_ids:
+                    continue
+                seen_ids.add(cid)
+                status = str(ch.get("status") or ch.get("state") or "").lower()
+                if status in ("closed", "completed", "ended", "archived"):
+                    continue
+                prize_num = ch.get("prize") or ch.get("prize_amount") or ch.get("total_prize") or 0
+                if not (isinstance(prize_num, (int, float)) and prize_num > 0):
+                    continue
+                slug = ch.get("slug") or ch.get("url") or ""
+                full_url = slug if str(slug).startswith("http") else f"https://www.herox.com/{str(slug).lstrip('/')}"
+                deadline_iso = ch.get("submission_deadline") or ch.get("deadline") or ch.get("end_date")
+                items.append(
+                    make_item(
+                        source_site="HeroX",
+                        title=ch.get("title") or str(slug),
+                        url=full_url,
+                        prize_raw=f"${prize_num:,.0f}",
+                        prize_usd=float(prize_num),
+                        currency="USD",
+                        deadline_iso=deadline_iso,
+                        deadline_raw=str(deadline_iso or ""),
+                        status="open",
+                        organizer=ch.get("sponsor_name") or ch.get("organization") or "HeroX",
+                        description=clean_html(ch.get("tagline") or ch.get("summary") or ch.get("description") or ""),
+                        tags=["HeroX", "Global Challenge", "Innovation"],
+                        default_category="AI Build",
+                    )
+                )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
 # 3. DORAHACKS (API via Chrome Network context)
 # ---------------------------------------------------------------------------
 def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[str, Any]]:
@@ -272,11 +440,12 @@ def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[st
                 if not hid or hid in seen_ids:
                     continue
                 seen_ids.add(hid)
+                if h.get("winner_announced"):
+                    continue
                 status = str(h.get("status") or "").lower()
-                # DoraHacks status codes/names: 1/ongoing/open, 0/upcoming; skip ended/2
                 if status in ("ended", "closed", "2", "finished"):
                     continue
-                end_ts = h.get("end_time") or h.get("submission_end_time")
+                end_ts = h.get("timeline_end") or h.get("end_time") or h.get("submission_end_time")
                 deadline_iso = None
                 if isinstance(end_ts, (int, float)) and end_ts > 1_000_000_000:
                     dt = datetime.fromtimestamp(end_ts / 1000 if end_ts > 10_000_000_000 else end_ts, tz=timezone.utc)
@@ -296,15 +465,14 @@ def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[st
                         pass
 
                 prize_val = (
-                    h.get("prize_pool")
+                    h.get("bonus_price")
+                    or h.get("prize_pool")
                     or h.get("total_prize")
                     or h.get("prize")
                     or h.get("bounty")
-                    or h.get("bonus")
-                    or h.get("reward")
                     or ""
                 )
-                token = h.get("token") or "USD"
+                token = h.get("bonus_token") or h.get("token") or "USD"
                 prize_usd = None
                 prize_raw = ""
                 if isinstance(prize_val, (int, float)) and prize_val > 0:
@@ -317,7 +485,7 @@ def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[st
                 uname = h.get("uname") or ""
                 url = f"https://dorahacks.io/hackathon/{uname}/detail" if uname else "https://dorahacks.io/hackathon"
                 tags = []
-                for tf in (h.get("field") or [], h.get("tags") or []):
+                for tf in (h.get("field") or [], h.get("tags") or [], h.get("ecosystem") or []):
                     if isinstance(tf, list):
                         tags.extend([str(x) for x in tf if x])
                     elif isinstance(tf, str) and tf:
@@ -335,7 +503,7 @@ def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[st
                         deadline_raw=str(end_ts or ""),
                         status="upcoming" if status in ("upcoming", "0") else "open",
                         organizer=h.get("org_name") or h.get("organization") or "DoraHacks",
-                        description=clean_html(h.get("description") or h.get("short_desc") or ""),
+                        description=clean_html(h.get("description") or h.get("short_desc") or ", ".join(tags[:5])),
                         tags=tags,
                         default_category="Crypto",
                         location=h.get("venue_name") or "Online",
@@ -758,6 +926,8 @@ def run_all() -> dict[str, Any]:
     for name, fn in [
         ("Devpost", fetch_devpost),
         ("Superteam Earn", fetch_superteam),
+        ("Zindi", fetch_zindi),
+        ("DrivenData", fetch_drivendata),
     ]:
         try:
             res = fn()
@@ -776,6 +946,7 @@ def run_all() -> dict[str, Any]:
             browser_jobs = [
                 ("DoraHacks", lambda: fetch_dorahacks(context, max_pages=4)),
                 ("Kaggle", lambda: fetch_kaggle(context)),
+                ("HeroX", lambda: fetch_herox(context, max_pages=3)),
                 ("Higgsfield", lambda: fetch_higgsfield(context)),
                 ("lablab.ai", lambda: fetch_lablab(context)),
                 ("MLH", lambda: fetch_mlh(context)),
