@@ -490,6 +490,54 @@ def sort_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return with_deadline + without_deadline
 
 
+def load_active_x_fallback() -> list[dict[str, Any]]:
+    """
+    When raw_x.json is absent (e.g. during GitHub Actions daily Web-only runs),
+    preserve still-active X items from the previous data.json so they aren't wiped out.
+    Expired items (deadline < now) and dateless tweets older than 14 days are dropped.
+    """
+    if not DATA_JSON_PATH.exists():
+        return []
+    try:
+        prev = json.loads(DATA_JSON_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+
+    kept: list[dict[str, Any]] = []
+    for it in prev.get("items") or []:
+        if "X" not in (it.get("sources") or []):
+            continue
+        deadline_iso = it.get("deadline_iso")
+        if deadline_iso:
+            try:
+                dt = dateparser.parse(deadline_iso)
+                if dt:
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt < NOW_UTC:
+                        continue
+            except Exception:
+                pass
+        else:
+            # Drop dateless X posts older than 14 days
+            posted_at = it.get("posted_at")
+            if posted_at:
+                try:
+                    pdt = dateparser.parse(posted_at)
+                    if pdt:
+                        if pdt.tzinfo is None:
+                            pdt = pdt.replace(tzinfo=timezone.utc)
+                        if (NOW_UTC - pdt).days > 14:
+                            continue
+                except Exception:
+                    pass
+        clone = dict(it)
+        clone["sources"] = ["X"]
+        clone["canonical_url"] = canonicalize_url(clone.get("url") or "")
+        kept.append(clone)
+    return kept
+
+
 def process() -> dict[str, Any]:
     web_raw = []
     x_raw = []
@@ -513,10 +561,19 @@ def process() -> dict[str, Any]:
         item = normalize_web_item(r)
         if item:
             normalized.append(item)
-    for r in x_raw:
-        item = normalize_x_item(r)
-        if item:
-            normalized.append(item)
+
+    preserved_x_count = 0
+    if x_raw:
+        for r in x_raw:
+            item = normalize_x_item(r)
+            if item:
+                normalized.append(item)
+    else:
+        preserved = load_active_x_fallback()
+        preserved_x_count = len(preserved)
+        normalized.extend(preserved)
+        if preserved_x_count:
+            print(f"[Process] raw_x.json tidak ditemukan -> mempertahankan {preserved_x_count} lomba X aktif dari data.json sebelumnya.")
 
     deduped = deduplicate(normalized)
     tracked = apply_history(deduped)
@@ -542,10 +599,11 @@ def process() -> dict[str, Any]:
             "total_prize_usd": total_prize_usd,
             "by_category": cat_counts,
             "raw_web_count": len(web_raw),
-            "raw_x_count": len(x_raw),
+            "raw_x_count": len(x_raw) if x_raw else preserved_x_count,
             "web_fetched_at": web_fetched_at,
             "x_fetched_at": x_fetched_at,
             "x_auth_required": x_auth_required,
+            "x_preserved_from_prev": preserved_x_count,
         },
         "items": ordered,
     }
