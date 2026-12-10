@@ -3172,5 +3172,61 @@
     "detail_status": "complete",
     "resolved_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
     "enriched_at": "2026-12-09T21:55:34.080326+00:00"
+  },
+  "4279495e5f01cd": {
+    "summary": "Ryze Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ryze (via Devpost) dengan total hadiah $3,260 (Cash). Fokus utama tantangan ini meliputi: \"Education, Beginner Friendly, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Junior Winner (Ages 13-15) — $ 180 in cash",
+      "Junior 2nd Place (Ages 13-15)",
+      "Junior 3rd Place (Ages 13-15)",
+      "High School Winner (Ages 16-18) — $ 360 in cash",
+      "High School 2nd Place (Ages 16-18)",
+      "High School 3rd Place (Ages 16-18)",
+      "Undergraduate Winner (Ages 19-22) — $ 2,720 in cash",
+      "Undergraduate 2nd Place (Ages 19-22)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 18 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 10 - 18, 2026 (8 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://ryzehacks.devpost.com/",
+    "enriched_at": "2026-12-10T13:29:00.212139+00:00"
+  },
+  "f1b02aa40e2bc6": {
+    "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 20:00 UTC",
+      "Periode jadwal: 1798574400"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+    "enriched_at": "2026-12-10T13:29:00.874953+00:00"
   }
 }
