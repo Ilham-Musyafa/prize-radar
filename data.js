@@ -1,182 +1,28 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2026-12-10T13:27:37.784003+00:00",
+  "generated_at": "2026-12-11T13:59:44.604504+00:00",
   "stats": {
     "total_active": 82,
-    "new_count": 2,
-    "total_prize_usd": 7776525.0,
+    "new_count": 3,
+    "total_prize_usd": 8156750.0,
     "by_category": {
-      "AI Build": 33,
+      "AI Build": 32,
       "Video Contest": 12,
-      "Crypto": 37
+      "Crypto": 38
     },
-    "raw_web_count": 131,
-    "raw_x_count": 40,
-    "web_fetched_at": "2026-12-10T13:27:37.775698+00:00",
+    "raw_web_count": 133,
+    "raw_x_count": 39,
+    "web_fetched_at": "2026-12-11T13:59:44.597941+00:00",
     "x_fetched_at": null,
     "x_auth_required": false,
-    "x_preserved_from_prev": 40,
+    "x_preserved_from_prev": 39,
     "enriched_count": 82,
     "by_difficulty": {
-      "Easy": 9,
-      "Medium": 45,
-      "Hard": 28
+      "Easy": 7,
+      "Medium": 46,
+      "Hard": 29
     }
   },
   "items": [
-    {
-      "id": "834906836785ef",
-      "title": "AI OpenBuild",
-      "category": "AI Build",
-      "prize_usd": 150.0,
-      "prize_display": "$150",
-      "deadline_iso": "2026-12-10T23:59:59+00:00",
-      "deadline_raw": "Nov 05 - Dec 10, 2026 (about 15 hours left)",
-      "status": "open",
-      "url": "https://ai-openbuild.devpost.com/",
-      "organizer": "AI OpenBuild",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Beginner Friendly, Machine Learning/AI, Open Ended",
-      "tags": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "AI OpenBuild adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI OpenBuild (via Devpost) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "1st Place — $ 150 in cash",
-          "Runner-Up Recognition"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Repositori kode sumber (GitHub / public repo).",
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 10 Dec 2026, 23:59 UTC",
-          "Periode jadwal: Nov 05 - Dec 10, 2026 (1 day left)"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://ai-openbuild.devpost.com/",
-        "enriched_at": "2026-12-09T19:36:45.833625+00:00",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
-      }
-    },
-    {
-      "id": "4e280c8f03419e",
-      "title": "Green Shift Hacks",
-      "category": "AI Build",
-      "prize_usd": 125.0,
-      "prize_display": "$125",
-      "deadline_iso": "2026-12-10T23:59:59+00:00",
-      "deadline_raw": "Oct 18 - Dec 10, 2026 (about 9 hours left)",
-      "status": "open",
-      "url": "https://green-shift-hacks.devpost.com/",
-      "organizer": "HackathonForEveryone",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Beginner Friendly, Social Good",
-      "tags": [
-        "Beginner Friendly",
-        "Social Good"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "Green Shift Hacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackathonForEveryone (via Devpost) dengan total hadiah $125 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Green Shift Grand Prize — $ 125 in cash"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk pendaftaran tim maupun builder.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Repositori kode sumber (GitHub / public repo).",
-          "Video demo proyek / presentasi singkat.",
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 10 Dec 2026, 23:59 UTC",
-          "Periode jadwal: Oct 18 - Dec 10, 2026 (1 day left)"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://green-shift-hacks.devpost.com/",
-        "enriched_at": "2026-12-09T19:36:47.282725+00:00",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
-      }
-    },
-    {
-      "id": "a18dc4224a7503",
-      "title": "Aevum Builder Challenge #1",
-      "category": "Crypto",
-      "prize_usd": 1500.0,
-      "prize_display": "$1,500",
-      "deadline_iso": "2026-12-11T08:00:00+00:00",
-      "deadline_raw": "1796976000",
-      "status": "open",
-      "url": "https://dorahacks.io/hackathon/qday/detail",
-      "organizer": "DoraHacks",
-      "platform": "DoraHacks",
-      "sources": [
-        "Web",
-        "X"
-      ],
-      "x_url": "https://x.com/QDayOfficial/status/2119621093761953860",
-      "description": "AI,Stablecoin,Payments,Post-Quantum, Solidity,Foundry",
-      "tags": [
-        "AI,Stablecoin,Payments,Post-Quantum",
-        "Solidity,Foundry"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Thanks @DoraHacks for featuring us 🙌 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @QDayOfficial (via X (@QDayOfficial)) dengan total hadiah $1,500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Aevum Builder Challenge #1: ship a stablecoin payment app on the Aevum testnet using tUSD8.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "prize_type": "Token/Crypto",
-        "prize_breakdown": [
-          "Total Prize Pool: $1,500 (Token/Crypto)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://dorahacks.io/hackathon/qday/detail",
-        "enriched_at": "2026-12-09T19:50:58.638650+00:00",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
-      }
-    },
     {
       "id": "f735d514ee59e8",
       "title": "Agent Arena Competition: Evidence Mining",
@@ -199,7 +45,7 @@ window.PRIZE_RADAR_DATA = {
         "Delphi,Gensyn"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -298,7 +144,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -328,15 +174,15 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "5ae6d0b2e1872c",
-      "title": "HOTOSM African Highway Segmentation Challenge",
+      "id": "c986fb59bb7e82",
+      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
       "category": "AI Build",
-      "prize_usd": 2500.0,
-      "prize_display": "$2,500",
+      "prize_usd": 5000.0,
+      "prize_display": "$5,000",
       "deadline_iso": "2026-12-13T23:59:00+00:00",
       "deadline_raw": "2026-12-13T23:59:00.000Z",
       "status": "open",
-      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
       "organizer": "Zindi",
       "platform": "Zindi",
       "sources": [
@@ -350,33 +196,31 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
-        "summary": "HOTOSM African Highway Segmentation Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Can you turn satellite imagery into accurate road networks for underserved communities? Join 755 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "Underwater Vessel Noise Challenge by the French Embassy in South Africa adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Can you help marine scientists detect and understand underwater vessel noise with machine learning? Join 1678 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
         "difficulty": "Medium",
         "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "1st Place: $1,200 USD",
-          "2nd Place: $800 USD",
-          "3rd Place: $500 USD"
+          "Total Prize Pool: $5,000 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk pendaftaran tim maupun builder."
+          "Dapat diikuti secara individu (solo) maupun tim."
         ],
         "deliverables": [
-          "Repositori kode sumber (GitHub / public repo)."
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
         ],
         "key_dates": [
           "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
           "Periode jadwal: 2026-12-13T23:59:00.000Z"
         ],
         "detail_status": "complete",
-        "resolved_url": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
-        "enriched_at": "2026-12-09T21:53:31.631076+00:00"
+        "resolved_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
+        "enriched_at": "2026-12-09T21:53:32.666126+00:00"
       }
     },
     {
@@ -402,7 +246,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -454,7 +298,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -484,15 +328,15 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "c986fb59bb7e82",
-      "title": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+      "id": "5ae6d0b2e1872c",
+      "title": "HOTOSM African Highway Segmentation Challenge",
       "category": "AI Build",
-      "prize_usd": 5000.0,
-      "prize_display": "$5,000",
+      "prize_usd": 2500.0,
+      "prize_display": "$2,500",
       "deadline_iso": "2026-12-13T23:59:00+00:00",
       "deadline_raw": "2026-12-13T23:59:00.000Z",
       "status": "open",
-      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
       "organizer": "Zindi",
       "platform": "Zindi",
       "sources": [
@@ -506,31 +350,33 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
-        "summary": "Underwater Vessel Noise Challenge by the French Embassy in South Africa adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Can you help marine scientists detect and understand underwater vessel noise with machine learning? Join 1678 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "HOTOSM African Highway Segmentation Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Can you turn satellite imagery into accurate road networks for underserved communities? Join 755 AI builders. Closing soon! (4 days left)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
         "difficulty": "Medium",
         "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $5,000 (Cash)"
+          "1st Place: $1,200 USD",
+          "2nd Place: $800 USD",
+          "3rd Place: $500 USD"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim."
+          "Terbuka untuk pendaftaran tim maupun builder."
         ],
         "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+          "Repositori kode sumber (GitHub / public repo)."
         ],
         "key_dates": [
           "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
           "Periode jadwal: 2026-12-13T23:59:00.000Z"
         ],
         "detail_status": "complete",
-        "resolved_url": "https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge",
-        "enriched_at": "2026-12-09T21:53:32.666126+00:00"
+        "resolved_url": "https://zindi.world/competitions/hotosm-african-highway-segmentation",
+        "enriched_at": "2026-12-09T21:53:31.631076+00:00"
       }
     },
     {
@@ -610,7 +456,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -661,7 +507,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -714,7 +560,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -798,7 +644,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 50000.0,
       "prize_display": "$50,000",
       "deadline_iso": "2026-12-15T23:59:59+00:00",
-      "deadline_raw": "Nov 02 - Dec 15, 2026 (5 days left)",
+      "deadline_raw": "Nov 02 - Dec 15, 2026 (4 days left)",
       "status": "open",
       "url": "https://qnx.devpost.com/",
       "organizer": "QNX",
@@ -814,7 +660,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -858,7 +704,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 500.0,
       "prize_display": "$500",
       "deadline_iso": "2026-12-15T23:59:59+00:00",
-      "deadline_raw": "Nov 08 - Dec 15, 2026 (6 days left)",
+      "deadline_raw": "Nov 08 - Dec 15, 2026 (5 days left)",
       "status": "open",
       "url": "https://silicon-valley-buildathon.devpost.com/",
       "organizer": "Silicon Hacks Team",
@@ -874,7 +720,7 @@ window.PRIZE_RADAR_DATA = {
         "Low/No Code"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -934,7 +780,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -991,7 +837,7 @@ window.PRIZE_RADAR_DATA = {
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1030,7 +876,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 46000.0,
       "prize_display": "$46,000",
       "deadline_iso": "2026-12-16T23:59:59+00:00",
-      "deadline_raw": "Oct 22 - Dec 16, 2026 (6 days left)",
+      "deadline_raw": "Oct 22 - Dec 16, 2026 (5 days left)",
       "status": "open",
       "url": "https://ugreenhackathon.devpost.com/",
       "organizer": "UGREEN",
@@ -1046,7 +892,7 @@ window.PRIZE_RADAR_DATA = {
         "Productivity"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1137,7 +983,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 3260.0,
       "prize_display": "$3,260",
       "deadline_iso": "2026-12-18T23:59:59+00:00",
-      "deadline_raw": "Dec 10 - 18, 2026 (8 days left)",
+      "deadline_raw": "Dec 10 - 18, 2026 (7 days left)",
       "status": "open",
       "url": "https://ryzehacks.devpost.com/",
       "organizer": "ryze",
@@ -1153,8 +999,8 @@ window.PRIZE_RADAR_DATA = {
         "Productivity"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "Ryze Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ryze (via Devpost) dengan total hadiah $3,260 (Cash). Fokus utama tantangan ini meliputi: \"Education, Beginner Friendly, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1197,7 +1043,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 35.0,
       "prize_display": "$35",
       "deadline_iso": "2026-12-18T23:59:59+00:00",
-      "deadline_raw": "Dec 07 - 18, 2026 (8 days left)",
+      "deadline_raw": "Dec 07 - 18, 2026 (7 days left)",
       "status": "open",
       "url": "https://hack4service-neurohack.devpost.com/",
       "organizer": "Hack4Service",
@@ -1213,7 +1059,7 @@ window.PRIZE_RADAR_DATA = {
         "Health"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1264,7 +1110,7 @@ window.PRIZE_RADAR_DATA = {
         "agentic,openai,sdk"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1298,7 +1144,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 100.0,
       "prize_display": "$100",
       "deadline_iso": "2026-12-19T23:59:59+00:00",
-      "deadline_raw": "Nov 30 - Dec 19, 2026 (9 days left)",
+      "deadline_raw": "Nov 30 - Dec 19, 2026 (8 days left)",
       "status": "open",
       "url": "https://stem-for-tomorrow.devpost.com/",
       "organizer": "GlobalInnovationLeague",
@@ -1314,7 +1160,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1358,7 +1204,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 225.0,
       "prize_display": "$225",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Oct 17 - Dec 20, 2026 (10 days left)",
+      "deadline_raw": "Oct 17 - Dec 20, 2026 (9 days left)",
       "status": "open",
       "url": "https://accessed-hacks.devpost.com/",
       "organizer": "AccessEDnpo",
@@ -1374,7 +1220,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1415,7 +1261,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 2930.0,
       "prize_display": "$2,930",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Dec 06 - 20, 2026 (10 days left)",
+      "deadline_raw": "Dec 06 - 20, 2026 (9 days left)",
       "status": "open",
       "url": "https://hackstead.devpost.com/",
       "organizer": "Hackstead",
@@ -1430,7 +1276,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1473,7 +1319,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 50.0,
       "prize_display": "$50",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Nov 23 - Dec 20, 2026 (10 days left)",
+      "deadline_raw": "Nov 23 - Dec 20, 2026 (9 days left)",
       "status": "open",
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "organizer": "Perceive",
@@ -1489,7 +1335,7 @@ window.PRIZE_RADAR_DATA = {
         "Music/Art"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1624,7 +1470,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 7800.0,
       "prize_display": "$7,800",
       "deadline_iso": "2026-12-21T23:59:59+00:00",
-      "deadline_raw": "Oct 20 - Dec 21, 2026 (11 days left)",
+      "deadline_raw": "Oct 20 - Dec 21, 2026 (10 days left)",
       "status": "open",
       "url": "https://arbiter-hacks-v1.devpost.com/",
       "organizer": "Arbiter",
@@ -1640,7 +1486,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1694,7 +1540,7 @@ window.PRIZE_RADAR_DATA = {
         "Rust,WASM,Javascript"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1745,7 +1591,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -1832,7 +1678,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 4500.0,
       "prize_display": "$4,500",
       "deadline_iso": "2026-12-25T23:59:59+00:00",
-      "deadline_raw": "Nov 07 - Dec 25, 2026 (15 days left)",
+      "deadline_raw": "Nov 07 - Dec 25, 2026 (14 days left)",
       "status": "open",
       "url": "https://slayy-hacks.devpost.com/",
       "organizer": "cite & slayy",
@@ -1848,7 +1694,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1883,6 +1729,65 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "95d26b842da3ca",
+      "title": "Create & Earn with Transit: Share Your Trading Experience",
+      "category": "Crypto",
+      "prize_usd": 1000.0,
+      "prize_display": "$1,000",
+      "deadline_iso": "2026-12-28T15:59:59+00:00",
+      "deadline_raw": "2026-12-28T15:59:59.000Z",
+      "status": "open",
+      "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
+      "organizer": "Transit Finance",
+      "platform": "Superteam Earn",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Superteam Earn bounty by Transit Finance",
+      "tags": [
+        "Solana",
+        "Web3",
+        "bounty",
+        "USDC"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Create & Earn with Transit: Share Your Trading Experience adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Transit Finance (via Superteam Earn) dengan total hadiah $1,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Transit Finance\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "1: 150 USDC",
+          "2: 100 USDC",
+          "3: 70 USDC",
+          "4: 40 USDC",
+          "5: 40 USDC",
+          "6: 40 USDC",
+          "7: 40 USDC",
+          "8: 40 USDC"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder.",
+          "Wajib menggunakan / berintegrasi dengan: ekosistem Solana, ekosistem Ethereum, BNB Chain / Binance Wallet."
+        ],
+        "deliverables": [
+          "Video demo proyek / presentasi singkat."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 28 Dec 2026, 15:59 UTC",
+          "Periode jadwal: 2026-12-28T15:59:59.000Z"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
+        "enriched_at": "2026-12-11T14:01:12.055449+00:00"
+      }
+    },
+    {
       "id": "f1b02aa40e2bc6",
       "title": "Stellar Hacks: Full Orbit",
       "category": "Crypto",
@@ -1904,8 +1809,8 @@ window.PRIZE_RADAR_DATA = {
         "Stellar,Soroban"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1938,7 +1843,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 500.0,
       "prize_display": "$500",
       "deadline_iso": "2026-12-29T23:59:59+00:00",
-      "deadline_raw": "Dec 08 - 29, 2026 (19 days left)",
+      "deadline_raw": "Dec 08 - 29, 2026 (18 days left)",
       "status": "open",
       "url": "https://constructed-2026.devpost.com/",
       "organizer": "LeapOn",
@@ -1954,7 +1859,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1993,7 +1898,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 5000.0,
       "prize_display": "$5,000",
       "deadline_iso": "2026-12-31T23:59:59+00:00",
-      "deadline_raw": "Dec 08 - 31, 2026 (21 days left)",
+      "deadline_raw": "Dec 08 - 31, 2026 (20 days left)",
       "status": "open",
       "url": "https://hackthefashion-global-26.devpost.com/",
       "organizer": "AI SKILLS LAB KIET",
@@ -2009,7 +1914,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2159,7 +2064,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2212,7 +2117,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2270,7 +2175,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2375,7 +2280,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2433,7 +2338,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2468,6 +2373,57 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "1cbb90d76a1249",
+      "title": "Superteam UK Internships with Startups",
+      "category": "Crypto",
+      "prize_usd": 1000.0,
+      "prize_display": "$1,000",
+      "deadline_iso": "2027-02-13T23:59:59+00:00",
+      "deadline_raw": "2027-02-13T23:59:59.000Z",
+      "status": "open",
+      "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+      "organizer": "Superteam UK",
+      "platform": "Superteam Earn",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Superteam Earn bounty by Superteam UK",
+      "tags": [
+        "Solana",
+        "Web3",
+        "bounty",
+        "USDG"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Superteam UK Internships with Startups adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam UK (via Superteam Earn) dengan total hadiah $1,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | Superteam UK is seeking freelancers and builders to work on Superteam UK Internships with Startups\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "1st 300 USDG 2nd 200 USD"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC",
+          "Periode jadwal: 2027-02-13T23:59:59.000Z"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+        "enriched_at": "2026-12-11T14:01:13.213482+00:00"
+      }
+    },
+    {
       "id": "fce514ee6df22f",
       "title": "Green Rising Methane Innovation Challenge",
       "category": "AI Build",
@@ -2490,7 +2446,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2540,7 +2496,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2590,7 +2546,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2878,7 +2834,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2929,7 +2885,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2956,6 +2912,56 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "b17e4e71911b12",
+      "title": "Data to Discovery: Advancing Space Crops & Astronaut Health",
+      "category": "AI Build",
+      "prize_usd": 380000.0,
+      "prize_display": "$380,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "organizer": "DrivenData",
+      "platform": "DrivenData",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "NEW! CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 7 joined $380,000 in prizes 2 months left",
+      "tags": [
+        "DrivenData",
+        "AI",
+        "Data Science"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
+      "is_new": true,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Data to Discovery: Advancing Space Crops & Astronaut Health adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $380,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Data to Discovery: Advancing Space Crops & Astronaut Health. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($380,000) dengan persaingan global ketat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $380,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+        "enriched_at": "2026-12-11T14:01:13.679480+00:00"
+      }
+    },
+    {
       "id": "8c3779eedcc872",
       "title": "NEMTUS Hackathon HACK+ 2026",
       "category": "Crypto",
@@ -2977,7 +2983,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3025,7 +3031,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3073,7 +3079,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3121,7 +3127,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3163,13 +3169,13 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 275 Start building See what builders shipped at Crypto World's Fair →",
+      "description": "Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 283 Start building See what builders shipped at Crypto World's Fair →",
       "tags": [
         "Colosseum",
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-10T13:27:37.775698+00:00",
+      "posted_at": "2026-12-11T13:59:44.597941+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
