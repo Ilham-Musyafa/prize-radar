@@ -3305,5 +3305,30 @@
     "detail_status": "complete",
     "resolved_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
     "enriched_at": "2026-12-11T14:01:13.679480+00:00"
+  },
+  "99a0a1eab7d143": {
+    "summary": "AI Sprouts Winter Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI Sprouts (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st Place — $ 50 in cash",
+      "2nd Place — $ 30 in cash",
+      "3rd Place — $ 20 in cash"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 12 - 13, 2026 (1 day left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+    "enriched_at": "2026-12-12T13:58:36.629237+00:00"
   }
 }
