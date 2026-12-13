@@ -26,6 +26,8 @@ jobs:
           playwright install chrome
 
       - name: Run Web scraper, processor, and cached enricher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python update_all.py --skip-x
 
       - name: Commit & push updated dashboard data

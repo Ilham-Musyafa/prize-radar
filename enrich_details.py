@@ -21,20 +21,136 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 from urllib.parse import urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from pydantic import BaseModel, Field
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_JSON_PATH = BASE_DIR / "data.json"
 DATA_JS_PATH = BASE_DIR / "data.js"
 RAW_X_PATH = BASE_DIR / "raw_x.json"
 CACHE_PATH = BASE_DIR / "details_cache.json"
+
+DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+
+
+class GeminiCompetitionDetails(BaseModel):
+    clean_title: str = Field(
+        description="Nama resmi kompetisi yang ringkas dan jelas (bukan kalimat hook/clickbait)."
+    )
+    summary: str = Field(
+        description="Ringkasan 2-3 kalimat dalam Bahasa Indonesia yang jelas tentang apa yang dilombakan, siapa penyelenggaranya, dan hadiahnya."
+    )
+    prize_type: Literal["Cash", "Cash + Credits", "Credits/Grants", "Token/Crypto"]
+    prize_breakdown: list[str] = Field(
+        description="Daftar singkat pembagian hadiah (maks 6 poin, pertahankan angka USD/token aslinya)."
+    )
+    requirements: list[str] = Field(
+        description="Daftar 2-5 poin syarat utama peserta (solo/tim, tool wajib, syarat teknis, batasan wilayah) dalam Bahasa Indonesia."
+    )
+    deliverables: list[str] = Field(
+        description="Daftar 2-5 poin materi yang wajib dikumpulkan (video demo, repo GitHub, live URL, post X, dll.) dalam Bahasa Indonesia."
+    )
+    key_dates: list[str] = Field(
+        description="Daftar 1-4 jadwal penting (deadline submit, pengumuman pemenang, dll.) dalam Bahasa Indonesia."
+    )
+    difficulty: Literal["Easy", "Medium", "Hard"] = Field(
+        description="Easy untuk pemula/konten ringan, Medium untuk tingkat lanjut/prototipe AI/film AI, Hard untuk pro/protokol/ML/hadiah sangat besar."
+    )
+    difficulty_reason: str = Field(
+        description="1 kalimat Bahasa Indonesia menjelaskan alasan estimasi tingkat kesulitan tersebut."
+    )
+
+
+_GEMINI_CLIENT: Any = None
+
+
+def get_gemini_client() -> Any:
+    """Lazily initialize google-genai Client when GEMINI_API_KEY is available."""
+    global _GEMINI_CLIENT
+    if _GEMINI_CLIENT is not None:
+        return _GEMINI_CLIENT
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return None
+    try:
+        from google import genai
+        _GEMINI_CLIENT = genai.Client(api_key=api_key)
+        return _GEMINI_CLIENT
+    except Exception as exc:
+        print(f"  [Gemini] Init warning (falling back to heuristic): {exc}")
+        return None
+
+
+def enrich_with_gemini(
+    item: dict[str, Any],
+    combined_text: str,
+    detail_status: str,
+    resolved_url: str,
+) -> dict[str, Any] | None:
+    """Use Gemini Interactions API with structured JSON output to extract crisp Indonesian details."""
+    client = get_gemini_client()
+    if client is None:
+        return None
+
+    prompt = (
+        f"Judul mentah: {item.get('title', '')}\n"
+        f"Kategori: {item.get('category', '')}\n"
+        f"Platform/Sumber: {item.get('platform', '')} ({'+'.join(item.get('sources') or [])})\n"
+        f"Penyelenggara: {item.get('organizer', '')}\n"
+        f"Hadiah terdeteksi: {item.get('prize_display', '')} (${item.get('prize_usd', 0):,.0f})\n"
+        f"Deadline ISO: {item.get('deadline_iso') or 'Belum pasti'}\n"
+        f"Deadline raw: {item.get('deadline_raw', '')}\n"
+        f"Lokasi: {item.get('location', 'Online')}\n"
+        f"Status ekstraksi halaman: {detail_status}\n\n"
+        f"Teks sumber:\n{combined_text[:3600]}"
+    )
+
+    try:
+        interaction = client.interactions.create(
+            model=DEFAULT_GEMINI_MODEL,
+            store=False,
+            system_instruction=(
+                "Kamu adalah analis kompetisi global (hackathon AI, kontes video AI, dan kompetisi kripto/Web3). "
+                "Ekstrak informasi akurat dari teks sumber ke dalam Bahasa Indonesia yang natural, ringkas, dan faktual. "
+                "Jangan mengarang angka hadiah atau tanggal yang tidak ada di teks."
+            ),
+            input=prompt,
+            response_format={
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": GeminiCompetitionDetails.model_json_schema(),
+            },
+        )
+        raw_json = interaction.output_text
+        if not raw_json:
+            return None
+        parsed = GeminiCompetitionDetails.model_validate_json(raw_json)
+        return {
+            "clean_title": parsed.clean_title.strip(),
+            "summary": parsed.summary.strip(),
+            "difficulty": parsed.difficulty,
+            "difficulty_reason": parsed.difficulty_reason.strip(),
+            "prize_type": parsed.prize_type,
+            "prize_breakdown": parsed.prize_breakdown[:8],
+            "requirements": parsed.requirements[:5],
+            "deliverables": parsed.deliverables[:5],
+            "key_dates": parsed.key_dates[:4],
+            "detail_status": detail_status,
+            "resolved_url": resolved_url,
+            "enriched_by": f"gemini:{DEFAULT_GEMINI_MODEL}",
+            "enriched_at": datetime.now(timezone.utc).isoformat(),
+        }
+    except Exception as exc:
+        print(f"  [Gemini] Fallback to heuristic ({exc})")
+        return None
 
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0",
@@ -505,6 +621,14 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
     detail_status = "complete" if fetched.get("ok") else "partial"
     resolved_url = fetched.get("resolved_url") or url
 
+    # Try Gemini AI Enricher first when GEMINI_API_KEY is configured; fall back cleanly to heuristic
+    ai_result = enrich_with_gemini(item, combined_text, detail_status, resolved_url)
+    if ai_result:
+        # Ensure at least one prize breakdown item exists
+        if not ai_result.get("prize_breakdown"):
+            ai_result["prize_breakdown"] = [f"Total Prize Pool: {item.get('prize_display', '')} ({ai_result['prize_type']})"]
+        return ai_result
+
     prize_type = detect_prize_type(item, combined_text)
     breakdown = fetched.get("prize_breakdown") or extract_prize_breakdown_from_text(combined_text)
     if not breakdown:
@@ -527,6 +651,7 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
         "key_dates": key_dates,
         "detail_status": detail_status,
         "resolved_url": resolved_url,
+        "enriched_by": "heuristic",
         "enriched_at": datetime.now(timezone.utc).isoformat(),
     }
 
@@ -564,6 +689,9 @@ def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
                 cache_updated = True
             item["difficulty"] = det["difficulty"]
             item["details"] = det
+            # Apply Gemini-cleaned title for X-only posts so cards show the real competition name
+            if det.get("clean_title") and "Web" not in (item.get("sources") or []):
+                item["title"] = det["clean_title"]
             # Upgrade t.co / short URL if resolved cleanly
             res_u = det.get("resolved_url") or ""
             if res_u and "t.co/" in (item.get("url") or "") and "t.co/" not in res_u:
@@ -585,7 +713,12 @@ def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
     DATA_JS_PATH.write_text(f"window.PRIZE_RADAR_DATA = {json_str};\n", encoding="utf-8")
 
 
-def enrich_all(limit: int | None = None, mixed: bool = False, force: bool = False) -> dict[str, Any]:
+def enrich_all(
+    limit: int | None = None,
+    mixed: bool = False,
+    force: bool = False,
+    ai_upgrade: bool = False,
+) -> dict[str, Any]:
     if not DATA_JSON_PATH.exists():
         raise FileNotFoundError("data.json tidak ditemukan. Jalankan process_data.py terlebih dahulu.")
 
@@ -594,7 +727,16 @@ def enrich_all(limit: int | None = None, mixed: bool = False, force: bool = Fals
     cache = {} if force else load_cache()
     raw_x_map = load_raw_x_map()
 
-    pending = [it for it in items if it["id"] not in cache]
+    if ai_upgrade:
+        if not os.environ.get("GEMINI_API_KEY", "").strip():
+            print("[Enrich] --ai-upgrade membutuhkan GEMINI_API_KEY di environment.")
+            return cache
+        pending = [
+            it for it in items
+            if it["id"] not in cache or not str(cache[it["id"]].get("enriched_by", "")).startswith("gemini:")
+        ]
+    else:
+        pending = [it for it in items if it["id"] not in cache]
     if limit is not None:
         if mixed:
             # Pick a balanced mix of Web and X items for testing
@@ -636,8 +778,9 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=None, help="Process at most N uncached items")
     parser.add_argument("--mixed", action="store_true", help="When --limit is set, select a mix of Web and X items")
     parser.add_argument("--force", action="store_true", help="Ignore existing details_cache.json and re-enrich")
+    parser.add_argument("--ai-upgrade", action="store_true", help="Upgrade cached heuristic items using Gemini API (requires GEMINI_API_KEY)")
     args = parser.parse_args()
-    enrich_all(limit=args.limit, mixed=args.mixed, force=args.force)
+    enrich_all(limit=args.limit, mixed=args.mixed, force=args.force, ai_upgrade=args.ai_upgrade)
 
 
 if __name__ == "__main__":
