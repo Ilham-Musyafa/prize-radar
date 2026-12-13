@@ -12,7 +12,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -68,6 +68,14 @@ SPAM_OR_INACTIVE_PATTERNS = [
     r"\b(?:throwback|recap\s+of\s+last|was\s+a\s+huge\s+success)\b",
     r"\b(?:top\s+\d+\s+crypto\s*&\s*web3\s+updates|morning\s+money\s+roundup|i['’]m\s+thinking\s+about\s+organizing)\b",
     r"\b(?:colosseum\s+fund\s+i|products\s+launched|powers\s+crypto['’]s\s+premier)\b",
+    # Voting-only / judging-phase posts (submission already closed)
+    r"\b(?:people['’]s\s+vote\s+is\s+live|how\s+to\s+vote|voting\s+is\s+(?:now\s+)?(?:live|open))\b",
+    # Multi-list roundups / weekly digests (not a single direct competition)
+    r"\b(?:weekly\s+digest|top\s+\d+\s+hackathons?|few\s+more\s+for\s+the\s+\w+\s+hack\s+list|\d+\s+web3\s+opportunities|\d+\s+creator\s+opportunities|three\s+doors\s+left|closing\s+this\s+week\s*:|worth\s+shipping\s+in\s+right\s+now|looking\s+for\s+a\s+way\s+into\s+web3)\b",
+    # Local non-global regional/in-person-only contests & meetups
+    r"\b(?:high\s+school\s+students\s+in\s+connecticut|teen\s+safe\s+driving\s+video\s+contest|builder\s+meetup\s+shanghai|media\s+partner\s+for\s+the)\b",
+    # Generic landing-page CTA headings & archived old-year challenges
+    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b",
 ]
 
 MAX_REALISTIC_PRIZE_USD = 25_000_000.0  # Reject obvious fake/spam prize numbers like $15B
@@ -212,27 +220,103 @@ def title_tokens(title: str) -> set[str]:
     return {w for w in words if w not in STOPWORDS}
 
 
-def extract_deadline_from_text(text: str) -> str | None:
-    """Try to find a deadline date mentioned in tweet or description text."""
+WEEKDAY_MAP = {
+    "monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3,
+    "friday": 4, "saturday": 5, "sunday": 6,
+}
+
+
+def extract_deadline_from_text(text: str, posted_at: str | None = None) -> str | None:
+    """Extract explicit OR relative deadline dates (anchored to posted_at) from tweet/description text."""
+    # Anchor timestamp for relative expressions like 'closes in 2 days' or '48 hours to submit'
+    anchor = NOW_UTC
+    if posted_at:
+        try:
+            pdt = dateparser.parse(posted_at)
+            if pdt:
+                anchor = pdt if pdt.tzinfo else pdt.replace(tzinfo=timezone.utc)
+        except Exception:
+            pass
+
+    # 1. Explicit date patterns
     patterns = [
-        r"(?:deadline|ends?|closes?|due|submit\s+by|until)\s*[:\-]?\s*([A-Z][a-z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*202\d)?)",
+        r"(?:deadline|ends?|closes?|due|submit\s+by|until|submissions?\s+close)\s*[:\-]?\s*([A-Z][a-z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s*202\d)?(?:\s*,?\s*\d{1,2}:\d{2}\s*UTC)?)",
         r"(?:deadline|ends?|closes?|due|submit\s+by|until)\s*[:\-]?\s*(\d{1,2}\s+[A-Z][a-z]{2,8}(?:,?\s*202\d)?)",
     ]
     for pat in patterns:
         m = re.search(pat, text, flags=re.I)
         if m:
             try:
-                dt = dateparser.parse(m.group(1), default=datetime(NOW_UTC.year, 1, 1, 23, 59, tzinfo=timezone.utc), fuzzy=True)
+                dt = dateparser.parse(m.group(1), default=datetime(anchor.year, 1, 1, 23, 59, tzinfo=timezone.utc), fuzzy=True)
                 if dt:
                     if dt.tzinfo is None:
                         dt = dt.replace(tzinfo=timezone.utc)
-                    # If date appears to be in the past by > 60 days, maybe it's next year
-                    if (NOW_UTC - dt).days > 60:
+                    if (anchor - dt).days > 60:
                         dt = dt.replace(year=dt.year + 1)
                     return dt.isoformat()
             except Exception:
                 continue
+
+    # 2. Relative day/hour expressions anchored to posted_at
+    m_days = re.search(r"\b(?:closes?|ends?|left|in)\s+(?:in\s+)?(\d{1,2})\s+days?\b|\b(\d{1,2})\s+days?\s+(?:left|to\s+submit)\b", text, flags=re.I)
+    if m_days:
+        n = int(m_days.group(1) or m_days.group(2))
+        if 1 <= n <= 60:
+            return (anchor + timedelta(days=n)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+
+    m_hrs = re.search(r"\b(?:closes?|ends?|final)\s+(?:in\s+)?(\d{1,2})\s*(?:h|hrs?|hours?)\b|\b(\d{1,2})\s+hours?\s+to\s+submit\b", text, flags=re.I)
+    if m_hrs:
+        h = int(m_hrs.group(1) or m_hrs.group(2))
+        if 1 <= h <= 168:
+            return (anchor + timedelta(hours=h)).isoformat()
+
+    if re.search(r"\b(?:closes?|ends?)\s+tomorrow\b", text, flags=re.I):
+        return (anchor + timedelta(days=1)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+
+    if re.search(r"\b(?:closes?|ends?|deadline\s+is)\s+today\b", text, flags=re.I):
+        return anchor.replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+
+    m_wd = re.search(r"\b(?:closes?|ends?)\s+(?:this\s+|on\s+)?(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b", text, flags=re.I)
+    if m_wd:
+        target_wd = WEEKDAY_MAP[m_wd.group(1).lower()]
+        delta = (target_wd - anchor.weekday()) % 7
+        if delta == 0:
+            delta = 7
+        return (anchor + timedelta(days=delta)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+
     return None
+
+
+GENERIC_HOOK_RE = re.compile(
+    r"^(?:this\s+is\s+more\s+than|you['’]re\s+not\s+late|the\s+clock\s+is\s+ticking|"
+    r"free\s+\$\d+|ready\s+to\s+unwrap|crypto\s+is\s+dead|if\s+you['’]?ve\s+been\s+waiting|"
+    r"more\s+time\s+to\s+build|thanks\s+@|another\s+hackathon\s+added|are\s+you\s+a\s+seasoned|"
+    r"new\s+hackathon\s+alert|last\s+call|did\s+someone\s+say|we['’]re\s+(?:extending|paying|putting)|"
+    r"what\s+would\s+you\s+build)",
+    flags=re.I,
+)
+
+
+def extract_clean_x_title(raw_text: str, main_part: str) -> str:
+    """Pick the most descriptive competition name from a tweet instead of a clickbait hook."""
+    lines = [
+        re.sub(r"https?://\S+", "", ln).strip(" -|:#🏆💰🔥🚨🎬⏳🤖🗳️")
+        for ln in raw_text.replace("[Quoted]:", "\n").splitlines()
+    ]
+    lines = [ln for ln in lines if 10 <= len(ln) <= 130]
+    if not lines:
+        return re.sub(r"\s+", " ", main_part).strip()[:115]
+
+    first = lines[0]
+    if not GENERIC_HOOK_RE.search(first):
+        return first[:115]
+
+    # Search subsequent lines for a real competition / hackathon / contest / bounty name
+    for ln in lines[1:8]:
+        if re.search(r"\b(hackathon|buildathon|contest|challenge|competition|bounty|cup|arena|battle|festival|grant)\b", ln, flags=re.I):
+            if not GENERIC_HOOK_RE.search(ln):
+                return ln[:115]
+    return first[:115]
 
 
 def make_stable_id(url: str, title: str) -> str:
@@ -331,12 +415,11 @@ def normalize_x_item(raw: dict[str, Any]) -> dict[str, Any] | None:
     ext_links = [u for u in (raw.get("external_links") or []) if u and not any(x in u.lower() for x in ("pic.twitter", "x.com", "twitter.com"))]
     primary_url = ext_links[0] if ext_links else tweet_url
 
-    # Derive a clean title from the first sentence/line of the tweet
-    first_chunk = re.split(r"(?:\n|[.!?]\s+)", main_part.strip() or raw_text)[0]
-    first_chunk = re.sub(r"https?://\S+", "", first_chunk).strip(" -|:#")
-    title = first_chunk[:115] if len(first_chunk) >= 10 else main_clean[:115]
+    # Derive a clean competition title instead of generic clickbait hooks
+    title = extract_clean_x_title(raw_text, main_part)
 
-    deadline_iso = extract_deadline_from_text(main_clean) or extract_deadline_from_text(text)
+    posted_at = raw.get("posted_at") or NOW_UTC.isoformat()
+    deadline_iso = extract_deadline_from_text(main_clean, posted_at) or extract_deadline_from_text(text, posted_at)
     if deadline_iso:
         try:
             if dateparser.parse(deadline_iso) < NOW_UTC:

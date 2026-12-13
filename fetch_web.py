@@ -15,7 +15,7 @@ from __future__ import annotations
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin
@@ -328,9 +328,69 @@ def fetch_drivendata() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# 2D. SHERLOCK WEB3 AUDIT CONTESTS (Direct JSON API)
+# ---------------------------------------------------------------------------
+def fetch_sherlock(max_pages: int = 3) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    for page_num in range(1, max_pages + 1):
+        resp = requests.get(
+            f"https://mainnet-contest.sherlock.xyz/contests?page={page_num}&per_page=20",
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=15,
+        )
+        if resp.status_code != 200:
+            break
+        data = resp.json() or {}
+        rows = data.get("items") or []
+        if not rows:
+            break
+        for c in rows:
+            cid = c.get("id")
+            if not cid or cid in seen_ids or c.get("private"):
+                continue
+            seen_ids.add(cid)
+            status = str(c.get("status") or "").upper()
+            # Keep only active / upcoming contests (skip FINISHED, JUDGING, ESCALATING, SENDING_FUNDS)
+            if status not in ("RUNNING", "CREATED", "ACTIVE", "UPCOMING", "OPEN"):
+                continue
+            prize_pool = c.get("prize_pool") or 0
+            if not (isinstance(prize_pool, (int, float)) and prize_pool > 0):
+                continue
+            token = (c.get("token") or "USDC").upper()
+            ends_at = c.get("ends_at")
+            deadline_iso = None
+            if isinstance(ends_at, (int, float)) and ends_at > 1_000_000_000:
+                dt = datetime.fromtimestamp(ends_at, tz=timezone.utc)
+                if dt < NOW_UTC:
+                    continue
+                deadline_iso = dt.isoformat()
+            items.append(
+                make_item(
+                    source_site="Sherlock",
+                    title=f"Sherlock Audit: {c.get('title') or cid}",
+                    url=f"https://audits.sherlock.xyz/contests/{cid}",
+                    prize_raw=f"${prize_pool:,.0f} {token}",
+                    prize_usd=float(prize_pool) if token in ("USD", "USDC", "USDT") else None,
+                    currency=token,
+                    deadline_iso=deadline_iso,
+                    deadline_raw=str(ends_at or ""),
+                    status="upcoming" if status in ("CREATED", "UPCOMING") else "open",
+                    organizer="Sherlock",
+                    description=f"Web3 Smart Contract Security Audit Contest ({c.get('type_label', 'Audit Contest')})",
+                    tags=["Web3", "Smart Contract", "Security Audit", token],
+                    default_category="Crypto",
+                )
+            )
+        if not data.get("has_next"):
+            break
+    return items
+
+
+# ---------------------------------------------------------------------------
 # 7B. HEROX CROWDSOURCING CHALLENGES (API via Chrome Network context)
 # ---------------------------------------------------------------------------
-def fetch_herox(context: BrowserContext, max_pages: int = 3) -> list[dict[str, Any]]:
+def fetch_herox(context: BrowserContext, max_pages: int = 4) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[Any] = set()
     page = context.new_page()
@@ -345,13 +405,13 @@ def fetch_herox(context: BrowserContext, max_pages: int = 3) -> list[dict[str, A
 
     page.on("response", on_resp)
     try:
-        page.goto("https://www.herox.com/crowdsourcing-projects?status=open", wait_until="domcontentloaded", timeout=30000)
+        page.goto("https://www.herox.com/crowdsourcing-projects", wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(4500)
         for p_num in range(1, max_pages + 1):
             res = page.evaluate(
                 """async (pNum) => {
                     try {
-                        const r = await fetch(`/async/api-internals/public/challenge/search?page=${pNum}&page_size=18&order=popularity&status=open`);
+                        const r = await fetch(`/async/api-internals/public/challenge/search?page=${pNum}&page_size=18&order=popularity`);
                         if (r.ok) return await r.json();
                     } catch (e) {}
                     return null;
@@ -363,36 +423,150 @@ def fetch_herox(context: BrowserContext, max_pages: int = 3) -> list[dict[str, A
 
         for payload in captured:
             for ch in payload.get("results") or []:
-                cid = ch.get("id") or ch.get("slug")
+                cid = ch.get("id")
                 if not cid or cid in seen_ids:
                     continue
                 seen_ids.add(cid)
-                status = str(ch.get("status") or ch.get("state") or "").lower()
-                if status in ("closed", "completed", "ended", "archived"):
+                stage = str(ch.get("stage_title") or "").strip().lower()
+                # Keep only open/active/upcoming stages ('enter', 'open', 'upcoming', 'register', 'pre-register')
+                if stage and not any(k in stage for k in ("enter", "open", "upcoming", "register", "submit", "launch")):
                     continue
-                prize_num = ch.get("prize") or ch.get("prize_amount") or ch.get("total_prize") or 0
-                if not (isinstance(prize_num, (int, float)) and prize_num > 0):
+                prize_short = str(ch.get("prize_short") or "").strip()
+                if not prize_short or "$" not in prize_short:
                     continue
-                slug = ch.get("slug") or ch.get("url") or ""
-                full_url = slug if str(slug).startswith("http") else f"https://www.herox.com/{str(slug).lstrip('/')}"
-                deadline_iso = ch.get("submission_deadline") or ch.get("deadline") or ch.get("end_date")
+                days_left = ch.get("days_left")
+                deadline_iso = None
+                if isinstance(days_left, (int, float)) and days_left > 0:
+                    deadline_iso = (NOW_UTC + timedelta(days=int(days_left))).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                else:
+                    # Skip archived/expired HeroX challenges without active days_left
+                    continue
+                full_url = ch.get("url") or ""
+                if not full_url:
+                    continue
                 items.append(
                     make_item(
                         source_site="HeroX",
-                        title=ch.get("title") or str(slug),
+                        title=ch.get("title") or str(cid),
                         url=full_url,
-                        prize_raw=f"${prize_num:,.0f}",
-                        prize_usd=float(prize_num),
-                        currency="USD",
+                        prize_raw=prize_short,
                         deadline_iso=deadline_iso,
-                        deadline_raw=str(deadline_iso or ""),
-                        status="open",
-                        organizer=ch.get("sponsor_name") or ch.get("organization") or "HeroX",
-                        description=clean_html(ch.get("tagline") or ch.get("summary") or ch.get("description") or ""),
+                        deadline_raw=f"{days_left} days left ({ch.get('stage_title', '')})" if days_left else str(ch.get("stage_title", "")),
+                        status="upcoming" if "upcoming" in stage or "pre" in stage else "open",
+                        organizer=ch.get("creator_title") or "HeroX",
+                        description=f"HeroX Global Challenge by {ch.get('creator_title') or 'HeroX'} — Stage: {ch.get('stage_title') or 'Open'}",
                         tags=["HeroX", "Global Challenge", "Innovation"],
                         default_category="AI Build",
                     )
                 )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 7C. CODE4RENA AUDIT CONTESTS (DOM Scraper)
+# ---------------------------------------------------------------------------
+def fetch_code4rena(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    try:
+        page.goto("https://code4rena.com/audits", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(4500)
+        cards = page.evaluate(
+            """() => {
+                const out = [];
+                const seen = new Set();
+                for (const a of document.querySelectorAll('a[href*="/audits/"]')) {
+                    const href = a.href || '';
+                    if (seen.has(href) || /\\/audits\\/?$/.test(href)) continue;
+                    const box = a.closest('article, li, section, div[class*="card"], div[class*="audit"], div') || a;
+                    const text = (box.innerText || a.innerText || '').trim();
+                    if (!/\\$[\\d,]+/.test(text) || text.length > 500) continue;
+                    seen.add(href);
+                    out.push({ href, text });
+                }
+                return out.slice(0, 30);
+            }"""
+        )
+        for c in cards:
+            text = re.sub(r"\s+", " ", c["text"]).strip()
+            low = text.lower()
+            if any(x in low for x in ("completed", "judging", "awarding", "finished", "ended", "closed")):
+                continue
+            if not any(x in low for x in ("live", "active", "upcoming", "soon", "ends", "starts", "days", "hours")):
+                continue
+            prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", text)
+            if not prize_m:
+                continue
+            lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip() and len(ln.strip()) >= 4]
+            title = next((ln for ln in lines if "$" not in ln and not re.match(r"^(live|active|upcoming)$", ln, re.I)), lines[0])
+            items.append(
+                make_item(
+                    source_site="Code4rena",
+                    title=f"Code4rena Audit: {title[:100]}",
+                    url=c["href"],
+                    prize_raw=prize_m.group(1),
+                    status="upcoming" if "upcoming" in low or "soon" in low else "open",
+                    organizer="Code4rena",
+                    description=text[:300],
+                    tags=["Code4rena", "Web3", "Smart Contract", "Security Audit"],
+                    default_category="Crypto",
+                )
+            )
+    finally:
+        page.close()
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 7D. AICROWD AI/ML CHALLENGES (DOM Scraper)
+# ---------------------------------------------------------------------------
+def fetch_aicrowd(context: BrowserContext) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    page = context.new_page()
+    try:
+        page.goto("https://www.aicrowd.com/challenges?status=active", wait_until="domcontentloaded", timeout=30000)
+        page.wait_for_timeout(4500)
+        cards = page.evaluate(
+            """() => {
+                const out = [];
+                const seen = new Set();
+                for (const a of document.querySelectorAll('a[href*="/challenges/"]')) {
+                    const href = a.href || '';
+                    if (seen.has(href) || /\\/challenges\\/?(\\?|$)/.test(href)) continue;
+                    const box = a.closest('article, li, div[class*="card"], div[class*="challenge"], div') || a;
+                    const text = (box.innerText || a.innerText || '').trim();
+                    if (!/\\$[\\d,]+/.test(text) || text.length > 600) continue;
+                    seen.add(href);
+                    out.push({ href, text });
+                }
+                return out.slice(0, 30);
+            }"""
+        )
+        for c in cards:
+            text = re.sub(r"\s+", " ", c["text"]).strip()
+            low = text.lower()
+            if any(x in low for x in ("completed", "closed", "ended", "past", "finished")):
+                continue
+            prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", text)
+            if not prize_m:
+                continue
+            lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip() and len(ln.strip()) >= 6]
+            title = next((ln for ln in lines if "$" not in ln and "prize" not in ln.lower()), lines[0])
+            items.append(
+                make_item(
+                    source_site="AIcrowd",
+                    title=title[:120],
+                    url=c["href"],
+                    prize_raw=prize_m.group(1),
+                    status="open",
+                    organizer="AIcrowd",
+                    description=text[:320],
+                    tags=["AIcrowd", "AI", "Machine Learning"],
+                    default_category="AI Build",
+                )
+            )
     finally:
         page.close()
     return items
@@ -926,6 +1100,7 @@ def run_all() -> dict[str, Any]:
     for name, fn in [
         ("Devpost", fetch_devpost),
         ("Superteam Earn", fetch_superteam),
+        ("Sherlock", fetch_sherlock),
         ("Zindi", fetch_zindi),
         ("DrivenData", fetch_drivendata),
     ]:
@@ -946,7 +1121,9 @@ def run_all() -> dict[str, Any]:
             browser_jobs = [
                 ("DoraHacks", lambda: fetch_dorahacks(context, max_pages=4)),
                 ("Kaggle", lambda: fetch_kaggle(context)),
-                ("HeroX", lambda: fetch_herox(context, max_pages=3)),
+                ("HeroX", lambda: fetch_herox(context, max_pages=4)),
+                ("Code4rena", lambda: fetch_code4rena(context)),
+                ("AIcrowd", lambda: fetch_aicrowd(context)),
                 ("Higgsfield", lambda: fetch_higgsfield(context)),
                 ("lablab.ai", lambda: fetch_lablab(context)),
                 ("MLH", lambda: fetch_mlh(context)),
