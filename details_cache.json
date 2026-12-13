@@ -4275,5 +4275,523 @@
     "detail_status": "partial",
     "resolved_url": "https://x.com/HackClubNITK/status/2061140596618830234",
     "enriched_at": "2026-12-13T10:23:46.199577+00:00"
+  },
+  "c2769b8b2cafe1": {
+    "summary": "DARK FACTORY HACKATHON adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh lablab.ai / Starfield Labs (via lablab.ai) dengan total hadiah $3,500 (Cash). Fokus utama tantangan ini meliputi: \"lablab.ai continues as LABS Starfield Labs · Same founders, a bigger playground.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 21 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 14 – 21, 2026",
+      "submissions close Dec 21, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:01.188874+00:00"
+  },
+  "2f8c66cfaf4bd0": {
+    "summary": "Codegeist 2026: Build with context. Ship with confidence. adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Atlassian (via Devpost) dengan total hadiah $120,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Enterprise, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($120,000) dengan persaingan global ketat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st Place — $ 15,000 in cash",
+      "2nd Place — $ 8,000 in cash",
+      "3rd Place — $ 5,000 in cash",
+      "Best Agents - Rovo/Assignable agents — $ 1,500 in cash",
+      "Best app with Atlassian MCP — $ 1,500 in cash",
+      "Best apps with Teamwork Graph integration — $ 1,500 in cash",
+      "Best Marketplace published app — $ 1,500 in cash",
+      "Participation Prize"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: Atlassian Forge / Rovo, API atau MCP Server."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Oct 27 - Dec 22, 2026 (9 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://codegeist2026.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:02.435280+00:00"
+  },
+  "fe82ebc6d714b5": {
+    "summary": "NeuroAI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NeuroAI Initiative (via Devpost) dengan total hadiah $50 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Mobile, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st Place — $ 50 in cash",
+      "2nd Place",
+      "3rd Place"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 13 - 27, 2026 (14 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://neuroai-hackathon.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:03.665916+00:00"
+  },
+  "32c3c981380f0c": {
+    "summary": "ForgeHacks December 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ForgeHacks (via Devpost) dengan total hadiah $29,961 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st Place — $ 11,387 in cash",
+      "2nd Place — $ 9,844 in cash",
+      "3rd Place — $ 8,730 in cash",
+      "AI + Education Track Prize",
+      "AI for Social Good Track Prize",
+      "AI + Cybersecurity Track Prize",
+      "Open Innovation Track Prize",
+      "Tin Computer Team Credits"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 20 - 27, 2026 (Upcoming)",
+      "Submissions close Dec 28"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://forgehacks-december-2026.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:04.950738+00:00"
+  },
+  "3ff79065fda59a": {
+    "summary": "Zyrelyx Global AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zyrelyx (via Devpost) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Open Ended, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st Place — Grand Laureate of Autonomous Systems — $ 7,000 in cash",
+      "2nd Place — Distinguished Systems Architect Award — $ 5,000 in cash",
+      "3rd Place — Frontier Innovation Award — $ 3,000 in cash"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 01 - 31, 2026 (18 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:06.169149+00:00"
+  },
+  "cf2b058d055e05": {
+    "summary": "CSAI RESEARCH | WINTER 26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cal Poly San Luis Obispo (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "CSAI Research Scholarship — $ 1,000 in cash",
+      "Distinction of CSAI Peer-Review Board"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 08 - 31, 2026 (18 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://csai-research-winter-26.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:07.459023+00:00"
+  },
+  "2010533964d8f9": {
+    "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $400,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:07.809840+00:00"
+  },
+  "5447173f275b61": {
+    "summary": "Bytex Open-Source Trading Engine Hackathon adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"Open Source,Trading,Crypto,Backtesting,Quant,Good First Issue, C#,.NET,Algorithmic Trading\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 23:59 UTC",
+      "Periode jadwal: 1799279940"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:07.874275+00:00"
+  },
+  "17df2f40f928e4": {
+    "summary": "NFL Big Data Bowl 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($100,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:08.184832+00:00"
+  },
+  "8ae1f2b05d9f98": {
+    "summary": "Open Agentic Web Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cognizant (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Web, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "First place — $ 5,000 in cash",
+      "Second place — $ 3,000 in cash",
+      "Third place — $ 2,000 in cash",
+      "Employee prize"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 11 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Nov 11, 2026 - Jan 11, 2027 (29 days left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://cognizant-agenticweb.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:09.411807+00:00"
+  },
+  "5be0c0f0234942": {
+    "summary": "LNMHacks 9.0 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare, Generative AI,Voice AI,Healthcare,Blockchain,AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: The LNM Institute Of Information Technology.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Jan 2027, 06:30 UTC",
+      "Periode jadwal: 1800772200"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/lnmhacks9/detail",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:09.478414+00:00"
+  },
+  "ec96abd9c3fe18": {
+    "summary": "Twilio Voice AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Twilio (via Devpost) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon. Google lets you turn a sketch into a playable game. New remote AI gigs pay $30–$120/h\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Track 1: The Voice AI Agent - 1st Place — $ 7,500 in cash",
+      "Track 1: The Voice AI Agent - 2nd Place — $ 3,000 in cash",
+      "Track 2: The Voice-First NPC - 1st Place — $ 7,500 in cash",
+      "Track 2: The Voice-First NPC - 2nd Place — $ 3,000 in cash",
+      "Honorable Mention — $ 1,500 in cash"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: Twilio Voice/AI API."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 01, 2026 - Jan 25, 2027 (about 1 month left)",
+      "ends January 25, 2027"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://twilio.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:10.834340+00:00"
+  },
+  "c8b19d423ab265": {
+    "summary": "$18,000 monthly AI film contest adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Plus $1,000, $500 and 5 × $100 prizes.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st 🥈 $4,000 for 2nd 🥉 $2,000 for 3rd Plus $1,000, $500 and 5 × $100",
+      "$10,000 for 1st",
+      "$4,000 for 2nd",
+      "$2,000 for 3rd",
+      "$10,000 for 1st 🥈 $4,000 for 2nd 🥉 $2,000 for 3rd Plus $1,000, $500 and 5 × $"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 28 Feb 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://x.com/shelleymaeph/status/2130143867584532752",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:10.834826+00:00"
+  },
+  "91713095b114bd": {
+    "summary": "Generalist Gaming Agent adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Build an agent that can play unfamiliar games\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Mar 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:11.162577+00:00"
+  },
+  "a8596ec1d3eae9": {
+    "summary": "Squares in Squares adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Find the smallest enclosing square for N unit squares\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 11 Jul 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/squares-in-squares",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:11.511359+00:00"
+  },
+  "98e0c55aa33d7f": {
+    "summary": "Santa 2026 - The Elf Calculator adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Write arithmetic programs to build large target numbers from small starting values in the fewest steps\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/santa-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:11.820925+00:00"
+  },
+  "7e5e3111f0ebbf": {
+    "summary": "Google Quantum AI - Verifiable Quantum Circuit Compilation adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $150,000 (Cash). Fokus utama tantangan ini meliputi: \"Reducing the resources required for quantum applications\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($150,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $150,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:12.114417+00:00"
+  },
+  "0515996b28d7a1": {
+    "summary": "Name That LLM adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Identify the model behind the text Featured · Code Competition · 9407 Teams · A month to go $50,000\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/name-that-llm",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:12.459107+00:00"
+  },
+  "31d63f840a9ada": {
+    "summary": "Enveda CASMI 2026 - Molecule ID From Mass Spectra adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Predict 2D chemical structures of small molecules detected in complex biological extracts\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:12.803461+00:00"
+  },
+  "87e9117c333442": {
+    "summary": "The Higgsfield $500,000 RUN:TIME Hackathon starts now. adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @higgsfield_ai (via X (@higgsfield_ai)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"> 5 grand prizes of $50,000 and 50 prizes of $5,000\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "grand prizes of $50,000 and 50 prizes of $5,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield.",
+      "Ketentuan kreatif khusus: 45-90 seconds."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://x.com/higgsfield_ai/status/2129908805203050599",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T22:26:12.803915+00:00"
   }
 }

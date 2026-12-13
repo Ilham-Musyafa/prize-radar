@@ -789,9 +789,9 @@ def fetch_higgsfield(context: BrowserContext) -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# 5. LABLAB.AI / STARFIELD LABS (DOM Scraper)
+# 5. LABLAB.AI / STARFIELD LABS (DOM List + Detail Page Prize/Date Fetcher)
 # ---------------------------------------------------------------------------
-def fetch_lablab(context: BrowserContext) -> list[dict[str, Any]]:
+def fetch_lablab(context: BrowserContext, max_events: int = 12) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     page = context.new_page()
     try:
@@ -803,40 +803,93 @@ def fetch_lablab(context: BrowserContext) -> list[dict[str, Any]]:
                 const seen = new Set();
                 const anchors = Array.from(document.querySelectorAll('a[href]'));
                 for (const a of anchors) {
-                    const href = a.href || '';
-                    if (!/(event|hackathon)/i.test(href)) continue;
+                    const href = (a.href || '').split('#')[0].split('?')[0];
+                    if (!/\\/ai-hackathons\\/[^\\/]+$/i.test(href)) continue;
                     const text = (a.innerText || '').trim();
-                    if (!text || text.length < 10 || seen.has(href)) continue;
+                    if (!text || text.length < 5 || seen.has(href)) continue;
                     seen.add(href);
-                    out.push({ href, text: text.slice(0, 500) });
+                    out.push({ href, text: text.slice(0, 400) });
                 }
                 return out;
             }"""
         )
-        for c in cards:
+        for c in cards[:max_events]:
             lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
             if not lines:
-                continue
-            full = " ".join(lines)
-            if any(x in full.lower() for x in ("ended", "completed", "past event", "winners announced")):
                 continue
             title = max(lines[:3], key=len)
             if title.lower() in ("ai hackathons", "hackathons", "view all", "learn more"):
                 continue
-            prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", full)
-            date_m = re.search(r"([A-Z][a-z]{2,8}\s+\d{1,2}(?:\s*[-–]\s*(?:[A-Z][a-z]{2,8}\s+)?\d{1,2})?,?\s*202\d)", full)
+
+            # Fetch detail page via fast HTTP to get exact USD prize & dates
+            detail_txt = ""
+            try:
+                r = requests.get(c["href"], headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+                if r.status_code == 200:
+                    detail_txt = clean_html(r.text)
+            except Exception:
+                pass
+
+            combined = f"{c['text']} {detail_txt}"
+            low = combined.lower()
+            if any(x in low for x in ("this hackathon has ended", "winners announced", "submission closed", "past event")):
+                continue
+
+            # Extract largest $ prize on the page (ignore tiny unrelated numbers)
+            prize_vals = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)(?:[ \t]*([kKmM])\b)?", combined)
+            best_prize_raw = ""
+            best_num = 0.0
+            for num_s, mult in prize_vals:
+                try:
+                    val = float(num_s.replace(",", ""))
+                    if mult and mult.lower() == "k":
+                        val *= 1_000
+                    elif mult and mult.lower() == "m":
+                        val *= 1_000_000
+                    if 50 <= val <= 5_000_000 and val > best_num:
+                        best_num = val
+                        best_prize_raw = f"${val:,.0f}"
+                except ValueError:
+                    continue
+
+            # Parse latest future date on the detail page as submission deadline
+            date_matches = re.findall(
+                r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:\s*[-–\u2009]+\s*(?:[A-Z][a-z]+\s+)?\d{1,2})?,?\s*202\d",
+                combined,
+            )
+            deadline_iso = None
+            deadline_raw = ""
+            future_dts = []
+            for dm in date_matches:
+                iso = parse_end_date_from_range(dm.replace("\u2009", " "))
+                if iso:
+                    try:
+                        dt = dateparser.parse(iso)
+                        if dt and dt >= NOW_UTC:
+                            future_dts.append((dt, iso, dm.replace("\u2009", " ")))
+                    except Exception:
+                        pass
+            if future_dts:
+                future_dts.sort(key=lambda x: x[0])
+                deadline_iso = future_dts[-1][1]
+                deadline_raw = future_dts[-1][2]
+            elif date_matches:
+                # All dates on page are in the past -> hackathon already ended
+                continue
+
             items.append(
                 make_item(
                     source_site="lablab.ai",
                     title=title,
                     url=c["href"],
-                    prize_raw=prize_m.group(1) if prize_m else "",
-                    deadline_iso=parse_end_date_from_range(date_m.group(1)) if date_m else None,
-                    deadline_raw=date_m.group(1) if date_m else "",
+                    prize_raw=best_prize_raw,
+                    prize_usd=best_num if best_num > 0 else None,
+                    deadline_iso=deadline_iso,
+                    deadline_raw=deadline_raw,
                     status="open",
                     organizer="lablab.ai / Starfield Labs",
-                    description=full[:350],
-                    tags=["AI", "Hackathon"],
+                    description=(detail_txt[:320] if detail_txt else " ".join(lines)[:320]),
+                    tags=["lablab.ai", "AI", "Hackathon"],
                     default_category="AI Build",
                 )
             )
@@ -986,16 +1039,26 @@ def fetch_kaggle(context: BrowserContext) -> list[dict[str, Any]]:
                 lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
                 if not lines:
                     continue
-                prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?\s*[kKmM]?)", c["text"])
+                # Match $ amount with optional k/m ONLY on the same line with word boundary (avoid matching 'more_vert')
+                prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?)", c["text"])
                 if not prize_m:
                     continue
                 title = lines[0][:120]
+                # Try to parse relative deadline like '2 months to go' or '18 days to go' from Kaggle card
+                deadline_iso = None
+                m_days = re.search(r"\b(\d+)\s+days?\s+to\s+go\b", c["text"], re.I)
+                m_months = re.search(r"\b(\d+)\s+months?\s+to\s+go\b", c["text"], re.I)
+                if m_days:
+                    deadline_iso = (NOW_UTC + timedelta(days=int(m_days.group(1)))).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                elif m_months:
+                    deadline_iso = (NOW_UTC + timedelta(days=int(m_months.group(1)) * 30)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
                 items.append(
                     make_item(
                         source_site="Kaggle",
                         title=title,
                         url=c["href"],
                         prize_raw=prize_m.group(1),
+                        deadline_iso=deadline_iso,
                         status="open",
                         organizer="Kaggle",
                         description=" ".join(lines[1:4])[:320],

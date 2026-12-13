@@ -143,6 +143,119 @@
       background: #dbeafe;
     }
 
+    .update-trigger-btn {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .update-trigger-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .update-trigger-btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    dialog.update-modal {
+      margin: auto;
+      padding: 0;
+      width: min(520px, 92vw);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+      overflow: hidden;
+    }
+
+    dialog.update-modal:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog.update-modal::backdrop {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .update-modal-body {
+      padding: 18px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .update-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .update-box h3 {
+      margin: 0;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .update-box p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .token-input {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font: inherit;
+      font-size: 0.86rem;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .update-status-msg {
+      font-size: 0.84rem;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      color: #1e40af;
+      border: 1px solid #bfdbfe;
+      display: none;
+    }
+
+    .update-status-msg.error {
+      background: var(--urgent-bg);
+      color: var(--urgent-fg);
+      border-color: #fecaca;
+    }
+
+    .update-status-msg.success {
+      background: var(--safe-bg);
+      color: var(--safe-fg);
+      border-color: #bbf7d0;
+    }
+
     /* Stats Grid */
     .stats-grid {
       display: grid;
@@ -962,6 +1075,9 @@
       </div>
       <div class="header-meta">
         <span class="updated-pill" id="updated-at">Memuat data...</span>
+        <button type="button" id="open-update-btn" class="update-trigger-btn" title="Trigger update data lomba baru">
+          &#8635; Update Data
+        </button>
         <label class="upload-label" title="Pilih file data.json manual jika diperlukan">
           Muat data.json
           <input type="file" id="json-file-input" accept=".json,application/json" hidden />
@@ -1145,6 +1261,50 @@
       <div class="drawer-cta-row">
         <a id="drawer-x-link" class="btn-x-primary" href="#" target="_blank" rel="noopener noreferrer">Lihat di X &#8599;</a>
         <a id="drawer-official-link" class="cta-btn" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi &rarr;</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Manual Update Trigger Modal -->
+  <dialog id="update-modal" class="update-modal" closedby="any" aria-labelledby="update-modal-title">
+    <div class="drawer-header" style="padding:18px 22px 14px;">
+      <div class="drawer-header-top">
+        <h2 class="drawer-title" id="update-modal-title" style="font-size:1.15rem;">Update Data Kompetisi</h2>
+        <button type="button" class="drawer-close" id="update-modal-close" aria-label="Tutup">&times;</button>
+      </div>
+    </div>
+    <div class="update-modal-body">
+      <div id="update-status-msg" class="update-status-msg" role="status"></div>
+
+      <div class="update-box">
+        <h3>1. Muat Ulang Data Terbaru (Cepat)</h3>
+        <p>Tarik ulang <code>data.json</code> terbaru dari server tanpa cache browser.</p>
+        <div>
+          <button type="button" id="reload-data-btn" class="cta-btn" style="border:0;cursor:pointer;">&#8635; Muat Ulang Data Sekarang</button>
+        </div>
+      </div>
+
+      <div class="update-box">
+        <h3>2. Trigger Scraper Baru di GitHub Actions (1-Klik)</h3>
+        <p>
+          Paksa scraper Web (Devpost, Kaggle, lablab.ai, HeroX, Zindi, Superteam, DoraHacks, DrivenData, dll.) berjalan sekarang di server GitHub (selesai dalam ~1–2 menit).
+        </p>
+        <input
+          type="password"
+          id="gh-token-input"
+          class="token-input"
+          placeholder="Opsional: GitHub Token (Actions: Read & Write) — tersimpan lokal di browser ini"
+          autocomplete="off"
+        />
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="trigger-gh-btn" class="cta-btn" style="border:0;cursor:pointer;">&#9889; Trigger Scraper Sekarang</button>
+          <a
+            class="btn-x-secondary"
+            href="https://github.com/Ilham-Musyafa/prize-radar/actions/workflows/daily-web-radar.yml"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Buka GitHub Actions &#8599;</a>
+        </div>
       </div>
     </div>
   </dialog>
@@ -1710,6 +1870,92 @@
           }
         };
         reader.readAsText(file);
+      });
+
+      // Manual Update Modal wiring
+      const GH_TOKEN_KEY = "prize_radar_gh_token";
+      const GH_REPO = "Ilham-Musyafa/prize-radar";
+      const GH_WORKFLOW = "daily-web-radar.yml";
+      const elUpdateModal = document.getElementById("update-modal");
+      const elUpdateMsg = document.getElementById("update-status-msg");
+      const elTokenInput = document.getElementById("gh-token-input");
+
+      function showUpdateMsg(text, kind = "info") {
+        elUpdateMsg.textContent = text;
+        elUpdateMsg.className = "update-status-msg" + (kind === "error" ? " error" : kind === "success" ? " success" : "");
+        elUpdateMsg.style.display = "block";
+      }
+
+      document.getElementById("open-update-btn").addEventListener("click", () => {
+        try {
+          elTokenInput.value = localStorage.getItem(GH_TOKEN_KEY) || "";
+        } catch (_) {}
+        elUpdateMsg.style.display = "none";
+        elUpdateModal.showModal();
+      });
+
+      document.getElementById("update-modal-close").addEventListener("click", () => {
+        elUpdateModal.close();
+      });
+
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        elUpdateModal.addEventListener("click", (ev) => {
+          if (ev.target !== elUpdateModal) return;
+          const rect = elUpdateModal.getBoundingClientRect();
+          const inside =
+            rect.top <= ev.clientY &&
+            ev.clientY <= rect.top + rect.height &&
+            rect.left <= ev.clientX &&
+            ev.clientX <= rect.left + rect.width;
+          if (!inside) elUpdateModal.close();
+        });
+      }
+
+      document.getElementById("reload-data-btn").addEventListener("click", async () => {
+        showUpdateMsg("Mengambil data.json terbaru...", "info");
+        try {
+          const resp = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+          if (!resp.ok) throw new Error("HTTP " + resp.status);
+          const fresh = await resp.json();
+          hydrate(fresh);
+          showUpdateMsg(`Berhasil memuat ulang! Total ${(fresh.items || []).length} lomba aktif.`, "success");
+        } catch (err) {
+          showUpdateMsg("Gagal memuat via fetch (normal jika dibuka via file:// lokal — silakan refresh halaman).", "error");
+        }
+      });
+
+      document.getElementById("trigger-gh-btn").addEventListener("click", async () => {
+        const token = elTokenInput.value.trim();
+        if (!token) {
+          showUpdateMsg("Masukkan GitHub Personal Access Token (izin Actions: Write) dulu, atau klik 'Buka GitHub Actions' untuk trigger manual tanpa token.", "error");
+          return;
+        }
+        try {
+          localStorage.setItem(GH_TOKEN_KEY, token);
+        } catch (_) {}
+        showUpdateMsg("Mengirim perintah trigger ke GitHub Actions...", "info");
+        try {
+          const res = await fetch(
+            `https://api.github.com/repos/${GH_REPO}/actions/workflows/${GH_WORKFLOW}/dispatches`,
+            {
+              method: "POST",
+              headers: {
+                "Accept": "application/vnd.github+json",
+                "Authorization": `Bearer ${token}`,
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({ ref: "main" }),
+            }
+          );
+          if (res.status === 204) {
+            showUpdateMsg("Scraper berhasil dipicu di GitHub Actions! Tunggu ~1–2 menit lalu klik 'Muat Ulang Data Sekarang'.", "success");
+          } else {
+            const errTxt = await res.text();
+            showUpdateMsg(`Gagal trigger (${res.status}). Pastikan token memiliki izin Actions: Read & Write. ${errTxt.slice(0, 120)}`, "error");
+          }
+        } catch (e) {
+          showUpdateMsg("Koneksi gagal: " + e.message, "error");
+        }
       });
 
       async function boot() {

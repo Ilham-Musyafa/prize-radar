@@ -112,8 +112,8 @@ def parse_prize_usd(prize_raw: str, fallback_text: str = "", explicit_usd: float
 
     combined = f"{prize_raw} {fallback_text}"
 
-    # 1. Explicit dollar sign: $120,000 / $50K / $1.5M
-    dollar_matches = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)\s*([kKmM])?", combined)
+    # 1. Explicit dollar sign: $120,000 / $50K / $1.5M (require word boundary after k/m so '\nmore_vert' never matches 'm')
+    dollar_matches = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)(?:[ \t]*([kKmM])\b)?", combined)
     best_usd = 0.0
     best_raw = ""
     for num_s, mult in dollar_matches:
