@@ -2,11 +2,11 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Prize Radar — Global USD Hackathons, AI Video & Crypto Contests</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f4f6fb;
       --surface: #ffffff;
       --surface-subtle: #f1f5f9;
       --border: #e2e8f0;
@@ -14,32 +14,47 @@
       --text: #0f172a;
       --text-muted: #475569;
       --text-soft: #64748b;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --focus: #2563eb;
+
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: #eef2ff;
+      --accent-border: #818cf8;
+      --focus: #4f46e5;
+
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #6ee7b7;
 
       --cat-ai-bg: #eef2ff;
       --cat-ai-fg: #3730a3;
+      --cat-ai-bd: #c7d2fe;
+
       --cat-video-bg: #fdf2f8;
       --cat-video-fg: #9d174d;
+      --cat-video-bd: #fbcfe8;
+
       --cat-crypto-bg: #ecfdf5;
       --cat-crypto-fg: #065f46;
+      --cat-crypto-bd: #a7f3d0;
 
       --new-bg: #fef3c7;
       --new-fg: #92400e;
+      --new-bd: #fcd34d;
+
       --urgent-bg: #fef2f2;
-      --urgent-fg: #b91c1c;
+      --urgent-fg: #be123c;
       --soon-bg: #fffbeb;
       --soon-fg: #b45309;
       --safe-bg: #f0fdf4;
       --safe-fg: #15803d;
 
-      --radius-sm: 8px;
-      --radius-md: 12px;
-      --radius-lg: 16px;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.07);
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+      --radius-xl: 22px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.22);
     }
 
     *, *::before, *::after {
@@ -55,6 +70,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
     .visually-hidden {
       position: absolute;
       width: 1px;
@@ -64,362 +83,437 @@
       white-space: nowrap;
     }
 
-    .container {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
+    /* Sticky Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
-    /* Header */
-    header {
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 20px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 24px;
+      gap: 12px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
+      min-width: 0;
     }
 
     .brand-icon {
-      width: 44px;
-      height: 44px;
+      width: 40px;
+      height: 40px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
       color: #fff;
       display: grid;
       place-items: center;
       font-weight: 800;
-      font-size: 1.15rem;
-      box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+      font-size: 1.02rem;
+      letter-spacing: -0.02em;
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.28);
+      flex-shrink: 0;
     }
 
-    h1 {
+    .brand h1 {
       margin: 0;
-      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+      font-size: clamp(1.08rem, 2vw, 1.32rem);
+      font-weight: 800;
       letter-spacing: -0.02em;
+      line-height: 1.15;
     }
 
     .subtitle {
-      margin: 2px 0 0;
-      color: var(--text-muted);
-      font-size: 0.92rem;
+      margin: 1px 0 0;
+      color: var(--text-soft);
+      font-size: 0.8rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
-    .header-meta {
+    .header-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 8px;
+      flex-shrink: 0;
     }
 
     .updated-pill {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
+      font-weight: 500;
       color: var(--text-muted);
-      background: var(--surface);
+      background: var(--surface-subtle);
       border: 1px solid var(--border);
-      padding: 6px 12px;
+      padding: 6px 11px;
       border-radius: 999px;
     }
 
-    .upload-label {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid #bfdbfe;
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: background 0.15s ease;
-    }
-
-    .upload-label:hover {
-      background: #dbeafe;
-    }
-
-    .update-trigger-btn {
+    /* Theme-Colored Bordered Buttons (No arrow spam) */
+    .btn-outline-theme {
       appearance: none;
-      border: 1px solid var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--accent);
+      background: var(--surface);
+      color: var(--accent);
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn-outline-theme:hover {
+      background: var(--accent-soft);
+      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.16);
+    }
+
+    .btn-solid-theme {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 10px;
+      border: 1.5px solid var(--accent);
       background: var(--accent);
       color: #ffffff;
       font: inherit;
       font-size: 0.84rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
       cursor: pointer;
+      transition: background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-solid-theme:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+    }
+
+    .btn-outline-neutral {
+      appearance: none;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      transition: background 0.15s ease;
+      padding: 7px 13px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    .update-trigger-btn:hover {
-      background: var(--accent-hover);
+    .btn-outline-neutral:hover {
+      background: var(--surface-subtle);
+      border-color: var(--text-soft);
     }
 
-    .update-trigger-btn:focus-visible {
+    .btn-outline-x {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 10px;
+      border: 1.5px solid #0f172a;
+      background: #0f172a;
+      color: #ffffff;
+      font: inherit;
+      font-size: 0.83rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-outline-x:hover {
+      background: #1e293b;
+    }
+
+    .btn-outline-theme:focus-visible,
+    .btn-solid-theme:focus-visible,
+    .btn-outline-neutral:focus-visible,
+    .btn-outline-x:focus-visible,
+    .pill-btn:focus-visible,
+    .bookmark-btn:focus-visible,
+    .search-input:focus-visible,
+    .sort-select:focus-visible,
+    .drawer-close:focus-visible,
+    .status-btn:focus-visible,
+    input[type="checkbox"][switch]:focus-visible {
       outline: 3px solid var(--focus);
       outline-offset: 2px;
     }
 
-    dialog.update-modal {
-      margin: auto;
-      padding: 0;
-      width: min(520px, 92vw);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
-      overflow: hidden;
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 20px 72px;
     }
 
-    dialog.update-modal:modal {
-      overscroll-behavior: contain;
-    }
-
-    dialog.update-modal::backdrop {
-      background: rgba(0, 0, 0, 0.5);
-      backdrop-filter: blur(4px);
-      overflow: hidden;
-      overscroll-behavior: contain;
-    }
-
-    .update-modal-body {
-      padding: 18px 22px 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .update-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
+    /* Notice Banner */
+    .notice-banner {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      padding: 11px 16px;
       border-radius: var(--radius-md);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .update-box h3 {
-      margin: 0;
       font-size: 0.86rem;
-      font-weight: 700;
-      color: var(--text);
-    }
-
-    .update-box p {
-      margin: 0;
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-
-    .token-input {
-      width: 100%;
-      padding: 9px 12px;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      font: inherit;
-      font-size: 0.86rem;
-      background: var(--surface);
-      color: var(--text);
-    }
-
-    .update-status-msg {
-      font-size: 0.84rem;
-      padding: 9px 12px;
-      border-radius: var(--radius-sm);
-      background: var(--accent-soft);
-      color: #1e40af;
-      border: 1px solid #bfdbfe;
+      margin-bottom: 18px;
       display: none;
     }
 
-    .update-status-msg.error {
-      background: var(--urgent-bg);
-      color: var(--urgent-fg);
-      border-color: #fecaca;
-    }
-
-    .update-status-msg.success {
-      background: var(--safe-bg);
-      color: var(--safe-fg);
-      border-color: #bbf7d0;
-    }
-
-    /* Stats Grid */
-    .stats-grid {
+    /* Bento Hero Row */
+    .bento-hero {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
       gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .stat-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .stat-label {
-      font-size: 0.82rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-soft);
-    }
-
-    .stat-value {
-      margin-top: 6px;
-      font-size: clamp(1.55rem, 2.8vw, 2rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--text);
-    }
-
-    .stat-card.highlight .stat-value {
-      color: #059669;
-    }
-
-    .stat-card.new-card .stat-value {
-      color: #d97706;
-    }
-
-    .stat-sub {
-      margin-top: 4px;
-      font-size: 0.82rem;
-      color: var(--text-soft);
-    }
-
-    /* Controls */
-    .controls-panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      box-shadow: var(--shadow-sm);
       margin-bottom: 20px;
+    }
+
+    .spotlight-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(135deg, #4338ca 0%, #4f46e5 52%, #6366f1 100%);
+      color: #ffffff;
+      padding: 22px 24px;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
       gap: 14px;
+      box-shadow: 0 12px 30px rgba(79, 70, 229, 0.24);
+      overflow: hidden;
+      cursor: pointer;
     }
 
-    .controls-row {
+    .spotlight-card::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -60px;
+      top: -80px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 70%);
+      pointer-events: none;
+    }
+
+    .spotlight-top {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .spotlight-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .spotlight-cd {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #fef08a;
+    }
+
+    .spotlight-title {
+      margin: 0;
+      font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.015em;
+    }
+
+    .spotlight-org {
+      margin: -6px 0 0;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .spotlight-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 4px;
+    }
+
+    .spotlight-prize {
+      font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .btn-spotlight {
+      appearance: none;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.96);
+      color: #3730a3;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn-spotlight:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* Summary Bento Tile */
+    .bento-stats {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
       justify-content: space-between;
       gap: 12px;
     }
 
-    .filter-pills {
+    .bento-stats-head {
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 8px;
     }
 
-    .pill-btn {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-muted);
-      font: inherit;
-      font-size: 0.88rem;
+    .bento-stats-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-soft);
+    }
+
+    .bento-stats-showing {
+      font-size: 0.78rem;
+      color: var(--text-soft);
       font-weight: 600;
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
     }
 
-    .pill-btn:hover {
-      border-color: var(--border-strong);
-      background: var(--surface-subtle);
-      color: var(--text);
+    .mini-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
 
-    .pill-btn[aria-pressed="true"] {
-      background: var(--text);
-      border-color: var(--text);
-      color: #fff;
+    .mini-stat {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 12px;
     }
 
-    .pill-count {
-      font-size: 0.76rem;
-      opacity: 0.8;
-      background: rgba(148, 163, 184, 0.22);
-      padding: 1px 7px;
-      border-radius: 999px;
+    .mini-stat.pool {
+      background: var(--emerald-soft);
+      border-color: var(--cat-crypto-bd);
     }
 
-    /* Accessible Switch (Modern Web Guidance) */
-    .switch-wrap {
-      display: inline-flex;
+    .mini-stat.new-tile {
+      background: #fffbeb;
+      border-color: #fde68a;
+    }
+
+    .mini-stat-val {
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .mini-stat.pool .mini-stat-val { color: var(--emerald); }
+    .mini-stat.new-tile .mini-stat-val { color: #d97706; }
+
+    .mini-stat-lbl {
+      margin-top: 3px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Controls Panel */
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .search-row {
+      display: flex;
       align-items: center;
       gap: 10px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text);
-      cursor: pointer;
-      user-select: none;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-    }
-
-    input[type="checkbox"][switch] {
-      accent-color: #d97706;
-      width: 18px;
-      height: 18px;
-      margin: 0;
-      cursor: pointer;
-    }
-
-    input[type="checkbox"][switch]:focus-visible,
-    .pill-btn:focus-visible,
-    .search-input:focus-visible,
-    .sort-select:focus-visible,
-    .cta-btn:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 2px;
-    }
-
-    .search-sort-row {
-      display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
     }
 
     .search-box {
-      flex: 1 1 280px;
+      flex: 1 1 260px;
       position: relative;
     }
 
     .search-input {
       width: 100%;
       padding: 10px 14px 10px 38px;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
       font: inherit;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: var(--text);
+      background: var(--bg);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .search-input:focus {
       background: var(--surface);
+      border-color: var(--accent);
     }
 
     .search-icon {
@@ -431,33 +525,49 @@
       pointer-events: none;
     }
 
+    .mobile-filter-toggle {
+      display: none;
+    }
+
+    .secondary-filters {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .sort-select {
-      padding: 10px 14px;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
       font: inherit;
-      font-size: 0.9rem;
-      font-weight: 500;
+      font-size: 0.85rem;
+      font-weight: 600;
       color: var(--text);
       background: var(--surface);
       cursor: pointer;
     }
 
+    .sort-select:hover {
+      border-color: var(--accent-border);
+    }
+
     .view-toggle {
       display: inline-flex;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
       overflow: hidden;
+      background: var(--surface);
     }
 
     .view-btn {
       border: 0;
-      background: var(--surface);
+      background: transparent;
       color: var(--text-muted);
-      padding: 9px 13px;
+      padding: 8px 12px;
       font: inherit;
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.82rem;
+      font-weight: 700;
       cursor: pointer;
     }
 
@@ -466,22 +576,100 @@
       color: var(--accent);
     }
 
-    /* Notice Banner */
-    .notice-banner {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      color: #92400e;
-      padding: 12px 16px;
-      border-radius: var(--radius-md);
-      font-size: 0.88rem;
-      margin-bottom: 18px;
-      display: none;
+    .pills-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
-    /* Results Grid */
+    .filter-pills {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+
+    .filter-pills::-webkit-scrollbar { display: none; }
+
+    .pill-btn {
+      appearance: none;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .pill-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .pill-count {
+      font-size: 0.74rem;
+      background: rgba(148, 163, 184, 0.22);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    .pill-btn[aria-pressed="true"] .pill-count {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .right-toggles {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .switch-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+    }
+
+    input[type="checkbox"][switch] {
+      accent-color: #d97706;
+      width: 17px;
+      height: 17px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    /* Competition Cards Grid */
     .results-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
       gap: 16px;
     }
 
@@ -489,22 +677,22 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 18px;
+      padding: 18px 18px 16px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
       box-shadow: var(--shadow-sm);
       cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
       view-transition-name: match-element;
       content-visibility: auto;
-      contain-intrinsic-size: 260px;
+      contain-intrinsic-size: 270px;
     }
 
     .card:hover {
       transform: translateY(-2px);
       box-shadow: var(--shadow-md);
-      border-color: var(--accent);
+      border-color: var(--accent-border);
     }
 
     .card:focus-visible {
@@ -518,10 +706,9 @@
 
     .card-top {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 8px;
-      flex-wrap: wrap;
     }
 
     .badges {
@@ -534,65 +721,99 @@
     .badge {
       display: inline-flex;
       align-items: center;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
       padding: 3px 9px;
       border-radius: 999px;
       letter-spacing: 0.01em;
     }
 
-    .badge-new {
-      background: var(--new-bg);
-      color: var(--new-fg);
-      border: 1px solid #fcd34d;
+    .badge-new { background: var(--new-bg); color: var(--new-fg); border: 1px solid var(--new-bd); }
+    .badge-ai { background: var(--cat-ai-bg); color: var(--cat-ai-fg); border: 1px solid var(--cat-ai-bd); }
+    .badge-video { background: var(--cat-video-bg); color: var(--cat-video-fg); border: 1px solid var(--cat-video-bd); }
+    .badge-crypto { background: var(--cat-crypto-bg); color: var(--cat-crypto-fg); border: 1px solid var(--cat-crypto-bd); }
+    .badge-source { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--border); font-weight: 600; }
+    .badge-prize-type { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; }
+    .badge-partial { background: #fefce8; color: #854d0e; border: 1px solid #fde047; }
+
+    .badge-diff-easy { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .badge-diff-medium { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+    .badge-diff-hard { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+    .badge-status-target { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
+    .badge-status-progress { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+    .badge-status-submitted { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+    .badge-status-hide { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+
+    /* Quick Bookmark Star on Card */
+    .bookmark-btn {
+      appearance: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-soft);
+      font-size: 1rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
     }
 
-    .badge-ai {
-      background: var(--cat-ai-bg);
-      color: var(--cat-ai-fg);
+    .bookmark-btn:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
+      background: var(--accent-soft);
     }
 
-    .badge-video {
-      background: var(--cat-video-bg);
-      color: var(--cat-video-fg);
-    }
-
-    .badge-crypto {
-      background: var(--cat-crypto-bg);
-      color: var(--cat-crypto-fg);
-    }
-
-    .badge-source {
-      background: var(--surface-subtle);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      font-weight: 600;
-    }
-
-    .prize-tag {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: #059669;
-      white-space: nowrap;
+    .bookmark-btn[aria-pressed="true"] {
+      border-color: #f59e0b;
+      background: #fffbeb;
+      color: #d97706;
     }
 
     .card-title {
       margin: 0;
-      font-size: 1.04rem;
-      font-weight: 700;
+      font-size: 1.02rem;
+      font-weight: 750;
       line-height: 1.35;
       color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
     }
 
     .card-org {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       color: var(--text-soft);
-      margin-top: -6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
+
+    .prize-tag {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--emerald);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .card-desc {
       margin: 0;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -600,25 +821,52 @@
       overflow: hidden;
     }
 
-    .card-footer {
+    /* Deadline Urgency Progress Bar */
+    .urgency-block {
       margin-top: auto;
-      padding-top: 12px;
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .urgency-bar-track {
+      height: 5px;
+      width: 100%;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      overflow: hidden;
+    }
+
+    .urgency-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .urgency-bar-fill.urgent { background: #e11d48; }
+    .urgency-bar-fill.soon { background: #d97706; }
+    .urgency-bar-fill.safe { background: var(--accent); }
+    .urgency-bar-fill.unknown { background: #cbd5e1; }
+
+    .card-footer {
+      padding-top: 8px;
       border-top: 1px solid var(--surface-subtle);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .countdown {
-      font-size: 0.82rem;
+      font-size: 0.79rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
     }
 
     .countdown.urgent { background: var(--urgent-bg); color: var(--urgent-fg); }
@@ -629,40 +877,14 @@
     .card-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
-    .x-link {
+    .card-actions .btn-outline-theme,
+    .card-actions .btn-outline-neutral {
+      padding: 6px 12px;
       font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      text-decoration: none;
-      padding: 6px 9px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-    }
-
-    .x-link:hover {
-      background: var(--surface-subtle);
-      color: var(--text);
-    }
-
-    .cta-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 8px;
-      transition: background 0.15s ease;
-    }
-
-    .cta-btn:hover {
-      background: var(--accent-hover);
+      border-radius: 9px;
     }
 
     /* Table View */
@@ -677,7 +899,7 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
     th, td {
@@ -688,58 +910,27 @@
     }
 
     th {
-      background: var(--surface-subtle);
-      font-size: 0.78rem;
+      background: var(--bg);
+      font-size: 0.76rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--text-soft);
       white-space: nowrap;
     }
 
-    tbody tr {
-      cursor: pointer;
+    tbody tr { cursor: pointer; }
+    tbody tr:hover { background: #f8fafc; }
+
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      background: var(--surface);
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      color: var(--text-muted);
     }
 
-    tbody tr:hover {
-      background: #f8fafc;
-    }
-
-    .badge-prize-type {
-      background: #f0f9ff;
-      color: #0369a1;
-      border: 1px solid #bae6fd;
-    }
-
-    .badge-partial {
-      background: #fefce8;
-      color: #854d0e;
-      border: 1px solid #fde047;
-    }
-
-    .badge-diff-easy {
-      background: #dcfce7;
-      color: #166534;
-      border: 1px solid #86efac;
-    }
-
-    .badge-diff-medium {
-      background: #fef3c7;
-      color: #92400e;
-      border: 1px solid #fcd34d;
-    }
-
-    .badge-diff-hard {
-      background: #fee2e2;
-      color: #991b1b;
-      border: 1px solid #fca5a5;
-    }
-
-    .badge-status-target { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
-    .badge-status-progress { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
-    .badge-status-submitted { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
-    .badge-status-hide { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
-
-    /* Centered Large Modal (Modern Web Guidance: native <dialog> + closedby="any" + scroll containment) */
+    /* Centered Large Detail Modal */
     dialog.drawer {
       margin: auto;
       padding: 0;
@@ -747,10 +938,10 @@
       max-width: 960px;
       max-height: 90vh;
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: var(--radius-xl);
       background: var(--surface);
       color: var(--text);
-      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+      box-shadow: var(--shadow-lg);
       overflow: hidden;
     }
 
@@ -760,12 +951,14 @@
       animation: modalFadeIn 0.18s ease-out;
     }
 
-    dialog.drawer:modal {
+    dialog.drawer:modal,
+    dialog.update-modal:modal {
       overscroll-behavior: contain;
     }
 
-    dialog.drawer::backdrop {
-      background: rgba(0, 0, 0, 0.5);
+    dialog.drawer::backdrop,
+    dialog.update-modal::backdrop {
+      background: rgba(15, 23, 42, 0.52);
       backdrop-filter: blur(4px);
       overflow: hidden;
       overscroll-behavior: contain;
@@ -777,7 +970,7 @@
     }
 
     .drawer-header {
-      padding: 22px 26px 16px;
+      padding: 20px 26px 16px;
       border-bottom: 1px solid var(--border);
       background: var(--surface);
       display: flex;
@@ -795,7 +988,7 @@
 
     .drawer-title {
       margin: 0;
-      font-size: clamp(1.22rem, 2.2vw, 1.48rem);
+      font-size: clamp(1.18rem, 2.2vw, 1.45rem);
       font-weight: 800;
       line-height: 1.3;
       color: var(--text);
@@ -803,8 +996,8 @@
 
     .drawer-close {
       appearance: none;
-      border: 1px solid var(--border);
-      background: var(--surface-subtle);
+      border: 1.5px solid var(--border);
+      background: var(--bg);
       color: var(--text-muted);
       width: 36px;
       height: 36px;
@@ -822,27 +1015,19 @@
       color: var(--text);
     }
 
-    .drawer-close:focus-visible,
-    .status-btn:focus-visible,
-    .btn-x-primary:focus-visible,
-    .btn-x-secondary:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 2px;
-    }
-
     .drawer-meta-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
-      padding-top: 4px;
+      padding-top: 2px;
     }
 
     .drawer-prize {
-      font-size: 1.4rem;
+      font-size: 1.42rem;
       font-weight: 800;
-      color: #059669;
+      color: var(--emerald);
     }
 
     .drawer-body {
@@ -863,36 +1048,25 @@
       min-width: 0;
     }
 
-    @media (max-width: 767px) {
-      .drawer-body {
-        grid-template-columns: 1fr;
-        padding: 16px 18px 20px;
-      }
-      .drawer-header, .drawer-footer {
-        padding-left: 18px;
-        padding-right: 18px;
-      }
-    }
-
     .drawer-section {
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 16px 18px;
+      padding: 15px 17px;
     }
 
     .drawer-section h3 {
-      margin: 0 0 10px;
-      font-size: 0.84rem;
+      margin: 0 0 9px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.045em;
       color: var(--text-soft);
     }
 
     .drawer-section p {
       margin: 0;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: var(--text);
       line-height: 1.62;
     }
@@ -902,8 +1076,8 @@
       padding-left: 18px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      font-size: 0.94rem;
+      gap: 7px;
+      font-size: 0.93rem;
       color: var(--text);
       line-height: 1.55;
     }
@@ -920,44 +1094,6 @@
       flex-shrink: 0;
     }
 
-    .btn-x-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #0f172a;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 10px 16px;
-      border-radius: 8px;
-      transition: background 0.15s ease;
-    }
-
-    .btn-x-primary:hover {
-      background: #1e293b;
-    }
-
-    .btn-x-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border-strong);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 9px 15px;
-      border-radius: 8px;
-      transition: background 0.15s ease, border-color 0.15s ease;
-    }
-
-    .btn-x-secondary:hover {
-      background: var(--surface-subtle);
-      border-color: var(--text-soft);
-    }
-
     .status-group {
       display: flex;
       flex-wrap: wrap;
@@ -966,7 +1102,7 @@
     }
 
     .status-label {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       color: var(--text-soft);
       text-transform: uppercase;
@@ -975,7 +1111,7 @@
 
     .status-btn {
       appearance: none;
-      border: 1px solid var(--border-strong);
+      border: 1.5px solid var(--border-strong);
       background: var(--surface);
       color: var(--text-muted);
       font: inherit;
@@ -987,153 +1123,255 @@
       transition: all 0.14s ease;
     }
 
-    .status-btn:hover {
-      background: var(--surface-subtle);
-      color: var(--text);
-    }
-
-    .status-btn[aria-pressed="true"][data-status="Target"] {
-      background: #2563eb; border-color: #2563eb; color: #fff;
-    }
-    .status-btn[aria-pressed="true"][data-status="On Progress"] {
-      background: #d97706; border-color: #d97706; color: #fff;
-    }
-    .status-btn[aria-pressed="true"][data-status="Submitted"] {
-      background: #059669; border-color: #059669; color: #fff;
-    }
-    .status-btn[aria-pressed="true"][data-status="Hide"] {
-      background: #475569; border-color: #475569; color: #fff;
-    }
+    .status-btn:hover { background: var(--surface-subtle); color: var(--text); }
+    .status-btn[aria-pressed="true"][data-status="Target"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .status-btn[aria-pressed="true"][data-status="On Progress"] { background: #d97706; border-color: #d97706; color: #fff; }
+    .status-btn[aria-pressed="true"][data-status="Submitted"] { background: var(--emerald); border-color: var(--emerald); color: #fff; }
+    .status-btn[aria-pressed="true"][data-status="Hide"] { background: #475569; border-color: #475569; color: #fff; }
 
     .drawer-cta-row {
       display: flex;
       align-items: center;
-      justify-content: flex-end;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
-    .drawer-cta-row .cta-btn {
-      padding: 10px 18px;
-      font-size: 0.92rem;
-    }
-
-    .hidden-toggle-btn {
-      appearance: none;
-      border: 1px dashed var(--border-strong);
-      background: var(--surface);
-      color: var(--text-muted);
-      font: inherit;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-    }
-
-    .hidden-toggle-btn[aria-pressed="true"] {
-      background: var(--surface-subtle);
-      color: var(--text);
-      border-style: solid;
-    }
-
-    .empty-state {
-      text-align: center;
-      padding: 56px 20px;
-      background: var(--surface);
-      border: 1px dashed var(--border-strong);
+    /* Update Manual Modal */
+    dialog.update-modal {
+      margin: auto;
+      padding: 0;
+      width: min(520px, 92vw);
+      border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      color: var(--text-muted);
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .update-modal-body {
+      padding: 18px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .update-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .update-box h3 { margin: 0; font-size: 0.86rem; font-weight: 700; }
+    .update-box p { margin: 0; font-size: 0.84rem; color: var(--text-muted); line-height: 1.45; }
+
+    .token-input {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 10px;
+      font: inherit;
+      font-size: 0.86rem;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .update-status-msg {
+      font-size: 0.84rem;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: #3730a3;
+      border: 1px solid var(--cat-ai-bd);
+      display: none;
+    }
+
+    .update-status-msg.error { background: var(--urgent-bg); color: var(--urgent-fg); border-color: #fecaca; }
+    .update-status-msg.success { background: var(--safe-bg); color: var(--safe-fg); border-color: #bbf7d0; }
+
+    /* Mobile Bottom Navigation Bar */
+    .mobile-bottom-nav {
+      display: none;
     }
 
     @media (prefers-reduced-motion: reduce) {
       ::view-transition-group(*),
       ::view-transition-old(*),
-      ::view-transition-new(*) {
-        animation: none;
-      }
-      .card { transition: none; }
+      ::view-transition-new(*) { animation: none; }
+      .card, .btn-outline-theme, .btn-spotlight { transition: none; }
       dialog.drawer[open] { animation: none; }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 900px) {
+      .bento-hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+      .updated-pill,
+      .desktop-only {
+        display: none !important;
+      }
+      .container {
+        padding: 14px 14px calc(86px + env(safe-area-inset-bottom));
+      }
       .results-grid {
         grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .mobile-filter-toggle {
+        display: inline-flex;
+      }
+      .secondary-filters {
+        display: none;
+        width: 100%;
+        padding-top: 6px;
+        border-top: 1px solid var(--surface-subtle);
+      }
+      .secondary-filters.open {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+      .secondary-filters .sort-select {
+        width: 100%;
+      }
+      .drawer-body {
+        grid-template-columns: 1fr;
+        padding: 16px 18px 20px;
+      }
+      .drawer-header, .drawer-footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      dialog.drawer {
+        width: 100vw;
+        max-width: 100vw;
+        max-height: 92dvh;
+        margin: auto 0 0 0;
+        border-radius: 20px 20px 0 0;
+        border-left: 0;
+        border-right: 0;
+        border-bottom: 0;
+      }
+      .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 40;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid var(--border);
+        padding: 6px 8px calc(8px + env(safe-area-inset-bottom));
+        box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.06);
+      }
+      .bottom-nav-btn {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        color: var(--text-soft);
+        font: inherit;
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 6px 4px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        cursor: pointer;
+      }
+      .bottom-nav-btn[aria-pressed="true"] {
+        color: var(--accent);
+        background: var(--accent-soft);
+      }
+      .bottom-nav-icon {
+        font-size: 1.05rem;
+        line-height: 1;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
+  <!-- Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">PR</div>
-        <div>
+        <div style="min-width:0;">
           <h1>Prize Radar</h1>
-          <p class="subtitle">Global USD Hackathons, AI Video Contests &amp; Crypto Bounties</p>
+          <p class="subtitle">Global USD Hackathons, AI Video &amp; Crypto Contests</p>
         </div>
       </div>
-      <div class="header-meta">
+      <div class="header-actions">
         <span class="updated-pill" id="updated-at">Memuat data...</span>
-        <button type="button" id="open-update-btn" class="update-trigger-btn" title="Trigger update data lomba baru">
+        <button type="button" id="open-update-btn" class="btn-outline-theme" title="Trigger update data lomba baru">
           &#8635; Update Data
         </button>
-        <label class="upload-label" title="Pilih file data.json manual jika diperlukan">
-          Muat data.json
+        <label class="btn-outline-neutral desktop-only" title="Pilih file data.json manual jika diperlukan">
+          Muat JSON
           <input type="file" id="json-file-input" accept=".json,application/json" hidden />
         </label>
       </div>
-    </header>
+    </div>
+  </header>
 
+  <div class="container">
     <div id="x-notice" class="notice-banner" role="note"></div>
 
-    <section class="stats-grid" aria-label="Ringkasan Statistik">
-      <div class="stat-card">
-        <div class="stat-label">Total Lomba Aktif</div>
-        <div class="stat-value" id="stat-total">0</div>
-        <div class="stat-sub" id="stat-showing">Menampilkan 0 lomba</div>
-      </div>
-      <div class="stat-card new-card">
-        <div class="stat-label">Lomba Baru (NEW)</div>
-        <div class="stat-value" id="stat-new">0</div>
-        <div class="stat-sub">Pertama kali terdeteksi di run terakhir</div>
-      </div>
-      <div class="stat-card highlight">
-        <div class="stat-label">Total Estimasi Prize Pool</div>
-        <div class="stat-value" id="stat-prize">$0</div>
-        <div class="stat-sub">Akumulasi hadiah aktif (USD)</div>
+    <!-- Bento Hero Spotlight + Compact Stats -->
+    <section class="bento-hero" aria-label="Sorotan dan Ringkasan">
+      <article class="spotlight-card" id="spotlight-card" tabindex="0" aria-label="Sorotan lomba hampir tutup">
+        <div class="spotlight-top">
+          <span class="spotlight-tag">&#128293; Ending Soon Spotlight</span>
+          <span class="spotlight-cd tabular" id="spotlight-cd">Memuat...</span>
+        </div>
+        <div>
+          <h2 class="spotlight-title" id="spotlight-title">Memuat sorotan kompetisi...</h2>
+          <p class="spotlight-org" id="spotlight-org"></p>
+        </div>
+        <div class="spotlight-bottom">
+          <div class="spotlight-prize tabular" id="spotlight-prize">$0</div>
+          <button type="button" class="btn-spotlight" id="spotlight-open-btn">Lihat Detail</button>
+        </div>
+      </article>
+
+      <div class="bento-stats">
+        <div class="bento-stats-head">
+          <span class="bento-stats-title">Ringkasan Aktif</span>
+          <span class="bento-stats-showing tabular" id="stat-showing">Menampilkan 0 lomba</span>
+        </div>
+        <div class="mini-stats-grid">
+          <div class="mini-stat">
+            <div class="mini-stat-val tabular" id="stat-total">0</div>
+            <div class="mini-stat-lbl">Lomba Aktif</div>
+          </div>
+          <div class="mini-stat new-tile">
+            <div class="mini-stat-val tabular" id="stat-new">0</div>
+            <div class="mini-stat-lbl">Baru (NEW)</div>
+          </div>
+          <div class="mini-stat pool">
+            <div class="mini-stat-val tabular" id="stat-prize">$0</div>
+            <div class="mini-stat-lbl">Prize Pool</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="controls-panel" aria-label="Filter dan Pencarian">
-      <div class="controls-row">
-        <div class="filter-pills" role="group" aria-label="Filter Kategori">
-          <button type="button" class="pill-btn" data-cat="All" aria-pressed="true">
-            All <span class="pill-count" id="cnt-all">0</span>
-          </button>
-          <button type="button" class="pill-btn" data-cat="AI Build" aria-pressed="false">
-            AI Build <span class="pill-count" id="cnt-ai">0</span>
-          </button>
-          <button type="button" class="pill-btn" data-cat="Video Contest" aria-pressed="false">
-            Video Contest <span class="pill-count" id="cnt-video">0</span>
-          </button>
-          <button type="button" class="pill-btn" data-cat="Crypto" aria-pressed="false">
-            Crypto <span class="pill-count" id="cnt-crypto">0</span>
-          </button>
-        </div>
-
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <button type="button" id="show-hidden-btn" class="hidden-toggle-btn" aria-pressed="false" hidden>
-            Tersembunyi (<span id="cnt-hidden">0</span>)
-          </button>
-          <label class="switch-wrap" for="only-new-toggle">
-            <input id="only-new-toggle" type="checkbox" switch />
-            Hanya NEW
-          </label>
-        </div>
-      </div>
-
-      <div class="search-sort-row">
+    <!-- Controls Panel -->
+    <section class="controls-panel" id="controls-panel" aria-label="Filter dan Pencarian">
+      <div class="search-row">
         <div class="search-box">
           <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="11" cy="11" r="8"></circle>
@@ -1143,37 +1381,73 @@
             type="search"
             id="search-input"
             class="search-input"
-            placeholder="Cari nama lomba, platform (Devpost, Superteam, Higgsfield), atau keyword..."
+            placeholder="Cari nama lomba, Kaggle, Devpost, Superteam, Higgsfield..."
             aria-label="Cari lomba"
           />
         </div>
 
-        <select id="difficulty-filter" class="sort-select" aria-label="Filter berdasarkan tingkat kesulitan">
-          <option value="all">Kesulitan: Semua</option>
-          <option value="Easy">Easy (Pemula)</option>
-          <option value="Medium">Medium (Tingkat Lanjut)</option>
-          <option value="Hard">Hard (Pro)</option>
-        </select>
+        <button type="button" id="mobile-filter-btn" class="btn-outline-neutral mobile-filter-toggle" aria-expanded="false">
+          Filter
+        </button>
 
-        <select id="deadline-filter" class="sort-select" aria-label="Filter berdasarkan rentang deadline">
-          <option value="all">Deadline: Semua</option>
-          <option value="3d">Deadline: Mendesak (&le; 3 hari)</option>
-          <option value="7d">Deadline: Minggu Ini (&le; 7 hari)</option>
-          <option value="30d">Deadline: Bulan Ini (&le; 30 hari)</option>
-          <option value="gt30d">Deadline: Masih Lama (&gt; 30 hari)</option>
-          <option value="dated">Deadline: Punya Tanggal Pasti</option>
-        </select>
+        <div class="secondary-filters" id="secondary-filters">
+          <select id="difficulty-filter" class="sort-select" aria-label="Filter berdasarkan tingkat kesulitan">
+            <option value="all">Kesulitan: Semua</option>
+            <option value="Easy">Easy (Pemula)</option>
+            <option value="Medium">Medium (Lanjut)</option>
+            <option value="Hard">Hard (Pro)</option>
+          </select>
 
-        <select id="sort-select" class="sort-select" aria-label="Urutkan berdasarkan">
-          <option value="deadline-asc">Urutkan: Deadline Terdekat &rarr; Terjauh</option>
-          <option value="deadline-desc">Urutkan: Deadline Terjauh &rarr; Terdekat</option>
-          <option value="prize">Urutkan: Hadiah Terbesar</option>
-          <option value="newest">Urutkan: Terbaru Diposting</option>
-        </select>
+          <select id="deadline-filter" class="sort-select" aria-label="Filter berdasarkan rentang deadline">
+            <option value="all">Deadline: Semua</option>
+            <option value="3d">Mendesak (&le; 3 hari)</option>
+            <option value="7d">Minggu Ini (&le; 7 hari)</option>
+            <option value="30d">Bulan Ini (&le; 30 hari)</option>
+            <option value="gt30d">Masih Lama (&gt; 30 hari)</option>
+            <option value="dated">Punya Tanggal Pasti</option>
+          </select>
 
-        <div class="view-toggle" role="group" aria-label="Mode Tampilan">
-          <button type="button" class="view-btn" data-view="grid" aria-pressed="true">Kartu</button>
-          <button type="button" class="view-btn" data-view="table" aria-pressed="false">Tabel</button>
+          <select id="sort-select" class="sort-select" aria-label="Urutkan berdasarkan">
+            <option value="deadline-asc">Urut: Deadline Terdekat</option>
+            <option value="deadline-desc">Urut: Deadline Terjauh</option>
+            <option value="prize">Urut: Hadiah Terbesar</option>
+            <option value="newest">Urut: Terbaru Diposting</option>
+          </select>
+
+          <div class="view-toggle desktop-only" role="group" aria-label="Mode Tampilan">
+            <button type="button" class="view-btn" data-view="grid" aria-pressed="true">Kartu</button>
+            <button type="button" class="view-btn" data-view="table" aria-pressed="false">Tabel</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pills-row">
+        <div class="filter-pills" role="group" aria-label="Filter Kategori">
+          <button type="button" class="pill-btn" data-cat="All" aria-pressed="true">
+            All <span class="pill-count tabular" id="cnt-all">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="AI Build" aria-pressed="false">
+            AI Build <span class="pill-count tabular" id="cnt-ai">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Video Contest" aria-pressed="false">
+            Video Contest <span class="pill-count tabular" id="cnt-video">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Crypto" aria-pressed="false">
+            Crypto <span class="pill-count tabular" id="cnt-crypto">0</span>
+          </button>
+          <button type="button" class="pill-btn" id="only-target-btn" aria-pressed="false">
+            &#9733; Target Saya <span class="pill-count tabular" id="cnt-target">0</span>
+          </button>
+        </div>
+
+        <div class="right-toggles">
+          <button type="button" id="show-hidden-btn" class="btn-outline-neutral" aria-pressed="false" hidden style="padding:5px 11px;font-size:0.78rem;border-radius:999px;">
+            Tersembunyi (<span id="cnt-hidden">0</span>)
+          </button>
+          <label class="switch-wrap" for="only-new-toggle">
+            <input id="only-new-toggle" type="checkbox" switch />
+            Hanya NEW
+          </label>
         </div>
       </div>
     </section>
@@ -1188,9 +1462,9 @@
             <tr>
               <th>Nama Lomba</th>
               <th>Kategori</th>
+              <th>Kesulitan</th>
               <th>Total Hadiah</th>
               <th>Countdown Deadline</th>
-              <th>Sumber</th>
               <th>Aksi</th>
             </tr>
           </thead>
@@ -1199,12 +1473,32 @@
       </div>
       <div id="empty-state" class="empty-state" hidden>
         <strong>Tidak ada lomba yang cocok dengan filter saat ini.</strong>
-        <p>Coba ubah kata kunci pencarian, kategori, atau matikan filter Hanya NEW.</p>
+        <p>Coba ubah kata kunci pencarian, kategori, kesulitan, atau matikan filter aktif.</p>
       </div>
     </main>
   </div>
 
-  <!-- Slide-over Detail Drawer (Modern Web Guidance: closedby="any" + showModal + light-dismiss fallback) -->
+  <!-- Native-like Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Navigasi Mobile">
+    <button type="button" class="bottom-nav-btn" data-nav="explore" aria-pressed="true">
+      <span class="bottom-nav-icon">&#127968;</span>
+      <span>Explore</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-nav="new" aria-pressed="false">
+      <span class="bottom-nav-icon">&#10024;</span>
+      <span>Baru</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-nav="target" aria-pressed="false">
+      <span class="bottom-nav-icon">&#9733;</span>
+      <span>Target</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-nav="filter" aria-pressed="false">
+      <span class="bottom-nav-icon">&#9881;</span>
+      <span>Filter</span>
+    </button>
+  </nav>
+
+  <!-- Centered Large Detail Modal -->
   <dialog id="detail-drawer" class="drawer" closedby="any" aria-labelledby="drawer-title">
     <div class="drawer-header">
       <div class="drawer-header-top">
@@ -1212,10 +1506,10 @@
         <button type="button" class="drawer-close" id="drawer-close-btn" aria-label="Tutup detail">&times;</button>
       </div>
       <h2 class="drawer-title" id="drawer-title">Detail Kompetisi</h2>
-      <div class="card-org" id="drawer-org"></div>
+      <div class="card-org" id="drawer-org" style="white-space:normal;"></div>
       <div class="drawer-meta-bar">
-        <div class="drawer-prize" id="drawer-prize">$0</div>
-        <span class="countdown unknown" id="drawer-countdown"></span>
+        <div class="drawer-prize tabular" id="drawer-prize">$0</div>
+        <span class="countdown unknown tabular" id="drawer-countdown"></span>
       </div>
     </div>
 
@@ -1259,8 +1553,8 @@
         <button type="button" class="status-btn" data-status="Hide" aria-pressed="false">Hide</button>
       </div>
       <div class="drawer-cta-row">
-        <a id="drawer-x-link" class="btn-x-primary" href="#" target="_blank" rel="noopener noreferrer">Lihat di X &#8599;</a>
-        <a id="drawer-official-link" class="cta-btn" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi &rarr;</a>
+        <a id="drawer-x-link" class="btn-outline-x" href="#" target="_blank" rel="noopener noreferrer">Lihat di X</a>
+        <a id="drawer-official-link" class="btn-outline-theme" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi</a>
       </div>
     </div>
   </dialog>
@@ -1280,14 +1574,14 @@
         <h3>1. Muat Ulang Data Terbaru (Cepat)</h3>
         <p>Tarik ulang <code>data.json</code> terbaru dari server tanpa cache browser.</p>
         <div>
-          <button type="button" id="reload-data-btn" class="cta-btn" style="border:0;cursor:pointer;">&#8635; Muat Ulang Data Sekarang</button>
+          <button type="button" id="reload-data-btn" class="btn-outline-theme">&#8635; Muat Ulang Data</button>
         </div>
       </div>
 
       <div class="update-box">
-        <h3>2. Trigger Scraper Baru di GitHub Actions (1-Klik)</h3>
+        <h3>2. Trigger Scraper Baru di GitHub Actions</h3>
         <p>
-          Paksa scraper Web (Devpost, Kaggle, lablab.ai, HeroX, Zindi, Superteam, DoraHacks, DrivenData, dll.) berjalan sekarang di server GitHub (selesai dalam ~1–2 menit).
+          Jalankan scraper Web (Devpost, Kaggle, lablab.ai, HeroX, Zindi, Superteam, DoraHacks, DrivenData, dll.) sekarang di server GitHub (~1–2 menit).
         </p>
         <input
           type="password"
@@ -1297,44 +1591,43 @@
           autocomplete="off"
         />
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" id="trigger-gh-btn" class="cta-btn" style="border:0;cursor:pointer;">&#9889; Trigger Scraper Sekarang</button>
+          <button type="button" id="trigger-gh-btn" class="btn-solid-theme">Trigger Scraper Sekarang</button>
           <a
-            class="btn-x-secondary"
+            class="btn-outline-neutral"
             href="https://github.com/Ilham-Musyafa/prize-radar/actions/workflows/daily-web-radar.yml"
             target="_blank"
             rel="noopener noreferrer"
-          >Buka GitHub Actions &#8599;</a>
+          >Buka GitHub Actions</a>
         </div>
       </div>
     </div>
   </dialog>
 
-  <!-- Zero-CORS local fallback generated alongside data.json -->
   <script src="data.js"></script>
   <script>
     (() => {
       const STORAGE_KEY = "prize_radar_status_v1";
+      const GH_TOKEN_KEY = "prize_radar_gh_token";
+      const GH_REPO = "Ilham-Musyafa/prize-radar";
+      const GH_WORKFLOW = "daily-web-radar.yml";
 
       function loadUserStatuses() {
-        try {
-          return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-        } catch (_) {
-          return {};
-        }
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); }
+        catch (_) { return {}; }
       }
 
       function saveUserStatuses(map) {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
-        } catch (_) {}
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch (_) {}
       }
 
       const state = {
         items: [],
         itemsById: new Map(),
         stats: {},
+        spotlightId: null,
         category: "All",
         onlyNew: false,
+        onlyTarget: false,
         showHidden: false,
         difficultyFilter: "all",
         deadlineFilter: "all",
@@ -1363,10 +1656,17 @@
       const elDeadlineFilter = document.getElementById("deadline-filter");
       const elSort = document.getElementById("sort-select");
       const elOnlyNew = document.getElementById("only-new-toggle");
+      const elOnlyTarget = document.getElementById("only-target-btn");
       const elShowHidden = document.getElementById("show-hidden-btn");
       const elCntHidden = document.getElementById("cnt-hidden");
+      const elCntTarget = document.getElementById("cnt-target");
       const elDrawer = document.getElementById("detail-drawer");
       const elDrawerClose = document.getElementById("drawer-close-btn");
+      const elUpdateModal = document.getElementById("update-modal");
+      const elUpdateMsg = document.getElementById("update-status-msg");
+      const elTokenInput = document.getElementById("gh-token-input");
+      const elSecFilters = document.getElementById("secondary-filters");
+      const elMobFilterBtn = document.getElementById("mobile-filter-btn");
 
       function formatUSD(val) {
         if (!val || isNaN(val)) return "$0";
@@ -1380,17 +1680,24 @@
         return "badge-ai";
       }
 
+      function parseDeadlineMs(isoStr) {
+        if (!isoStr) return null;
+        const ms = Date.parse(isoStr);
+        return Number.isFinite(ms) ? ms : null;
+      }
+
       function formatCountdown(isoStr) {
-        if (!isoStr) return { text: "Tanggal belum pasti", cls: "unknown" };
-        const diffMs = new Date(isoStr).getTime() - Date.now();
-        if (isNaN(diffMs)) return { text: "Tanggal belum pasti", cls: "unknown" };
-        if (diffMs <= 0) return { text: "Berakhir hari ini", cls: "urgent" };
+        const ms = parseDeadlineMs(isoStr);
+        if (ms === null) return { text: "Tanggal belum pasti", cls: "unknown", pct: 22 };
+        const diffMs = ms - Date.now();
+        if (diffMs <= 0) return { text: "Berakhir hari ini", cls: "urgent", pct: 98 };
         const days = Math.floor(diffMs / 86400000);
         const hours = Math.floor((diffMs % 86400000) / 3600000);
-        const dateLabel = new Date(isoStr).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
-        if (days < 3) return { text: `${days}h ${hours}j lagi (${dateLabel})`, cls: "urgent" };
-        if (days <= 10) return { text: `${days} hari lagi (${dateLabel})`, cls: "soon" };
-        return { text: `${days} hari lagi (${dateLabel})`, cls: "safe" };
+        const dateLabel = new Date(ms).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
+        if (days < 3) return { text: `${days}h ${hours}j lagi (${dateLabel})`, cls: "urgent", pct: 92 };
+        if (days <= 10) return { text: `${days} hari lagi (${dateLabel})`, cls: "soon", pct: 74 };
+        const pct = Math.max(20, Math.min(62, Math.round(68 - days * 0.6)));
+        return { text: `${days} hari lagi (${dateLabel})`, cls: "safe", pct };
       }
 
       function escapeHtml(str) {
@@ -1404,9 +1711,9 @@
       function difficultyBadgeHtml(diff) {
         if (!diff) return "";
         const map = {
-          "Easy": { cls: "badge-diff-easy", label: "Easy · Pemula" },
-          "Medium": { cls: "badge-diff-medium", label: "Medium · Lanjut" },
-          "Hard": { cls: "badge-diff-hard", label: "Hard · Pro" },
+          "Easy": { cls: "badge-diff-easy", label: "Easy" },
+          "Medium": { cls: "badge-diff-medium", label: "Medium" },
+          "Hard": { cls: "badge-diff-hard", label: "Hard" },
         };
         const cfg = map[diff] || { cls: "badge-diff-medium", label: diff };
         return `<span class="badge ${cfg.cls}">${escapeHtml(cfg.label)}</span>`;
@@ -1420,7 +1727,19 @@
           "Submitted": "badge-status-submitted",
           "Hide": "badge-status-hide",
         };
-        return `<span class="badge ${map[st] || ""}" data-personal-badge>${escapeHtml(st)}</span>`;
+        return `<span class="badge ${map[st] || ""}">${escapeHtml(st)}</span>`;
+      }
+
+      function toggleQuickTarget(itemId) {
+        if (state.userStatus[itemId] === "Target") {
+          delete state.userStatus[itemId];
+        } else {
+          state.userStatus[itemId] = "Target";
+        }
+        saveUserStatuses(state.userStatus);
+        syncPersonalBadge(itemId);
+        updatePersonalCounters();
+        applyView();
       }
 
       function buildCardNode(item) {
@@ -1434,8 +1753,10 @@
         const diff = item.difficulty || (item.details && item.details.difficulty) || "";
         const pType = item.details && item.details.prize_type ? item.details.prize_type : "";
         const uStatus = state.userStatus[item.id] || "";
+        const isTarget = uStatus === "Target";
+
         const xBtn = item.x_url
-          ? `<a class="x-link" href="${escapeHtml(item.x_url)}" target="_blank" rel="noopener noreferrer">Post X</a>`
+          ? `<a class="btn-outline-neutral" href="${escapeHtml(item.x_url)}" target="_blank" rel="noopener noreferrer">Post X</a>`
           : "";
 
         card.innerHTML = `
@@ -1445,22 +1766,37 @@
               <span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>
               ${difficultyBadgeHtml(diff)}
               ${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}
-              <span class="badge badge-source">${escapeHtml(srcLabel)} · ${escapeHtml(item.platform)}</span>
               <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
             </div>
-            <div class="prize-tag">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</div>
+            <button type="button" class="bookmark-btn" aria-pressed="${isTarget}" title="Tandai sebagai Target">
+              ${isTarget ? "&#9733;" : "&#9734;"}
+            </button>
           </div>
           <h2 class="card-title">${escapeHtml(item.title)}</h2>
-          <div class="card-org">${escapeHtml(item.organizer || item.platform)} · ${escapeHtml(item.location || "Online")}</div>
+          <div class="card-meta-row">
+            <div class="card-org">${escapeHtml(item.organizer || item.platform)} &middot; ${escapeHtml(srcLabel)}</div>
+            <div class="prize-tag tabular">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</div>
+          </div>
           ${item.description ? `<p class="card-desc">${escapeHtml(item.description)}</p>` : ""}
-          <div class="card-footer">
-            <span class="countdown ${cd.cls}">${escapeHtml(cd.text)}</span>
-            <div class="card-actions">
-              ${xBtn}
-              <a class="cta-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar &rarr;</a>
+          <div class="urgency-block">
+            <div class="urgency-bar-track" aria-hidden="true">
+              <div class="urgency-bar-fill ${cd.cls}" style="width:${cd.pct}%"></div>
+            </div>
+            <div class="card-footer">
+              <span class="countdown ${cd.cls} tabular">${escapeHtml(cd.text)}</span>
+              <div class="card-actions">
+                ${xBtn}
+                <a class="btn-outline-theme" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar</a>
+              </div>
             </div>
           </div>
         `;
+
+        const bmBtn = card.querySelector(".bookmark-btn");
+        bmBtn.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          toggleQuickTarget(item.id);
+        });
 
         card.addEventListener("click", (ev) => {
           if (ev.target.closest("a, button")) return;
@@ -1480,7 +1816,7 @@
         const tr = document.createElement("tr");
         tr.dataset.id = item.id;
         const cd = formatCountdown(item.deadline_iso);
-        const srcLabel = (item.sources || ["Web"]).join(" + ");
+        const diff = item.difficulty || (item.details && item.details.difficulty) || "";
         const uStatus = state.userStatus[item.id] || "";
         tr.innerHTML = `
           <td>
@@ -1489,19 +1825,44 @@
               <strong>${escapeHtml(item.title)}</strong>
               <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
             </div>
-            <div style="font-size:0.8rem;color:var(--text-soft);margin-top:2px;">${escapeHtml(item.organizer || item.platform)}</div>
+            <div style="font-size:0.78rem;color:var(--text-soft);margin-top:2px;">${escapeHtml(item.organizer || item.platform)}</div>
           </td>
           <td><span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span></td>
-          <td><strong style="color:#059669;">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</strong></td>
-          <td><span class="countdown ${cd.cls}">${escapeHtml(cd.text)}</span></td>
-          <td><span class="badge badge-source">${escapeHtml(srcLabel)} · ${escapeHtml(item.platform)}</span></td>
-          <td><a class="cta-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar &rarr;</a></td>
+          <td>${difficultyBadgeHtml(diff)}</td>
+          <td><strong class="tabular" style="color:var(--emerald);">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</strong></td>
+          <td><span class="countdown ${cd.cls} tabular">${escapeHtml(cd.text)}</span></td>
+          <td><a class="btn-outline-theme" style="padding:6px 12px;font-size:0.8rem;" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Daftar</a></td>
         `;
         tr.addEventListener("click", (ev) => {
           if (ev.target.closest("a, button")) return;
           openDrawer(item.id);
         });
         return tr;
+      }
+
+      function renderSpotlight() {
+        const now = Date.now();
+        const soonCandidates = state.items.filter((it) => {
+          if (state.userStatus[it.id] === "Hide") return false;
+          const ms = parseDeadlineMs(it.deadline_iso);
+          return ms !== null && ms > now && (ms - now) <= 10 * 86400000;
+        });
+        let pick = null;
+        if (soonCandidates.length) {
+          soonCandidates.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
+          pick = soonCandidates[0];
+        } else {
+          const allActive = state.items.filter((it) => state.userStatus[it.id] !== "Hide");
+          allActive.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
+          pick = allActive[0];
+        }
+        if (!pick) return;
+        state.spotlightId = pick.id;
+        const cd = formatCountdown(pick.deadline_iso);
+        document.getElementById("spotlight-title").textContent = pick.title;
+        document.getElementById("spotlight-org").textContent = `${pick.organizer || pick.platform} · ${pick.category}`;
+        document.getElementById("spotlight-prize").textContent = pick.prize_display || formatUSD(pick.prize_usd);
+        document.getElementById("spotlight-cd").textContent = cd.text;
       }
 
       function renderListItems(elId, arr, fallbackText) {
@@ -1513,10 +1874,16 @@
       function syncPersonalBadge(itemId) {
         const st = state.userStatus[itemId] || "";
         const html = statusBadgeHtml(st);
+        const isTarget = st === "Target";
         const card = state.cardNodes.get(itemId);
         if (card) {
           const slot = card.querySelector(".personal-slot");
           if (slot) slot.innerHTML = html;
+          const bm = card.querySelector(".bookmark-btn");
+          if (bm) {
+            bm.setAttribute("aria-pressed", String(isTarget));
+            bm.innerHTML = isTarget ? "&#9733;" : "&#9734;";
+          }
         }
         const row = state.rowNodes.get(itemId);
         if (row) {
@@ -1532,9 +1899,11 @@
         });
       }
 
-      function updateHiddenCounter() {
+      function updatePersonalCounters() {
         const hiddenCount = state.items.filter((it) => state.userStatus[it.id] === "Hide").length;
+        const targetCount = state.items.filter((it) => ["Target", "On Progress"].includes(state.userStatus[it.id])).length;
         elCntHidden.textContent = hiddenCount;
+        elCntTarget.textContent = targetCount;
         elShowHidden.hidden = hiddenCount === 0;
         if (hiddenCount === 0 && state.showHidden) {
           state.showHidden = false;
@@ -1550,28 +1919,28 @@
         const det = item.details || {};
         const cd = formatCountdown(item.deadline_iso);
         const srcLabel = (item.sources || ["Web"]).join(" + ");
+        const diff = item.difficulty || det.difficulty || "";
 
         document.getElementById("drawer-title").textContent = item.title;
         document.getElementById("drawer-org").textContent = `${item.organizer || item.platform} · ${item.location || "Online"}`;
         document.getElementById("drawer-prize").textContent = item.prize_display || formatUSD(item.prize_usd);
 
         const cdEl = document.getElementById("drawer-countdown");
-        cdEl.className = `countdown ${cd.cls}`;
+        cdEl.className = `countdown ${cd.cls} tabular`;
         cdEl.textContent = cd.text;
 
-        const diff = item.difficulty || det.difficulty || "";
         const badgesHtml = [
           item.is_new ? '<span class="badge badge-new">NEW</span>' : "",
           `<span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>`,
           difficultyBadgeHtml(diff),
           det.prize_type ? `<span class="badge badge-prize-type">${escapeHtml(det.prize_type)}</span>` : "",
           `<span class="badge badge-source">${escapeHtml(srcLabel)}</span>`,
-          det.detail_status === "partial" ? '<span class="badge badge-partial" title="Detail sebagian dari ringkasan post; cek halaman resmi">Partial</span>' : "",
+          det.detail_status === "partial" ? '<span class="badge badge-partial">Partial</span>' : "",
         ].filter(Boolean).join("");
         document.getElementById("drawer-badges").innerHTML = badgesHtml;
 
         document.getElementById("drawer-summary").textContent =
-          det.summary || item.description || "Ringkasan belum tersedia. Jalankan enrich_details.py untuk mengisi detail.";
+          det.summary || item.description || "Ringkasan belum tersedia.";
         document.getElementById("drawer-difficulty-reason").textContent =
           det.difficulty_reason || `Estimasi tingkat kesulitan: ${diff || "Medium"}.`;
 
@@ -1580,26 +1949,22 @@
         renderListItems("drawer-deliverables", det.deliverables, "Lihat daftar materi yang wajib dikumpulkan di halaman resmi.");
         renderListItems("drawer-dates", det.key_dates, item.deadline_raw || "Cek jadwal terbaru pada halaman resmi.");
 
-        const officialLink = document.getElementById("drawer-official-link");
-        officialLink.href = det.resolved_url || item.url;
+        document.getElementById("drawer-official-link").href = det.resolved_url || item.url;
 
         const xLink = document.getElementById("drawer-x-link");
         if (item.x_url) {
           xLink.href = item.x_url;
-          xLink.className = "btn-x-primary";
-          xLink.textContent = "Lihat di X \u2197";
+          xLink.className = "btn-outline-x";
+          xLink.textContent = "Lihat di X";
         } else {
           xLink.href = `https://x.com/search?q=${encodeURIComponent(item.title)}&f=live`;
-          xLink.className = "btn-x-secondary";
-          xLink.textContent = "Cari di X \u2197";
+          xLink.className = "btn-outline-neutral";
+          xLink.textContent = "Cari di X";
         }
 
         syncDrawerStatusButtons(itemId);
         document.getElementById("drawer-body").scrollTop = 0;
-
-        if (!elDrawer.open) {
-          elDrawer.showModal();
-        }
+        if (!elDrawer.open) elDrawer.showModal();
       }
 
       // Modern Web Guidance: reorder existing DOM nodes with moveBefore() + append() fallback
@@ -1612,10 +1977,7 @@
 
       function reorderWithTransition(container, orderedNodes) {
         const update = () => reorderNodes(container, orderedNodes);
-        if (orderedNodes.length > 200) {
-          update();
-          return;
-        }
+        if (orderedNodes.length > 200) { update(); return; }
         if (typeof container.startViewTransition === "function") {
           container.startViewTransition(update);
         } else if (typeof document.startViewTransition === "function") {
@@ -1625,27 +1987,21 @@
         }
       }
 
-      function parseDeadlineMs(isoStr) {
-        if (!isoStr) return null;
-        const ms = Date.parse(isoStr);
-        return Number.isFinite(ms) ? ms : null;
-      }
-
       function computeFilteredAndSorted() {
         const q = state.query.trim().toLowerCase();
         const nowMs = Date.now();
         const dayMs = 86400000;
 
         const visible = state.items.filter((item) => {
-          const isHidden = state.userStatus[item.id] === "Hide";
-          if (isHidden && !state.showHidden) return false;
+          const uSt = state.userStatus[item.id] || "";
+          if (uSt === "Hide" && !state.showHidden) return false;
+          if (state.onlyTarget && !["Target", "On Progress"].includes(uSt)) return false;
           if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
           if (state.difficultyFilter !== "all") {
             const diff = item.difficulty || (item.details && item.details.difficulty) || "Medium";
             if (diff !== state.difficultyFilter) return false;
           }
-
           if (state.deadlineFilter !== "all") {
             const dMs = parseDeadlineMs(item.deadline_iso);
             if (dMs === null) return false;
@@ -1655,7 +2011,6 @@
             if (state.deadlineFilter === "30d" && !(daysLeft >= -0.5 && daysLeft <= 30)) return false;
             if (state.deadlineFilter === "gt30d" && !(daysLeft > 30)) return false;
           }
-
           if (q) {
             const det = item.details || {};
             const hay = `${item.title} ${item.platform} ${item.organizer} ${item.category} ${item.description} ${det.summary || ""} ${det.prize_type || ""} ${(item.tags || []).join(" ")}`.toLowerCase();
@@ -1665,17 +2020,11 @@
         });
 
         visible.sort((a, b) => {
-          if (state.sort === "prize") {
-            return (b.prize_usd || 0) - (a.prize_usd || 0);
-          }
-          if (state.sort === "newest") {
-            return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
-          }
+          if (state.sort === "prize") return (b.prize_usd || 0) - (a.prize_usd || 0);
+          if (state.sort === "newest") return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
           const aMs = parseDeadlineMs(a.deadline_iso);
           const bMs = parseDeadlineMs(b.deadline_iso);
-          if (aMs !== null && bMs !== null) {
-            return state.sort === "deadline-desc" ? bMs - aMs : aMs - bMs;
-          }
+          if (aMs !== null && bMs !== null) return state.sort === "deadline-desc" ? bMs - aMs : aMs - bMs;
           if (aMs !== null) return -1;
           if (bMs !== null) return 1;
           return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
@@ -1687,12 +2036,8 @@
         const visible = computeFilteredAndSorted();
         const visibleIds = new Set(visible.map((x) => x.id));
 
-        for (const [id, node] of state.cardNodes.entries()) {
-          node.hidden = !visibleIds.has(id);
-        }
-        for (const [id, node] of state.rowNodes.entries()) {
-          node.hidden = !visibleIds.has(id);
-        }
+        for (const [id, node] of state.cardNodes.entries()) node.hidden = !visibleIds.has(id);
+        for (const [id, node] of state.rowNodes.entries()) node.hidden = !visibleIds.has(id);
 
         const orderedCards = visible.map((x) => state.cardNodes.get(x.id)).filter(Boolean);
         const orderedRows = visible.map((x) => state.rowNodes.get(x.id)).filter(Boolean);
@@ -1708,14 +2053,8 @@
         }
 
         elEmpty.hidden = visible.length > 0;
-        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length} lomba`;
-        const sortNames = {
-          "deadline-asc": "Deadline Terdekat ke Terjauh",
-          "deadline-desc": "Deadline Terjauh ke Terdekat",
-          "prize": "Hadiah Terbesar",
-          "newest": "Terbaru Diposting",
-        };
-        elStatus.textContent = `Menampilkan ${visible.length} lomba, diurutkan berdasarkan ${sortNames[state.sort] || "Deadline Terdekat"}.`;
+        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length}`;
+        elStatus.textContent = `Menampilkan ${visible.length} lomba.`;
       }
 
       function hydrate(payload) {
@@ -1737,8 +2076,6 @@
           elTableBody.append(row);
         }
 
-        updateHiddenCounter();
-
         const totalActive = state.items.length;
         const newCount = state.items.filter((x) => x.is_new).length;
         const totalPrize = state.items.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
@@ -1757,26 +2094,43 @@
           elUpdated.textContent = "Update: " + d.toLocaleString("id-ID", { dateStyle: "medium", timeStyle: "short" });
         }
 
-        if (state.stats.x_auth_required || (state.stats.raw_x_count === 0 && !state.stats.x_fetched_at)) {
-          elNotice.style.display = "block";
-          elNotice.innerHTML =
-            "<strong>Info Jalur B (Radar X):</strong> Data X belum ditarik karena X memerlukan login. " +
-            "Jalankan <code>python fetch_x.py --login</code> sekali di terminal lalu <code>python run_radar.py</code> untuk menggabungkan tweet terbaru.";
-        } else {
-          elNotice.style.display = "none";
-        }
-
+        updatePersonalCounters();
+        renderSpotlight();
         applyView();
       }
 
-      // Wire events
-      document.querySelectorAll(".pill-btn").forEach((btn) => {
+      function syncBottomNav(activeKey) {
+        document.querySelectorAll(".bottom-nav-btn").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.nav === activeKey));
+        });
+      }
+
+      // Spotlight click
+      document.getElementById("spotlight-card").addEventListener("click", () => {
+        if (state.spotlightId) openDrawer(state.spotlightId);
+      });
+      document.getElementById("spotlight-card").addEventListener("keydown", (ev) => {
+        if ((ev.key === "Enter" || ev.key === " ") && state.spotlightId) {
+          ev.preventDefault();
+          openDrawer(state.spotlightId);
+        }
+      });
+
+      // Category pills
+      document.querySelectorAll(".pill-btn[data-cat]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          document.querySelectorAll(".pill-btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
+          document.querySelectorAll(".pill-btn[data-cat]").forEach((b) => b.setAttribute("aria-pressed", "false"));
           btn.setAttribute("aria-pressed", "true");
           state.category = btn.dataset.cat;
           applyView();
         });
+      });
+
+      elOnlyTarget.addEventListener("click", () => {
+        state.onlyTarget = !state.onlyTarget;
+        elOnlyTarget.setAttribute("aria-pressed", String(state.onlyTarget));
+        syncBottomNav(state.onlyTarget ? "target" : "explore");
+        applyView();
       });
 
       document.querySelectorAll(".view-btn").forEach((btn) => {
@@ -1788,30 +2142,55 @@
         });
       });
 
+      elMobFilterBtn.addEventListener("click", () => {
+        const isOpen = elSecFilters.classList.toggle("open");
+        elMobFilterBtn.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      // Mobile Bottom Nav wiring
+      document.querySelectorAll(".bottom-nav-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const nav = btn.dataset.nav;
+          if (nav === "explore") {
+            state.onlyNew = false;
+            state.onlyTarget = false;
+            elOnlyNew.checked = false;
+            elOnlyTarget.setAttribute("aria-pressed", "false");
+            syncBottomNav("explore");
+            applyView();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else if (nav === "new") {
+            state.onlyNew = !state.onlyNew;
+            state.onlyTarget = false;
+            elOnlyNew.checked = state.onlyNew;
+            elOnlyTarget.setAttribute("aria-pressed", "false");
+            syncBottomNav(state.onlyNew ? "new" : "explore");
+            applyView();
+          } else if (nav === "target") {
+            state.onlyTarget = !state.onlyTarget;
+            state.onlyNew = false;
+            elOnlyNew.checked = false;
+            elOnlyTarget.setAttribute("aria-pressed", String(state.onlyTarget));
+            syncBottomNav(state.onlyTarget ? "target" : "explore");
+            applyView();
+          } else if (nav === "filter") {
+            elSecFilters.classList.add("open");
+            elMobFilterBtn.setAttribute("aria-expanded", "true");
+            document.getElementById("controls-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
       elOnlyNew.addEventListener("change", () => {
         state.onlyNew = elOnlyNew.checked;
+        syncBottomNav(state.onlyNew ? "new" : "explore");
         applyView();
       });
 
-      elSearch.addEventListener("input", () => {
-        state.query = elSearch.value;
-        applyView();
-      });
-
-      elDifficultyFilter.addEventListener("change", () => {
-        state.difficultyFilter = elDifficultyFilter.value;
-        applyView();
-      });
-
-      elDeadlineFilter.addEventListener("change", () => {
-        state.deadlineFilter = elDeadlineFilter.value;
-        applyView();
-      });
-
-      elSort.addEventListener("change", () => {
-        state.sort = elSort.value;
-        applyView();
-      });
+      elSearch.addEventListener("input", () => { state.query = elSearch.value; applyView(); });
+      elDifficultyFilter.addEventListener("change", () => { state.difficultyFilter = elDifficultyFilter.value; applyView(); });
+      elDeadlineFilter.addEventListener("change", () => { state.deadlineFilter = elDeadlineFilter.value; applyView(); });
+      elSort.addEventListener("change", () => { state.sort = elSort.value; applyView(); });
 
       elShowHidden.addEventListener("click", () => {
         state.showHidden = !state.showHidden;
@@ -1819,67 +2198,38 @@
         applyView();
       });
 
-      elDrawerClose.addEventListener("click", () => {
-        elDrawer.close();
-      });
-
-      // Modern Web Guidance mandatory fallback for browsers without <dialog closedby="any">
-      if (!("closedBy" in HTMLDialogElement.prototype)) {
-        elDrawer.addEventListener("click", (ev) => {
-          if (ev.target !== elDrawer) return;
-          const rect = elDrawer.getBoundingClientRect();
-          const inside =
-            rect.top <= ev.clientY &&
-            ev.clientY <= rect.top + rect.height &&
-            rect.left <= ev.clientX &&
-            ev.clientX <= rect.left + rect.width;
-          if (!inside) elDrawer.close();
-        });
+      // Modal close & Safari light-dismiss fallback
+      function attachDialogFallback(dlg) {
+        if (!("closedBy" in HTMLDialogElement.prototype)) {
+          dlg.addEventListener("click", (ev) => {
+            if (ev.target !== dlg) return;
+            const r = dlg.getBoundingClientRect();
+            const inside = r.top <= ev.clientY && ev.clientY <= r.top + r.height && r.left <= ev.clientX && ev.clientX <= r.left + r.width;
+            if (!inside) dlg.close();
+          });
+        }
       }
+
+      elDrawerClose.addEventListener("click", () => elDrawer.close());
+      attachDialogFallback(elDrawer);
 
       elDrawer.querySelectorAll(".status-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
           const id = state.activeDrawerId;
           if (!id) return;
           const chosen = btn.dataset.status;
-          if (state.userStatus[id] === chosen) {
-            delete state.userStatus[id];
-          } else {
-            state.userStatus[id] = chosen;
-          }
+          if (state.userStatus[id] === chosen) delete state.userStatus[id];
+          else state.userStatus[id] = chosen;
           saveUserStatuses(state.userStatus);
           syncDrawerStatusButtons(id);
           syncPersonalBadge(id);
-          updateHiddenCounter();
+          updatePersonalCounters();
           applyView();
-          if (state.userStatus[id] === "Hide" && !state.showHidden) {
-            elDrawer.close();
-          }
+          if (state.userStatus[id] === "Hide" && !state.showHidden) elDrawer.close();
         });
       });
 
-      document.getElementById("json-file-input").addEventListener("change", (ev) => {
-        const file = ev.target.files && ev.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            hydrate(JSON.parse(reader.result));
-          } catch (e) {
-            alert("File JSON tidak valid: " + e.message);
-          }
-        };
-        reader.readAsText(file);
-      });
-
       // Manual Update Modal wiring
-      const GH_TOKEN_KEY = "prize_radar_gh_token";
-      const GH_REPO = "Ilham-Musyafa/prize-radar";
-      const GH_WORKFLOW = "daily-web-radar.yml";
-      const elUpdateModal = document.getElementById("update-modal");
-      const elUpdateMsg = document.getElementById("update-status-msg");
-      const elTokenInput = document.getElementById("gh-token-input");
-
       function showUpdateMsg(text, kind = "info") {
         elUpdateMsg.textContent = text;
         elUpdateMsg.className = "update-status-msg" + (kind === "error" ? " error" : kind === "success" ? " success" : "");
@@ -1887,29 +2237,13 @@
       }
 
       document.getElementById("open-update-btn").addEventListener("click", () => {
-        try {
-          elTokenInput.value = localStorage.getItem(GH_TOKEN_KEY) || "";
-        } catch (_) {}
+        try { elTokenInput.value = localStorage.getItem(GH_TOKEN_KEY) || ""; } catch (_) {}
         elUpdateMsg.style.display = "none";
         elUpdateModal.showModal();
       });
 
-      document.getElementById("update-modal-close").addEventListener("click", () => {
-        elUpdateModal.close();
-      });
-
-      if (!("closedBy" in HTMLDialogElement.prototype)) {
-        elUpdateModal.addEventListener("click", (ev) => {
-          if (ev.target !== elUpdateModal) return;
-          const rect = elUpdateModal.getBoundingClientRect();
-          const inside =
-            rect.top <= ev.clientY &&
-            ev.clientY <= rect.top + rect.height &&
-            rect.left <= ev.clientX &&
-            ev.clientX <= rect.left + rect.width;
-          if (!inside) elUpdateModal.close();
-        });
-      }
+      document.getElementById("update-modal-close").addEventListener("click", () => elUpdateModal.close());
+      attachDialogFallback(elUpdateModal);
 
       document.getElementById("reload-data-btn").addEventListener("click", async () => {
         showUpdateMsg("Mengambil data.json terbaru...", "info");
@@ -1927,12 +2261,10 @@
       document.getElementById("trigger-gh-btn").addEventListener("click", async () => {
         const token = elTokenInput.value.trim();
         if (!token) {
-          showUpdateMsg("Masukkan GitHub Personal Access Token (izin Actions: Write) dulu, atau klik 'Buka GitHub Actions' untuk trigger manual tanpa token.", "error");
+          showUpdateMsg("Masukkan GitHub Personal Access Token (izin Actions: Read & Write) dulu, atau klik 'Buka GitHub Actions' tanpa token.", "error");
           return;
         }
-        try {
-          localStorage.setItem(GH_TOKEN_KEY, token);
-        } catch (_) {}
+        try { localStorage.setItem(GH_TOKEN_KEY, token); } catch (_) {}
         showUpdateMsg("Mengirim perintah trigger ke GitHub Actions...", "info");
         try {
           const res = await fetch(
@@ -1948,7 +2280,7 @@
             }
           );
           if (res.status === 204) {
-            showUpdateMsg("Scraper berhasil dipicu di GitHub Actions! Tunggu ~1–2 menit lalu klik 'Muat Ulang Data Sekarang'.", "success");
+            showUpdateMsg("Scraper berhasil dipicu di GitHub Actions! Tunggu ~1–2 menit lalu klik 'Muat Ulang Data'.", "success");
           } else {
             const errTxt = await res.text();
             showUpdateMsg(`Gagal trigger (${res.status}). Pastikan token memiliki izin Actions: Read & Write. ${errTxt.slice(0, 120)}`, "error");
@@ -1958,20 +2290,26 @@
         }
       });
 
+      document.getElementById("json-file-input").addEventListener("change", (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try { hydrate(JSON.parse(reader.result)); }
+          catch (e) { alert("File JSON tidak valid: " + e.message); }
+        };
+        reader.readAsText(file);
+      });
+
       async function boot() {
         try {
           const resp = await fetch("./data.json", { cache: "no-store" });
-          if (resp.ok) {
-            hydrate(await resp.json());
-            return;
-          }
-        } catch (_) {
-          // Expected under file:// protocol; fall back to data.js
-        }
+          if (resp.ok) { hydrate(await resp.json()); return; }
+        } catch (_) {}
         if (window.PRIZE_RADAR_DATA) {
           hydrate(window.PRIZE_RADAR_DATA);
         } else {
-          elUpdated.textContent = "Data belum tersedia — jalankan run_radar.py";
+          elUpdated.textContent = "Data belum tersedia";
           elEmpty.hidden = false;
         }
       }
