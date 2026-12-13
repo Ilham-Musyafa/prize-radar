@@ -390,6 +390,58 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "99a0a1eab7d143",
+      "title": "AI Sprouts Winter Hackathon",
+      "category": "AI Build",
+      "prize_usd": 100.0,
+      "prize_display": "$100",
+      "deadline_iso": "2026-12-13T23:59:59+00:00",
+      "deadline_raw": "Dec 12 - 13, 2026 (1 day left)",
+      "status": "open",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "organizer": "AI Sprouts",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Web",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-12T13:57:17.555532+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "AI Sprouts Winter Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI Sprouts (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "1st Place — $ 50 in cash",
+          "2nd Place — $ 30 in cash",
+          "3rd Place — $ 20 in cash"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 12 - 13, 2026 (1 day left)"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+        "enriched_at": "2026-12-12T13:58:36.629237+00:00"
+      }
+    },
+    {
       "id": "bab2852f4dff37",
       "title": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
       "category": "AI Build",
@@ -932,6 +984,66 @@ window.PRIZE_RADAR_DATA = {
         "detail_status": "complete",
         "resolved_url": "https://ryzehacks.devpost.com/",
         "enriched_at": "2026-12-13T10:23:39.159774+00:00"
+      }
+    },
+    {
+      "id": "4279495e5f01cd",
+      "title": "Ryze Hacks 2026",
+      "category": "AI Build",
+      "prize_usd": 3260.0,
+      "prize_display": "$3,260",
+      "deadline_iso": "2026-12-18T23:59:59+00:00",
+      "deadline_raw": "Dec 10 - 18, 2026 (6 days left)",
+      "status": "open",
+      "url": "https://ryzehacks.devpost.com/",
+      "organizer": "ryze",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Education, Beginner Friendly, Productivity",
+      "tags": [
+        "Education",
+        "Beginner Friendly",
+        "Productivity"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-12T13:57:17.555532+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Ryze Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ryze (via Devpost) dengan total hadiah $3,260 (Cash). Fokus utama tantangan ini meliputi: \"Education, Beginner Friendly, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Junior Winner (Ages 13-15) — $ 180 in cash",
+          "Junior 2nd Place (Ages 13-15)",
+          "Junior 3rd Place (Ages 13-15)",
+          "High School Winner (Ages 16-18) — $ 360 in cash",
+          "High School 2nd Place (Ages 16-18)",
+          "High School 3rd Place (Ages 16-18)",
+          "Undergraduate Winner (Ages 19-22) — $ 2,720 in cash",
+          "Undergraduate 2nd Place (Ages 19-22)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo).",
+          "Video demo proyek / presentasi singkat.",
+          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 18 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 10 - 18, 2026 (8 days left)"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://ryzehacks.devpost.com/",
+        "enriched_at": "2026-12-10T13:29:00.212139+00:00"
       }
     },
     {
