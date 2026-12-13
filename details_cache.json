@@ -4275,5 +4275,39 @@
     "detail_status": "partial",
     "resolved_url": "https://x.com/HackClubNITK/status/2061140596618830234",
     "enriched_at": "2026-12-13T10:23:46.199577+00:00"
+  },
+  "32c3c981380f0c": {
+    "summary": "ForgeHacks December 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ForgeHacks (via Devpost) dengan total hadiah $29,961 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st Place — $ 11,387 in cash",
+      "2nd Place — $ 9,844 in cash",
+      "3rd Place — $ 8,730 in cash",
+      "AI + Education Track Prize",
+      "AI for Social Good Track Prize",
+      "AI + Cybersecurity Track Prize",
+      "Open Innovation Track Prize",
+      "Tin Computer Team Credits"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 20 - 27, 2026 (Upcoming)",
+      "Submissions close Dec 28"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://forgehacks-december-2026.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-13T12:04:47.671387+00:00"
   }
 }
