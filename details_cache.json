@@ -4793,5 +4793,87 @@
     "resolved_url": "https://x.com/higgsfield_ai/status/2129908805203050599",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-13T22:26:12.803915+00:00"
+  },
+  "203d4bdd21e48a": {
+    "summary": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam Ukraine (via Superteam Earn) dengan total hadiah $800 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Superteam Ukraine\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1: 400 USDG",
+      "2: 250 USDG",
+      "3: 150 USDG"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 21:59 UTC",
+      "Periode jadwal: 2026-12-22T21:59:59.999Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-15T18:46:33.278723+00:00"
+  },
+  "1a42d35942067d": {
+    "summary": "Syntax Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Syntax Hacks Team (via Devpost) dengan total hadiah $9,420 (Cash). Fokus utama tantangan ini meliputi: \"Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "GRAND PRIZES ARE TO BE DETERMINED",
+      "XYZ Domains",
+      "CodeCrafters VIP",
+      "Interview Cake Full Access",
+      "Best Agent-Powered App (Agentboxd)",
+      "Best Demo Video (CleanShot X)",
+      "Best Login or Security (SSOJet)",
+      "Best Use of Adaption"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 14, 2026 - Jan 17, 2027 (about 1 month left)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://syntax-hacks-2026.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-15T18:46:33.871771+00:00"
+  },
+  "81795538f7984a": {
+    "summary": "PetFinder.my - AI Fur Good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Use AI to help PetFinder.my, shelters, and rescuers fundraise online\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-15T18:46:34.017515+00:00"
   }
 }
