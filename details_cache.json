@@ -4875,5 +4875,100 @@
     "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-15T18:46:34.017515+00:00"
+  },
+  "99e1e24ad34aae": {
+    "summary": "checkpoint 1 — games for good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $15,560 (Cash). Fokus utama tantangan ini meliputi: \"Gaming, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,560 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 10 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 08 - 10, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://checkpoint-1.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-16T11:16:34.916033+00:00"
+  },
+  "af944011495e51": {
+    "summary": "AI-Agentathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Artificial Intelligence Society (via Devpost) dengan total hadiah $375 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $375 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 18 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 16, 2026 - Jan 18, 2027 (about 1 month left)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://ai-agentathon-32407.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-16T11:16:34.975209+00:00"
+  },
+  "83bad4c08e3b98": {
+    "summary": "HackTitan adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh IWU (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Databases, DevOps\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Feb 2027, 23:59 UTC",
+      "Periode jadwal: Feb 02 - 04, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://hacktitan.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-16T11:16:35.056013+00:00"
+  },
+  "4d5d2f2afe51a5": {
+    "summary": "Higgsfield SAKUGA adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $200,000 (Cash). Fokus utama tantangan ini meliputi: \"SAKUGA $200,000 prize pool Participate 8 3 : 4 4 : 2 2\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $200,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-16T11:16:35.736902+00:00"
   }
 }
