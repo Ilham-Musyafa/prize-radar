@@ -18,6 +18,7 @@ import argparse
 import subprocess
 from datetime import datetime, timezone
 
+import fetch_search
 import fetch_web
 import fetch_x
 import process_data
@@ -40,6 +41,7 @@ def publish_to_github() -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Prize Radar — Full pipeline runner")
     parser.add_argument("--skip-web", action="store_true", help="Skip Jalur A (Web scraper)")
+    parser.add_argument("--skip-search", action="store_true", help="Skip Jalur C (Google News RSS + Web Search)")
     parser.add_argument("--skip-x", action="store_true", help="Skip Jalur B (X scraper)")
     parser.add_argument("--only-enrich", action="store_true", help="Skip both scrapers; only run process + cached enrich")
     parser.add_argument("--x-login", action="store_true", help="Open Chrome to log in to X before scraping")
@@ -54,6 +56,8 @@ def main() -> None:
     if not args.only_enrich:
         if not args.skip_web:
             fetch_web.run_all()
+        if not args.skip_search:
+            fetch_search.run_all()
         if not args.skip_x:
             fetch_x.run_scrape(cdp_url=args.cdp, headless=args.headless_x)
 

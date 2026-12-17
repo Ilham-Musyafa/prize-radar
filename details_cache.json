@@ -4970,5 +4970,700 @@
     "resolved_url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-16T11:16:35.736902+00:00"
+  },
+  "c050d405208be9": {
+    "summary": "AI Film Festivals in the USA 2027: 9 Open Calls from Las Vegas to New York, by Deadline | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - The AKOOL AI Film Challenge closes December 20, 2026 and pays a $50,000 grand prize, $25,000 second and $15,000 third.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "grand prize, $25,000 second and $15,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 20 Dec 2026, 23:59 UTC",
+      "closes December 20, 2026"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7iYSpzgynP47dfbpvfiUROHDGcEczJ2oVP8V0NKsmfwSRPXLpR2GvBf9aHww9xG6I-RZvUTdErTUQHyMuqqZ6LHCvYhHmwM7IHhgNfiS5Mhaf9f9zeE3Aj1g6vDoedNtwlFVelXRkiikKVGbW8t1Jl6XcimU_r8Fpn4EkEU1kf3g7E6ntPEXXloMoqP4NYKuNw410CA",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.007395+00:00"
+  },
+  "8009bc6e042799": {
+    "summary": "AI Music Video Contests 2026: Where to Submit an AI-Generated Music Video | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"2 days ago - The Global AI Music Video Awards (GAIMVA) closes January 1, 2027 on Festhome with a $1,000 prize pool and a named category for…\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
+      "closes January 1, 2027"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7iJWIX8avVsRmeMLwMfM40VcKN23mfJxOEQvmKNDW4OUale0-pATgas89z9_IUdh2mMQTm_lk8idgCnvQTZGyLbkKtJqedr1-CMbyMAx_xRSOA7eykXYVk5NQlN19Jq6CMeGTW1zrQH0WFZE1MOQcKaxEpQi0NPo944oWz3O0qFCpoxoKbIr-Z2wQ26PlP47zmqMK",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.007547+00:00"
+  },
+  "93195723b1ddd1": {
+    "summary": "Prediction: Silver Will Be Worth This Much By the End of 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh fool.com (via fool.com) dengan total hadiah $67 (Cash). Fokus utama tantangan ini meliputi: \"The precious metal could be bottoming out at these levels.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "$121.67 per troy ounce on Jan",
+      "$44 per troy ounce",
+      "$66.75 per troy ounce in 2027, according to a recent Reuters poll"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.fool.com/investing/2026/11/19/prediction-silver-will-be-worth-this-much-by-the-end-of-2027/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.598338+00:00"
+  },
+  "fa10a52e68b4bc": {
+    "summary": "Free AI Film Contests 2027: 15 No-Fee Calls Open Now, Plus 3 Free Windows | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $12,000 (Cash). Fokus utama tantangan ini meliputi: \"2 weeks ago - A $12,000+ prize pool, but only for US residents aged 18 or older, and every entry has to be made in Migoo.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $12,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7gCx2yHEeTXgOfT6ggQFCTcdKkitCwiNoxDN_YECThJvNSXwJ-t-YkN3louMKe-pia4diPOO0vBOboQpNRh_N5JJ5DPV2tus8pyeFP5IO4OmmUkTMTeCFJQ3M1UGF8RHRu-I3OuLxFKluCbExo2osY_T6Nq7P9fIWEUlO_TaI2OBHX2EqRnIupyCD7uiRT__MAw",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.598449+00:00"
+  },
+  "5134c346c8fbed": {
+    "summary": "Higgsfield Talent Contest | $1,000,000 AI Film Contest adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - 1 1 Create in Cinema Studio The submission project is open from Nov 12. Build your film there from start to finish.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7gTnl6ruLrlfESBIJJIizZ1dy6tWUmyK87eWuaxOGgpxuKd43hj4u-oMeM3Cvmoue9S737tNuIt-tCrKoCRUeMK1kVzMbB6E5UbMgCNbs8NFDl9MWkNyEjH05f2CifQdp1yqNeF3qYrrwwvKlaIIgZuoUv1GfbJPg9dAD0BJRDccnBg",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.598546+00:00"
+  },
+  "92d60b9816d9dd": {
+    "summary": "Higgsfield Talent Contest | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"3 weeks ago - Winners are chosen by a jury and through community voting, with the prize pool totaling $1,000,000 across 20 awards.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7ghkQGonRqAWc99qMC0sd55LFH1v0pOXpPmNSdDTkqGdP6Oj0rX-k2i7OU7tOzNx7CcXyVO-4qUQU042Vniwv1uD4SYqYlmOUw8lVEGfnVT5j3HaeqCRoVOgYI5AHTi5V8lj_SbxNNI1tXFcFs4VGUZWMr2t5BqjMDCw1QnLFgDKWgRpMW3xLRATMluDqtNeBGZ0JD8gtCQ",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.601227+00:00"
+  },
+  "dcdde7c750c58b": {
+    "summary": "AKOOL AI Film Challenge 2026: How to Enter the $500,000 Contest by December 20 | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"2 weeks ago - What is the AKOOL AI Film Challenge deadline?: December 20, 2026, per the official rules and the entry form at info.akool.com.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7g7ctLO06p8sd2CpOuWymShO59KdtENmlGDX8kiF0jTldRIKEwCZiaEXe02ffWvo0yZIdEqdjjiGxjWY_qJ_ddU2mh04nU8Jj3_lnuznSe1pYxabAkW4Vz1VaaEfTzt1FQc02jbfyQ4oID3C2SxtUl17CypAZJJPkyo_nTAB7gXL0c_UiJUsSZeY4Nqe2ya3aNpUG",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.601332+00:00"
+  },
+  "2a85bb8288d3bd": {
+    "summary": "AI art competitions & open calls 2027: free to enter | 22 Opportunities adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - Free AI art competitions, open calls and awards for 2026–27, from $100,000 prize pools for AI series and trailers to artist…\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7hV_BQcg5MXZRqrctPBVo-EalzZapkUTCPFD_t9yIr77eB92oCxkzw2C_TKiQQJTTwAINCt5NtRA8bPl9IXWRCPY_2Av0_4l_6JtTrMBweI0_GV_jNkjRPvtaX_e81gaQTO3vdpjAZ_mXuHtoDXaFj8BOn8IawtVWaAPflj96v7R-bQY",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.601443+00:00"
+  },
+  "8271ed9bcf151e": {
+    "summary": "AI film festivals 2027: free to enter, up to $1M | 22 Opportunities adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - 1 Billion AI Film Award 2027, Dubai / online: a $1,000,000 grand prize for a 5–7 minute film made at least 70% with the…\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7hmHLVHaIfLPuDAIjnkDn_CsTmY3QcMbaCF0qQoVD1uy4sbQkjai2rwWTcEv_45sJdWR_9D1e1rOqZoO8DG_gXxK2fyedWn_d025V37aTRQq3OxE1rNV_Y3aUyhwtywM439yb5Cbbl229gvtlcKfIhBMtaavMaEF4HGlDVyGNYgBDtM2yOADADA",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.601550+00:00"
+  },
+  "8e0cab45a538c6": {
+    "summary": "Every AI Video Contest and Film Festival Open in 2026 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"1 month ago - A $100,000 pool split between one winner and 40,000 entrants is a lottery ticket.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "winner and 40"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7ihCbqna85G4aTi4XEbr0JEyPbck3_AXROU7qxabDaUukVv2RVZA972yI7Ph3cJDDMz_KPxBj1nIiLcjWy-oHGXLPz6GcJiHy29bm7hJM0TEUIKuPQQKSeg6Pss_QiEfsfds0oar0VLMIsqOXAPue_N9w08E1CfooH4Y-FY1Ivl9gybwTv-ApyKB7E3w_0goNJsSf4-_Vcm8Osm-63cpYlKcJOqYB",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.601633+00:00"
+  },
+  "108837f4ac23f8": {
+    "summary": "Best AI Film Festivals 2026: The Definitive Ranking | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $3,500,000 (Cash). Fokus utama tantangan ini meliputi: \"1 day ago - …venue, and eligibility — from the $3.5M Future Vision XPRIZE and $1M Astana AIFF down to high-leverage regional contests.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($3,500,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7i3C2raZ5PZ3voqXrupK0uu2yTP76K8SEY3l3VPIl7mXTeDW2UO03RRwPkoUPYxiF3NNTrNSWPgOV3KIlU5F3m7V3nlLJ5IhN1IL9qCjH0T1r9zj7DK6K9oz9l9wd5sQOI6IriDLqBaqWQfgHERVlOyF7qfY1isag5zZ1tjXZMEzEg4lKIILqNtoEHKRVSeb7mnlnNBssR-0G",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.603897+00:00"
+  },
+  "c189af3d178c7d": {
+    "summary": "Film competitions & festival deadlines | AI Field Notes adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - Prize: US$10,000 top prize Who can enter: Films finished on or after 1 Mar 2026, with English subtitles\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7jOftFm6lgfX3jXWEhQspDc-PXIzF5jrM0XgwWDm33cZdIF9KkjfNpO2f18LxJRWXCdq3hriJcUfMbIf209aLgVpjX3-uz79oCqc9PuBekXuCrEQ1p22TbQzbBLTolJBPJXvieScI5yQ7LIm464y9Pgxfn4D6ByAVZGwyCg",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.603999+00:00"
+  },
+  "7e956efaa0df0a": {
+    "summary": "Higgsfield Talent Contest 2026: $1M, 20 Cash Prizes, Closes Nov 26 | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"2 weeks ago - The Higgsfield Talent Contest is a free, two-week AI film contest with a $1,000,000 cash prize pool split across 20 awards.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7jnNcxL5AWLnuZnt0eCUffD7zz-BalTqb0w2QMzrwwYoW0J0eBWi1N5EPA9Omsp5YUS_7DMctBGkDWCnNxFMBkXyi1WLIhv5xMiVmwEPsA6ZWDtpdrLaWY0bUgqw5V0G3spzVF_JAu27gOJH0zSVSjJrKZortlkLEhRXiGPb06ik8pSI6TWfsNdKm85EkaNgxd1xK8Ac",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.604099+00:00"
+  },
+  "8f68fb519670ec": {
+    "summary": "Best AI Film Festivals for Higgsfield Users in 2026: Where Camera-First Films Win | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $3,500,000 (Cash). Fokus utama tantangan ini meliputi: \"6 days ago - The Future Vision XPRIZE carries a $3,500,000+ total prize pool, free entry, and an August 15, 2026 deadline for its…\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "/go/v1/AfnykUe6bTIOayM1AAEBmf4g-nazn9xqMBYA1el7jzLEfrbF-UFH-nHFix41vuhg89Mt07HFOODlbHjb3wos4UVBZ98XJtzP5wiEECIoYWDKZwdhYXLalhHdWF0xizorA9C0MRyrje1B9KaPh1MUZCsghkqs7RwL-WTbKo3vLHpawfRCNvB9ttNnX6VAKfRdpcY9y96N4wH57Ny_tAHRQ-fzsPLsYZl9DnetHvTvrRqZfopRLLavsukMEYP9VPcC",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.604210+00:00"
+  },
+  "11e6f9704bd1c9": {
+    "summary": "1 Billion Followers Summit 2027 | 8–10 Jan, Dubai adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh 1billionsummit.com (via 1billionsummit.com) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"The world's largest content creator summit. Emirates Towers, Museum of the Future and DIFC, Dubai. Get your tickets.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "runs between 5"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.1billionsummit.com/ai-award-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.743775+00:00"
+  },
+  "e11788e73f93fb": {
+    "summary": "ISL All Star Match Will Have a Total Prize Pool of $1 Million USD adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh SwimSwam (via Google News (SwimSwam)) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWVLcDF1QjRJaV9JSjFLaUJsOGZ1U3gwNVk0SnFqaUpCWnBPa29GQ3pIMHF3Vy1zWFRiTWVfRmFQN28ySXdReXhhWEZLRGtpd3dVRUUtTjNwNTUzMHdlQ3V3SFF1eU1VdWxGcThobldjcDdVSzh0Ujg4cHNEZDZQMEZUbmpJOFNSbDYwTWR5OA?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:17.928926+00:00"
+  },
+  "95dd1fd31d63c4": {
+    "summary": "IEM Beijing 2027: dates, invites and $1M prize pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Pley.gg (via Google News (Pley.gg)) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IOTZmeGtuUExCbUhmQzFBMEptd2VvNlhnUERUQlUycTVla044N3FmcDVWanBJN2F3dTVJYS1tNmVCTTBVQjN2a2xmdGlBMlhxcWI4Vzk4bUFPU1VndzZ4WEhZWV9WdFdyTUE?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:18.134567+00:00"
+  },
+  "12fb0aeb4d1c87": {
+    "summary": "Solitaire Clash Christmas 2026: Two Armies, One Crown, and a $33,000 Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh 1883 Magazine (via Google News (1883 Magazine)) dengan total hadiah $33,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $33,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTB0NEVoS0x5dGlxTjhIbkR2X1RxRU9sdmJOZ2JtQ1N0cDB6eml4R3lQU2I0ZHBrWHBKSnFoenNGSUFZWjRwc1FrYjkxSndha2t4ZHloZWthbGRiM0RhQWZDejZpa0tyQXNYbFk2ZzMtYy1XYnh5OEJvT3pJbmpPSnNXSWhpV1F3LTRNMTNHYXRCTEs4U3dWcjFFcUhCLUx3WHc?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:18.335355+00:00"
+  },
+  "cd30441adaa87b": {
+    "summary": "$100,000 Iron Gauntlet - CoD - Viewership, Overview, Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Esports Charts (via Google News (Esports Charts)) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PbVRYcjlxdXFLT3BmcmtZcG5NcDVBcE9xRzdGa1lJZEhZdV9SVGJPYTR0MEJWT1hqS25wRUFWbURjUmtiLUdtRm9iYkg5elEwOVcxdmhZZUFpcnFTRkdDd2sxcFFuTkZ1?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:18.684856+00:00"
+  },
+  "8a78da7c670f74": {
+    "summary": "Hoosier Racing Tire Rewards 2026 NHRA Summit Racing E.T. Series Champions With $30,000 Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Drag Illustrated (via Google News (Drag Illustrated)) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3dhSXhPNi0wR20wX3NzbXhIV2NYOFczTndpTi0zblB1T2pSX29hRGd2cE83TUFzVS0xWWlILUZEbEEwd3pfbENXcl9Pc3ZiQ0xvWnVzNlgtY0lJX3QtMVlhZXFBNmNXOTc5Z0xBQWh1YlFqNG1DZ3hPRzhtOElRNnFzWmVaNVp1RjQzNlJYSEU2ZEthaV9VX3BrblVubGplOXVRQ2tjMjJ4ZFBGWDlzVXllZUpHQ0VrajFHZkxhT3Q?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:18.867626+00:00"
+  },
+  "95428e77038c43": {
+    "summary": "PUBG UNITED 2026 Begins in Istanbul With a Stunning $4.5 Million Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh COGconnected (via Google News (COGconnected)) dengan total hadiah $4 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $4 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbk1OYXZwaUhNY0UzRkpSS2pnbktoVktTSWZoOTRTbGRHWkNTejRtbUxTczFiV2NkWWRkYmhVeDVaX3prRGxHWmFaN1k1bXE2SlpWbERUN3hXWDlod0NYVUlZTmFVNmJxZDZadGFGMmxmWDV0d0M0MjQzaG9nYldiNkdBUU9IUXJTUS1ieFZOck5TelM3MlNpTUNzVzB6UnVQb1p1WlZDRXFDR0lL?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:19.076088+00:00"
+  },
+  "12c6930c5aa14a": {
+    "summary": "Bybit Launches Holiday Season Referral Rush with 25,000 USDT Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh TradingView (via Google News (TradingView)) dengan total hadiah $25,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 USDT (Token/Crypto)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmh0cjlYNTVkdXNHeVFZQklCT2o2ZnQwMDA1V0VkaFhna3dfeU4xcWN0VGJGQm9HNFE1TnlmUEl2czg0c3NuS1YzSjNnelBSbWxjTHd6a0tMX0JOLTFBcHJRUnZZd2pCTDZVMkhZUjdzZm5hdjZrdnRWcU5wZGNmYWNuNDNFUXJ6LXRiVzV6bVdhWXNqUlFXbTlKMXczai1JZXhkYkg3aGhnTXljU3hCNXprcnFCZWs2NHFvNG5MX2FNNlExdGRIN2xCNA?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:19.262224+00:00"
+  },
+  "dab9a979eed224": {
+    "summary": "PUBG UNITED 2026 Kicks Off with $4.5M Total Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Inven Global (via Google News (Inven Global)) dengan total hadiah $4,500,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $4,500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2JsUWhMZklDZGNiZXFTdmNzR0hmV0lNcVJlQ3VZNndtSnllRUpua1g3MHo5ZS1UVXY4ekVxUDZOMGRhNmhrdGUyZWU1aHlSQklDSTZtb3VfOVdoVlpEbFhyWXpCclA0LW40X2tMVWpPRlRiZU1ZY3pOTGFSenJqT3o0T2lNcV8zU0dUdGcyWmEtVWw2b1ZGTEg5NA?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:19.470786+00:00"
+  },
+  "9af2c5f4a8e0df": {
+    "summary": "8 Ball Strike Cup with Stephen Hendry: Compete for $80,000 Prize Pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh standard-journal.com (via Google News (standard-journal.com)) dengan total hadiah $80,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $80,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZnhHY3BucnBuZDQ5Q0dySkZoU1BYQTl2NVlpMzhBaTlwRG0tdVRJbm1OVWdQSnR2eVR2QUFKVjJCVnlZZUZrS2d6S2gwU0s5aG5EZ2FMUWdQdktVaWVpaDc0VGdtWURMVnBRbkZaZFRoUUtoOUlPRFZNc1FoN191TnI5Q2FJandmem5JU2hIbVlPRzRSR0hCTlVRa1FwMnVHR1dMMnBUTE01bjVNdU1oVHFzWDlnTlQtQmYtUy1Ia3hobmVWeU1lbTJYZHJ0V21jT1VCNWUzU2FjcEJDR2RfTlMtcXUtZEoyN2pCbWxpYjE0dw?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:19.656066+00:00"
+  },
+  "dc601305fd8a3f": {
+    "summary": "Bezos Earth Fund and The Earthshot Prize Back 16 More Climate Solutions as $4.8 Million Partnership Delivers First Results adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh The Earthshot Prize (via Google News (The Earthshot Prize)) dengan total hadiah $5 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWE5ZWJyZ0FuVE5zQ3VtRFRMQ19EYnRXV2hTZTJEWlZ4cXBkbnJ5dnFoSlhUNU1hekRnNmxlU3FVRzc4Y0hnMHFUcGFQNVctc1FPdktjU1JHQWNnaDZjdUNIX1pRUHVFVFFXa1NsU0JUTGxkd3JTTC1LRi1kQnJqQ0hfV2pWQk43YnZLUEM0TnJ0anFrUFU0TWpFRUpmTTdoODhTb1JYNWJ5QmlqTDJmR1JHX1VZQQ?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:19.854016+00:00"
+  },
+  "7adb2736a2f1a4": {
+    "summary": "The WPT Prime Championship in Las Vegas Exceeds the Guarantee, Prize Pool Surpasses $8 Million adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Spadepoker (via Google News (Spadepoker)) dengan total hadiah $8 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $8 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVpmdEZHMDJFRjRDTjJ4dEZaQ0p5Qy1XUlVtY0MtZzJkVXlvWlI4LVlaX0Jod015X3pzRF9PbTVFUWVGYWxMbU5qUVlnWks2WDlNd1JER08yQ05EWXZ2QVNOaUhyYnhWeGhmbjhZc1NvVU5sekRSNkl0RVZFb2JzUHlVU043UWNMc1loNjR0ZHMweEl4UlFDN3BSR1N6SGRnTG9UeWxHYk42YlBsSWVoNEpYcndVYk4xelBrMWNkZ3BCU2pTSHo4?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:20.066585+00:00"
+  },
+  "a564fa97ce1000": {
+    "summary": "Ourbit Launches PEARL Trading Campaign With 92,000 USDT Prize Pool, Rewards Up to 1,288 USDT adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh TradingView (via Google News (TradingView)) dengan total hadiah $92,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "Total Prize Pool: $92,000 USDT (Token/Crypto)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZWpBaXdWb05KZWxyUXBhaDB3NUMwMlhkR0l6bDlIQTN0MWE2QXNFeEE3Y213d2hLckhEdUZHZ0tXNmdkQmd5QlBGYk5JVnhrNGc4S3RhS0lKZXlxV0pITGlBMWplVGM1ZTJXUVQwWG92WGFYVTlMRkJhdUxoWXQ3aXVuWXAyNjJjd3BIN2VNMVZuV3RtanNDeU9lQmJFRVJFcDdZNFp0NU0ybG0yX1dib0RkZWxpanZkRS1WNWJlYlVFY0tBVkxjUk1RNU8ydEhQSThBRjZwaE51aGZQaUVvNURqbHpVTGNtNUE?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:20.251053+00:00"
+  },
+  "6ffe76c27253d1": {
+    "summary": "HHS Awards More Than $20 Million to Bring Dementia Support Closer to Home adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh HHS.gov (via Google News (HHS.gov)) dengan total hadiah $20 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzkzZXFDcEFZa00tNHlNaGhwRFFLRnNOdzhyd3I2bTBFU0Q0MGpSb2RJejNNa0l6ajRaMmVsVjFGdVdnd1RzWnZuYldCeGtkdEVYbG5BV3ZWY0hyQ1V5cGlSMmt3Vm9XTjVFeEVHRW1Xb09VQUhaYTIzU0pBVkdsc21BaWk5bnViWUZaQWo1S0w2OFE?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:20.432640+00:00"
+  },
+  "c019cf05e88ac1": {
+    "summary": "Tencent’s MoreFun Sets $300K-Plus Esports Circuit for The Hidden Ones in 2027 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh The Esports Advocate (via Google News (The Esports Advocate)) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1o4S0NiYXJ1WDltNmNmYVN3ZC0tbHNuQk9SSEd4OXJhWjZjbVU3WHdhaUJ1NV9fZ1BoN0VjSVg4eGZCb0tzOTB6V0xSZDE2aVZvOHFBa2NuNUwwSDhqM1E3U0RXeERqWGNyYkZUU0lyY25RTXBSMXBlNkdxMW1BQlpScw?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:20.620534+00:00"
+  },
+  "63c69f8ab026bd": {
+    "summary": "DraculaN season 8 brings CS2 action to Bucharest with a $50,000 prize pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Notebookcheck (via Google News (Notebookcheck)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWhYZ2htR1l2QWIyZkRsTDAyc3oyR08zbU1lT1VBSmtaRms5LVNSTUpOeFRJR3hSWF9ucFVSY2dpbDl1RnFKWHJiNGkxNXJ1enN6X0hZUVlLLUlQcXdHUmxHTnhtOGtXZzFOQ2pmbGdfWGRJWG9USEdhZk1XcFg1b0J5SFJoMUstR0w5WmNSVWU0a1dkZ3VZRjcyWUg1c1JvNmtyRWZKT3VXanhPYzZ1Qno2RWpRTmEwaVE?oc=5&hl=en-ID&gl=ID&ceid=ID:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T01:04:20.799428+00:00"
   }
 }

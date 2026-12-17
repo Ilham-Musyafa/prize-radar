@@ -22,6 +22,7 @@ from dateutil import parser as dateparser
 BASE_DIR = Path(__file__).resolve().parent
 RAW_WEB_PATH = BASE_DIR / "raw_web.json"
 RAW_X_PATH = BASE_DIR / "raw_x.json"
+RAW_SEARCH_PATH = BASE_DIR / "raw_search.json"
 HISTORY_PATH = BASE_DIR / "history.json"
 DATA_JSON_PATH = BASE_DIR / "data.json"
 DATA_JS_PATH = BASE_DIR / "data.js"
@@ -325,7 +326,7 @@ def make_stable_id(url: str, title: str) -> str:
     return hashlib.sha1(base.encode("utf-8")).hexdigest()[:14]
 
 
-def normalize_web_item(raw: dict[str, Any]) -> dict[str, Any] | None:
+def normalize_web_item(raw: dict[str, Any], source_label: str = "Web") -> dict[str, Any] | None:
     title = (raw.get("title") or "").strip()
     url = (raw.get("url") or "").strip()
     if not title or not url:
@@ -377,8 +378,8 @@ def normalize_web_item(raw: dict[str, Any]) -> dict[str, Any] | None:
         "url": url,
         "canonical_url": canonicalize_url(url),
         "organizer": raw.get("organizer") or raw.get("source_site") or "",
-        "platform": raw.get("source_site") or "Web",
-        "sources": ["Web"],
+        "platform": raw.get("source_site") or source_label,
+        "sources": [source_label],
         "x_url": None,
         "description": desc[:320],
         "tags": (raw.get("tags") or [])[:6],
@@ -624,14 +625,21 @@ def load_active_x_fallback() -> list[dict[str, Any]]:
 def process() -> dict[str, Any]:
     web_raw = []
     x_raw = []
+    search_raw = []
     web_fetched_at = None
     x_fetched_at = None
+    search_fetched_at = None
     x_auth_required = False
 
     if RAW_WEB_PATH.exists():
         w_data = json.loads(RAW_WEB_PATH.read_text(encoding="utf-8"))
         web_raw = w_data.get("items") or []
         web_fetched_at = w_data.get("fetched_at")
+
+    if RAW_SEARCH_PATH.exists():
+        s_data = json.loads(RAW_SEARCH_PATH.read_text(encoding="utf-8"))
+        search_raw = s_data.get("items") or []
+        search_fetched_at = s_data.get("fetched_at")
 
     if RAW_X_PATH.exists():
         x_data = json.loads(RAW_X_PATH.read_text(encoding="utf-8"))
@@ -641,7 +649,12 @@ def process() -> dict[str, Any]:
 
     normalized: list[dict[str, Any]] = []
     for r in web_raw:
-        item = normalize_web_item(r)
+        item = normalize_web_item(r, source_label="Web")
+        if item:
+            normalized.append(item)
+
+    for r in search_raw:
+        item = normalize_web_item(r, source_label="Search")
         if item:
             normalized.append(item)
 
@@ -682,8 +695,10 @@ def process() -> dict[str, Any]:
             "total_prize_usd": total_prize_usd,
             "by_category": cat_counts,
             "raw_web_count": len(web_raw),
+            "raw_search_count": len(search_raw),
             "raw_x_count": len(x_raw) if x_raw else preserved_x_count,
             "web_fetched_at": web_fetched_at,
+            "search_fetched_at": search_fetched_at,
             "x_fetched_at": x_fetched_at,
             "x_auth_required": x_auth_required,
             "x_preserved_from_prev": preserved_x_count,

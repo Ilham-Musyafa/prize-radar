@@ -338,6 +338,20 @@ def extract_generic_landing(url: str) -> dict[str, Any]:
 def detect_prize_type(item: dict[str, Any], text: str) -> str:
     prize_blob = f"{item.get('prize_display', '')} {item.get('platform', '')}".lower()
     full_blob = f"{prize_blob} {text}".lower()
+
+    # Explicitly flag non-cash / credit-only prizes (e.g. ForgeHacks, Ryze Hacks, Zyrelyx)
+    if any(
+        k in full_blob
+        for k in (
+            "this is not a cash prize",
+            "cash portion is $0",
+            "total value includes non-cash items",
+            "allocated as live enterprise infrastructure",
+            "non-cash prizes",
+        )
+    ):
+        return "Credits/Grants"
+
     has_token = (
         any(k in prize_blob for k in ("usdc", "usdt", "usdg", "pyusd", " sol", " eth", "superteam"))
         or bool(re.search(r"\b\d[\d,]*\s*(?:usdc|usdt|usdg|sol|eth)\b", full_blob))

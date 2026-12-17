@@ -4,3 +4,4 @@ __pycache__/
 .chrome-profile/
 raw_web.json
 raw_x.json
+raw_search.json

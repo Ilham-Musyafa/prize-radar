@@ -1391,6 +1391,13 @@
         </button>
 
         <div class="secondary-filters" id="secondary-filters">
+          <select id="prize-type-filter" class="sort-select" aria-label="Filter berdasarkan tipe hadiah">
+            <option value="all">Hadiah: Semua</option>
+            <option value="cash-token">Cash &amp; Token Murni</option>
+            <option value="Cash + Credits">Cash + Credits</option>
+            <option value="Credits/Grants">Credits / Grants</option>
+          </select>
+
           <select id="difficulty-filter" class="sort-select" aria-label="Filter berdasarkan tingkat kesulitan">
             <option value="all">Kesulitan: Semua</option>
             <option value="Easy">Easy (Pemula)</option>
@@ -1629,6 +1636,7 @@
         onlyNew: false,
         onlyTarget: false,
         showHidden: false,
+        prizeTypeFilter: "all",
         difficultyFilter: "all",
         deadlineFilter: "all",
         query: "",
@@ -1652,6 +1660,7 @@
       const elEmpty = document.getElementById("empty-state");
       const elStatus = document.getElementById("status-announcer");
       const elSearch = document.getElementById("search-input");
+      const elPrizeTypeFilter = document.getElementById("prize-type-filter");
       const elDifficultyFilter = document.getElementById("difficulty-filter");
       const elDeadlineFilter = document.getElementById("deadline-filter");
       const elSort = document.getElementById("sort-select");
@@ -1998,6 +2007,14 @@
           if (state.onlyTarget && !["Target", "On Progress"].includes(uSt)) return false;
           if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
+          if (state.prizeTypeFilter !== "all") {
+            const pt = (item.details && item.details.prize_type) || "Cash";
+            if (state.prizeTypeFilter === "cash-token") {
+              if (pt !== "Cash" && pt !== "Token/Crypto") return false;
+            } else if (pt !== state.prizeTypeFilter) {
+              return false;
+            }
+          }
           if (state.difficultyFilter !== "all") {
             const diff = item.difficulty || (item.details && item.details.difficulty) || "Medium";
             if (diff !== state.difficultyFilter) return false;
@@ -2188,6 +2205,7 @@
       });
 
       elSearch.addEventListener("input", () => { state.query = elSearch.value; applyView(); });
+      elPrizeTypeFilter.addEventListener("change", () => { state.prizeTypeFilter = elPrizeTypeFilter.value; applyView(); });
       elDifficultyFilter.addEventListener("change", () => { state.difficultyFilter = elDifficultyFilter.value; applyView(); });
       elDeadlineFilter.addEventListener("change", () => { state.deadlineFilter = elDeadlineFilter.value; applyView(); });
       elSort.addEventListener("change", () => { state.sort = elSort.value; applyView(); });

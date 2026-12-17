@@ -1,0 +1,339 @@
+"""
+Jalur C — Prize Radar Search Discovery (fetch_search.py)
+Discovers global USD competitions hosted on company blogs, Luma, Devfolio, Taikai,
+HackerEarth, and independent AI video/crypto contest pages using:
+  1. Google News RSS (free, no API key, no CAPTCHA, recent 14-21 days)
+  2. DuckDuckGo Web Search via ddgs (free, no API key, site: & keyword discovery)
+
+Outputs raw_search.json.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from typing import Any
+from urllib.parse import quote, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+from dateutil import parser as dateparser
+
+BASE_DIR = Path(__file__).resolve().parent
+RAW_SEARCH_PATH = BASE_DIR / "raw_search.json"
+
+NOW_UTC = datetime.now(timezone.utc)
+
+GOOGLE_NEWS_QUERIES = [
+    {
+        "name": "gnews_ai",
+        "label": "Google News: AI Hackathons",
+        "default_category": "AI Build",
+        "query": '("AI hackathon" OR "AI buildathon" OR "agent hackathon") ("$" OR "prize" OR "prizes") when:14d',
+    },
+    {
+        "name": "gnews_video",
+        "label": "Google News: AI Video Contests",
+        "default_category": "Video Contest",
+        "query": '("AI film contest" OR "AI video contest" OR "AI video challenge" OR "AI film festival") ("$" OR "prize" OR "awards") when:21d',
+    },
+    {
+        "name": "gnews_crypto",
+        "label": "Google News: Crypto & Web3 Hackathons",
+        "default_category": "Crypto",
+        "query": '("Web3 hackathon" OR "Solana hackathon" OR "Ethereum hackathon" OR "blockchain hackathon") ("$" OR "prize pool") when:14d',
+    },
+]
+
+DDG_QUERIES = [
+    {
+        "name": "ddg_luma",
+        "label": "Search: Luma Hackathons",
+        "default_category": "AI Build",
+        "query": 'site:lu.ma ("hackathon" OR "buildathon") ("$" OR "prize") 2026 OR 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_devfolio",
+        "label": "Search: Devfolio Hackathons",
+        "default_category": "AI Build",
+        "query": 'site:devfolio.co "hackathon" ("$" OR "USD" OR "USDC") 2026 OR 2027',
+        "max_results": 12,
+    },
+    {
+        "name": "ddg_taikai",
+        "label": "Search: Taikai Hackathons",
+        "default_category": "Crypto",
+        "query": 'site:taikai.network "hackathon" ("$" OR "USDC" OR "USD") 2026 OR 2027',
+        "max_results": 12,
+    },
+    {
+        "name": "ddg_hackerearth",
+        "label": "Search: HackerEarth Challenges",
+        "default_category": "AI Build",
+        "query": 'site:hackerearth.com/challenges ("hackathon" OR "AI") ("$" OR "USD") 2026 OR 2027',
+        "max_results": 12,
+    },
+    {
+        "name": "ddg_video_contests",
+        "label": "Search: Global AI Video Contests",
+        "default_category": "Video Contest",
+        "query": '("AI video contest" OR "AI film contest" OR "AI video challenge") ("prize pool" OR "$") ("submit" OR "register" OR "open") 2026 OR 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_global_ai",
+        "label": "Search: Independent AI Hackathons",
+        "default_category": "AI Build",
+        "query": '("AI hackathon" OR "AI buildathon") ("prize pool" OR "in prizes") ("register" OR "submissions") 2026 OR 2027',
+        "max_results": 15,
+    },
+]
+
+SKIP_SEARCH_DOMAINS = (
+    "youtube.com",
+    "youtu.be",
+    "linkedin.com",
+    "facebook.com",
+    "instagram.com",
+    "tiktok.com",
+    "reddit.com",
+    "wikipedia.org",
+    "medium.com",
+)
+
+NOISE_TITLE_PATTERNS = (
+    r"\b(?:how\s+to\s+win|tips\s+for|guide\s+to|what\s+is\s+a\s+hackathon)\b",
+    r"\b(?:winners?\s+announced|named\s+winners?|took\s+home|wins\s+\$|won\s+\$|recap|highlights\s+from)\b",
+    r"\b(?:top\s+\d+\s+hackathons?|best\s+\d+\s+hackathons?|list\s+of\s+hackathons?)\b",
+    # Directory / roundup / listicle articles (not a single competition page)
+    r"\b(?:best\s+ai\s+film\s+festivals|every\s+ai\s+video\s+contest|where\s+to\s+submit|definitive\s+ranking|\d+\s+open\s+calls|\d+\s+no-?fee\s+calls|\d+\s+opportunities|festival\s+deadlines|open\s+calls\s+202\d)\b",
+    # Non-tech esports, gambling, sports, referral/trading promos, or ended contests
+    r"\b(?:pubg|cs2|iem\s+beijing|call\s+of\s+duty|iron\s+gauntlet|wpt\s+prime|poker|solitaire\s+clash|8\s+ball\s+strike|hoosier\s+racing|all\s+star\s+match|referral\s+rush|trading\s+campaign|silver\s+will\s+be\s+worth|dementia\s+support|higgsfield\s+talent\s+contest)\b",
+)
+
+REQUIRED_TOPIC_RE = re.compile(
+    r"\b(hackathon|buildathon|ai\s+film|ai\s+video|video\s+contest|video\s+challenge|"
+    r"film\s+contest|film\s+challenge|ai\s+challenge|ai\s+competition|developer\s+challenge|"
+    r"web3\s+bounty|solana\s+bounty|crypto\s+bounty|coding\s+challenge|agent\s+challenge)\b",
+    flags=re.I,
+)
+
+
+def clean_text(text: str | None) -> str:
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", BeautifulSoup(str(text), "html.parser").get_text(" ", strip=True)).strip()
+
+
+def is_noise_search_item(title: str, snippet: str, url: str) -> bool:
+    host = (urlparse(url).netloc or "").lower().removeprefix("www.")
+    if any(host.endswith(d) for d in SKIP_SEARCH_DOMAINS):
+        return True
+    blob = f"{title} {snippet}".lower()
+    if not REQUIRED_TOPIC_RE.search(blob):
+        return True
+    for pat in NOISE_TITLE_PATTERNS:
+        if re.search(pat, blob, flags=re.I):
+            return True
+    # Reject clearly old-year-only articles (2020-2025 without 2026/2027)
+    if re.search(r"\b202[0-5]\b", blob) and not re.search(r"\b202[6-7]\b", blob):
+        return True
+    # Must mention a prize amount in $ / USD / USDC / USDT / SOL / ETH
+    if not re.search(r"(\$\s*[\d,]+|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", blob, flags=re.I):
+        return True
+    return False
+
+
+def guess_platform(url: str, fallback_label: str) -> str:
+    host = (urlparse(url).netloc or "").lower().removeprefix("www.")
+    mapping = {
+        "lu.ma": "Luma",
+        "luma.com": "Luma",
+        "devfolio.co": "Devfolio",
+        "taikai.network": "Taikai",
+        "hackerearth.com": "HackerEarth",
+        "devpost.com": "Devpost",
+        "dorahacks.io": "DoraHacks",
+        "kaggle.com": "Kaggle",
+        "news.google.com": "Google News",
+    }
+    for k, v in mapping.items():
+        if host == k or host.endswith("." + k):
+            return v
+    return host or fallback_label
+
+
+def extract_deadline_hint(text: str) -> str | None:
+    patterns = [
+        r"(?:deadline|ends?|closes?|due|until|through|by)\s*[:\-]?\s*([A-Z][a-z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)?,?\s*202[6-7])",
+        r"([A-Z][a-z]{2,8}\s+\d{1,2}\s*[-–]\s*(?:[A-Z][a-z]{2,8}\s+)?\d{1,2},?\s*202[6-7])",
+    ]
+    for pat in patterns:
+        m = re.search(pat, text, flags=re.I)
+        if m:
+            try:
+                part = re.split(r"[-–]", m.group(1))[-1].strip()
+                dt = dateparser.parse(part, fuzzy=True)
+                if dt:
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt >= NOW_UTC:
+                        return dt.replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+            except Exception:
+                continue
+    return None
+
+
+def fetch_google_news() -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    summary: dict[str, Any] = {}
+    seen_urls: set[str] = set()
+
+    for q in GOOGLE_NEWS_QUERIES:
+        rss_url = (
+            "https://news.google.com/rss/search?q="
+            f"{quote(q['query'], safe='')}&hl=en-US&gl=US&ceid=US:en"
+        )
+        q_count = 0
+        try:
+            resp = requests.get(rss_url, headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
+            resp.raise_for_status()
+            root = ET.fromstring(resp.content)
+            for node in root.findall(".//item")[:25]:
+                title = clean_text(node.findtext("title"))
+                # Strip trailing " - Publisher Name" from Google News titles
+                source_el = node.find("source")
+                publisher = clean_text(source_el.text) if source_el is not None else "Google News"
+                if " - " in title and publisher and title.endswith(publisher):
+                    title = title[: -(len(publisher) + 3)].strip()
+                link = (node.findtext("link") or "").strip()
+                desc = clean_text(node.findtext("description"))
+                pub_raw = node.findtext("pubDate") or ""
+                posted_at = NOW_UTC.isoformat()
+                if pub_raw:
+                    try:
+                        pdt = parsedate_to_datetime(pub_raw)
+                        if pdt.tzinfo is None:
+                            pdt = pdt.replace(tzinfo=timezone.utc)
+                        posted_at = pdt.isoformat()
+                    except Exception:
+                        pass
+
+                if not link or link in seen_urls:
+                    continue
+                if is_noise_search_item(title, desc, link):
+                    continue
+                seen_urls.add(link)
+                prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", f"{title} {desc}", re.I)
+                items.append({
+                    "source_type": "Search",
+                    "source_site": f"Google News ({publisher})",
+                    "title": title[:130],
+                    "url": link,
+                    "prize_raw": prize_m.group(1) if prize_m else "",
+                    "prize_usd": None,
+                    "currency": "USD",
+                    "deadline_iso": extract_deadline_hint(f"{title} {desc}"),
+                    "deadline_raw": "",
+                    "status": "open",
+                    "organizer": publisher,
+                    "description": desc[:340],
+                    "tags": ["Google News", q["default_category"]],
+                    "default_category": q["default_category"],
+                    "posted_at": posted_at,
+                    "location": "Online",
+                })
+                q_count += 1
+            summary[q["name"]] = {"count": q_count, "status": "ok"}
+            print(f"  [OK] {q['label']}: {q_count} items")
+        except Exception as exc:
+            summary[q["name"]] = {"count": 0, "status": f"error: {exc}"}
+            print(f"  [ERR] {q['label']}: {exc}")
+        time.sleep(1.0)
+
+    return items, summary
+
+
+def fetch_ddg_search() -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    summary: dict[str, Any] = {}
+    seen_urls: set[str] = set()
+
+    try:
+        from ddgs import DDGS
+    except ImportError:
+        print("  [WARN] ddgs package not installed; skipping DuckDuckGo search.")
+        return items, {"ddgs": {"count": 0, "status": "missing_dependency"}}
+
+    for q in DDG_QUERIES:
+        q_count = 0
+        try:
+            with DDGS() as ddgs:
+                results = list(ddgs.text(q["query"], max_results=q.get("max_results", 12), timelimit="m"))
+            for r in results:
+                title = clean_text(r.get("title"))
+                url = (r.get("href") or r.get("link") or "").strip()
+                body = clean_text(r.get("body") or r.get("snippet"))
+                if not url or url in seen_urls or not title:
+                    continue
+                if is_noise_search_item(title, body, url):
+                    continue
+                seen_urls.add(url)
+                platform = guess_platform(url, q["label"])
+                prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", f"{title} {body}", re.I)
+                items.append({
+                    "source_type": "Search",
+                    "source_site": platform,
+                    "title": title[:130],
+                    "url": url,
+                    "prize_raw": prize_m.group(1) if prize_m else "",
+                    "prize_usd": None,
+                    "currency": "USD",
+                    "deadline_iso": extract_deadline_hint(f"{title} {body}"),
+                    "deadline_raw": "",
+                    "status": "open",
+                    "organizer": platform,
+                    "description": body[:340],
+                    "tags": ["Web Search", platform, q["default_category"]],
+                    "default_category": q["default_category"],
+                    "posted_at": NOW_UTC.isoformat(),
+                    "location": "Online",
+                })
+                q_count += 1
+            summary[q["name"]] = {"count": q_count, "status": "ok"}
+            print(f"  [OK] {q['label']}: {q_count} items")
+        except Exception as exc:
+            summary[q["name"]] = {"count": 0, "status": f"error: {exc}"}
+            print(f"  [ERR] {q['label']}: {exc}")
+        time.sleep(1.5)
+
+    return items, summary
+
+
+def run_all() -> dict[str, Any]:
+    print("[Jalur C] Starting Google News RSS + Web Search Discovery...")
+    g_items, g_sum = fetch_google_news()
+    d_items, d_sum = fetch_ddg_search()
+
+    all_items = g_items + d_items
+    summary = {**g_sum, **d_sum}
+
+    output = {
+        "fetched_at": NOW_UTC.isoformat(),
+        "total_raw": len(all_items),
+        "sources_summary": summary,
+        "items": all_items,
+    }
+    RAW_SEARCH_PATH.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[Jalur C] Saved {len(all_items)} raw search items -> {RAW_SEARCH_PATH.name}")
+    return output
+
+
+if __name__ == "__main__":
+    run_all()
