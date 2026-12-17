@@ -75,8 +75,8 @@ SPAM_OR_INACTIVE_PATTERNS = [
     r"\b(?:weekly\s+digest|top\s+\d+\s+hackathons?|few\s+more\s+for\s+the\s+\w+\s+hack\s+list|\d+\s+web3\s+opportunities|\d+\s+creator\s+opportunities|three\s+doors\s+left|closing\s+this\s+week\s*:|worth\s+shipping\s+in\s+right\s+now|looking\s+for\s+a\s+way\s+into\s+web3)\b",
     # Local non-global regional/in-person-only contests & meetups
     r"\b(?:high\s+school\s+students\s+in\s+connecticut|teen\s+safe\s+driving\s+video\s+contest|builder\s+meetup\s+shanghai|media\s+partner\s+for\s+the)\b",
-    # Generic landing-page CTA headings, guide articles & archived old-year challenges
-    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b|\bhow[\s-]+to[\s-]+get\b|funding\s+for\s+indie\s+developers.*program\s+faqs",
+    # Generic landing-page CTA headings, guide articles, market reports & archived old-year challenges
+    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b|\bhow[\s-]+to[\s-]+get\b|funding\s+for\s+indie\s+developers.*program\s+faqs|\bmarket\s+worth\b|marketsandmarkets",
 ]
 
 MAX_REALISTIC_PRIZE_USD = 25_000_000.0  # Reject obvious fake/spam prize numbers like $15B
@@ -104,6 +104,23 @@ GAMEDEV_KEYWORDS = [
     "game contest", "game competition", "game challenge",
 ]
 
+DEV_BOUNTY_KEYWORDS = [
+    "algora", "opire", "issuehunt", "open source bounty", "github bounty",
+    "pr bounty", "issue bounty", "open pr bounty",
+]
+
+SECURITY_KEYWORDS = [
+    "red teaming", "red-teaming", "jailbreak", "audit competition", "audit contest",
+    "security audit", "smart contract audit", "bug bounty", "capture the flag",
+    "code4rena", "sherlock", "cantina", "immunefi", "gray swan", "hats finance",
+]
+
+WRITING_KEYWORDS = [
+    "writing contest", "blogging contest", "technical writing", "essay contest",
+    "forecasting tournament", "metaculus", "hackernoon", "hashnode", "dev.to",
+    "write a twitter thread", "deep dive into", "article contest",
+]
+
 CRYPTO_KEYWORDS = [
     "solana", "ethereum", "web3", "defi", "onchain", "on-chain", "blockchain",
     "smart contract", "superteam", "dorahacks", "ethglobal", "colosseum",
@@ -113,7 +130,16 @@ CRYPTO_KEYWORDS = [
     "nft", "dao", "dapp", "bounty", "protocol",
 ]
 
-VALID_CATEGORIES = ("AI Build", "Video Contest", "Crypto", "Grants", "Game Dev")
+VALID_CATEGORIES = (
+    "AI Build",
+    "Video Contest",
+    "Crypto",
+    "Grants",
+    "Game Dev",
+    "Dev Bounties",
+    "Security",
+    "Writing",
+)
 
 STOPWORDS = {
     "the", "and", "for", "with", "from", "this", "that", "your", "our", "are",
@@ -203,7 +229,26 @@ def classify_category(title: str, description: str, tags: list[str], source_site
     tags_low = [t.lower() for t in tags]
     blob = f" {title} {description} {' '.join(tags)} {source_site} ".lower()
 
-    # 1. Strong Grants signals (check before Crypto so Web3/Solana grants land in Grants)
+    # 1. Strong Open Source Dev Bounties signals (by platform first)
+    if source_site in ("Algora / GitHub", "Algora", "Opire", "IssueHunt"):
+        return "Dev Bounties"
+
+    # 2. Strong Security / Audit / Red Teaming signals
+    if source_site in ("Sherlock", "Code4rena", "Cantina", "Immunefi", "Gray Swan"):
+        return "Security"
+    if any(kw in blob for kw in SECURITY_KEYWORDS) or re.search(r"\bctf\b", title_low):
+        return "Security"
+
+    if any(kw in blob for kw in DEV_BOUNTY_KEYWORDS):
+        return "Dev Bounties"
+
+    # 3. Strong Writing / Forecasting Contest signals
+    if source_site in ("DEV.to", "HackerNoon", "Hashnode", "Metaculus"):
+        return "Writing"
+    if any(kw in blob for kw in WRITING_KEYWORDS):
+        return "Writing"
+
+    # 4. Strong Grants signals (check before Crypto so Web3/Solana grants land in Grants)
     if source_site in ("Superteam Grants", "Questbook", "Gitcoin Grants"):
         return "Grants"
     if any(kw in blob for kw in GRANT_KEYWORDS):
@@ -211,7 +256,7 @@ def classify_category(title: str, description: str, tags: list[str], source_site
     if re.search(r"\bgrants?\b", title_low) and not re.search(r"\b(hackathon|buildathon)\b", title_low):
         return "Grants"
 
-    # 2. Strong Game Dev signals
+    # 5. Strong Game Dev signals
     if source_site in ("itch.io", "GameDev.js"):
         return "Game Dev"
     if any(kw in blob for kw in GAMEDEV_KEYWORDS):
@@ -219,7 +264,7 @@ def classify_category(title: str, description: str, tags: list[str], source_site
     if "gaming" in tags_low and source_site != "Kaggle":
         return "Game Dev"
 
-    # 3. Strong Video Contest signals
+    # 6. Strong Video Contest signals
     if source_site in ("Higgsfield", "Runway"):
         return "Video Contest"
     if any(kw in blob for kw in VIDEO_KEYWORDS):
@@ -228,7 +273,7 @@ def classify_category(title: str, description: str, tags: list[str], source_site
             return "AI Build"
         return "Video Contest"
 
-    # 4. Strong Crypto signals
+    # 7. Strong Crypto signals
     if source_site in ("Superteam Earn", "ETHGlobal", "Colosseum"):
         return "Crypto"
     if any(kw in blob for kw in CRYPTO_KEYWORDS):

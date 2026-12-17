@@ -1342,6 +1342,182 @@ def fetch_itch_jams(context: BrowserContext, max_detail_checks: int = 18) -> lis
     return items
 
 
+# ---------------------------------------------------------------------------
+# 11. GITHUB OPEN SOURCE BOUNTIES (Algora via GitHub Search API — Cash per PR)
+# ---------------------------------------------------------------------------
+def fetch_github_bounties(max_items: int = 15) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    q = 'is:issue is:open "💎 Bounty" "algora.io" -label:"💰 Rewarded"'
+    url = f"https://api.github.com/search/issues?q={requests.utils.quote(q)}&sort=updated&order=desc&per_page=25"
+    resp = requests.get(
+        url,
+        headers={**HTTP_HEADERS, "Accept": "application/vnd.github+json"},
+        timeout=20,
+    )
+    if resp.status_code != 200:
+        return items
+
+    for it in (resp.json().get("items") or []):
+        if len(items) >= max_items:
+            break
+        issue_url = (it.get("html_url") or "").strip()
+        if not issue_url or issue_url in seen_urls:
+            continue
+        if any(skip in issue_url.lower() for skip in ("e2e-verify", "bounty-plaza", "test-bounty")):
+            continue
+
+        title = (it.get("title") or "").strip()
+        body = (it.get("body") or "")[:1500]
+        labels = [str(l.get("name") or "") for l in (it.get("labels") or [])]
+        if any("rewarded" in l.lower() or "paid" in l.lower() or "closed" in l.lower() for l in labels):
+            continue
+
+        blob = f"{title} {' '.join(labels)} {body}"
+        m = re.search(r"\$\s*([\d,]+(?:\.\d+)?)", blob)
+        if not m:
+            continue
+        try:
+            amt = float(m.group(1).replace(",", ""))
+        except ValueError:
+            continue
+        if amt < 100 or amt > 100_000:
+            continue
+
+        repo_path = "/".join(issue_url.split("/")[3:5]) if len(issue_url.split("/")) >= 5 else "GitHub"
+        seen_urls.add(issue_url)
+        items.append(
+            make_item(
+                source_site="Algora / GitHub",
+                title=f"{title} ({repo_path})",
+                url=issue_url,
+                prize_raw=f"${amt:,.0f}",
+                prize_usd=amt,
+                currency="USD",
+                deadline_iso=None,
+                deadline_raw="Open PR Bounty",
+                status="open",
+                organizer=repo_path,
+                description=re.sub(r"\s+", " ", body)[:300],
+                tags=["Dev Bounties", "Open Source", "Algora", *labels[:3]],
+                default_category="Dev Bounties",
+                posted_at=it.get("created_at"),
+                location="Online",
+            )
+        )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 12. DEV.TO CHALLENGES (Live Cash-Prize Writing & Dev Challenges)
+# ---------------------------------------------------------------------------
+def fetch_devto_challenges() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    resp = requests.get("https://dev.to/challenges", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    for a in soup.select('a[href*="/challenges/"]'):
+        card_text = " ".join(a.get_text(" ", strip=True).split())
+        if "live" not in card_text.lower():
+            continue
+        href = (a.get("href") or "").strip()
+        if not href:
+            continue
+        full_url = f"https://dev.to{href}" if href.startswith("/") else href
+        if full_url in seen_urls:
+            continue
+        seen_urls.add(full_url)
+
+        try:
+            dr = requests.get(full_url, headers=HTTP_HEADERS, timeout=15)
+            if dr.status_code != 200:
+                continue
+            dsoup = BeautifulSoup(dr.text, "html.parser")
+            h1 = dsoup.select_one("h1")
+            title = h1.get_text(" ", strip=True) if h1 else card_text[:100]
+            main_el = dsoup.select_one("main, article, #main-content") or dsoup
+            page_text = " ".join(main_el.get_text(" ", strip=True).split())
+            prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?)", page_text)
+            if not prize_m:
+                continue
+            deadline_iso = None
+            dl_m = re.search(
+                r"(?:due|ends?|closes?|deadline|by|through|until)\s*[:\-]?\s*([A-Z][a-z]{2,8}\s+\d{1,2}(?:st|nd|rd|th)?,?\s*202[6-7])",
+                page_text,
+                flags=re.I,
+            )
+            if dl_m:
+                cand_iso = parse_date_iso(dl_m.group(1))
+                if cand_iso and cand_iso > NOW_UTC.isoformat():
+                    deadline_iso = cand_iso
+            items.append(
+                make_item(
+                    source_site="DEV.to",
+                    title=title,
+                    url=full_url,
+                    prize_raw=prize_m.group(1),
+                    deadline_iso=deadline_iso,
+                    deadline_raw=dl_m.group(1) if dl_m else "Live on DEV.to",
+                    status="open",
+                    organizer="DEV.to",
+                    description=card_text[:300],
+                    tags=["Writing", "DEV.to", "Developer Challenge"],
+                    default_category="Writing",
+                    location="Online",
+                )
+            )
+        except Exception:
+            continue
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 13. CANTINA SECURITY AUDIT COMPETITIONS (Direct HTML Scraper)
+# ---------------------------------------------------------------------------
+def fetch_cantina() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    resp = requests.get("https://cantina.xyz/competitions", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    for a in soup.select('a[href*="/competitions/"]'):
+        href = (a.get("href") or "").strip()
+        if not href:
+            continue
+        full_url = f"https://cantina.xyz{href}" if href.startswith("/") else href
+        if full_url in seen_urls:
+            continue
+        txt = " ".join(a.get_text(" ", strip=True).split())
+        low = txt.lower()
+        if any(w in low for w in ("ended", "reviewing", "completed", "judging")):
+            continue
+        prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?)", txt)
+        if not prize_m:
+            continue
+        seen_urls.add(full_url)
+        title = txt.split("$")[0].strip(" -–|") or "Cantina Security Competition"
+        items.append(
+            make_item(
+                source_site="Cantina",
+                title=title[:120],
+                url=full_url,
+                prize_raw=prize_m.group(1),
+                deadline_iso=None,
+                deadline_raw=txt[-80:],
+                status="open",
+                organizer="Cantina",
+                description=txt[:300],
+                tags=["Security", "Audit", "Cantina"],
+                default_category="Security",
+                location="Online",
+            )
+        )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -1353,6 +1529,9 @@ def run_all() -> dict[str, Any]:
         ("Devpost", fetch_devpost),
         ("Superteam Earn", fetch_superteam),
         ("Superteam Grants", fetch_superteam_grants),
+        ("Algora / GitHub Bounties", fetch_github_bounties),
+        ("DEV.to Challenges", fetch_devto_challenges),
+        ("Cantina Security", fetch_cantina),
         ("Sherlock", fetch_sherlock),
         ("Zindi", fetch_zindi),
         ("DrivenData", fetch_drivendata),
@@ -1376,6 +1555,16 @@ def run_all() -> dict[str, Any]:
                 ("Kaggle", lambda: fetch_kaggle(context)),
                 ("HeroX", lambda: fetch_herox(context, max_pages=8)),
                 ("Code4rena", lambda: fetch_code4rena(context)),
+                (
+                    "Immunefi",
+                    lambda: fetch_generic_dom(
+                        context,
+                        source_site="Immunefi",
+                        url="https://immunefi.com/audit-competitions/",
+                        default_category="Security",
+                        organizer="Immunefi",
+                    ),
+                ),
                 ("AIcrowd", lambda: fetch_aicrowd(context)),
                 ("Higgsfield", lambda: fetch_higgsfield(context)),
                 ("lablab.ai", lambda: fetch_lablab(context, max_events=20)),

@@ -474,6 +474,12 @@ def extract_deliverables(item: dict[str, Any], text: str) -> list[str]:
             delivs.append("Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub.")
         elif item.get("category") == "Game Dev":
             delivs.append("Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber.")
+        elif item.get("category") == "Dev Bounties":
+            delivs.append("Pull Request (PR) yang lolos review & test pada issue GitHub terkait.")
+        elif item.get("category") == "Security":
+            delivs.append("Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi.")
+        elif item.get("category") == "Writing":
+            delivs.append("Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes.")
         else:
             delivs.append("Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL.")
 
@@ -521,6 +527,9 @@ def build_indonesian_summary(item: dict[str, Any], prize_type: str, raw_text: st
         "Crypto": "kompetisi / bounty ekosistem Web3 & kripto",
         "Grants": "program dana hibah (grant) pengembangan proyek",
         "Game Dev": "game jam / kompetisi pengembangan game berhadiah",
+        "Dev Bounties": "bounty open-source berbayar per Pull Request / task",
+        "Security": "kompetisi audit keamanan / AI red teaming / CTF",
+        "Writing": "kontes penulisan teknis, tutorial developer, atau forecasting",
     }.get(cat, "kompetisi internasional")
 
     s1 = f"{title} adalah {cat_desc} yang diselenggarakan oleh {org} (via {platform}) dengan total hadiah {prize} ({prize_type})."
@@ -614,6 +623,12 @@ def estimate_difficulty(item: dict[str, Any], text: str) -> tuple[str, str]:
         reason = "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo)."
     elif cat == "Game Dev":
         reason = "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes."
+    elif cat == "Dev Bounties":
+        reason = "Tingkat lanjut: perlu memahami codebase open-source terkait dan mengirimkan Pull Request yang bersih serta teruji."
+    elif cat == "Security":
+        reason = "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi."
+    elif cat == "Writing":
+        reason = "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas."
     else:
         reason = "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
     return "Medium", reason

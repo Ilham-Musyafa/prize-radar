@@ -100,6 +100,33 @@ X_QUERIES = [
             '("$" OR "prize pool" OR "cash prize") -filter:replies lang:en'
         ),
     },
+    {
+        "name": "dev_bounties",
+        "label": "Query Open Source Dev Bounties",
+        "default_category": "Dev Bounties",
+        "query": (
+            '("algora.io" OR "opire.dev" OR "open source bounty" OR "github bounty" OR "PR bounty") '
+            '("$" OR "USD") -filter:replies lang:en'
+        ),
+    },
+    {
+        "name": "security",
+        "label": "Query AI Red Teaming & Security Audits",
+        "default_category": "Security",
+        "query": (
+            '("AI red teaming" OR "audit competition" OR "audit contest" OR "jailbreak challenge" OR from:code4rena OR from:sherlockdefi OR from:cantinaxyz OR from:immunefi) '
+            '("$" OR "USDC" OR "prize pool") -filter:replies lang:en'
+        ),
+    },
+    {
+        "name": "writing",
+        "label": "Query Technical Writing & Forecasting Contests",
+        "default_category": "Writing",
+        "query": (
+            '("writing contest" OR "blogging contest" OR "DEV challenge" OR "Hashnode" OR "HackerNoon" OR "Metaculus") '
+            '("$" OR "prize pool" OR "cash prize") -filter:replies lang:en'
+        ),
+    },
 ]
 
 EXTRACT_TWEETS_JS = """() => {

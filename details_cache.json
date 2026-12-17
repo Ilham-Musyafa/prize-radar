@@ -7005,5 +7005,314 @@
     "resolved_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR19UWThPUk5Tc0t1V3lGd2dtUGp4WTdBZDk4ZE5teHZSRU9kQnlDOWpCblZ3ZUdfbUUwb25LVFJyU242WVhpY3BLVUFQcjdKMlRYQ0JrS2JqQXB3WGRBREF0d253emdVZVRVeV9tcFhseG9CM0lpci1WeWtmNTk1R2wzcEpJb3lkT1ZfaGRDa0JZVTJ3dG5IUnY2YmJiOXdyXzNTRkg2Q1JjSXFHTlR3Ynhn?oc=5&hl=en-US&gl=US&ceid=US:en",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-17T15:54:24.166702+00:00"
+  },
+  "223896fc101bf5": {
+    "summary": "Postmark Challenge: Inbox Innovators adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh DEV.to (via DEV.to) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Postmark Challenge: Inbox Innovators - DEV Challenge — DEV Community\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Periode jadwal: Live on DEV.to",
+      "Winners announced: June 19, 2025"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://dev.to/challenges/postmark",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:36.666071+00:00"
+  },
+  "be7b467ca5a533": {
+    "summary": "Veritas AI International High School Hackathon | Free 48-Hour ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh highschoolhackathon.org (via highschoolhackathon.org) dengan total hadiah $75,000 (Cash). Fokus utama tantangan ini meliputi: \"Free 48-hour virtual AI hackathon for high school students worldwide, Nov 14â15, 2026. Win an AI internship and scholarships from a $75,000+ prize pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Top prize: an internship with a real AI team. See the prize â"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "runs March 6"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://highschoolhackathon.org/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:36.978276+00:00"
+  },
+  "b264f75dd11a7a": {
+    "summary": "GDDC Winter Game Jam - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-04 to 2027-01-18 hosted by Recnats. Welcome to the Winter GDDC Game Jam! The Theme Is: \"You don't know the rules until you break them\" Rules: - Yo\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "First place gets: $75 Second place gets: $45 Third place gets: $30"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Format tim (team of up to 5) — cek detail aturan anggota di halaman resmi."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/gddc-winter-game-jam",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:38.549858+00:00"
+  },
+  "1293d56e89cfa4": {
+    "summary": "GGJ in 2026 | Global Game Jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh globalgamejam.org (via globalgamejam.org) dengan total hadiah $140,000 (Cash). Fokus utama tantangan ini meliputi: \"Jan 27, 2026 · Turn financial hurdles into fun game mechanics and compete for a $140K prize pool to bring your vision to life. In this upcoming GGJ partner jam, we're loo\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $140,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://globalgamejam.org/2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:38.784531+00:00"
+  },
+  "b87acd9daa386e": {
+    "summary": "Game jam - EdenSpark - Open Source AI-assisted platform for ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh edenspark.io (via edenspark.io) dengan total hadiah $250,000 (Cash). Fokus utama tantangan ini meliputi: \"Unleash your creativity and bring your game ideas to life with our help\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $250,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://edenspark.io/en/gamejam",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:39.798704+00:00"
+  },
+  "f6561ff0ea9cc5": {
+    "summary": "AI Red Teaming Market worth $1.92 billion by 2031 - Exclusive Report by MarketsandMarkets™ adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh PR Newswire (via Google News (PR Newswire)) dengan total hadiah $2 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1FFb2hTOThZUzg2c1EzT09jZ1djdm1seW10b3h6QlZObHlKMTUxb3hXOEwwd3htY3Uzb2FBanRBTThTbHFmZ0M3OGIzN2dlNExpLW5oSWxXaHJxTnZVUnozYzhrX2c3bGppRjdqZmVNSzNVLWtVendBU0hwRUtvMzdWTTdGVG9RdUJuV0V1Q1FSeWVLVDBuMzhVRTNDMWN6bW9tWnJfd3V4WU13XzlrRlo0d3NFM3UzRVg3MUZLWGRXbGVwZVVmbWpBaTRHbGdKMzVRZ1E0TWZ0a2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:39.976370+00:00"
+  },
+  "b50dfa9cf0c322": {
+    "summary": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crypto Briefing (via Google News (Crypto Briefing)) dengan total hadiah $51,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $51,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RUTFFSExOa09qbXZMSE4xWEk2ODRuSkg4bjlXQ3N3Ni0zdUVyTjV6cXNlN0xRT0l6QUhVZ1IwNC1PNkF5R093UEQ4SFV0M3Q3YlpLcHpocjB4dURsSTdWcHdBRzhIZnpmdzZFZllhajRycGF5OVRoSg?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:40.138510+00:00"
+  },
+  "8cd41b90f7901c": {
+    "summary": "Low Handing Fruit Automation (SecureBananaLabs/bug-bounty) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $700 (Cash). Fokus utama tantangan ini meliputi: \"Automate Low Hanging fruit bug detection and issue creation recursively.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $700 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:42.694418+00:00"
+  },
+  "83f2089b6a36c6": {
+    "summary": "Pixel Art Creation with high Creative Thinking (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $780 (Cash). Fokus utama tantangan ini meliputi: \"Pixel Art Creation with high Creative Thinking #80\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $780 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:45.011513+00:00"
+  },
+  "1db524272ae886": {
+    "summary": "Technical Poem Generation and Content Creation (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $430 (Cash). Fokus utama tantangan ini meliputi: \"Technical Poem Generation and Content Creation #76\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $430 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:47.774311+00:00"
+  },
+  "f3575eb98ffa6c": {
+    "summary": "Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $750 (Cash). Fokus utama tantangan ini meliputi: \"Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB #30\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $750 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/30",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:49.763797+00:00"
+  },
+  "c598ea5c06c9ea": {
+    "summary": "[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpressure (UnsafeLabs/Bounty-Hunters) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh UnsafeLabs/Bounty-Hunters (via Algora / GitHub) dengan total hadiah $450 (Cash). Fokus utama tantangan ini meliputi: \"[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpressure #845\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu memahami codebase open-source terkait dan mengirimkan Pull Request yang bersih serta teruji.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $450 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/845",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:51.104792+00:00"
+  },
+  "7ba782a65ec0e1": {
+    "summary": "[BOUNTY] WearOS Support [$2340] (microg/GmsCore) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh microg/GmsCore (via Algora / GitHub) dengan total hadiah $2,340 (Cash). Fokus utama tantangan ini meliputi: \"[BOUNTY] WearOS Support [$2340] #2843\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu memahami codebase open-source terkait dan mengirimkan Pull Request yang bersih serta teruji.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,340 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Periode jadwal: Open PR Bounty"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://github.com/microg/GmsCore/issues/2843",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T18:06:52.707396+00:00"
   }
 }

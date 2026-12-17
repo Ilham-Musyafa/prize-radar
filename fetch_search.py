@@ -60,6 +60,18 @@ GOOGLE_NEWS_QUERIES = [
         "default_category": "Game Dev",
         "query": '("game jam" OR "game dev contest" OR "game development competition" OR "indie game contest" OR "game challenge") ("$" OR "prize pool" OR "cash prize") when:21d',
     },
+    {
+        "name": "gnews_security",
+        "label": "Google News: AI Red Teaming, Audits & CTFs",
+        "default_category": "Security",
+        "query": '("AI red teaming" OR "bug bounty competition" OR "audit competition" OR "security audit contest" OR "CTF" OR "jailbreak challenge") ("$" OR "prize pool") when:21d',
+    },
+    {
+        "name": "gnews_writing",
+        "label": "Google News: Tech Writing & Forecasting Contests",
+        "default_category": "Writing",
+        "query": '("writing contest" OR "blogging contest" OR "technical writing challenge" OR "forecasting tournament" OR "essay contest") ("$" OR "prize pool" OR "cash prize") (developer OR AI OR tech) when:21d',
+    },
 ]
 
 DDG_QUERIES = [
@@ -133,6 +145,27 @@ DDG_QUERIES = [
         "query": '("game jam" OR "game dev competition" OR "indie game contest" OR "game development challenge") "prize pool" "$" 2026 2027',
         "max_results": 15,
     },
+    {
+        "name": "ddg_dev_bounties",
+        "label": "Search: Open Source Dev Bounties",
+        "default_category": "Dev Bounties",
+        "query": '("open source bounty" OR "github bounty" OR "algora.io" OR "opire.dev") "$" 2026 2027',
+        "max_results": 12,
+    },
+    {
+        "name": "ddg_security_audits",
+        "label": "Search: AI Red Teaming & Security Audits",
+        "default_category": "Security",
+        "query": '("AI red teaming" OR "audit competition" OR "security audit contest" OR "Gray Swan" OR "Cantina" OR "Immunefi") "$" 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_writing_contests",
+        "label": "Search: Tech Writing & Forecasting Contests",
+        "default_category": "Writing",
+        "query": '("writing contest" OR "blogging contest" OR "DEV challenge" OR "Hashnode" OR "HackerNoon" OR "Metaculus tournament") "$" 2026 2027',
+        "max_results": 15,
+    },
 ]
 
 SKIP_SEARCH_DOMAINS = (
@@ -153,8 +186,8 @@ NOISE_TITLE_PATTERNS = (
     r"\b(?:top\s+\d+\s+hackathons?|best\s+\d+\s+hackathons?|list\s+of\s+hackathons?)\b",
     # Directory / roundup / listicle articles (not a single competition page)
     r"\b(?:best\s+ai\s+film\s+festivals|every\s+ai\s+video\s+contest|where\s+to\s+submit|definitive\s+ranking|\d+\s+open\s+calls|\d+\s+no-?fee\s+calls|\d+\s+opportunities|festival\s+deadlines|open\s+calls\s+202\d|\d+\s+open\s+\(|grants\s+for\s+developers:\s*\d+)\b",
-    # Non-tech esports, gambling, sports, referral/trading promos, or ended contests
-    r"\b(?:pubg|cs2|iem\s+beijing|call\s+of\s+duty|iron\s+gauntlet|wpt\s+prime|poker|solitaire\s+clash|8\s+ball\s+strike|hoosier\s+racing|all\s+star\s+match|referral\s+rush|trading\s+campaign|silver\s+will\s+be\s+worth|dementia\s+support|higgsfield\s+talent\s+contest|nobel\s+prize|booker\s+prize|turner\s+prize|earthshot\s+prize)\b",
+    # Non-tech esports, gambling, sports, referral/trading promos, market reports, or ended contests
+    r"\b(?:pubg|cs2|iem\s+beijing|call\s+of\s+duty|iron\s+gauntlet|wpt\s+prime|poker|solitaire\s+clash|8\s+ball\s+strike|hoosier\s+racing|all\s+star\s+match|referral\s+rush|trading\s+campaign|silver\s+will\s+be\s+worth|dementia\s+support|higgsfield\s+talent\s+contest|nobel\s+prize|booker\s+prize|turner\s+prize|earthshot\s+prize|market\s+worth|marketsandmarkets|exclusive\s+report)\b",
 )
 
 REQUIRED_TOPIC_RE = re.compile(
@@ -164,7 +197,10 @@ REQUIRED_TOPIC_RE = re.compile(
     r"developer\s+grant|ai\s+grant|builder\s+grant|ecosystem\s+grant|indie\s+game\s+grant|"
     r"game\s+dev\s+grant|micro-?grant|megagrants|grant\s+program|fellowship\s+program|"
     r"game\s+jam|gamejam|game\s+dev\s+contest|game\s+dev\s+competition|game\s+development\s+competition|"
-    r"indie\s+game\s+contest|game\s+challenge|gamedev\.js|unreal\s+engine\s+challenge|unity\s+grant)\b",
+    r"indie\s+game\s+contest|game\s+challenge|gamedev\.js|unreal\s+engine\s+challenge|unity\s+grant|"
+    r"open\s+source\s+bounty|github\s+bounty|algora|opire|pr\s+bounty|issue\s+bounty|"
+    r"red\s+teaming|audit\s+competition|audit\s+contest|bug\s+bounty|jailbreak\s+challenge|capture\s+the\s+flag|\bctf\b|cantina|immunefi|gray\s+swan|"
+    r"writing\s+contest|blogging\s+contest|technical\s+writing|essay\s+contest|forecasting\s+tournament|metaculus|dev\.to\s+challenge|hackernoon)\b",
     flags=re.I,
 )
 
@@ -209,6 +245,16 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "kaggle.com": "Kaggle",
         "itch.io": "itch.io",
         "gamedevjs.com": "GameDev.js",
+        "algora.io": "Algora",
+        "opire.dev": "Opire",
+        "github.com": "GitHub",
+        "cantina.xyz": "Cantina",
+        "immunefi.com": "Immunefi",
+        "grayswan.ai": "Gray Swan",
+        "dev.to": "DEV.to",
+        "hackernoon.com": "HackerNoon",
+        "hashnode.com": "Hashnode",
+        "metaculus.com": "Metaculus",
         "news.google.com": "Google News",
     }
     for k, v in mapping.items():
