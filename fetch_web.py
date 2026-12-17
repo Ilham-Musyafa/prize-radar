@@ -46,6 +46,23 @@ def clean_html(text: str | None) -> str:
     return BeautifulSoup(str(text), "html.parser").get_text(" ", strip=True)
 
 
+def parse_date_iso(date_str: str | None) -> str | None:
+    """Parse a single date string into an end-of-day UTC ISO timestamp."""
+    if not date_str:
+        return None
+    try:
+        dt = dateparser.parse(str(date_str).strip(), fuzzy=True)
+        if not dt:
+            return None
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        if dt.hour == 0 and dt.minute == 0 and dt.second == 0:
+            dt = dt.replace(hour=23, minute=59, second=59)
+        return dt.astimezone(timezone.utc).isoformat()
+    except Exception:
+        return None
+
+
 def parse_end_date_from_range(range_str: str | None) -> str | None:
     """Parse end date from strings like 'Oct 27 - Dec 22, 2026', 'Dec 01 - 31, 2026', or 'Nov 03, 2026 - Feb 01, 2027'."""
     if not range_str:
@@ -1518,6 +1535,116 @@ def fetch_cantina() -> list[dict[str, Any]]:
     return items
 
 
+# ---------------------------------------------------------------------------
+# 14. HACKLIST.IO (Direct SSR HTML Scraper — #discover Opportunities)
+# ---------------------------------------------------------------------------
+def fetch_hacklist() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    resp = requests.get("https://hacklist.io/", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    disc = soup.select_one("#discover")
+    if not disc:
+        return items
+
+    links = disc.select(
+        'a[href^="/hackathon/"], a[href^="/grant/"], a[href^="/bounty/"], a[href^="/program/"]'
+    )
+    for a in links:
+        href = (a.get("href") or "").strip()
+        if not href:
+            continue
+        full_url = f"https://hacklist.io{href}"
+        if full_url in seen_urls:
+            continue
+        seen_urls.add(full_url)
+
+        title = a.get_text(" ", strip=True)
+        if not title or title.lower() in ("hackathon name", "discover opportunities", "launch your hackathon"):
+            continue
+
+        card = a.find_parent("article") or a.find_parent("li") or a.parent.parent
+        parts = [s.strip() for s in card.stripped_strings if s.strip()]
+        full_text = " ".join(parts)
+
+        # Organizer is usually right after title (skipping "Spotlight" / 2-letter avatar initials)
+        organizer = "HackList"
+        try:
+            t_idx = parts.index(title)
+            for p in parts[t_idx + 1 : t_idx + 4]:
+                if p not in ("Spotlight", "Verified") and len(p) <= 60:
+                    organizer = p
+                    break
+        except ValueError:
+            pass
+
+        # Description is typically the longest text segment in the card
+        desc_candidates = [p for p in parts if len(p) >= 60]
+        description = desc_candidates[0][:340] if desc_candidates else full_text[:340]
+
+        # Extract prize string (segment before "Total prizes"/"Stipend" or regex fallback)
+        prize_raw = ""
+        for idx, p in enumerate(parts):
+            if p.lower() in ("total prizes", "stipend", "grant", "bounty") and idx > 0:
+                prize_raw = parts[idx - 1]
+                break
+        if not prize_raw:
+            pm = re.search(
+                r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT|ETH|SOL)\b)",
+                full_text,
+                flags=re.I,
+            )
+            prize_raw = pm.group(1) if pm else ""
+
+        # Extract deadline date (e.g. "Mar 31, 2027" / "Dec 17, 2026")
+        deadline_iso = None
+        deadline_raw = ""
+        for p in parts:
+            if re.match(r"^[A-Z][a-z]{2}\s+\d{1,2},\s*202[6-7]$", p):
+                deadline_raw = p
+                deadline_iso = parse_date_iso(p)
+                break
+
+        location = parts[-1] if parts else "Online"
+        # Skip purely in-person city events if not Online/Remote/Global/Hybrid
+        if location and not re.search(r"\b(online|remote|global|worldwide|hybrid|virtual)\b", f"{location} {full_text[:200]}", flags=re.I):
+            if re.search(r"\b(vienna|warsaw|london|paris|berlin|san francisco|new york|austin|bangalore|mumbai|tokyo)\b", f"{title} {location}", flags=re.I):
+                continue
+
+        if href.startswith("/grant/") or href.startswith("/program/") or "fellowship" in full_text.lower():
+            default_cat = "Grants"
+        elif href.startswith("/bounty/"):
+            default_cat = "Dev Bounties"
+        elif "web3" in [p.lower() for p in parts]:
+            default_cat = "Crypto"
+        else:
+            default_cat = "AI Build"
+
+        tags = ["HackList"]
+        for p in parts:
+            if p in ("Hackathon", "Program", "Grant", "Bounty", "AI", "Web3", "Fellowship", "Gaming", "Free to enter"):
+                tags.append(p)
+
+        items.append(
+            make_item(
+                source_site="HackList",
+                title=title,
+                url=full_url,
+                prize_raw=prize_raw,
+                deadline_iso=deadline_iso,
+                deadline_raw=deadline_raw,
+                status="open",
+                organizer=organizer,
+                description=description,
+                tags=tags,
+                default_category=default_cat,
+                location=location,
+            )
+        )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -1529,6 +1656,7 @@ def run_all() -> dict[str, Any]:
         ("Devpost", fetch_devpost),
         ("Superteam Earn", fetch_superteam),
         ("Superteam Grants", fetch_superteam_grants),
+        ("HackList", fetch_hacklist),
         ("Algora / GitHub Bounties", fetch_github_bounties),
         ("DEV.to Challenges", fetch_devto_challenges),
         ("Cantina Security", fetch_cantina),
@@ -1598,16 +1726,6 @@ def run_all() -> dict[str, Any]:
                         url="https://app.akindo.io/hackathons",
                         default_category="Crypto",
                         organizer="AKINDO",
-                    ),
-                ),
-                (
-                    "HackList",
-                    lambda: fetch_generic_dom(
-                        context,
-                        source_site="HackList",
-                        url="https://hacklist.io/",
-                        default_category="AI Build",
-                        organizer="HackList",
                     ),
                 ),
                 (

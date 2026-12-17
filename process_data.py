@@ -76,7 +76,7 @@ SPAM_OR_INACTIVE_PATTERNS = [
     # Local non-global regional/in-person-only contests & meetups
     r"\b(?:high\s+school\s+students\s+in\s+connecticut|teen\s+safe\s+driving\s+video\s+contest|builder\s+meetup\s+shanghai|media\s+partner\s+for\s+the)\b",
     # Generic landing-page CTA headings, guide articles, market reports & archived old-year challenges
-    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b|\bhow[\s-]+to[\s-]+get\b|funding\s+for\s+indie\s+developers.*program\s+faqs|\bmarket\s+worth\b|marketsandmarkets",
+    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon|hackathon\s+name)\b|\b202[0-4]\b|\bhow[\s-]+to[\s-]+get\b|funding\s+for\s+indie\s+developers.*program\s+faqs|\bmarket\s+worth\b|marketsandmarkets",
 ]
 
 MAX_REALISTIC_PRIZE_USD = 25_000_000.0  # Reject obvious fake/spam prize numbers like $15B
