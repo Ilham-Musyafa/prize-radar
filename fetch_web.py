@@ -129,46 +129,51 @@ def make_item(
 def fetch_devpost(max_pages: int = 14) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[int] = set()
-    for page in range(1, max_pages + 1):
-        url = (
-            "https://devpost.com/api/hackathons"
-            f"?open_to[]=public&status[]=open&status[]=upcoming&page={page}"
-        )
-        resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
-        resp.raise_for_status()
-        data = resp.json()
-        hacks = data.get("hackathons") or []
-        if not hacks:
-            break
-        for h in hacks:
-            hid = h.get("id")
-            if hid in seen_ids:
-                continue
-            seen_ids.add(hid)
-            open_state = (h.get("open_state") or "").lower()
-            if open_state not in ("open", "upcoming") or h.get("winners_announced"):
-                continue
-            prize_raw = clean_html(h.get("prize_amount"))
-            sub_dates = h.get("submission_period_dates") or ""
-            deadline_iso = parse_end_date_from_range(sub_dates)
-            themes = [t.get("name", "") for t in (h.get("themes") or []) if t.get("name")]
-            loc = (h.get("displayed_location") or {}).get("location", "Online")
-            items.append(
-                make_item(
-                    source_site="Devpost",
-                    title=h.get("title", ""),
-                    url=h.get("url", ""),
-                    prize_raw=prize_raw,
-                    deadline_iso=deadline_iso,
-                    deadline_raw=f"{sub_dates} ({h.get('time_left_to_submission', '')})".strip(),
-                    status=open_state,
-                    organizer=h.get("organization_name") or "Devpost",
-                    description=", ".join(themes),
-                    tags=themes,
-                    default_category="AI Build",
-                    location=loc,
-                )
+    queries = [
+        ("", max_pages, "AI Build"),
+        ("&themes[]=Gaming", 3, "Game Dev"),
+    ]
+    for extra_qs, pages, default_cat in queries:
+        for page in range(1, pages + 1):
+            url = (
+                "https://devpost.com/api/hackathons"
+                f"?open_to[]=public&status[]=open&status[]=upcoming{extra_qs}&page={page}"
             )
+            resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
+            resp.raise_for_status()
+            data = resp.json()
+            hacks = data.get("hackathons") or []
+            if not hacks:
+                break
+            for h in hacks:
+                hid = h.get("id")
+                if hid in seen_ids:
+                    continue
+                seen_ids.add(hid)
+                open_state = (h.get("open_state") or "").lower()
+                if open_state not in ("open", "upcoming") or h.get("winners_announced"):
+                    continue
+                prize_raw = clean_html(h.get("prize_amount"))
+                sub_dates = h.get("submission_period_dates") or ""
+                deadline_iso = parse_end_date_from_range(sub_dates)
+                themes = [t.get("name", "") for t in (h.get("themes") or []) if t.get("name")]
+                loc = (h.get("displayed_location") or {}).get("location", "Online")
+                items.append(
+                    make_item(
+                        source_site="Devpost",
+                        title=h.get("title", ""),
+                        url=h.get("url", ""),
+                        prize_raw=prize_raw,
+                        deadline_iso=deadline_iso,
+                        deadline_raw=f"{sub_dates} ({h.get('time_left_to_submission', '')})".strip(),
+                        status=open_state,
+                        organizer=h.get("organization_name") or "Devpost",
+                        description=", ".join(themes),
+                        tags=themes,
+                        default_category=default_cat,
+                        location=loc,
+                    )
+                )
     return items
 
 
@@ -227,6 +232,74 @@ def fetch_superteam() -> list[dict[str, Any]]:
                 )
         except Exception as exc:
             print(f"  [Superteam] endpoint warning: {exc}")
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 2A. SUPERTEAM GRANTS (Direct JSON API — Global & Indonesia-eligible USD Grants)
+# ---------------------------------------------------------------------------
+SUPERTEAM_FOREIGN_CHAPTERS = (
+    "vietnam", "thailand", "usa", "singapore", "balkan", "malaysia", "nigeria",
+    "germany", "uk", "india", "canada", "korea", "ireland", "georgia",
+    "netherlands", "spain", "japan", "brazil", "mexico", "turkey", "france",
+    "poland", "philippines", "uae", "dubai", "africa", "latam", "europe",
+    "kazakhstan", "australia", "ukraine", "argentina", "colombia", "pakistan",
+)
+
+
+def fetch_superteam_grants() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_slugs: set[str] = set()
+    url = "https://superteam.fun/api/grants?take=100"
+    resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    rows = resp.json()
+    if not isinstance(rows, list):
+        return items
+
+    for g in rows:
+        slug = str(g.get("slug") or "").strip()
+        if not slug or slug in seen_slugs:
+            continue
+        seen_slugs.add(slug)
+
+        title = (g.get("title") or "").strip()
+        sponsor = (g.get("sponsor") or {}).get("name") or "Superteam"
+        blob = f" {title} {sponsor} ".lower()
+
+        # Skip foreign country-specific regional grants (keep Global & Indonesia-eligible USD grants)
+        if any(re.search(rf"\b{re.escape(c)}\b", blob) for c in SUPERTEAM_FOREIGN_CHAPTERS):
+            continue
+
+        max_reward = g.get("maxReward") or 0
+        min_reward = g.get("minReward") or 0
+        if not isinstance(max_reward, (int, float)) or max_reward <= 0:
+            continue
+        token = (g.get("token") or "USDC").upper()
+        if min_reward and min_reward < max_reward:
+            prize_raw = f"{int(min_reward):,}–{int(max_reward):,} {token}"
+        else:
+            prize_raw = f"Up to {int(max_reward):,} {token}"
+
+        grant_url = f"https://superteam.fun/earn/grants/{slug}"
+        items.append(
+            make_item(
+                source_site="Superteam Grants",
+                title=title,
+                url=grant_url,
+                prize_raw=prize_raw,
+                prize_usd=float(max_reward) if token in ("USD", "USDC", "USDT", "USDG", "PYUSD") else None,
+                currency=token,
+                deadline_iso=None,
+                deadline_raw="Rolling / Open Grant",
+                status="open",
+                organizer=sponsor,
+                description=f"Open USD grant program by {sponsor} ({prize_raw}). Rolling applications via Superteam Earn.",
+                tags=["Grants", "Solana", token, "Rolling"],
+                default_category="Grants",
+                location="Online",
+            )
+        )
     return items
 
 
@@ -1161,6 +1234,114 @@ def fetch_generic_dom(
     return items
 
 
+# ---------------------------------------------------------------------------
+# 10. ITCH.IO PRIZE GAME JAMS (Playwright DOM + Detail Prize Verification)
+# ---------------------------------------------------------------------------
+def fetch_itch_jams(context: BrowserContext, max_detail_checks: int = 18) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    candidates: list[dict[str, str]] = []
+    seen_urls: set[str] = set()
+    page = context.new_page()
+    try:
+        for list_url in ("https://itch.io/jams/in-progress", "https://itch.io/jams/upcoming"):
+            try:
+                page.goto(list_url, wait_until="domcontentloaded", timeout=25000)
+                page.wait_for_timeout(1500)
+                rows = page.evaluate(
+                    """() => {
+                        const out = [];
+                        for (const cell of document.querySelectorAll('.jam_grid_widget .jam')) {
+                            const a = cell.querySelector('h3 a');
+                            if (!a) continue;
+                            const hostEl = cell.querySelector('.hosted_by a');
+                            const timeEl = cell.querySelector('.date_format, .countdown_row [title]');
+                            out.push({
+                                title: (a.innerText || '').trim(),
+                                url: a.href || '',
+                                host: hostEl ? (hostEl.innerText || '').trim() : 'itch.io',
+                                meta: (cell.innerText || '').replace(/\\s+/g, ' ').trim(),
+                                date_title: timeEl ? (timeEl.getAttribute('title') || timeEl.innerText || '') : '',
+                            });
+                        }
+                        return out;
+                    }"""
+                )
+                for r in rows:
+                    u = (r.get("url") or "").strip()
+                    if not u or u in seen_urls:
+                        continue
+                    seen_urls.add(u)
+                    candidates.append(r)
+            except Exception as exc:
+                print(f"  [itch.io] list warning ({list_url}): {exc}")
+
+        # Prioritize jams with prize/cash/usd/$ hints in title/meta, then top popular ranked jams
+        def priority_key(c: dict[str, str]) -> tuple[int, int]:
+            blob = f"{c.get('title', '')} {c.get('meta', '')}".lower()
+            has_hint = 0 if re.search(r"(\$|prize|cash|reward|usd|award|bounty)", blob) else 1
+            is_ranked = 0 if "ranked" in blob else 1
+            return (has_hint, is_ranked)
+
+        candidates.sort(key=priority_key)
+        checked = 0
+        for cand in candidates:
+            if checked >= max_detail_checks:
+                break
+            checked += 1
+            try:
+                page.goto(cand["url"], wait_until="domcontentloaded", timeout=20000)
+                page.wait_for_timeout(700)
+                detail = page.evaluate(
+                    """() => {
+                        const content = document.querySelector('.jam_content, .jam_body, main') || document.body;
+                        const text = (content.innerText || '').trim();
+                        const dates = Array.from(document.querySelectorAll('.date_format')).map(el => el.getAttribute('title') || el.innerText || '');
+                        return { text: text.slice(0, 8000), dates };
+                    }"""
+                )
+                body = detail.get("text") or ""
+                if not re.search(r"(prize|cash|reward|award|1st\s+place|winner|pool)", body, flags=re.I):
+                    continue
+                prize_m = re.search(
+                    r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT)\b)",
+                    body,
+                    flags=re.I,
+                )
+                if not prize_m:
+                    continue
+
+                # Parse end date from itch.io date_format elements (usually [start, end])
+                deadline_iso = None
+                dates = detail.get("dates") or []
+                for ds in reversed(dates):
+                    parsed = parse_date_iso(ds)
+                    if parsed:
+                        deadline_iso = parsed
+                        break
+
+                items.append(
+                    make_item(
+                        source_site="itch.io",
+                        title=cand["title"],
+                        url=cand["url"],
+                        prize_raw=prize_m.group(1),
+                        deadline_iso=deadline_iso,
+                        deadline_raw=" | ".join([d for d in dates if d][:2]),
+                        status="open",
+                        organizer=cand.get("host") or "itch.io",
+                        description=re.sub(r"\s+", " ", body)[:320],
+                        tags=["Game Dev", "Game Jam", "itch.io"],
+                        default_category="Game Dev",
+                        location="Online",
+                    )
+                )
+            except Exception:
+                continue
+    finally:
+        page.close()
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -1171,6 +1352,7 @@ def run_all() -> dict[str, Any]:
     for name, fn in [
         ("Devpost", fetch_devpost),
         ("Superteam Earn", fetch_superteam),
+        ("Superteam Grants", fetch_superteam_grants),
         ("Sherlock", fetch_sherlock),
         ("Zindi", fetch_zindi),
         ("DrivenData", fetch_drivendata),
@@ -1198,6 +1380,7 @@ def run_all() -> dict[str, Any]:
                 ("Higgsfield", lambda: fetch_higgsfield(context)),
                 ("lablab.ai", lambda: fetch_lablab(context, max_events=20)),
                 ("MLH", lambda: fetch_mlh(context)),
+                ("itch.io Game Jams", lambda: fetch_itch_jams(context)),
                 (
                     "Taikai",
                     lambda: fetch_generic_dom(

@@ -470,6 +470,10 @@ def extract_deliverables(item: dict[str, Any], text: str) -> list[str]:
             delivs.append("Prototipe / smart contract / produk Web3 beserta link demo dan repositori.")
         elif item.get("category") == "Video Contest":
             delivs.append("Karya video AI yang dipublikasikan dan dikirimkan lewat halaman kontes.")
+        elif item.get("category") == "Grants":
+            delivs.append("Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub.")
+        elif item.get("category") == "Game Dev":
+            delivs.append("Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber.")
         else:
             delivs.append("Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL.")
 
@@ -515,6 +519,8 @@ def build_indonesian_summary(item: dict[str, Any], prize_type: str, raw_text: st
         "AI Build": "kompetisi pengembangan AI / hackathon",
         "Video Contest": "kontes video & film kreatif berbasis AI",
         "Crypto": "kompetisi / bounty ekosistem Web3 & kripto",
+        "Grants": "program dana hibah (grant) pengembangan proyek",
+        "Game Dev": "game jam / kompetisi pengembangan game berhadiah",
     }.get(cat, "kompetisi internasional")
 
     s1 = f"{title} adalah {cat_desc} yang diselenggarakan oleh {org} (via {platform}) dengan total hadiah {prize} ({prize_type})."
@@ -604,6 +610,10 @@ def estimate_difficulty(item: dict[str, Any], text: str) -> tuple[str, str]:
         reason = "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
     elif cat == "Crypto":
         reason = "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    elif cat == "Grants":
+        reason = "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo)."
+    elif cat == "Game Dev":
+        reason = "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes."
     else:
         reason = "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
     return "Medium", reason

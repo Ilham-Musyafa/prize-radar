@@ -48,6 +48,18 @@ GOOGLE_NEWS_QUERIES = [
         "default_category": "Crypto",
         "query": '("Web3 hackathon" OR "Solana hackathon" OR "Ethereum hackathon" OR "blockchain hackathon") ("$" OR "prize pool") when:14d',
     },
+    {
+        "name": "gnews_grants",
+        "label": "Google News: Developer, AI & Indie Grants",
+        "default_category": "Grants",
+        "query": '("developer grant" OR "AI grant" OR "builder grant" OR "microgrant" OR "indie game grant" OR "ecosystem grant") ("$" OR "funding") when:21d',
+    },
+    {
+        "name": "gnews_gamedev",
+        "label": "Google News: Game Dev Contests & Jams",
+        "default_category": "Game Dev",
+        "query": '("game jam" OR "game dev contest" OR "game development competition" OR "indie game contest" OR "game challenge") ("$" OR "prize pool" OR "cash prize") when:21d',
+    },
 ]
 
 DDG_QUERIES = [
@@ -93,6 +105,34 @@ DDG_QUERIES = [
         "query": '"AI hackathon" "prize pool" register 2026 2027',
         "max_results": 15,
     },
+    {
+        "name": "ddg_grants_dev",
+        "label": "Search: AI, Developer & Web3 Grants",
+        "default_category": "Grants",
+        "query": '("AI grant" OR "developer grant" OR "builder grant" OR "microgrant" OR "ecosystem grant") "$" apply 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_grants_game",
+        "label": "Search: Indie Game Dev Grants",
+        "default_category": "Grants",
+        "query": '("indie game grant" OR "game dev grant" OR "Unity grant" OR "MegaGrants") "$" apply 2026 2027',
+        "max_results": 12,
+    },
+    {
+        "name": "ddg_itch_jams",
+        "label": "Search: itch.io Prize Game Jams",
+        "default_category": "Game Dev",
+        "query": 'site:itch.io/jam ("prize" OR "cash") "$" 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_gamedev_contests",
+        "label": "Search: Global Game Dev Contests",
+        "default_category": "Game Dev",
+        "query": '("game jam" OR "game dev competition" OR "indie game contest" OR "game development challenge") "prize pool" "$" 2026 2027',
+        "max_results": 15,
+    },
 ]
 
 SKIP_SEARCH_DOMAINS = (
@@ -108,19 +148,23 @@ SKIP_SEARCH_DOMAINS = (
 )
 
 NOISE_TITLE_PATTERNS = (
-    r"\b(?:how\s+to\s+win|tips\s+for|guide\s+to|what\s+is\s+a\s+hackathon)\b",
+    r"\b(?:how\s+to\s+(?:win|get)|how-to-get|tips\s+for|guide\s+to|what\s+is\s+a\s+hackathon)\b",
     r"\b(?:winners?\s+announced|named\s+winners?|took\s+home|wins\s+\$|won\s+\$|recap|highlights\s+from)\b",
     r"\b(?:top\s+\d+\s+hackathons?|best\s+\d+\s+hackathons?|list\s+of\s+hackathons?)\b",
     # Directory / roundup / listicle articles (not a single competition page)
-    r"\b(?:best\s+ai\s+film\s+festivals|every\s+ai\s+video\s+contest|where\s+to\s+submit|definitive\s+ranking|\d+\s+open\s+calls|\d+\s+no-?fee\s+calls|\d+\s+opportunities|festival\s+deadlines|open\s+calls\s+202\d)\b",
+    r"\b(?:best\s+ai\s+film\s+festivals|every\s+ai\s+video\s+contest|where\s+to\s+submit|definitive\s+ranking|\d+\s+open\s+calls|\d+\s+no-?fee\s+calls|\d+\s+opportunities|festival\s+deadlines|open\s+calls\s+202\d|\d+\s+open\s+\(|grants\s+for\s+developers:\s*\d+)\b",
     # Non-tech esports, gambling, sports, referral/trading promos, or ended contests
-    r"\b(?:pubg|cs2|iem\s+beijing|call\s+of\s+duty|iron\s+gauntlet|wpt\s+prime|poker|solitaire\s+clash|8\s+ball\s+strike|hoosier\s+racing|all\s+star\s+match|referral\s+rush|trading\s+campaign|silver\s+will\s+be\s+worth|dementia\s+support|higgsfield\s+talent\s+contest)\b",
+    r"\b(?:pubg|cs2|iem\s+beijing|call\s+of\s+duty|iron\s+gauntlet|wpt\s+prime|poker|solitaire\s+clash|8\s+ball\s+strike|hoosier\s+racing|all\s+star\s+match|referral\s+rush|trading\s+campaign|silver\s+will\s+be\s+worth|dementia\s+support|higgsfield\s+talent\s+contest|nobel\s+prize|booker\s+prize|turner\s+prize|earthshot\s+prize)\b",
 )
 
 REQUIRED_TOPIC_RE = re.compile(
     r"\b(hackathon|buildathon|ai\s+film|ai\s+video|video\s+contest|video\s+challenge|"
     r"film\s+contest|film\s+challenge|ai\s+challenge|ai\s+competition|developer\s+challenge|"
-    r"web3\s+bounty|solana\s+bounty|crypto\s+bounty|coding\s+challenge|agent\s+challenge)\b",
+    r"web3\s+bounty|solana\s+bounty|crypto\s+bounty|coding\s+challenge|agent\s+challenge|"
+    r"developer\s+grant|ai\s+grant|builder\s+grant|ecosystem\s+grant|indie\s+game\s+grant|"
+    r"game\s+dev\s+grant|micro-?grant|megagrants|grant\s+program|fellowship\s+program|"
+    r"game\s+jam|gamejam|game\s+dev\s+contest|game\s+dev\s+competition|game\s+development\s+competition|"
+    r"indie\s+game\s+contest|game\s+challenge|gamedev\.js|unreal\s+engine\s+challenge|unity\s+grant)\b",
     flags=re.I,
 )
 
@@ -132,6 +176,8 @@ def clean_text(text: str | None) -> str:
 
 
 def is_noise_search_item(title: str, snippet: str, url: str) -> bool:
+    if not url.startswith(("http://", "https://")):
+        return True
     host = (urlparse(url).netloc or "").lower().removeprefix("www.")
     if any(host.endswith(d) for d in SKIP_SEARCH_DOMAINS):
         return True
@@ -161,6 +207,8 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "devpost.com": "Devpost",
         "dorahacks.io": "DoraHacks",
         "kaggle.com": "Kaggle",
+        "itch.io": "itch.io",
+        "gamedevjs.com": "GameDev.js",
         "news.google.com": "Google News",
     }
     for k, v in mapping.items():

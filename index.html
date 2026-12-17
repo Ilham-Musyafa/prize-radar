@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Prize Radar — Global USD Hackathons, AI Video & Crypto Contests</title>
+  <title>Prize Radar — Global USD Hackathons, AI Video, Crypto, Grants & Game Dev</title>
   <style>
     :root {
       --bg: #f4f6fb;
@@ -36,6 +36,14 @@
       --cat-crypto-bg: #ecfdf5;
       --cat-crypto-fg: #065f46;
       --cat-crypto-bd: #a7f3d0;
+
+      --cat-grants-bg: #fffbeb;
+      --cat-grants-fg: #92400e;
+      --cat-grants-bd: #fde68a;
+
+      --cat-gamedev-bg: #f3e8ff;
+      --cat-gamedev-fg: #6b21a8;
+      --cat-gamedev-bd: #d8b4fe;
 
       --new-bg: #fef3c7;
       --new-fg: #92400e;
@@ -732,6 +740,8 @@
     .badge-ai { background: var(--cat-ai-bg); color: var(--cat-ai-fg); border: 1px solid var(--cat-ai-bd); }
     .badge-video { background: var(--cat-video-bg); color: var(--cat-video-fg); border: 1px solid var(--cat-video-bd); }
     .badge-crypto { background: var(--cat-crypto-bg); color: var(--cat-crypto-fg); border: 1px solid var(--cat-crypto-bd); }
+    .badge-grants { background: var(--cat-grants-bg); color: var(--cat-grants-fg); border: 1px solid var(--cat-grants-bd); }
+    .badge-gamedev { background: var(--cat-gamedev-bg); color: var(--cat-gamedev-fg); border: 1px solid var(--cat-gamedev-bd); }
     .badge-source { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--border); font-weight: 600; }
     .badge-prize-type { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; }
     .badge-partial { background: #fefce8; color: #854d0e; border: 1px solid #fde047; }
@@ -1311,7 +1321,7 @@
         <div class="brand-icon" aria-hidden="true">PR</div>
         <div style="min-width:0;">
           <h1>Prize Radar</h1>
-          <p class="subtitle">Global USD Hackathons, AI Video &amp; Crypto Contests</p>
+          <p class="subtitle">Global USD Hackathons, AI Video, Crypto, Grants &amp; Game Dev</p>
         </div>
       </div>
       <div class="header-actions">
@@ -1441,6 +1451,12 @@
           </button>
           <button type="button" class="pill-btn" data-cat="Crypto" aria-pressed="false">
             Crypto <span class="pill-count tabular" id="cnt-crypto">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Grants" aria-pressed="false">
+            Grants <span class="pill-count tabular" id="cnt-grants">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-cat="Game Dev" aria-pressed="false">
+            Game Dev <span class="pill-count tabular" id="cnt-gamedev">0</span>
           </button>
           <button type="button" class="pill-btn" id="only-target-btn" aria-pressed="false">
             &#9733; Target Saya <span class="pill-count tabular" id="cnt-target">0</span>
@@ -1686,6 +1702,8 @@
       function catClass(cat) {
         if (cat === "Video Contest") return "badge-video";
         if (cat === "Crypto") return "badge-crypto";
+        if (cat === "Grants") return "badge-grants";
+        if (cat === "Game Dev") return "badge-gamedev";
         return "badge-ai";
       }
 
@@ -2105,6 +2123,8 @@
         document.getElementById("cnt-ai").textContent = state.items.filter((x) => x.category === "AI Build").length;
         document.getElementById("cnt-video").textContent = state.items.filter((x) => x.category === "Video Contest").length;
         document.getElementById("cnt-crypto").textContent = state.items.filter((x) => x.category === "Crypto").length;
+        document.getElementById("cnt-grants").textContent = state.items.filter((x) => x.category === "Grants").length;
+        document.getElementById("cnt-gamedev").textContent = state.items.filter((x) => x.category === "Game Dev").length;
 
         if (payload.generated_at) {
           const d = new Date(payload.generated_at);

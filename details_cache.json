@@ -6733,5 +6733,277 @@
     "resolved_url": "/go/v1/AV60dqw6lzUXayNsFAHsbtj5GN6SLokYUiJFtyCpjR_gx40nsV8NUcLXkAB5TtiiFUOHAAoEwd-BUBW29VlyctJ1ajPTDqj2YVi84mbgI7Q1CHXlO4i4J8FCjLn_xMKkQJ-U1K4xg-B-Sodz1wUIicHQMSbTc-jJ3iL9t1CTeKFYn61oi7aUyTzq2243mpusjWX8rBQ2VRT9CYdlUdFQcEUcIZQL3LInCxkF",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-17T04:59:02.469248+00:00"
+  },
+  "12ea339162665d": {
+    "summary": "Write a Twitter thread on MeteoraMY LP Strategy adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh MeteoraMY (via Superteam Earn) dengan total hadiah $300 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by MeteoraMY\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1: 120 USDC",
+      "2: 80 USDC",
+      "3: 50 USDC",
+      "99: 10 USDC"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 15:59 UTC",
+      "Periode jadwal: 2026-12-27T15:59:59.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:18.165803+00:00"
+  },
+  "eaf6121a6a27fd": {
+    "summary": "TokenPocket Holiday Creator Challenge 🎁 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh TokenPocket_TP (via Superteam Earn) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by TokenPocket_TP\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1: 150 USDC",
+      "2: 100 USDC",
+      "3: 70 USDC",
+      "4: 40 USDC",
+      "5: 40 USDC",
+      "6: 40 USDC",
+      "7: 40 USDC",
+      "8: 40 USDC"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana, ekosistem Ethereum, BNB Chain / Binance Wallet."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 15:59 UTC",
+      "Periode jadwal: 2027-01-04T15:59:59.000Z"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:18.920921+00:00"
+  },
+  "f9847015647803": {
+    "summary": "Agentic Engineering Grants adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Superteam (via Superteam Grants) dengan total hadiah $200 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Agentic Engineering Grants by Superteam | Apply for funding between $200 in USDG on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $200 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Periode jadwal: Rolling / Open Grant"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/grants/agentic-engineering",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:19.569936+00:00"
+  },
+  "214e3152aed477": {
+    "summary": "The Touching Grass Fund (Indonesia) adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Superteam Indonesia (via Superteam Grants) dengan total hadiah $500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"The Touching Grass Fund (Indonesia) by Superteam Indonesia | Apply for funding up to $500 in USDG on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Token/Crypto)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Periode jadwal: Rolling / Open Grant"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/grants/touching-grass-indonesia",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:20.238025+00:00"
+  },
+  "6c5d316293982a": {
+    "summary": "Startup Accelerator Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh DD.xyz by Webacy (via Superteam Grants) dengan total hadiah $10,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Startup Accelerator Grant by DD.xyz by Webacy | Apply for funding up to $10k in USDC on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Periode jadwal: Rolling / Open Grant"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/grants/startup-accelerator-grant",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:20.950531+00:00"
+  },
+  "e3814f2fa31586": {
+    "summary": "Free AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Open AI film competitions with no entry fee. Verified daily.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Runway, ElevenLabs API.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/contests/free",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:21.246690+00:00"
+  },
+  "88a7e75b9ffcfa": {
+    "summary": "Video Game Grants: Funding for Indie DevelopersUnity for Humanity: Grant Application & Program FAQs | UnityIndie Game Grants 2027: adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh startgrants.com (via startgrants.com) dengan total hadiah $200,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Find legitimate video game grants and non-recoupable funding for indie developers, including current Epic, Xbox, Unity, NEA, and NSF opportunities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $200,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.startgrants.com/how-to-get-video-game-grants.php",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:23.400021+00:00"
+  },
+  "8f257c5e6c6571": {
+    "summary": "$40 Unremarkable Game Jam 3 - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $40 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-26 to 2027-01-10 hosted by Unremarkable1. Hello! My name is Mark, and I'm just some indie game developer trying to host my third Game Jam! And jus\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "5 winners will get a 1-year CraftPix membership and the very 1st winner will get $40"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/unremarkable-game-jam-3",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:23.635441+00:00"
+  },
+  "cd3bed40a2f9bf": {
+    "summary": "Games for Change Student Challenge Game Jam 2026–2027 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Games for Change Student Challenge Game Jam (January Edition)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:23.858566+00:00"
+  },
+  "f9debd190a7c26": {
+    "summary": "The Sandbox launches $20,000 ‘Steal a…’ game jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh BlockchainGamerBiz (via Google News (BlockchainGamerBiz)) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXFhZzVJdHdMcGdRaW1rYkNjVnFkb2tUZ1NEdzVvSUxvdFBNeWhWVmFWOXg4MC14d1lYTDd1bDBLcnAzRTU2dmpTNHVRbFhHekItVERKelpGSklYdnFDaksyTTc2YmtUcDlyTkdCV3dnNDhwUVhfeEk4R2NMNFZVeURlZ9IBiAFBVV95cUxOcVJITkNBRzM0WUlYaF9La1dZWmQ3SGdaeWdZeWFHMk8zeldzeUg3VVJISnZLUmdDeHRJaWhQalZ4NkhyNDhGamN3NW9UcEN0RjdqQ3NLUFVnUkpIQXNwRTlmQndtZXF2TTJ1WVVfMGswTGZWWWpDejdYeG5qZnBBM2pOY1pQdGo2?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:24.021404+00:00"
+  },
+  "ca26fc6c278467": {
+    "summary": "Level Up Interactive and TechTown launch Syria's first game jam with $10,000 in prizes adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh PocketGamer.biz (via Google News (PocketGamer.biz)) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "first game jam with $10,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR19UWThPUk5Tc0t1V3lGd2dtUGp4WTdBZDk4ZE5teHZSRU9kQnlDOWpCblZ3ZUdfbUUwb25LVFJyU242WVhpY3BLVUFQcjdKMlRYQ0JrS2JqQXB3WGRBREF0d253emdVZVRVeV9tcFhseG9CM0lpci1WeWtmNTk1R2wzcEpJb3lkT1ZfaGRDa0JZVTJ3dG5IUnY2YmJiOXdyXzNTRkg2Q1JjSXFHTlR3Ynhn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-17T15:54:24.166702+00:00"
   }
 }

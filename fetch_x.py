@@ -82,6 +82,24 @@ X_QUERIES = [
             '("$" OR "prize") -filter:replies lang:en'
         ),
     },
+    {
+        "name": "grants",
+        "label": "Query Grants (AI, Dev, Web3 & Indie)",
+        "default_category": "Grants",
+        "query": (
+            '("developer grant" OR "AI grant" OR "builder grant" OR "microgrant" OR "grant program" OR "indie game grant") '
+            '("$" OR "USDC" OR "funding") (apply OR open OR applications) -filter:replies lang:en'
+        ),
+    },
+    {
+        "name": "gamedev",
+        "label": "Query Game Dev Contests & Jams",
+        "default_category": "Game Dev",
+        "query": (
+            '("game jam" OR "game dev contest" OR "indie game contest" OR "gamedev challenge" OR "itch.io/jam") '
+            '("$" OR "prize pool" OR "cash prize") -filter:replies lang:en'
+        ),
+    },
 ]
 
 EXTRACT_TWEETS_JS = """() => {

@@ -75,8 +75,8 @@ SPAM_OR_INACTIVE_PATTERNS = [
     r"\b(?:weekly\s+digest|top\s+\d+\s+hackathons?|few\s+more\s+for\s+the\s+\w+\s+hack\s+list|\d+\s+web3\s+opportunities|\d+\s+creator\s+opportunities|three\s+doors\s+left|closing\s+this\s+week\s*:|worth\s+shipping\s+in\s+right\s+now|looking\s+for\s+a\s+way\s+into\s+web3)\b",
     # Local non-global regional/in-person-only contests & meetups
     r"\b(?:high\s+school\s+students\s+in\s+connecticut|teen\s+safe\s+driving\s+video\s+contest|builder\s+meetup\s+shanghai|media\s+partner\s+for\s+the)\b",
-    # Generic landing-page CTA headings & archived old-year challenges
-    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b",
+    # Generic landing-page CTA headings, guide articles & archived old-year challenges
+    r"^(?:discover\s+opportunities|launch\s+your\s+hackathon)\b|\b202[0-4]\b|\bhow[\s-]+to[\s-]+get\b|funding\s+for\s+indie\s+developers.*program\s+faqs",
 ]
 
 MAX_REALISTIC_PRIZE_USD = 25_000_000.0  # Reject obvious fake/spam prize numbers like $15B
@@ -89,6 +89,21 @@ VIDEO_KEYWORDS = [
     "elevenlabs",
 ]
 
+GRANT_KEYWORDS = [
+    "microgrant", "micro-grant", "micro grant", "grant program", "grants program",
+    "developer grant", "builder grant", "ecosystem grant", "agentic grant",
+    "accelerator grant", "foundation grant", "indie game grant", "game dev grant",
+    "megagrants", "fellowship grant", "unity grant", "touching grass fund",
+    "open grant", "superteam grants", "ai grant", "open source grant",
+]
+
+GAMEDEV_KEYWORDS = [
+    "game jam", "gamejam", "game dev", "gamedev", "game development",
+    "indie game", "games for good", "unreal engine", "godot", "unity game",
+    "roblox", "playable game", "browser game", "itch.io", "gamedev.js",
+    "game contest", "game competition", "game challenge",
+]
+
 CRYPTO_KEYWORDS = [
     "solana", "ethereum", "web3", "defi", "onchain", "on-chain", "blockchain",
     "smart contract", "superteam", "dorahacks", "ethglobal", "colosseum",
@@ -97,6 +112,8 @@ CRYPTO_KEYWORDS = [
     "arbitrum", "optimism", "polygon", "base chain", "monad", "ton ", "crypto",
     "nft", "dao", "dapp", "bounty", "protocol",
 ]
+
+VALID_CATEGORIES = ("AI Build", "Video Contest", "Crypto", "Grants", "Game Dev")
 
 STOPWORDS = {
     "the", "and", "for", "with", "from", "this", "that", "your", "our", "are",
@@ -182,9 +199,27 @@ def is_spam_or_inactive(text: str, source_type: str) -> bool:
 
 
 def classify_category(title: str, description: str, tags: list[str], source_site: str, default_cat: str) -> str:
+    title_low = title.lower()
+    tags_low = [t.lower() for t in tags]
     blob = f" {title} {description} {' '.join(tags)} {source_site} ".lower()
 
-    # Strong site-based Video Contest signals
+    # 1. Strong Grants signals (check before Crypto so Web3/Solana grants land in Grants)
+    if source_site in ("Superteam Grants", "Questbook", "Gitcoin Grants"):
+        return "Grants"
+    if any(kw in blob for kw in GRANT_KEYWORDS):
+        return "Grants"
+    if re.search(r"\bgrants?\b", title_low) and not re.search(r"\b(hackathon|buildathon)\b", title_low):
+        return "Grants"
+
+    # 2. Strong Game Dev signals
+    if source_site in ("itch.io", "GameDev.js"):
+        return "Game Dev"
+    if any(kw in blob for kw in GAMEDEV_KEYWORDS):
+        return "Game Dev"
+    if "gaming" in tags_low and source_site != "Kaggle":
+        return "Game Dev"
+
+    # 3. Strong Video Contest signals
     if source_site in ("Higgsfield", "Runway"):
         return "Video Contest"
     if any(kw in blob for kw in VIDEO_KEYWORDS):
@@ -193,13 +228,13 @@ def classify_category(title: str, description: str, tags: list[str], source_site
             return "AI Build"
         return "Video Contest"
 
-    # Strong Crypto signals
+    # 4. Strong Crypto signals
     if source_site in ("Superteam Earn", "ETHGlobal", "Colosseum"):
         return "Crypto"
     if any(kw in blob for kw in CRYPTO_KEYWORDS):
         return "Crypto"
 
-    if default_cat in ("AI Build", "Video Contest", "Crypto"):
+    if default_cat in VALID_CATEGORIES:
         return default_cat
     return "AI Build"
 
@@ -617,6 +652,13 @@ def load_active_x_fallback() -> list[dict[str, Any]]:
                     pass
         clone = dict(it)
         clone["sources"] = ["X"]
+        clone["category"] = classify_category(
+            clone.get("title") or "",
+            clone.get("description") or "",
+            clone.get("tags") or [],
+            clone.get("platform") or "X",
+            clone.get("category") or "",
+        )
         clone["canonical_url"] = canonicalize_url(clone.get("url") or "")
         kept.append(clone)
     return kept
@@ -682,9 +724,8 @@ def process() -> dict[str, Any]:
     total_prize_usd = round(sum(x["prize_usd"] for x in ordered), 2)
     new_count = sum(1 for x in ordered if x.get("is_new"))
     cat_counts = {
-        "AI Build": sum(1 for x in ordered if x["category"] == "AI Build"),
-        "Video Contest": sum(1 for x in ordered if x["category"] == "Video Contest"),
-        "Crypto": sum(1 for x in ordered if x["category"] == "Crypto"),
+        cat: sum(1 for x in ordered if x["category"] == cat)
+        for cat in VALID_CATEGORIES
     }
 
     output = {
