@@ -1,90 +1,30 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2026-12-17T01:05:15.751390+00:00",
+  "generated_at": "2026-12-17T01:13:48.281518+00:00",
   "stats": {
-    "total_active": 97,
-    "new_count": 0,
-    "total_prize_usd": 21872517.0,
+    "total_active": 134,
+    "new_count": 34,
+    "total_prize_usd": 22592747.0,
     "by_category": {
-      "AI Build": 49,
-      "Video Contest": 8,
-      "Crypto": 40
+      "AI Build": 81,
+      "Video Contest": 10,
+      "Crypto": 43
     },
-    "raw_web_count": 122,
-    "raw_search_count": 1,
+    "raw_web_count": 178,
+    "raw_search_count": 7,
     "raw_x_count": 191,
-    "web_fetched_at": "2026-12-13T22:24:09.013477+00:00",
-    "search_fetched_at": "2026-12-17T01:04:47.324815+00:00",
+    "web_fetched_at": "2026-12-17T01:13:48.273663+00:00",
+    "search_fetched_at": "2026-12-17T01:13:48.219238+00:00",
     "x_fetched_at": "2026-12-09T19:50:52.487040+00:00",
     "x_auth_required": false,
     "x_preserved_from_prev": 0,
-    "enriched_count": 97,
+    "enriched_count": 134,
     "by_difficulty": {
-      "Easy": 7,
-      "Medium": 64,
-      "Hard": 26
+      "Easy": 26,
+      "Medium": 83,
+      "Hard": 25
     }
   },
   "items": [
-    {
-      "id": "4279495e5f01cd",
-      "title": "Ryze Hacks 2026",
-      "category": "AI Build",
-      "prize_usd": 3260.0,
-      "prize_display": "$3,260",
-      "deadline_iso": "2026-12-18T23:59:59+00:00",
-      "deadline_raw": "Dec 10 - 18, 2026 (4 days left)",
-      "status": "open",
-      "url": "https://ryzehacks.devpost.com/",
-      "organizer": "ryze",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Education, Beginner Friendly, Productivity",
-      "tags": [
-        "Education",
-        "Beginner Friendly",
-        "Productivity"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "Ryze Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ryze (via Devpost) dengan total hadiah $3,260 (Cash). Fokus utama tantangan ini meliputi: \"Education, Beginner Friendly, Productivity\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Junior Winner (Ages 13-15) — $ 180 in cash",
-          "Junior 2nd Place (Ages 13-15)",
-          "Junior 3rd Place (Ages 13-15)",
-          "High School Winner (Ages 16-18) — $ 360 in cash",
-          "High School 2nd Place (Ages 16-18)",
-          "High School 3rd Place (Ages 16-18)",
-          "Undergraduate Winner (Ages 19-22) — $ 2,720 in cash",
-          "Undergraduate 2nd Place (Ages 19-22)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Repositori kode sumber (GitHub / public repo).",
-          "Video demo proyek / presentasi singkat.",
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 18 Dec 2026, 23:59 UTC",
-          "Periode jadwal: Dec 10 - 18, 2026 (5 days left)"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://ryzehacks.devpost.com/",
-        "enriched_at": "2026-12-13T10:23:39.159774+00:00"
-      }
-    },
     {
       "id": "1120578038bc39",
       "title": "Hack4Service: AcessHack",
@@ -92,7 +32,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 35.0,
       "prize_display": "$35",
       "deadline_iso": "2026-12-18T23:59:59+00:00",
-      "deadline_raw": "Dec 07 - 18, 2026 (5 days left)",
+      "deadline_raw": "Dec 07 - 18, 2026 (2 days left)",
       "status": "open",
       "url": "https://hack4service-neurohack.devpost.com/",
       "organizer": "Hack4Service",
@@ -108,7 +48,7 @@ window.PRIZE_RADAR_DATA = {
         "Health"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -159,7 +99,7 @@ window.PRIZE_RADAR_DATA = {
         "agentic,openai,sdk"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -193,7 +133,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 100.0,
       "prize_display": "$100",
       "deadline_iso": "2026-12-19T23:59:59+00:00",
-      "deadline_raw": "Nov 30 - Dec 19, 2026 (5 days left)",
+      "deadline_raw": "Nov 30 - Dec 19, 2026 (2 days left)",
       "status": "open",
       "url": "https://stem-for-tomorrow.devpost.com/",
       "organizer": "GlobalInnovationLeague",
@@ -209,7 +149,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -253,7 +193,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 225.0,
       "prize_display": "$225",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Oct 17 - Dec 20, 2026 (7 days left)",
+      "deadline_raw": "Oct 17 - Dec 20, 2026 (4 days left)",
       "status": "open",
       "url": "https://accessed-hacks.devpost.com/",
       "organizer": "AccessEDnpo",
@@ -269,7 +209,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -310,7 +250,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 2930.0,
       "prize_display": "$2,930",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Dec 06 - 20, 2026 (7 days left)",
+      "deadline_raw": "Dec 06 - 20, 2026 (4 days left)",
       "status": "open",
       "url": "https://hackstead.devpost.com/",
       "organizer": "Hackstead",
@@ -325,7 +265,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -368,7 +308,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 50.0,
       "prize_display": "$50",
       "deadline_iso": "2026-12-20T23:59:59+00:00",
-      "deadline_raw": "Nov 23 - Dec 20, 2026 (7 days left)",
+      "deadline_raw": "Nov 23 - Dec 20, 2026 (4 days left)",
       "status": "open",
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "organizer": "Perceive",
@@ -384,7 +324,7 @@ window.PRIZE_RADAR_DATA = {
         "Music/Art"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -410,56 +350,6 @@ window.PRIZE_RADAR_DATA = {
         "enriched_at": "2026-12-09T19:37:06.138625+00:00",
         "difficulty": "Easy",
         "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat."
-      }
-    },
-    {
-      "id": "3382be30ce9cc7",
-      "title": "2027 Energy Program for Innovation Clusters (EPIC) Pitch Competitions",
-      "category": "AI Build",
-      "prize_usd": 117000.0,
-      "prize_display": "$117,000",
-      "deadline_iso": "2026-12-21T23:59:00+00:00",
-      "deadline_raw": "8 days left (Enter)",
-      "status": "open",
-      "url": "https://www.herox.com/EPICpitchcompetitions",
-      "organizer": "American-Made Program",
-      "platform": "HeroX",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "HeroX Global Challenge by American-Made Program — Stage: Enter",
-      "tags": [
-        "HeroX",
-        "Global Challenge",
-        "Innovation"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "2027 Energy Program for Innovation Clusters (EPIC) Pitch Competitions adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $117,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $117,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
-          "Periode jadwal: 9 days left (Enter)"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://www.herox.com/EPICpitchcompetitions",
-        "enriched_at": "2026-12-13T10:23:39.161775+00:00"
       }
     },
     {
@@ -518,7 +408,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 7800.0,
       "prize_display": "$7,800",
       "deadline_iso": "2026-12-21T23:59:59+00:00",
-      "deadline_raw": "Oct 20 - Dec 21, 2026 (7 days left)",
+      "deadline_raw": "Oct 20 - Dec 21, 2026 (4 days left)",
       "status": "open",
       "url": "https://arbiter-hacks-v1.devpost.com/",
       "organizer": "Arbiter",
@@ -534,7 +424,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -589,7 +479,7 @@ window.PRIZE_RADAR_DATA = {
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -619,13 +509,118 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "203d4bdd21e48a",
+      "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
+      "category": "Crypto",
+      "prize_usd": 800.0,
+      "prize_display": "$800",
+      "deadline_iso": "2026-12-22T21:59:59.999000+00:00",
+      "deadline_raw": "2026-12-22T21:59:59.999Z",
+      "status": "open",
+      "url": "https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+      "organizer": "Superteam Ukraine",
+      "platform": "Superteam Earn",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Superteam Earn bounty by Superteam Ukraine",
+      "tags": [
+        "Solana",
+        "Web3",
+        "bounty",
+        "USDG"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam Ukraine (via Superteam Earn) dengan total hadiah $800 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Superteam Ukraine\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "1: 400 USDG",
+          "2: 250 USDG",
+          "3: 150 USDG"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 21:59 UTC",
+          "Periode jadwal: 2026-12-22T21:59:59.999Z"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-15T18:46:33.278723+00:00"
+      }
+    },
+    {
+      "id": "3382be30ce9cc7",
+      "title": "2027 Energy Program for Innovation Clusters (EPIC) Pitch Competitions",
+      "category": "AI Build",
+      "prize_usd": 117000.0,
+      "prize_display": "$117,000",
+      "deadline_iso": "2026-12-22T23:59:00+00:00",
+      "deadline_raw": "5 days left (Enter)",
+      "status": "open",
+      "url": "https://www.herox.com/EPICpitchcompetitions",
+      "organizer": "American-Made Program",
+      "platform": "HeroX",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "HeroX Global Challenge by American-Made Program — Stage: Enter",
+      "tags": [
+        "HeroX",
+        "Global Challenge",
+        "Innovation"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "2027 Energy Program for Innovation Clusters (EPIC) Pitch Competitions adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $117,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $117,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+          "Periode jadwal: 9 days left (Enter)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.herox.com/EPICpitchcompetitions",
+        "enriched_at": "2026-12-13T10:23:39.161775+00:00"
+      }
+    },
+    {
       "id": "2f8c66cfaf4bd0",
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "category": "AI Build",
       "prize_usd": 120000.0,
       "prize_display": "$120,000",
       "deadline_iso": "2026-12-22T23:59:59+00:00",
-      "deadline_raw": "Oct 27 - Dec 22, 2026 (9 days left)",
+      "deadline_raw": "Oct 27 - Dec 22, 2026 (6 days left)",
       "status": "open",
       "url": "https://codegeist2026.devpost.com/",
       "organizer": "Atlassian",
@@ -641,7 +636,7 @@ window.PRIZE_RADAR_DATA = {
         "Productivity"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -699,7 +694,7 @@ window.PRIZE_RADAR_DATA = {
         "Rust,WASM,Javascript"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -750,7 +745,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -785,7 +780,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 4500.0,
       "prize_display": "$4,500",
       "deadline_iso": "2026-12-25T23:59:59+00:00",
-      "deadline_raw": "Nov 07 - Dec 25, 2026 (12 days left)",
+      "deadline_raw": "Nov 07 - Dec 25, 2026 (9 days left)",
       "status": "open",
       "url": "https://slayy-hacks.devpost.com/",
       "organizer": "cite & slayy",
@@ -801,7 +796,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -842,7 +837,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 50.0,
       "prize_display": "$50",
       "deadline_iso": "2026-12-27T23:59:59+00:00",
-      "deadline_raw": "Dec 13 - 27, 2026 (14 days left)",
+      "deadline_raw": "Dec 13 - 27, 2026 (11 days left)",
       "status": "open",
       "url": "https://neuroai-hackathon.devpost.com/",
       "organizer": "NeuroAI Initiative",
@@ -858,7 +853,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -913,7 +908,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -952,6 +947,57 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "33e372a7b2edf1",
+      "title": "checkpoint x lineage — unfinished business",
+      "category": "AI Build",
+      "prize_usd": 19600.0,
+      "prize_display": "$19,600",
+      "deadline_iso": "2026-12-27T23:59:59+00:00",
+      "deadline_raw": "Dec 21 - 27, 2026 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://checkpoint-x-lineage.devpost.com/",
+      "organizer": "Checkpoint",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Open Ended",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "checkpoint x lineage — unfinished business adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $19,600 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $19,600 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 21 - 27, 2026 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://checkpoint-x-lineage.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.229305+00:00"
+      }
+    },
+    {
       "id": "95d26b842da3ca",
       "title": "Create & Earn with Transit: Share Your Trading Experience",
       "category": "Crypto",
@@ -975,7 +1021,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1011,6 +1057,57 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "861a9e9869b31b",
+      "title": "Agora Edtech Sprint (HCM)",
+      "category": "AI Build",
+      "prize_usd": 8000.0,
+      "prize_display": "$8,000",
+      "deadline_iso": "2026-12-28T23:59:59+00:00",
+      "deadline_raw": "Dec 22 - 28, 2026 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://agora-edtech-sprint-hcm.devpost.com/",
+      "organizer": "VisionTech",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Communication, DevOps, Web",
+      "tags": [
+        "Communication",
+        "DevOps",
+        "Web"
+      ],
+      "location": "Vietnam",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Agora Edtech Sprint (HCM) adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh VisionTech (via Devpost) dengan total hadiah $8,000 (Cash). Fokus utama tantangan ini meliputi: \"Communication, DevOps, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $8,000 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Vietnam.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 28 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 22 - 28, 2026 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://agora-edtech-sprint-hcm.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.317725+00:00"
+      }
+    },
+    {
       "id": "f1b02aa40e2bc6",
       "title": "Stellar Hacks: Full Orbit",
       "category": "Crypto",
@@ -1032,7 +1129,7 @@ window.PRIZE_RADAR_DATA = {
         "Stellar,Soroban"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1066,7 +1163,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 500.0,
       "prize_display": "$500",
       "deadline_iso": "2026-12-29T23:59:59+00:00",
-      "deadline_raw": "Dec 08 - 29, 2026 (15 days left)",
+      "deadline_raw": "Dec 08 - 29, 2026 (12 days left)",
       "status": "open",
       "url": "https://constructed-2026.devpost.com/",
       "organizer": "LeapOn",
@@ -1082,7 +1179,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1115,13 +1212,64 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "47d9511bcdb4e7",
+      "title": "CrackleHacks",
+      "category": "AI Build",
+      "prize_usd": 335.0,
+      "prize_display": "$335",
+      "deadline_iso": "2026-12-30T23:59:59+00:00",
+      "deadline_raw": "Dec 20 - 30, 2026 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://cracklehacks.devpost.com/",
+      "organizer": "Hyperlattice",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Education, Gaming, Web",
+      "tags": [
+        "Education",
+        "Gaming",
+        "Web"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "CrackleHacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hyperlattice (via Devpost) dengan total hadiah $335 (Cash). Fokus utama tantangan ini meliputi: \"Education, Gaming, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $335 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 30 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 20 - 30, 2026 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://cracklehacks.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.412112+00:00"
+      }
+    },
+    {
       "id": "d29a9833a3bd44",
       "title": "Young Entrepreneur Summit",
       "category": "AI Build",
       "prize_usd": 4000.0,
       "prize_display": "$4,000",
       "deadline_iso": "2026-12-31T23:59:00+00:00",
-      "deadline_raw": "18 days left (Enter)",
+      "deadline_raw": "14 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/YESBremen",
       "organizer": "YES Bremen",
@@ -1137,7 +1285,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1171,7 +1319,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 15000.0,
       "prize_display": "$15,000",
       "deadline_iso": "2026-12-31T23:59:59+00:00",
-      "deadline_raw": "Dec 01 - 31, 2026 (18 days left)",
+      "deadline_raw": "Dec 01 - 31, 2026 (15 days left)",
       "status": "open",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "organizer": "Zyrelyx",
@@ -1187,7 +1335,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1226,7 +1374,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 5000.0,
       "prize_display": "$5,000",
       "deadline_iso": "2026-12-31T23:59:59+00:00",
-      "deadline_raw": "Dec 08 - 31, 2026 (18 days left)",
+      "deadline_raw": "Dec 08 - 31, 2026 (15 days left)",
       "status": "open",
       "url": "https://hackthefashion-global-26.devpost.com/",
       "organizer": "AI SKILLS LAB KIET",
@@ -1242,7 +1390,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1280,7 +1428,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 1000.0,
       "prize_display": "$1,000",
       "deadline_iso": "2026-12-31T23:59:59+00:00",
-      "deadline_raw": "Dec 08 - 31, 2026 (18 days left)",
+      "deadline_raw": "Dec 08 - 31, 2026 (15 days left)",
       "status": "open",
       "url": "https://csai-research-winter-26.devpost.com/",
       "organizer": "Cal Poly San Luis Obispo",
@@ -1294,7 +1442,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1324,38 +1472,37 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "2010533964d8f9",
-      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
+      "id": "b0a5064f59df38",
+      "title": "evensonarisnord",
       "category": "AI Build",
-      "prize_usd": 400000.0,
-      "prize_display": "$400,000",
-      "deadline_iso": "2027-01-05T23:59:00+00:00",
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
-      "organizer": "Kaggle",
-      "platform": "Kaggle",
+      "prize_usd": 150.0,
+      "prize_display": "$150",
+      "deadline_iso": "2026-12-31T23:59:59+00:00",
+      "deadline_raw": "Dec 31, 2026 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://evensonarisnord.devpost.com/",
+      "organizer": "HoustonHacks2026",
+      "platform": "Devpost",
       "sources": [
         "Web"
       ],
       "x_url": null,
-      "description": "Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks Featured · Hackathon · 263 Teams · 23 days to go $400,000",
+      "description": "Communication, Databases",
       "tags": [
-        "Kaggle",
-        "AI",
-        "Machine Learning"
+        "Communication",
+        "Databases"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Hard",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
       "details": {
-        "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "summary": "evensonarisnord adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HoustonHacks2026 (via Devpost) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"Communication, Databases\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $400,000 (Cash)"
+          "Total Prize Pool: $150 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
@@ -1365,12 +1512,13 @@ window.PRIZE_RADAR_DATA = {
           "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
         ],
         "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
+          "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+          "Periode jadwal: Dec 31, 2026 (Upcoming)"
         ],
         "detail_status": "partial",
-        "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+        "resolved_url": "https://evensonarisnord.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:07.809840+00:00"
+        "enriched_at": "2026-12-17T01:16:37.494875+00:00"
       }
     },
     {
@@ -1395,7 +1543,7 @@ window.PRIZE_RADAR_DATA = {
         "C#,.NET,Algorithmic Trading"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1424,38 +1572,38 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "17df2f40f928e4",
-      "title": "NFL Big Data Bowl 2027",
+      "id": "2010533964d8f9",
+      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
       "category": "AI Build",
-      "prize_usd": 100000.0,
-      "prize_display": "$100,000",
+      "prize_usd": 400000.0,
+      "prize_display": "$400,000",
       "deadline_iso": "2027-01-06T23:59:00+00:00",
       "deadline_raw": "",
       "status": "open",
-      "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
       "organizer": "Kaggle",
       "platform": "Kaggle",
       "sources": [
         "Web"
       ],
       "x_url": null,
-      "description": "Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance Featured · Hackathon · 1079 Teams · 24 days to go $100,000",
+      "description": "Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks Featured · Hackathon · 297 Teams · 20 days to go $400,000",
       "tags": [
         "Kaggle",
         "AI",
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
-        "summary": "NFL Big Data Bowl 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($100,000) dengan persaingan global ketat.",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $100,000 (Cash)"
+          "Total Prize Pool: $400,000 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
@@ -1465,12 +1613,12 @@ window.PRIZE_RADAR_DATA = {
           "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
         ],
         "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 23:59 UTC"
+          "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
         ],
         "detail_status": "partial",
-        "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+        "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:08.184832+00:00"
+        "enriched_at": "2026-12-13T22:26:07.809840+00:00"
       }
     },
     {
@@ -1518,6 +1666,56 @@ window.PRIZE_RADAR_DATA = {
         "detail_status": "partial",
         "resolved_url": "https://x.com/Truunik/status/2129301110749856034",
         "enriched_at": "2026-12-13T10:23:39.455118+00:00"
+      }
+    },
+    {
+      "id": "17df2f40f928e4",
+      "title": "NFL Big Data Bowl 2027",
+      "category": "AI Build",
+      "prize_usd": 100000.0,
+      "prize_display": "$100,000",
+      "deadline_iso": "2027-01-07T23:59:00+00:00",
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance Featured · Hackathon · 1161 Teams · 21 days to go $100,000",
+      "tags": [
+        "Kaggle",
+        "AI",
+        "Machine Learning"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "NFL Big Data Bowl 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($100,000) dengan persaingan global ketat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $100,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:08.184832+00:00"
       }
     },
     {
@@ -1569,6 +1767,57 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "99e1e24ad34aae",
+      "title": "checkpoint 1 — games for good",
+      "category": "AI Build",
+      "prize_usd": 16393.0,
+      "prize_display": "$16,393",
+      "deadline_iso": "2027-01-10T23:59:59+00:00",
+      "deadline_raw": "Jan 08 - 10, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://checkpoint-1.devpost.com/",
+      "organizer": "Checkpoint",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Gaming, Machine Learning/AI, Social Good",
+      "tags": [
+        "Gaming",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "checkpoint 1 — games for good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $15,560 (Cash). Fokus utama tantangan ini meliputi: \"Gaming, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $15,560 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 10 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 08 - 10, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://checkpoint-1.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-16T11:16:34.916033+00:00"
+      }
+    },
+    {
       "id": "f43e8447181764",
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
       "category": "Crypto",
@@ -1592,7 +1841,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1629,7 +1878,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 10000.0,
       "prize_display": "$10,000",
       "deadline_iso": "2027-01-11T23:59:59+00:00",
-      "deadline_raw": "Nov 11, 2026 - Jan 11, 2027 (29 days left)",
+      "deadline_raw": "Nov 11, 2026 - Jan 11, 2027 (26 days left)",
       "status": "open",
       "url": "https://cognizant-agenticweb.devpost.com/",
       "organizer": "Cognizant",
@@ -1645,7 +1894,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1685,7 +1934,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 25000.0,
       "prize_display": "$25,000",
       "deadline_iso": "2027-01-12T23:59:59+00:00",
-      "deadline_raw": "Nov 17, 2026 - Jan 12, 2027 (30 days left)",
+      "deadline_raw": "Nov 17, 2026 - Jan 12, 2027 (27 days left)",
       "status": "open",
       "url": "https://cloud9.devpost.com/",
       "organizer": "Cloud9",
@@ -1701,7 +1950,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1736,6 +1985,265 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "1a42d35942067d",
+      "title": "Syntax Hacks 2026",
+      "category": "AI Build",
+      "prize_usd": 9420.0,
+      "prize_display": "$9,420",
+      "deadline_iso": "2027-01-17T23:59:59+00:00",
+      "deadline_raw": "Dec 14, 2026 - Jan 17, 2027 (about 1 month left)",
+      "status": "open",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "organizer": "Syntax Hacks Team",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Open Ended",
+      "tags": [
+        "Open Ended"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Syntax Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Syntax Hacks Team (via Devpost) dengan total hadiah $9,420 (Cash). Fokus utama tantangan ini meliputi: \"Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "GRAND PRIZES ARE TO BE DETERMINED",
+          "XYZ Domains",
+          "CodeCrafters VIP",
+          "Interview Cake Full Access",
+          "Best Agent-Powered App (Agentboxd)",
+          "Best Demo Video (CleanShot X)",
+          "Best Login or Security (SSOJet)",
+          "Best Use of Adaption"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo).",
+          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Dec 14, 2026 - Jan 17, 2027 (about 1 month left)"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://syntax-hacks-2026.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-15T18:46:33.871771+00:00"
+      }
+    },
+    {
+      "id": "8bbafb9aa81f96",
+      "title": "HackStorm 3.0: Sense, Think and Act",
+      "category": "AI Build",
+      "prize_usd": 5200.0,
+      "prize_display": "$5,200",
+      "deadline_iso": "2027-01-17T23:59:59+00:00",
+      "deadline_raw": "Jan 15 - 17, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://hackstorm3.devpost.com/",
+      "organizer": "HackStorm",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "DevOps, IoT, Robotic Process Automation",
+      "tags": [
+        "DevOps",
+        "IoT",
+        "Robotic Process Automation"
+      ],
+      "location": "San Francisco, California, USA",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "HackStorm 3.0: Sense, Think and Act adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackStorm (via Devpost) dengan total hadiah $5,200 (Cash). Fokus utama tantangan ini meliputi: \"DevOps, IoT, Robotic Process Automation\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $5,200 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: San Francisco, California, USA.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 15 - 17, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://hackstorm3.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.566279+00:00"
+      }
+    },
+    {
+      "id": "663d609caae1a3",
+      "title": "FrostByte",
+      "category": "AI Build",
+      "prize_usd": 73343.0,
+      "prize_display": "$73,343",
+      "deadline_iso": "2027-01-17T23:59:59+00:00",
+      "deadline_raw": "Jan 02 - 17, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://frost-byte.devpost.com/",
+      "organizer": "FrostByte",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Health, Machine Learning/AI, Beginner Friendly",
+      "tags": [
+        "Health",
+        "Machine Learning/AI",
+        "Beginner Friendly"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "FrostByte adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FrostByte (via Devpost) dengan total hadiah $73,343 (Cash). Fokus utama tantangan ini meliputi: \"Health, Machine Learning/AI, Beginner Friendly\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $73,343 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 02 - 17, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://frost-byte.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.656636+00:00"
+      }
+    },
+    {
+      "id": "dee5964a624a46",
+      "title": "CruzHacks 2027",
+      "category": "AI Build",
+      "prize_usd": 80000.0,
+      "prize_display": "$80,000",
+      "deadline_iso": "2027-01-17T23:59:59+00:00",
+      "deadline_raw": "Jan 16 - 17, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://cruzhacks27.devpost.com/",
+      "organizer": "CruzHacks",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "location": "UC Santa Cruz - Stevenson Event Center",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "CruzHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh CruzHacks (via Devpost) dengan total hadiah $80,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $80,000 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: UC Santa Cruz - Stevenson Event Center.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 16 - 17, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://cruzhacks27.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.744886+00:00"
+      }
+    },
+    {
+      "id": "af944011495e51",
+      "title": "AI-Agentathon",
+      "category": "AI Build",
+      "prize_usd": 375.0,
+      "prize_display": "$375",
+      "deadline_iso": "2027-01-18T23:59:59+00:00",
+      "deadline_raw": "Dec 16, 2026 - Jan 18, 2027 (about 1 month left)",
+      "status": "open",
+      "url": "https://ai-agentathon-32407.devpost.com/",
+      "organizer": "Artificial Intelligence Society",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Machine Learning/AI",
+      "tags": [
+        "Machine Learning/AI"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "AI-Agentathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Artificial Intelligence Society (via Devpost) dengan total hadiah $375 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $375 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 18 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Dec 16, 2026 - Jan 18, 2027 (about 1 month left)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://ai-agentathon-32407.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-16T11:16:34.975209+00:00"
+      }
+    },
+    {
       "id": "e34be0553eda27",
       "title": "Cosmo Hacks 2026",
       "category": "AI Build",
@@ -1758,7 +2266,7 @@ window.PRIZE_RADAR_DATA = {
         "Education"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1819,7 +2327,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1869,13 +2377,13 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare, Generative AI,Voice AI,Healthcare,Blockchain,AI",
+      "description": "Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare, Blockchain,Artificial Intelligence",
       "tags": [
         "Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare",
-        "Generative AI,Voice AI,Healthcare,Blockchain,AI"
+        "Blockchain,Artificial Intelligence"
       ],
       "location": "The LNM Institute Of Information Technology",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1927,7 +2435,7 @@ window.PRIZE_RADAR_DATA = {
         "Voice skills"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1964,11 +2472,164 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "b329e2087828c9",
+      "title": "H.A.R.D. Hack 2027",
+      "category": "AI Build",
+      "prize_usd": 300.0,
+      "prize_display": "$300",
+      "deadline_iso": "2027-01-31T23:59:59+00:00",
+      "deadline_raw": "Jan 30 - 31, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://h-a-r-d-hack-2027.devpost.com/",
+      "organizer": "HKN (Eta Kappa Nu)",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Education, Health",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Health"
+      ],
+      "location": "University of California - Jacobs Hall",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "H.A.R.D. Hack 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HKN (Eta Kappa Nu) (via Devpost) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Health\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $300 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: University of California - Jacobs Hall.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 30 - 31, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://h-a-r-d-hack-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.848471+00:00"
+      }
+    },
+    {
+      "id": "65d2c8f7075859",
+      "title": "NSH @RPI 2027",
+      "category": "AI Build",
+      "prize_usd": 3600.0,
+      "prize_display": "$3,600",
+      "deadline_iso": "2027-01-31T23:59:59+00:00",
+      "deadline_raw": "Jan 30 - 31, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://nsh-rpi-2027.devpost.com/",
+      "organizer": "NSBE-SHPE RPI",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Productivity, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Productivity",
+        "Social Good"
+      ],
+      "location": "RPI DCC",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "NSH @RPI 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NSBE-SHPE RPI (via Devpost) dengan total hadiah $3,600 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Productivity, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $3,600 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: RPI DCC.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 30 - 31, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://nsh-rpi-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:37.939552+00:00"
+      }
+    },
+    {
+      "id": "df8b74c909e657",
+      "title": "Build for Illinois 2027",
+      "category": "AI Build",
+      "prize_usd": 2500.0,
+      "prize_display": "$2,500",
+      "deadline_iso": "2027-01-31T23:59:59+00:00",
+      "deadline_raw": "Jan 29 - 31, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://build-for-illinois-2027.devpost.com/",
+      "organizer": "School of Information Sciences",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Design, Open Ended",
+      "tags": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "location": "iSchool Hub, 4th Floor",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Build for Illinois 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh School of Information Sciences (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $2,500 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: iSchool Hub, 4th Floor.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 29 - 31, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://build-for-illinois-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.043486+00:00"
+      }
+    },
+    {
       "id": "f177f39c6120ff",
       "title": "Build with AI - PICO Space Program",
       "category": "AI Build",
-      "prize_usd": 51000.0,
-      "prize_display": "$51,000",
+      "prize_usd": 65000.0,
+      "prize_display": "$65,000",
       "deadline_iso": "2027-02-01T23:59:59+00:00",
       "deadline_raw": "Nov 18, 2026 - Feb 01, 2027 (about 2 months left)",
       "status": "open",
@@ -1986,7 +2647,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2044,7 +2705,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2079,6 +2740,108 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "83bad4c08e3b98",
+      "title": "HackTitan",
+      "category": "AI Build",
+      "prize_usd": 10000.0,
+      "prize_display": "$10,000",
+      "deadline_iso": "2027-02-04T23:59:59+00:00",
+      "deadline_raw": "Feb 02 - 04, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://hacktitan.devpost.com/",
+      "organizer": "IWU",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Databases, DevOps",
+      "tags": [
+        "Beginner Friendly",
+        "Databases",
+        "DevOps"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "HackTitan adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh IWU (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Databases, DevOps\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 04 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 02 - 04, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://hacktitan.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-16T11:16:35.056013+00:00"
+      }
+    },
+    {
+      "id": "c62e82acbb4a33",
+      "title": "Decisions Modeling for Greater Philadelphia",
+      "category": "AI Build",
+      "prize_usd": 100.0,
+      "prize_display": "$100",
+      "deadline_iso": "2027-02-06T23:59:59+00:00",
+      "deadline_raw": "Feb 06, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://tbd-hackathon.devpost.com/",
+      "organizer": "Pennovation Works",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Machine Learning/AI, Web, Enterprise",
+      "tags": [
+        "Machine Learning/AI",
+        "Web",
+        "Enterprise"
+      ],
+      "location": "Pennovation Works",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Decisions Modeling for Greater Philadelphia adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Pennovation Works (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Web, Enterprise\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $100 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Pennovation Works.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 06 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 06, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://tbd-hackathon.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.135281+00:00"
+      }
+    },
+    {
       "id": "69e63144d159ec",
       "title": "DeveloperWeek 2027 Hackathon",
       "category": "AI Build",
@@ -2101,7 +2864,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Santa Clara Convention Center + Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2136,6 +2899,158 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "fad62bfe4caaba",
+      "title": "BurHacks - AI For The Little Things",
+      "category": "AI Build",
+      "prize_usd": 4590.0,
+      "prize_display": "$4,590",
+      "deadline_iso": "2027-02-12T23:59:59+00:00",
+      "deadline_raw": "Feb 05 - 12, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://burhacks.devpost.com/",
+      "organizer": "BurHacks",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "AR/VR, Machine Learning/AI, Open Ended",
+      "tags": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "BurHacks - AI For The Little Things adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BurHacks (via Devpost) dengan total hadiah $4,590 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $4,590 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 12 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 05 - 12, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://burhacks.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.221719+00:00"
+      }
+    },
+    {
+      "id": "2a421ad97b3a8e",
+      "title": "AI for Human Impact",
+      "category": "AI Build",
+      "prize_usd": 10200.0,
+      "prize_display": "$10,200",
+      "deadline_iso": "2027-02-13T23:59:59+00:00",
+      "deadline_raw": "Feb 06 - 13, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://aiforhumanimpact.devpost.com/",
+      "organizer": "AI for Human Impact",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "AI for Human Impact adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI for Human Impact (via Devpost) dengan total hadiah $10,200 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,200 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 06 - 13, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://aiforhumanimpact.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.323208+00:00"
+      }
+    },
+    {
+      "id": "ffebcb2c8c5624",
+      "title": "NTU Beyond Binary Techathon 2027",
+      "category": "AI Build",
+      "prize_usd": 10000.0,
+      "prize_display": "$10,000",
+      "deadline_iso": "2027-02-13T23:59:59+00:00",
+      "deadline_raw": "Feb 09 - 13, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://ntu-beyond-binary-2027.devpost.com/",
+      "organizer": "NTU Women In Tech",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI"
+      ],
+      "location": "Singapore",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "NTU Beyond Binary Techathon 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NTU Women In Tech (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,000 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Singapore.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 09 - 13, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://ntu-beyond-binary-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.414662+00:00"
+      }
+    },
+    {
       "id": "1cbb90d76a1249",
       "title": "Superteam UK Internships with Startups",
       "category": "Crypto",
@@ -2159,7 +3074,7 @@ window.PRIZE_RADAR_DATA = {
         "USDG"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2209,7 +3124,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2259,7 +3174,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2287,13 +3202,113 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "81795538f7984a",
+      "title": "PetFinder.my - AI Fur Good",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-02-15T23:59:00+00:00",
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Use AI to help PetFinder.my, shelters, and rescuers fundraise online Research · Hackathon · 33 Teams · 2 months to go $50,000",
+      "tags": [
+        "Kaggle",
+        "AI",
+        "Machine Learning"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "PetFinder.my - AI Fur Good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Use AI to help PetFinder.my, shelters, and rescuers fundraise online\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-15T18:46:34.017515+00:00"
+      }
+    },
+    {
+      "id": "91713095b114bd",
+      "title": "Generalist Gaming Agent",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-02-15T23:59:00+00:00",
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Build an agent that can play unfamiliar games Research · Code Competition · 2885 Teams · 2 months to go $50,000",
+      "tags": [
+        "Kaggle",
+        "AI",
+        "Machine Learning"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Generalist Gaming Agent adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Build an agent that can play unfamiliar games\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Mar 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:11.162577+00:00"
+      }
+    },
+    {
       "id": "38c10864e46641",
       "title": "Digitizing Utilities Prize Round 3: Resilient Grid Innovation",
       "category": "AI Build",
       "prize_usd": 2400000.0,
       "prize_display": "$2,400,000",
-      "deadline_iso": "2027-02-16T23:59:00+00:00",
-      "deadline_raw": "65 days left (Enter)",
+      "deadline_iso": "2027-02-17T23:59:00+00:00",
+      "deadline_raw": "62 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/DigitizingUtilitiesPrizeRound3",
       "organizer": "American-Made Program",
@@ -2309,7 +3324,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2334,6 +3349,159 @@ window.PRIZE_RADAR_DATA = {
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/DigitizingUtilitiesPrizeRound3",
         "enriched_at": "2026-12-13T10:23:43.275608+00:00"
+      }
+    },
+    {
+      "id": "95289a63d68b84",
+      "title": "RebelHacks 2027",
+      "category": "AI Build",
+      "prize_usd": 2500.0,
+      "prize_display": "$2,500",
+      "deadline_iso": "2027-02-21T23:59:59+00:00",
+      "deadline_raw": "Feb 20 - 21, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://rebelhacks-2027.devpost.com/",
+      "organizer": "Software Engineering Club",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Web",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web"
+      ],
+      "location": "University of Nevada Las Vegas, SEB 1311",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "RebelHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Software Engineering Club (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $2,500 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: University of Nevada Las Vegas, SEB 1311.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 21 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 20 - 21, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://rebelhacks-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.497589+00:00"
+      }
+    },
+    {
+      "id": "7d50697ba43b2d",
+      "title": "Civic Hacks 2027",
+      "category": "AI Build",
+      "prize_usd": 300.0,
+      "prize_display": "$300",
+      "deadline_iso": "2027-02-21T23:59:59+00:00",
+      "deadline_raw": "Feb 20 - 21, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://civic-hacks-2027-32027.devpost.com/",
+      "organizer": "BU Spark!",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Databases, Machine Learning/AI, Web",
+      "tags": [
+        "Databases",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "location": "Boston University- CDS",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Civic Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BU Spark! (via Devpost) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"Databases, Machine Learning/AI, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $300 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Boston University- CDS.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 21 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 20 - 21, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://civic-hacks-2027-32027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.595786+00:00"
+      }
+    },
+    {
+      "id": "155555b2585930",
+      "title": "Launchly Project Sprint",
+      "category": "AI Build",
+      "prize_usd": 1500.0,
+      "prize_display": "$1,500",
+      "deadline_iso": "2027-02-24T23:59:59+00:00",
+      "deadline_raw": "Jan 27 - Feb 24, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://launchlyapp.devpost.com/",
+      "organizer": "Launchly",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Launchly Project Sprint adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Launchly (via Devpost) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $1,500 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 24 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Jan 27 - Feb 24, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://launchlyapp.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.681160+00:00"
       }
     },
     {
@@ -2389,6 +3557,55 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "0d62740555785c",
+      "title": "Hook Em Hacks 2027",
+      "category": "AI Build",
+      "prize_usd": 1000.0,
+      "prize_display": "$1,000",
+      "deadline_iso": "2027-02-28T23:59:59+00:00",
+      "deadline_raw": "Feb 27 - 28, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://hook-em-hacks-2027.devpost.com/",
+      "organizer": "Hook Em Hacks",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Open Ended",
+      "tags": [
+        "Open Ended"
+      ],
+      "location": "Austin, TX, USA",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Hook Em Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hook Em Hacks (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $1,000 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Austin, TX, USA.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 28 Feb 2027, 23:59 UTC",
+          "Periode jadwal: Feb 27 - 28, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://hook-em-hacks-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.776813+00:00"
+      }
+    },
+    {
       "id": "a90363ced7774f",
       "title": "FarmEdge TinyML Challenge",
       "category": "AI Build",
@@ -2411,7 +3628,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2440,38 +3657,190 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "91713095b114bd",
-      "title": "Generalist Gaming Agent",
-      "category": "AI Build",
-      "prize_usd": 50000.0,
-      "prize_display": "$50,000",
-      "deadline_iso": "2027-03-13T23:59:00+00:00",
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
-      "organizer": "Kaggle",
-      "platform": "Kaggle",
+      "id": "eaa61654145798",
+      "title": "LumaHacks",
+      "category": "Video Contest",
+      "prize_usd": 500.0,
+      "prize_display": "$500",
+      "deadline_iso": "2027-03-07T23:59:59+00:00",
+      "deadline_raw": "Mar 07, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://lumahacks.devpost.com/",
+      "organizer": "Society of Asian Scientists and Engineer",
+      "platform": "Devpost",
       "sources": [
         "Web"
       ],
       "x_url": null,
-      "description": "Build an agent that can play unfamiliar games Research · Code Competition · 2589 Teams · 3 months to go $50,000",
+      "description": "Beginner Friendly, Social Good",
       "tags": [
-        "Kaggle",
-        "AI",
-        "Machine Learning"
+        "Beginner Friendly",
+        "Social Good"
       ],
-      "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Hard",
+      "location": "Orlando, FL, USA",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
       "details": {
-        "summary": "Generalist Gaming Agent adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Build an agent that can play unfamiliar games\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "summary": "LumaHacks adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Society of Asian Scientists and Engineer (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $50,000 (Cash)"
+          "Total Prize Pool: $500 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Orlando, FL, USA.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 07 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 07, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://lumahacks.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.875655+00:00"
+      }
+    },
+    {
+      "id": "12159b2b03b2eb",
+      "title": "Tech to Treasure Hackathon",
+      "category": "AI Build",
+      "prize_usd": 450.0,
+      "prize_display": "$450",
+      "deadline_iso": "2027-03-10T23:59:59+00:00",
+      "deadline_raw": "Mar 03 - 10, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://techtotreasure.devpost.com/",
+      "organizer": "bin to better",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Education, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "location": "Tully Community Branch Library",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Tech to Treasure Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh bin to better (via Devpost) dengan total hadiah $450 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $450 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Tully Community Branch Library.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 10 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 03 - 10, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://techtotreasure.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:38.967456+00:00"
+      }
+    },
+    {
+      "id": "2f93b5b92d1fce",
+      "title": "EagleHacks 2027",
+      "category": "AI Build",
+      "prize_usd": 250.0,
+      "prize_display": "$250",
+      "deadline_iso": "2027-03-14T23:59:59+00:00",
+      "deadline_raw": "Mar 12 - 14, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://eaglehacks2027.devpost.com/",
+      "organizer": "INIT FGCU",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "location": "Florida Gulf Coast University",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "EagleHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh INIT FGCU (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $250 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Florida Gulf Coast University.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 14 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 12 - 14, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://eaglehacks2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.050739+00:00"
+      }
+    },
+    {
+      "id": "84d1bd815a15a0",
+      "title": "Build Beyond Hackathon",
+      "category": "AI Build",
+      "prize_usd": 5000.0,
+      "prize_display": "$5,000",
+      "deadline_iso": "2027-03-15T23:59:59+00:00",
+      "deadline_raw": "Mar 01 - 15, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://build-beyond.devpost.com/",
+      "organizer": "OSC",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Productivity",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Productivity"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Build Beyond Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh OSC (via Devpost) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Productivity\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $5,000 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
@@ -2481,12 +3850,64 @@ window.PRIZE_RADAR_DATA = {
           "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
         ],
         "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 13 Mar 2027, 23:59 UTC"
+          "Batas akhir pengumpulan (Deadline): 15 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 01 - 15, 2027 (Upcoming)"
         ],
         "detail_status": "partial",
-        "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+        "resolved_url": "https://build-beyond.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:11.162577+00:00"
+        "enriched_at": "2026-12-17T01:16:39.150834+00:00"
+      }
+    },
+    {
+      "id": "f3de0fefbe410e",
+      "title": "checkpoint journeys — hanoi",
+      "category": "AI Build",
+      "prize_usd": 9934.0,
+      "prize_display": "$9,934",
+      "deadline_iso": "2027-03-20T23:59:59+00:00",
+      "deadline_raw": "Mar 19 - 20, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://checkpoint-journeys-hanoi.devpost.com/",
+      "organizer": "Checkpoint",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "location": "True North International School",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "checkpoint journeys — hanoi adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $9,934 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $9,934 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: True North International School.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 20 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 19 - 20, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://checkpoint-journeys-hanoi.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.218710+00:00"
       }
     },
     {
@@ -2495,8 +3916,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 7000000.0,
       "prize_display": "$7,000,000",
-      "deadline_iso": "2027-03-23T23:59:00+00:00",
-      "deadline_raw": "100 days left (Enter)",
+      "deadline_iso": "2027-03-24T23:59:00+00:00",
+      "deadline_raw": "97 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/Complement-ARIE-RTP",
       "organizer": "NASA Tournament Lab",
@@ -2512,7 +3933,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2540,13 +3961,113 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "1598edef23d4f1",
+      "title": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes",
+      "category": "AI Build",
+      "prize_usd": 700.0,
+      "prize_display": "$700",
+      "deadline_iso": "2027-03-26T23:59:59+00:00",
+      "deadline_raw": "Jan 26 - Mar 26, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://gnec-hackathon-2027-winter.devpost.com/",
+      "organizer": "Global NGO Executive Committee",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Education, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Global NGO Executive Committee (via Devpost) dengan total hadiah $700 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $700 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 26 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Jan 26 - Mar 26, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://gnec-hackathon-2027-winter.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.333411+00:00"
+      }
+    },
+    {
+      "id": "e28a403c5374b7",
+      "title": "MACHINE AGE",
+      "category": "AI Build",
+      "prize_usd": 10000.0,
+      "prize_display": "$10,000",
+      "deadline_iso": "2027-03-31T23:59:59+00:00",
+      "deadline_raw": "Jan 01 - Mar 31, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://machineage.devpost.com/",
+      "organizer": "Paramam",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Machine Learning/AI",
+      "tags": [
+        "Machine Learning/AI"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "MACHINE AGE adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Paramam (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Jan 01 - Mar 31, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://machineage.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.432168+00:00"
+      }
+    },
+    {
       "id": "d5a1797afff0d0",
       "title": "Geothermal Heat Pumps PATHs Prize",
       "category": "AI Build",
       "prize_usd": 3000000.0,
       "prize_display": "$3,000,000",
       "deadline_iso": "2027-04-04T23:59:00+00:00",
-      "deadline_raw": "112 days left (Enter)",
+      "deadline_raw": "108 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/GHPPATHS",
       "organizer": "American-Made Program",
@@ -2562,7 +4083,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2590,13 +4111,64 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "77f6bf1c070b8a",
+      "title": "Knightlytics",
+      "category": "AI Build",
+      "prize_usd": 100.0,
+      "prize_display": "$100",
+      "deadline_iso": "2027-04-11T23:59:59+00:00",
+      "deadline_raw": "Apr 09 - 11, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://knightlytics.devpost.com/",
+      "organizer": "UCF",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Databases, Machine Learning/AI",
+      "tags": [
+        "Beginner Friendly",
+        "Databases",
+        "Machine Learning/AI"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Knightlytics adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh UCF (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Databases, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $100 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 11 Apr 2027, 23:59 UTC",
+          "Periode jadwal: Apr 09 - 11, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://knightlytics.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.537330+00:00"
+      }
+    },
+    {
       "id": "6776081a67490b",
       "title": "Kidney Artificial Intelligence Discovery Challenge: From Nebulae to Nephrons",
       "category": "AI Build",
       "prize_usd": 100000.0,
       "prize_display": "$100,000",
-      "deadline_iso": "2027-04-29T23:59:00+00:00",
-      "deadline_raw": "137 days left (Enter)",
+      "deadline_iso": "2027-04-30T23:59:00+00:00",
+      "deadline_raw": "134 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/KidneyAI",
       "organizer": "NASA Tournament Lab",
@@ -2612,7 +4184,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2645,8 +4217,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 2700000.0,
       "prize_display": "$2,700,000",
-      "deadline_iso": "2027-05-12T23:59:00+00:00",
-      "deadline_raw": "150 days left (Enter)",
+      "deadline_iso": "2027-05-13T23:59:00+00:00",
+      "deadline_raw": "147 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/PRIMEPrize",
       "organizer": "American-Made Program",
@@ -2662,7 +4234,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2690,12 +4262,63 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "e1a98f7f54b0e2",
+      "title": "DeveloperWeek New York 2027 Hackathon",
+      "category": "AI Build",
+      "prize_usd": 12500.0,
+      "prize_display": "$12,500",
+      "deadline_iso": "2027-06-17T23:59:59+00:00",
+      "deadline_raw": "May 31 - Jun 17, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://developerweek-new-york-2027.devpost.com/",
+      "organizer": "DevNetwork",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "DevOps, Enterprise, Machine Learning/AI",
+      "tags": [
+        "DevOps",
+        "Enterprise",
+        "Machine Learning/AI"
+      ],
+      "location": "Meadowlands Exposition Center + Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "DeveloperWeek New York 2027 Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DevNetwork (via Devpost) dengan total hadiah $12,500 (Cash). Fokus utama tantangan ini meliputi: \"DevOps, Enterprise, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $12,500 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jun 2027, 23:59 UTC",
+          "Periode jadwal: May 31 - Jun 17, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://developerweek-new-york-2027.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.632709+00:00"
+      }
+    },
+    {
       "id": "a8596ec1d3eae9",
       "title": "Squares in Squares",
       "category": "AI Build",
       "prize_usd": 50000.0,
       "prize_display": "$50,000",
-      "deadline_iso": "2027-07-11T23:59:00+00:00",
+      "deadline_iso": "2027-07-15T23:59:00+00:00",
       "deadline_raw": "",
       "status": "open",
       "url": "https://www.kaggle.com/competitions/squares-in-squares",
@@ -2705,14 +4328,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Find the smallest enclosing square for N unit squares Playground · 3084 Teams · 7 months to go $50,000",
+      "description": "Find the smallest enclosing square for N unit squares Playground · 3221 Teams · 7 months to go $50,000",
       "tags": [
         "Kaggle",
         "AI",
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2740,53 +4363,156 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "11e6f9704bd1c9",
-      "title": "1 Billion Followers Summit 2027 | 8–10 Jan, Dubai",
-      "category": "Video Contest",
-      "prize_usd": 1.0,
-      "prize_display": "$1",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.1billionsummit.com/ai-award-2027",
-      "organizer": "1billionsummit.com",
-      "platform": "1billionsummit.com",
+      "id": "8c36fe7b9482f3",
+      "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+      "category": "AI Build",
+      "prize_usd": 12500.0,
+      "prize_display": "$12,500",
+      "deadline_iso": "2027-09-10T23:59:59+00:00",
+      "deadline_raw": "Sep 03 - 10, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+      "organizer": "DevNetwork",
+      "platform": "Devpost",
       "sources": [
-        "Search"
+        "Web"
       ],
       "x_url": null,
-      "description": "Dec 5, 2026 · The world's largest AI film award, with $1 million on the line for the most compelling film created with Dreamina Seedance. Whether you're a filmmaker, a creator or simply someone with a story to tell, you're invited to push the boundaries of AI filmmaking and create an original 5–7 minute film powered by",
+      "description": "IoT, Low/No Code, Machine Learning/AI",
       "tags": [
-        "Web Search",
-        "1billionsummit.com",
-        "AI Build"
+        "IoT",
+        "Low/No Code",
+        "Machine Learning/AI"
       ],
-      "location": "Online",
-      "posted_at": "2026-12-17T01:04:47.324815+00:00",
-      "is_new": false,
+      "location": "Santa Clara Convention Center and Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
       "difficulty": "Medium",
       "details": {
-        "summary": "1 Billion Followers Summit 2027 | 8–10 Jan, Dubai adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh 1billionsummit.com (via 1billionsummit.com) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"The world's largest content creator summit. Emirates Towers, Museum of the Future and DIFC, Dubai. Get your tickets.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "DevNetwork [API + Cloud + AI] Hackathon 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DevNetwork (via Devpost) dengan total hadiah $12,500 (Cash). Fokus utama tantangan ini meliputi: \"IoT, Low/No Code, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $1 (Cash)"
+          "Total Prize Pool: $12,500 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
           "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
         ],
         "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
         ],
         "key_dates": [
-          "runs between 5"
+          "Batas akhir pengumpulan (Deadline): 10 Sep 2027, 23:59 UTC",
+          "Periode jadwal: Sep 03 - 10, 2027 (Upcoming)"
         ],
-        "detail_status": "complete",
-        "resolved_url": "https://www.1billionsummit.com/ai-award-2027",
+        "detail_status": "partial",
+        "resolved_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:04:17.743775+00:00"
+        "enriched_at": "2026-12-17T01:16:39.729147+00:00"
+      }
+    },
+    {
+      "id": "a33728578a356e",
+      "title": "SC Quantathon v4",
+      "category": "AI Build",
+      "prize_usd": 250.0,
+      "prize_display": "$250",
+      "deadline_iso": "2027-10-24T23:59:59+00:00",
+      "deadline_raw": "Oct 23 - 24, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://sc-quantathon-v4.devpost.com/",
+      "organizer": "Clemson Quantum",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Machine Learning/AI, Quantum",
+      "tags": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Quantum"
+      ],
+      "location": "Watt Family Innovation Center",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "SC Quantathon v4 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Clemson Quantum (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Quantum\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $250 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Watt Family Innovation Center.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 24 Oct 2027, 23:59 UTC",
+          "Periode jadwal: Oct 23 - 24, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://sc-quantathon-v4.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.824169+00:00"
+      }
+    },
+    {
+      "id": "588fa334d99768",
+      "title": "hacks test",
+      "category": "AI Build",
+      "prize_usd": 1.0,
+      "prize_display": "$1",
+      "deadline_iso": "2027-12-10T23:59:59+00:00",
+      "deadline_raw": "Sep 09 - Dec 10, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://youtube-automation-hackathon.devpost.com/",
+      "organizer": "n/a",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Web",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web"
+      ],
+      "location": "Vancouver, Canada",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "hacks test adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh n/a (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $1 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: Vancouver, Canada.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 10 Dec 2027, 23:59 UTC",
+          "Periode jadwal: Sep 09 - Dec 10, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://youtube-automation-hackathon.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.908503+00:00"
       }
     },
     {
@@ -2812,7 +4538,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2863,7 +4589,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2905,14 +4631,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "NEW! CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 35 joined $380,000 in prizes 2 months left",
+      "description": "NEW! CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 215 joined $380,000 in prizes 2 months left",
       "tags": [
         "DrivenData",
         "AI",
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2955,14 +4681,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Write arithmetic programs to build large target numbers from small starting values in the fewest steps Featured · 5762 Teams · A month to go $50,000",
+      "description": "Write arithmetic programs to build large target numbers from small starting values in the fewest steps Featured · 6271 Teams · A month to go $50,000",
       "tags": [
         "Kaggle",
         "AI",
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -3005,14 +4731,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Reducing the resources required for quantum applications Featured · 4775 Teams · A month to go $150,000",
+      "description": "Reducing the resources required for quantum applications Featured · 5021 Teams · A month to go $150,000",
       "tags": [
         "Kaggle",
         "AI",
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -3055,14 +4781,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Identify the model behind the text Featured · Code Competition · 9407 Teams · A month to go $50,000",
+      "description": "Identify the model behind the text Featured · Code Competition · 9969 Teams · A month to go $50,000",
       "tags": [
         "Kaggle",
         "AI",
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -3090,58 +4816,8 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "31d63f840a9ada",
-      "title": "Enveda CASMI 2026 - Molecule ID From Mass Spectra",
-      "category": "AI Build",
-      "prize_usd": 50000.0,
-      "prize_display": "$50,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-      "organizer": "Kaggle",
-      "platform": "Kaggle",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Predict 2D chemical structures of small molecules detected in complex biological extracts Featured · Code Competition · 7340 Teams · A day to go $50,000",
-      "tags": [
-        "Kaggle",
-        "AI",
-        "Machine Learning"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Hard",
-      "details": {
-        "summary": "Enveda CASMI 2026 - Molecule ID From Mass Spectra adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Predict 2D chemical structures of small molecules detected in complex biological extracts\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $50,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:12.803461+00:00"
-      }
-    },
-    {
       "id": "44686ea5c5f266",
-      "title": "Higgsfield RUN:TIME HACKATHON",
+      "title": "Higgsfield PROMPT BATTLE",
       "category": "Video Contest",
       "prize_usd": 500000.0,
       "prize_display": "$500,000",
@@ -3152,18 +4828,17 @@ window.PRIZE_RADAR_DATA = {
       "organizer": "Higgsfield AI",
       "platform": "Higgsfield",
       "sources": [
-        "Web",
-        "X"
+        "Web"
       ],
-      "x_url": "https://x.com/higgsfield_ai/status/2129908805203050599",
-      "description": "RUN:TIME HACKATHON $500,000 PRIZE POOL Explore the entries and stay tuned for the winners.",
+      "x_url": null,
+      "description": "PROMPT BATTLE $500,000 PRIZE POOL Write a prompt and watch two video AIs bring it to life. Players vote blind, and the best prompts win one of 93 prizes.",
       "tags": [
         "AI Video",
         "Higgsfield",
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3196,6 +4871,56 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
+      "id": "4d5d2f2afe51a5",
+      "title": "Higgsfield SAKUGA",
+      "category": "Video Contest",
+      "prize_usd": 200000.0,
+      "prize_display": "$200,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
+      "organizer": "Higgsfield AI",
+      "platform": "Higgsfield",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "SAKUGA $200,000 prize pool Participate 6 9 : 4 5 : 1 3",
+      "tags": [
+        "AI Video",
+        "Higgsfield",
+        "Contest"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Higgsfield SAKUGA adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $200,000 (Cash). Fokus utama tantangan ini meliputi: \"SAKUGA $200,000 prize pool Participate 8 3 : 4 4 : 2 2\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $200,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-16T11:16:35.736902+00:00"
+      }
+    },
+    {
       "id": "8c3779eedcc872",
       "title": "NEMTUS Hackathon HACK+ 2026",
       "category": "Crypto",
@@ -3217,7 +4942,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3265,7 +4990,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3313,7 +5038,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3361,7 +5086,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3409,7 +5134,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
+      "posted_at": "2026-12-17T01:13:48.273663+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3437,37 +5162,89 @@ window.PRIZE_RADAR_DATA = {
       }
     },
     {
-      "id": "0243e298de9d6a",
-      "title": "$100K Hackathon (Ship or Die)",
-      "category": "AI Build",
-      "prize_usd": 100000.0,
-      "prize_display": "$100,000",
+      "id": "4dd702b255bbc1",
+      "title": "SCBC Hackathon 2026 - Devfolio",
+      "category": "Crypto",
+      "prize_usd": 30000.0,
+      "prize_display": "$30,000",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://hacklist.io/hackathon/d152cc80-24eb-47b0-a559-0825a056e5a7",
-      "organizer": "HackList",
-      "platform": "HackList",
+      "url": "https://scbc-hackathon.devfolio.co/prizes",
+      "organizer": "Devfolio",
+      "platform": "Devfolio",
       "sources": [
-        "Web"
+        "Search"
       ],
       "x_url": null,
-      "description": "$100K Hackathon (Ship or Die)",
+      "description": "SCBC Hackathon 2026 Overview Prizes Lineup Schedule Projects Overview Prizes Lineup Schedule Projects Prizes Overview Lineup Schedule Projects Overview Prizes Lineup Schedule Projects Prizes Overview Lineup Schedule Projects Prize Pool $30,000 Partners Circle Upto $7,500 Solana Upto $15,000 Avalanche Upto $7,500 Prize ",
       "tags": [
-        "HackList",
+        "Web Search",
+        "Devfolio",
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
+      "posted_at": "2026-12-17T01:13:48.219238+00:00",
+      "is_new": true,
       "difficulty": "Medium",
       "details": {
-        "summary": "$100K Hackathon (Ship or Die) adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackList (via HackList) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Start a new business on Nov 16, 2026 and grow it for 30 days. The builder who makes the most profit wins $100,000; other prizes include an iPhone Duo and a MacBook Neo. P\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "SCBC Hackathon 2026 - Devfolio adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Devfolio (via Devfolio) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Official Hackathon for the Southern California Blockchain Sponsor\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $30,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://scbc-hackathon.devfolio.co/prizes",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:40.552374+00:00"
+      }
+    },
+    {
+      "id": "12dc340c2b6a75",
+      "title": "FutureForge Hackathon 2026 - Devfolio",
+      "category": "AI Build",
+      "prize_usd": 5300.0,
+      "prize_display": "$5,300",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://futureforge-hackathon.devfolio.co/prizes",
+      "organizer": "Devfolio",
+      "platform": "Devfolio",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "FutureForge Hackathon 2026 $5,300 Prizes $5,300 (Open): Winner Filters Filters FutureForge Hackathon 2026 $5,300",
+      "tags": [
+        "Web Search",
+        "Devfolio",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.219238+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "FutureForge Hackathon 2026 - Devfolio adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devfolio (via Devfolio) dengan total hadiah $5,300 (Cash). Fokus utama tantangan ini meliputi: \"FutureForge Hackathon 2026 $5,300 Prizes $5,300 (Open): Winner Filters Filters FutureForge Hackathon 2026 $5,300\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
         "difficulty": "Medium",
         "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "prize_type": "Cash + Credits",
+        "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $100,000 (Cash + Credits)"
+          "Total Prize Pool: $5,300 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
@@ -3479,41 +5256,47 @@ window.PRIZE_RADAR_DATA = {
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
-        "detail_status": "complete",
-        "resolved_url": "https://hacklist.io/hackathon/d152cc80-24eb-47b0-a559-0825a056e5a7",
-        "enriched_at": "2026-12-13T10:23:45.771694+00:00"
+        "detail_status": "partial",
+        "resolved_url": "https://futureforge-hackathon.devfolio.co/prizes",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:41.089584+00:00"
       }
     },
     {
-      "id": "771dbe36ffdb09",
-      "title": "Enter the Arena",
+      "id": "fc59f64b1fbc28",
+      "title": "ETHChiangmai & Longevity Hackathon 2026 | Devfolio",
       "category": "Crypto",
-      "prize_usd": 250000.0,
-      "prize_display": "$250,000",
+      "prize_usd": 11500.0,
+      "prize_display": "$11,500",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://colosseum.com/arena/eternal?start=1",
-      "organizer": "Colosseum",
-      "platform": "Colosseum",
+      "url": "https://chiangmai.devfolio.co/",
+      "organizer": "Devfolio",
+      "platform": "Devfolio",
       "sources": [
-        "Web"
+        "Search"
       ],
       "x_url": null,
-      "description": "Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 291 Start building See what builders shipped at Crypto World's Fair →",
+      "description": "Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks.",
       "tags": [
-        "Colosseum",
-        "Crypto"
+        "Web Search",
+        "Devfolio",
+        "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-13T22:24:09.013477+00:00",
-      "is_new": false,
-      "difficulty": "Hard",
+      "posted_at": "2026-12-17T01:13:48.219238+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
       "details": {
-        "summary": "Enter the Arena adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Colosseum (via Colosseum) dengan total hadiah $250,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Create an account or sign in, finish your Arena profile, then start your 4-week Eternal sprint.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "prize_type": "Credits/Grants",
+        "summary": "ETHChiangmai & Longevity Hackathon 2026 | Devfolio adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Devfolio (via Devfolio) dengan total hadiah $11,500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"ETHChiangmai & Longevity Hackathon 2026\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
         "prize_breakdown": [
-          "Total Prize Pool: $250,000 (Credits/Grants)"
+          "Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bri",
+          "Total Prize Pool: 10,000 USDT across four tracks",
+          "Total Prize Pool: 10,000 USDT across four tracks."
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
@@ -3526,10 +5309,59 @@ window.PRIZE_RADAR_DATA = {
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
         "detail_status": "complete",
-        "resolved_url": "https://colosseum.com/signup?entry=eternal",
-        "enriched_at": "2026-12-09T19:37:18.191414+00:00",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
+        "resolved_url": "https://chiangmai.devfolio.co/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:41.694600+00:00"
+      }
+    },
+    {
+      "id": "4e6638a3b1cb1c",
+      "title": "Hacktropica 2k26 | Devfolio",
+      "category": "Crypto",
+      "prize_usd": 300.0,
+      "prize_display": "$300",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "/go/v1/AW_fP9mgK2RyayM30AExCvcC0iJGqDnz4jDjfoSlhc81ZPqSYdWlPhQKz8YbWu9v-Kz04UNJNc7OGU_ajMfElkgGMv-noPnpu9NcLgKEo6l13T_YMQaof3OK9G3zn6uug1sg-n0bi_18mzXsgH2E5b5w1fPDmHuR_dxUMwooCZayoKaLfdQo9xCYkkZuq-iB2TEKPVFJqz2qyolRDQ",
+      "organizer": "Search: Devfolio Hackathons",
+      "platform": "Search: Devfolio Hackathons",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "$300 · The Biggest Hackathon of Asansol – Where Sloths Code Faster Than You Think",
+      "tags": [
+        "Web Search",
+        "Search: Devfolio Hackathons",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-17T01:13:48.219238+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Hacktropica 2k26 | Devfolio adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Search: Devfolio Hackathons (via Search: Devfolio Hackathons) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"$300 · The Biggest Hackathon of Asansol – Where Sloths Code Faster Than You Think\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $300 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "/go/v1/AW_fP9mgK2RyayM30AExCvcC0iJGqDnz4jDjfoSlhc81ZPqSYdWlPhQKz8YbWu9v-Kz04UNJNc7OGU_ajMfElkgGMv-noPnpu9NcLgKEo6l13T_YMQaof3OK9G3zn6uug1sg-n0bi_18mzXsgH2E5b5w1fPDmHuR_dxUMwooCZayoKaLfdQo9xCYkkZuq-iB2TEKPVFJqz2qyolRDQ",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:41.694712+00:00"
       }
     },
     {
@@ -4103,6 +5935,57 @@ window.PRIZE_RADAR_DATA = {
         "enriched_at": "2026-12-09T19:50:55.750571+00:00",
         "difficulty": "Medium",
         "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+      }
+    },
+    {
+      "id": "87e9117c333442",
+      "title": "The Higgsfield $500,000 RUN:TIME Hackathon starts now.",
+      "category": "Video Contest",
+      "prize_usd": 500000.0,
+      "prize_display": "$500,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://x.com/higgsfield_ai/status/2129908805203050599",
+      "organizer": "@higgsfield_ai",
+      "platform": "X (@higgsfield_ai)",
+      "sources": [
+        "X"
+      ],
+      "x_url": "https://x.com/higgsfield_ai/status/2129908805203050599",
+      "description": "The Higgsfield $500,000 RUN:TIME Hackathon starts now. > 5 grand prizes of $50,000 and 50 prizes of $5,000 > 45-90 seconds, film in any style > Post it on X and submit the link Secret assignment: have a green color in your film. The contest starts now. You have 48 hours.",
+      "tags": [
+        "Query Akun Utama"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-07T12:00:05.609Z",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "The Higgsfield $500,000 RUN:TIME Hackathon starts now. adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @higgsfield_ai (via X (@higgsfield_ai)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"> 5 grand prizes of $50,000 and 50 prizes of $5,000\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "grand prizes of $50,000 and 50 prizes of $5,000"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: platform Higgsfield.",
+          "Ketentuan kreatif khusus: 45-90 seconds."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba.",
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://x.com/higgsfield_ai/status/2129908805203050599",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:12.803915+00:00"
       }
     },
     {

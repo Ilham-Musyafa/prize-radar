@@ -55,42 +55,42 @@ DDG_QUERIES = [
         "name": "ddg_luma",
         "label": "Search: Luma Hackathons",
         "default_category": "AI Build",
-        "query": 'site:lu.ma ("hackathon" OR "buildathon") ("$" OR "prize") 2026 OR 2027',
+        "query": 'site:lu.ma hackathon prize 2026',
         "max_results": 15,
     },
     {
         "name": "ddg_devfolio",
         "label": "Search: Devfolio Hackathons",
         "default_category": "AI Build",
-        "query": 'site:devfolio.co "hackathon" ("$" OR "USD" OR "USDC") 2026 OR 2027',
+        "query": 'site:devfolio.co hackathon prize USD 2026',
         "max_results": 12,
     },
     {
         "name": "ddg_taikai",
         "label": "Search: Taikai Hackathons",
         "default_category": "Crypto",
-        "query": 'site:taikai.network "hackathon" ("$" OR "USDC" OR "USD") 2026 OR 2027',
+        "query": 'site:taikai.network hackathon prize 2026',
         "max_results": 12,
     },
     {
         "name": "ddg_hackerearth",
         "label": "Search: HackerEarth Challenges",
         "default_category": "AI Build",
-        "query": 'site:hackerearth.com/challenges ("hackathon" OR "AI") ("$" OR "USD") 2026 OR 2027',
+        "query": 'site:hackerearth.com/challenges hackathon prize 2026',
         "max_results": 12,
     },
     {
         "name": "ddg_video_contests",
         "label": "Search: Global AI Video Contests",
         "default_category": "Video Contest",
-        "query": '("AI video contest" OR "AI film contest" OR "AI video challenge") ("prize pool" OR "$") ("submit" OR "register" OR "open") 2026 OR 2027',
+        "query": '"AI video contest" OR "AI film contest" prize pool 2026 2027',
         "max_results": 15,
     },
     {
         "name": "ddg_global_ai",
         "label": "Search: Independent AI Hackathons",
         "default_category": "AI Build",
-        "query": '("AI hackathon" OR "AI buildathon") ("prize pool" OR "in prizes") ("register" OR "submissions") 2026 OR 2027',
+        "query": '"AI hackathon" "prize pool" register 2026 2027',
         "max_results": 15,
     },
 ]
@@ -275,7 +275,7 @@ def fetch_ddg_search() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         q_count = 0
         try:
             with DDGS() as ddgs:
-                results = list(ddgs.text(q["query"], max_results=q.get("max_results", 12), timelimit="m"))
+                results = list(ddgs.text(q["query"], max_results=q.get("max_results", 12)))
             for r in results:
                 title = clean_text(r.get("title"))
                 url = (r.get("href") or r.get("link") or "").strip()
@@ -311,7 +311,7 @@ def fetch_ddg_search() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         except Exception as exc:
             summary[q["name"]] = {"count": 0, "status": f"error: {exc}"}
             print(f"  [ERR] {q['label']}: {exc}")
-        time.sleep(1.5)
+        time.sleep(2.0)
 
     return items, summary
 

@@ -126,7 +126,7 @@ def make_item(
 # ---------------------------------------------------------------------------
 # 1. DEVPOST (Direct JSON API)
 # ---------------------------------------------------------------------------
-def fetch_devpost(max_pages: int = 6) -> list[dict[str, Any]]:
+def fetch_devpost(max_pages: int = 14) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[int] = set()
     for page in range(1, max_pages + 1):
@@ -233,7 +233,7 @@ def fetch_superteam() -> list[dict[str, Any]]:
 # ---------------------------------------------------------------------------
 # 2B. ZINDI AI COMPETITIONS (Direct JSON API)
 # ---------------------------------------------------------------------------
-def fetch_zindi(max_pages: int = 3) -> list[dict[str, Any]]:
+def fetch_zindi(max_pages: int = 5) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
     for page_idx in range(max_pages):
@@ -390,7 +390,7 @@ def fetch_sherlock(max_pages: int = 3) -> list[dict[str, Any]]:
 # ---------------------------------------------------------------------------
 # 7B. HEROX CROWDSOURCING CHALLENGES (API via Chrome Network context)
 # ---------------------------------------------------------------------------
-def fetch_herox(context: BrowserContext, max_pages: int = 4) -> list[dict[str, Any]]:
+def fetch_herox(context: BrowserContext, max_pages: int = 8) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[Any] = set()
     page = context.new_page()
@@ -407,19 +407,22 @@ def fetch_herox(context: BrowserContext, max_pages: int = 4) -> list[dict[str, A
     try:
         page.goto("https://www.herox.com/crowdsourcing-projects", wait_until="domcontentloaded", timeout=30000)
         page.wait_for_timeout(4500)
-        for p_num in range(1, max_pages + 1):
-            res = page.evaluate(
-                """async (pNum) => {
-                    try {
-                        const r = await fetch(`/async/api-internals/public/challenge/search?page=${pNum}&page_size=18&order=popularity`);
-                        if (r.ok) return await r.json();
-                    } catch (e) {}
-                    return null;
-                }""",
-                p_num,
-            )
-            if res and res.get("results"):
-                captured.append(res)
+        for order in ("popularity", "recent"):
+            for p_num in range(1, max_pages + 1):
+                res = page.evaluate(
+                    """async ([pNum, ord]) => {
+                        try {
+                            const r = await fetch(`/async/api-internals/public/challenge/search?page=${pNum}&page_size=18&order=${ord}`);
+                            if (r.ok) return await r.json();
+                        } catch (e) {}
+                        return null;
+                    }""",
+                    [p_num, order],
+                )
+                if res and res.get("results"):
+                    captured.append(res)
+                else:
+                    break
 
         for payload in captured:
             for ch in payload.get("results") or []:
@@ -655,6 +658,11 @@ def fetch_dorahacks(context: BrowserContext, max_pages: int = 4) -> list[dict[st
                         prize_usd = float(prize_val)
                 elif isinstance(prize_val, str) and prize_val.strip():
                     prize_raw = prize_val.strip()
+                elif h.get("bonus_description"):
+                    bd_txt = json.dumps(h.get("bonus_description"), ensure_ascii=False)
+                    pm = re.search(r"(\$[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", bd_txt, re.I)
+                    if pm:
+                        prize_raw = pm.group(1)
 
                 uname = h.get("uname") or ""
                 url = f"https://dorahacks.io/hackathon/{uname}/detail" if uname else "https://dorahacks.io/hackathon"
@@ -1182,13 +1190,13 @@ def run_all() -> dict[str, Any]:
         context = browser.new_context(user_agent=HTTP_HEADERS["User-Agent"])
         try:
             browser_jobs = [
-                ("DoraHacks", lambda: fetch_dorahacks(context, max_pages=4)),
+                ("DoraHacks", lambda: fetch_dorahacks(context, max_pages=6)),
                 ("Kaggle", lambda: fetch_kaggle(context)),
-                ("HeroX", lambda: fetch_herox(context, max_pages=4)),
+                ("HeroX", lambda: fetch_herox(context, max_pages=8)),
                 ("Code4rena", lambda: fetch_code4rena(context)),
                 ("AIcrowd", lambda: fetch_aicrowd(context)),
                 ("Higgsfield", lambda: fetch_higgsfield(context)),
-                ("lablab.ai", lambda: fetch_lablab(context)),
+                ("lablab.ai", lambda: fetch_lablab(context, max_events=20)),
                 ("MLH", lambda: fetch_mlh(context)),
                 (
                     "Taikai",
