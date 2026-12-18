@@ -7786,5 +7786,349 @@
     "resolved_url": "https://hacklist.io/hackathon/9bc8577d-29db-4fc9-970f-c804471602fc",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-17T19:27:36.184843+00:00"
+  },
+  "6c161c1653cbd1": {
+    "summary": "Dark Factory Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Starfield Labs × BAND (via HackList) dengan total hadiah $3,500 (Cash). Fokus utama tantangan ini meliputi: \"Build an AI \"dark factory\" in BAND Desktop: at least three coding-agent seats that plan, build, hand off and check each other's work, then let it build one backend servic\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 21 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 21, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/12b68e11-bbc9-4f7e-8988-bfcdbe9df06e",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:13.092779+00:00"
+  },
+  "a84521c3e1d840": {
+    "summary": "Fireworks Ultra-fast Buildathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Fireworks AI / HackerSquad (via HackList) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A week-long online buildathon on Fireworks Nexus: connect the coding agent you already use (Claude Code, Codex, OpenCode) and let Nexus Auto route each step to the best m\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Fireworks AI / Nexus."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 21 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 21, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/0537a42c-c487-4237-8390-4c1cdcd0d226",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:13.945991+00:00"
+  },
+  "8cccc76f52d62e": {
+    "summary": "Atlassian Codegeist 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Atlassian (via HackList) dengan total hadiah $120,000 (Cash). Fokus utama tantangan ini meliputi: \"Build apps on Atlassian Forge that extend Jira, Confluence, Bitbucket or Rovo agents. Each of the three categories has a $15,000 winner plus $8,000 and $5,000 awards, and\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "000 winner plus $8,000 and $5,000 awards, and there are 24 more awards of $1,500"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Atlassian Forge / Rovo."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/70596054-8c57-4381-8ad8-1e41c837dca0",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:14.739473+00:00"
+  },
+  "4ab2ff43005918": {
+    "summary": "Solana Blitz v11 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh MagicBlock (via HackList) dengan total hadiah $1,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"A week-long online hackathon for building real-time apps on Solana with the MagicBlock stack: Ephemeral Rollups, zero-fee transactions, VRF randomness, onchain privacy an\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1st $500, 2nd $250, 3rd $150, Wizardio's Choice $100"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: CoinGecko API, ekosistem Solana."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/8f62fb94-ff33-4f64-949c-50f5b66546ef",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:15.497979+00:00"
+  },
+  "ff90bdb26bd3aa": {
+    "summary": "Codegeist 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Atlassian (via HackList) dengan total hadiah $120,000 (Cash). Fokus utama tantangan ini meliputi: \"Atlassian's annual hackathon, themed \"Build with context. Ship with confidence.\" Build an app on Atlassian Forge integrating at least one Atlassian product, using the con\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $120,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Atlassian Forge / Rovo, API atau MCP Server."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/9bf2bc44-e3a4-4cfd-a0d3-5a3211e89435",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.257141+00:00"
+  },
+  "8e08a27dd30437": {
+    "summary": "Micro Jam 072: Constellations ($350+ Prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh tommy (via itch.io) dengan total hadiah $350 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-26 to 2026-12-28 hosted by tommy. ð¡ WHAT IS MICRO JAM? Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.io. Every\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $350 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 28 Dec 2026, 01:00 UTC",
+      "Periode jadwal: 2026-12-26 01:00:00 UTC | 2026-12-28 01:00:00 UTC"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/micro-jam-072",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.409744+00:00"
+  },
+  "9aead9fbf2db80": {
+    "summary": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh slapjam (via itch.io) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Slapjam #4: December 29â31, 2026 (UTC)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st place: $150",
+      "2nd place: $100",
+      "$125, for the highest Theme Following score"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 15:00 UTC",
+      "Periode jadwal: 2026-12-29 15:00:00 UTC | 2026-12-31 15:00:00 UTC",
+      "Submissions close: December 31",
+      "ends January 7"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/slapjam-ai-4",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.546458+00:00"
+  },
+  "7982cfbe269dc8": {
+    "summary": "AI Browser Game Jam 6 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Focaccai (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-19 to 2027-01-04 hosted by Focaccai. AI Browser Game Jam 6 Welcome back! This is the sixth Focaccai AI Browser Game Jam. The first one had 29 entr\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "$100 each to 3 games picked by the team at Xiolabs"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 04:00 UTC",
+      "Periode jadwal: 2026-12-19 04:00:00 UTC | 2027-01-04 04:00:00 UTC"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/ai-jam-6",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.689474+00:00"
+  },
+  "d8e756d54d520d": {
+    "summary": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Game Dev Club Club (via itch.io) dengan total hadiah $5,800 (Cash). Fokus utama tantangan ini meliputi: \"We at Game Dev Club Club are super excited to announce CLUB CLUB JAM JAM 2!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,800 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 10 Jan 2027, 18:00 UTC",
+      "Periode jadwal: 2027-01-03 18:00:00 UTC | 2027-01-10 18:00:00 UTC"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/club-club-jam-jam-2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.839635+00:00"
+  },
+  "d421fcdb2c75b2": {
+    "summary": "MEAT on MARS ($1000 in prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Clean Meat Alliance (via itch.io) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 203 Joined OverviewCommunity7 Submissions open from January 9th 2027 at 2:00 AM to January 13th\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 13 Jan 2027, 06:00 UTC",
+      "Periode jadwal: 2027-01-09 02:00:00 UTC | 2027-01-13 06:00:00 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://itch.io/jam/meat-on-mars",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:16.957111+00:00"
+  },
+  "0123df1618990d": {
+    "summary": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Forbidden Fruit Productions (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 54 Joined OverviewCommunity5 Submissions open from Janu\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 16 Jan 2027, 18:00 UTC",
+      "Periode jadwal: 2027-01-02 18:00:00 UTC | 2027-01-16 18:00:00 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://itch.io/jam/forbidden-finds-fighting-games",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:17.066101+00:00"
+  },
+  "86e6eca215e7d1": {
+    "summary": "Queble's Jam - 2027 ($100 prize) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Queble (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 279 Joined OverviewCommunity2 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:0\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 20:00 UTC",
+      "Periode jadwal: 2027-01-09 20:00:00 UTC | 2027-01-17 20:00:00 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://itch.io/jam/quebles-jam-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:17.175217+00:00"
+  },
+  "45f1960c876a55": {
+    "summary": "[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Tripoai (via itch.io) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 351 Joined OverviewCommunity8 Submissions open from December\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 15:59 UTC",
+      "Periode jadwal: 2026-12-31 16:00:01 UTC | 2027-01-31 15:59:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:17.289648+00:00"
+  },
+  "c4b36118766a1e": {
+    "summary": "Novartis - Breast Cancer Progression Prediction adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Rank relative risk of earlier disease worsening from early clinical records\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 18 Mar 2027, 23:59 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-18T04:23:17.355585+00:00"
   }
 }
