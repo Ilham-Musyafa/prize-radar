@@ -8130,5 +8130,374 @@
     "resolved_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-18T04:23:17.355585+00:00"
+  },
+  "bed75b1f25c563": {
+    "summary": "Jam for the Planet Game Jam IV ($100 in cash prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Jam for The Planet (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Want to know more about Jam for the Planet and our mission? Visit our website to learn about who we are, and the impact of our game jams. Some information on the website\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 20 Dec 2026, 22:00 UTC",
+      "Periode jadwal: 2026-12-13 22:00:00 UTC | 2026-12-20 22:00:00 UTC"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/jam-for-the-planet-4",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:03.996623+00:00"
+  },
+  "081aeee213bcad": {
+    "summary": "Larpathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Ronak Sarda (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Open Ended, Beginner Friendly\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 22 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://larpathon1.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:04.103226+00:00"
+  },
+  "eeeaa6829127f7": {
+    "summary": "Night Shift AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh WeMakeDevs (via HackList) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Online hackathon open to everyone worldwide to build AI agents that handle developer chores overnight. Solo or teams of up to 4. Must build with Tirion coding agent and r\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 23 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 23, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/d46966d6-9db6-4b21-b52a-10d498ba5271",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:05.001616+00:00"
+  },
+  "a75ab583a15e19": {
+    "summary": "OpenClaw Challenge: Round 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DEV Community × OpenClaw (via HackList) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build an integration or workflow with OpenClaw, the free open-source AI assistant that runs on your own machine. Three tracks: All I Want for Clawmas (everyday life agent\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 23 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 23, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/e3db894b-320a-4b71-b9e2-83994ac4c69f",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:05.882771+00:00"
+  },
+  "9656973f28c4b3": {
+    "summary": "OM Builders Hackathon adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh OMdotfun (via HackList) dengan total hadiah $100,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Launch a token on OM, grow a community and climb a live leaderboard. Ranking: 60% net trading volume (excluding team wallets), 30% community votes (capped per wallet), 10\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "50 winners: 1st $5,000",
+      "2nd–3rd $4,500",
+      "4th–10th $3,200",
+      "1st–50th $1,380"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Format tim (teams of up to 4) — cek detail aturan anggota di halaman resmi."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 24, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/6e37a991-ddf3-4362-a76e-3a0780dabaf6",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:06.709694+00:00"
+  },
+  "0621724b282887": {
+    "summary": "Terminal 3 Build+Scale Agent Micro Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Terminal 3 (via HackList) dengan total hadiah $100,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"For trusted AI agents built on the T3 Developer Platform that solve a real problem and show early adoption. The top 2 builders share the $1,800 cash micro-grant pool. Sco\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Terminal 3.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 24, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/8183e994-d03d-4c9e-9ccc-27b45f081ee3",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:07.080942+00:00"
+  },
+  "19e0d3583fafb8": {
+    "summary": "GenHacks Open Innovation 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh GenHacks (via HackList) dengan total hadiah $1,050 (Cash). Fokus utama tantangan ini meliputi: \"Open build covering software, dev tools and agent systems. Students aged 13+ only.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,050 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 26 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 26, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/6085057e-0982-4a86-a123-1b59bb462ddd",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:07.963951+00:00"
+  },
+  "44427d85dff02c": {
+    "summary": "HackTheFuture Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BuildX (via HackList) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build an agentic AI or full-stack product over three online rounds: a solution PDF, a functional product, then final improvements (Dec 25 – Jan 4). The top 3 teams share\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 26 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 26, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/a451d273-e9c0-4e82-ad31-175f26bfe704",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:08.543586+00:00"
+  },
+  "483c2708ef89ed": {
+    "summary": "Finished · Apr 14 HIGGSFIELD SEEDANCE 2.0 CONTEST $50,000 Higgsfield Seedance 2.0 Contest View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Finished · Apr 14 HIGGSFIELD SEEDANCE 2.0 CONTEST $50,000 Higgsfield Seedance 2.0 Contest View details\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 00:00 UTC"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://higgsfield.ai/contests/higgsfield-seedance-2-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:11.223810+00:00"
+  },
+  "f8df9ef628eb19": {
+    "summary": "VisionPsy Hackathon: Build Agents That See adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $2,750 (Cash). Fokus utama tantangan ini meliputi: \"AI, computer vision, agents, computer use,fine-tuning,LoRA, QVAC, VisionPsy2\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,750 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 16:00 UTC",
+      "Periode jadwal: 1800201600"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/visionpsy/detail",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:11.980719+00:00"
+  },
+  "1103927d2f0da6": {
+    "summary": "Nebius AI Builder Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh nebius (via Devpost) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Beginner Friendly, Robotic Process Automation\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 11 Mar 2027, 23:59 UTC",
+      "Periode jadwal: Dec 18, 2026 - Mar 11, 2027 (3 months left)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://nebiusaibuilderhackathon.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:12.054171+00:00"
+  },
+  "4e333c6d7d4661": {
+    "summary": "BISV Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BASIS Independent Silicon Valley (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $250 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: BASIS Independent Silicon Valley.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Mar 2027, 23:59 UTC",
+      "Periode jadwal: Mar 27, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://bisv-hacks-2027.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:12.109374+00:00"
+  },
+  "167367498b531c": {
+    "summary": "Higgsfield Finished · Dec 18 $500,000 Prompt Battle View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"Finished · Dec 18 $500,000 Prompt Battle View details\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://higgsfield.ai/contests/arena",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:12.712455+00:00"
+  },
+  "a7368ab54e985b": {
+    "summary": "Higgsfield Finished · Nov 26 $1,000,000 Talent Contest View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Create a 3–7 minute AI film on any theme and compete for $1,000,000 in cash prizes. Join the Higgsfield Talent Contest and bring your story to life.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "2nd place : $150,000",
+      "1st place : $200,000",
+      "3rd place : $100,000",
+      "$50,000 EACH 15 nominations $30,000 EACH"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Judging Nov 26",
+      "Winners Announced Dec 4"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://higgsfield.ai/contests/talent-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:20.359172+00:00"
+  },
+  "4402490f10df01": {
+    "summary": "Finished · Jul 30 GLOBAL FILM FESTIVAL $1,000,000 Higgsfield Festival View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Enter the Higgsfield Global Film Festival: any story, any genre, one $1,000,000 prize pool. Create your film with AI, submit it, and be judged by industry pros.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://higgsfield.ai/contests/higgsfield-global-film-festival",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T04:18:23.524961+00:00"
   }
 }
