@@ -1645,6 +1645,233 @@ def fetch_hacklist() -> list[dict[str, Any]]:
     return items
 
 
+# ---------------------------------------------------------------------------
+# 15. GREENROLL AI VIDEO COMPETITIONS (Direct SSR HTML — Open Contests Aggregator)
+# ---------------------------------------------------------------------------
+def fetch_greenroll() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    resp = requests.get("https://greenroll.app/ai-competitions", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    for a in soup.select('a[href*="/competitions/"]'):
+        href = (a.get("href") or "").strip()
+        if not href:
+            continue
+        full_url = f"https://greenroll.app{href}" if href.startswith("/") else href
+        if full_url in seen_urls:
+            continue
+        card = a.find_parent("article") or a.find_parent("li") or a.parent.parent
+        parts = [s.strip() for s in card.stripped_strings if s.strip()]
+        full_text = " ".join(parts)
+        # Skip closed competitions
+        if any(p.lower() == "closed" for p in parts[:5]):
+            continue
+        prize_m = re.search(
+            r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?)",
+            full_text,
+            flags=re.I,
+        )
+        if not prize_m:
+            continue
+        seen_urls.add(full_url)
+
+        organizer = parts[0] if parts else "Greenroll"
+        # Title is typically the link text or the 4th segment after Org | Cash | Open
+        title = a.get_text(" ", strip=True)
+        if not title or len(title) < 4:
+            title = parts[3] if len(parts) > 3 else organizer
+
+        deadline_iso = None
+        deadline_raw = ""
+        dl_m = re.search(
+            r"(?:Closes|Next:)\s*([A-Z][a-z]{2,8}\s+\d{1,2},?\s*202[6-7]|202[6-7]-\d{2}-\d{2})",
+            full_text,
+            flags=re.I,
+        )
+        if dl_m:
+            deadline_raw = dl_m.group(1)
+            deadline_iso = parse_date_iso(deadline_raw)
+
+        items.append(
+            make_item(
+                source_site="Greenroll",
+                title=f"{organizer} — {title}" if organizer.lower() not in title.lower() else title,
+                url=full_url,
+                prize_raw=prize_m.group(1),
+                deadline_iso=deadline_iso,
+                deadline_raw=deadline_raw or "Open on Greenroll",
+                status="open",
+                organizer=organizer,
+                description=full_text[:340],
+                tags=["Video Contest", "AI Video", "Greenroll"],
+                default_category="Video Contest",
+                location="Online",
+            )
+        )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 16. SANDBASE AI EVENTS & REWARDS (Direct SSR HTML — e.g. HappyWan $5,000)
+# ---------------------------------------------------------------------------
+def fetch_sandbase_events() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    for page_url in ("https://www.sandbase.ai/", "https://www.sandbase.ai/event"):
+        try:
+            resp = requests.get(page_url, headers=HTTP_HEADERS, timeout=20)
+            if resp.status_code != 200:
+                continue
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for a in soup.select('a[href*="/event/"]'):
+                href = (a.get("href") or "").strip().split("?")[0]
+                if not href or href.rstrip("/").endswith("/event"):
+                    continue
+                full_url = f"https://www.sandbase.ai{href}" if href.startswith("/") else href
+                if full_url in seen_urls:
+                    continue
+                txt = " ".join(a.get_text(" ", strip=True).split())
+                prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?\s*(?:Rewards?|Prize|Pool)?)", txt, flags=re.I)
+                if not prize_m:
+                    continue
+                # Extract largest dollar figure (e.g. $5,000 rather than $10 credits)
+                all_dollars = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)", txt)
+                best_val = max((float(x.replace(",", "")) for x in all_dollars), default=0.0)
+                if best_val < 100:
+                    continue
+                seen_urls.add(full_url)
+                slug_name = href.rstrip("/").split("/")[-1].replace("-", " ").title()
+                items.append(
+                    make_item(
+                        source_site="SandBase",
+                        title=f"SandBase {slug_name} Video Challenge",
+                        url=full_url,
+                        prize_raw=f"${best_val:,.0f}",
+                        prize_usd=best_val,
+                        currency="USD",
+                        deadline_iso=None,
+                        deadline_raw="Limited-time SandBase Event",
+                        status="open",
+                        organizer="SandBase AI",
+                        description=txt[:300],
+                        tags=["Video Contest", "AI Video", "SandBase", slug_name],
+                        default_category="Video Contest",
+                        location="Online",
+                    )
+                )
+        except Exception:
+            continue
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 17. FLOVA AI OFFICIAL VIDEO CONTESTS (Direct SSR HTML)
+# ---------------------------------------------------------------------------
+def fetch_flova_events() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    # Check Flova homepage for /activity/ links + known active Flova event pages
+    candidate_urls: list[str] = [
+        "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
+    ]
+    try:
+        r_home = requests.get("https://www.flova.ai/en/", headers=HTTP_HEADERS, timeout=15)
+        if r_home.status_code == 200:
+            for m in re.findall(r'https?://(?:www\.)?flova\.ai/en/activity/[a-zA-Z0-9_-]+/?|/en/activity/[a-zA-Z0-9_-]+/?', r_home.text):
+                u = f"https://www.flova.ai{m}" if m.startswith("/") else m
+                if u not in candidate_urls:
+                    candidate_urls.append(u)
+    except Exception:
+        pass
+
+    for url in candidate_urls[:6]:
+        if url in seen_urls:
+            continue
+        try:
+            resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+            if resp.status_code != 200:
+                continue
+            soup = BeautifulSoup(resp.text, "html.parser")
+            title = soup.title.get_text(" ", strip=True) if soup.title else "Flova AI Video Contest"
+            txt = " ".join(soup.get_text(" ", strip=True).split())
+            all_dollars = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)", txt)
+            best_val = max((float(x.replace(",", "")) for x in all_dollars), default=0.0)
+            if best_val < 500:
+                continue
+            # Find future submission deadline date (e.g. December 31, 2026)
+            deadline_iso = None
+            deadline_raw = ""
+            for dm in re.findall(r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},\s*202[6-7]", txt):
+                cand = parse_date_iso(dm)
+                if cand and cand >= NOW_UTC.isoformat():
+                    deadline_iso = cand
+                    deadline_raw = dm
+                    break
+            if not deadline_iso:
+                continue
+            seen_urls.add(url)
+            items.append(
+                make_item(
+                    source_site="Flova AI",
+                    title=title[:120],
+                    url=url,
+                    prize_raw=f"${best_val:,.0f}",
+                    prize_usd=best_val,
+                    currency="USD",
+                    deadline_iso=deadline_iso,
+                    deadline_raw=deadline_raw,
+                    status="open",
+                    organizer="Flova AI",
+                    description=txt[:340],
+                    tags=["Video Contest", "AI Video", "Flova AI"],
+                    default_category="Video Contest",
+                    location="Online",
+                )
+            )
+        except Exception:
+            continue
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 18. MICROSOFT IMAGINE CUP (Direct SSR HTML)
+# ---------------------------------------------------------------------------
+def fetch_microsoft_imaginecup() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    try:
+        resp = requests.get("https://imaginecup.microsoft.com/", headers=HTTP_HEADERS, timeout=20)
+        if resp.status_code != 200:
+            return items
+        soup = BeautifulSoup(resp.text, "html.parser")
+        txt = " ".join(soup.get_text(" ", strip=True).split())
+        if "imagine cup 2027" not in txt.lower() and "imagine cup" not in txt.lower():
+            return items
+        prize_m = re.search(r"(\$\s*(?:250,000|250K|100,000|100K|1,000,000|1M))", txt, flags=re.I)
+        if not prize_m:
+            return items
+        items.append(
+            make_item(
+                source_site="Microsoft",
+                title="Microsoft Imagine Cup 2027 — Global AI & Startup Competition",
+                url="https://imaginecup.microsoft.com/",
+                prize_raw=prize_m.group(1),
+                deadline_iso=None,
+                deadline_raw="2026–2027 Season Open",
+                status="open",
+                organizer="Microsoft for Startups",
+                description="Global startup and builder competition presented by Microsoft for Startups with cash prizes, Azure credits, and mentorship.",
+                tags=["AI Build", "Microsoft", "Startup", "Global"],
+                default_category="AI Build",
+                location="Online",
+            )
+        )
+    except Exception:
+        pass
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -1657,6 +1884,10 @@ def run_all() -> dict[str, Any]:
         ("Superteam Earn", fetch_superteam),
         ("Superteam Grants", fetch_superteam_grants),
         ("HackList", fetch_hacklist),
+        ("Greenroll AI Video", fetch_greenroll),
+        ("SandBase AI Events", fetch_sandbase_events),
+        ("Flova AI Contests", fetch_flova_events),
+        ("Microsoft Imagine Cup", fetch_microsoft_imaginecup),
         ("Algora / GitHub Bounties", fetch_github_bounties),
         ("DEV.to Challenges", fetch_devto_challenges),
         ("Cantina Security", fetch_cantina),

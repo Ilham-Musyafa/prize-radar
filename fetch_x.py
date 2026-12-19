@@ -47,10 +47,11 @@ X_QUERIES = [
     },
     {
         "name": "akun_utama_1b",
-        "label": "Query Akun Utama 1B (AI Video, Kaggle & Web3)",
+        "label": "Query Akun Utama 1B (AI Video, Kaggle, Microsoft & Web3)",
         "default_category": "",
         "query": (
             "(from:CuriousRefuge OR from:LumaLabsAI OR from:Hailuo_AI OR from:pika_labs "
+            "OR from:SandbaseAI OR from:flova_ai OR from:MSFTReactor "
             "OR from:encodeclub OR from:akindo_io OR from:taikainetwork "
             "OR from:kaggle OR from:ETHGlobal) -filter:replies"
         ),

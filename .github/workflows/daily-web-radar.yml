@@ -2,7 +2,8 @@ name: Daily Web Prize Radar Update
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 17 * * *" # 00:00 WIB (tengah malam Indonesia)
+    - cron: "0 0 * * *"  # 07:00 WIB (pagi Indonesia)
   workflow_dispatch:
 
 permissions:

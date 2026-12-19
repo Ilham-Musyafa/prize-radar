@@ -8499,5 +8499,243 @@
     "resolved_url": "https://higgsfield.ai/contests/higgsfield-global-film-festival",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-19T04:18:23.524961+00:00"
+  },
+  "683aef79ccb966": {
+    "summary": "AKOOL AI Film Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh AKOOL (via Greenroll) dengan total hadiah $50,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AKOOL AI Film Challenge by AKOOL: $50,000 grand prize, closes Dec 20, 2026. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "grand prize: Grand Prize $50,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Peserta minimal berusia 18 tahun (atau sesuai batas usia legal di negara masing-masing)."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat.",
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 20 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 20, 2026",
+      "closes Dec 20, 2026",
+      "close Dec 20, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/akool-ai-film-challenge-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:35.864202+00:00"
+  },
+  "3e5bb2332840d2": {
+    "summary": "PixVerse — Post-to-Credits Campaign V2.1 (CPP members only) adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh PixVerse (via Greenroll) dengan total hadiah $5,250 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Post-to-Credits Campaign V2.1 (CPP members only) by PixVerse: Credits + $5,250/week. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,250 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 20 Dec 2026, 23:59 UTC",
+      "Periode jadwal: 2026-12-20",
+      "Closes Jan 8, 2027",
+      "Closes Jan 24, 2027"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/pixverse-ptc-weekly",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:36.033838+00:00"
+  },
+  "b376996fb770b2": {
+    "summary": "As I Am — Holiday Challenge (TikTok/Instagram) adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh As I Am (via Greenroll) dengan total hadiah $12,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Holiday Challenge (TikTok/Instagram) by As I Am: Up to $12,500, closes Dec 31, 2026. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $12,500 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026",
+      "closes Dec 31, 2026",
+      "close Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/asiam-holiday-challenge-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:36.216374+00:00"
+  },
+  "53975a37b55690": {
+    "summary": "FlovaAI × HappyWan × Alibaba Cloud AI Video Creation adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Flova AI (via Flova AI) dengan total hadiah $70,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Create an AI video with HappyWan on FlovaAI for a chance to win $70,000. Explore the contest rules and submit your entry by December 31, 2026.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $70,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: model HappyWan / Topview."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: December 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:36.601212+00:00"
+  },
+  "ed4c867d631df3": {
+    "summary": "Dreamina — $1M Marketing Studio Merchant Rewards adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Dreamina (via Greenroll) dengan total hadiah $1,000,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"$1M Marketing Studio Merchant Rewards by Dreamina: $1M cash + 160M credits pool, closes Jan 1, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat.",
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 1, 2027",
+      "closes Jan 1, 2027",
+      "Closes Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/dreamina-merchant-rewards-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:36.733154+00:00"
+  },
+  "c925259a66bf7c": {
+    "summary": "Chroma Awards Season 2 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Chroma Awards (via Greenroll) dengan total hadiah $450,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Chroma Awards Season 2 by Chroma Awards: $450,000+, closes Jan 8, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $450,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ElevenLabs API.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 08 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 8, 2027",
+      "closes Jan 8, 2027",
+      "Closes Jan 7, 2027"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/chroma-awards-season-2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:36.940528+00:00"
+  },
+  "cbd25709a7ff69": {
+    "summary": "Meshy — Z-Axis Awards adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Meshy (via Greenroll) dengan total hadiah $300,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Z-Axis Awards by Meshy: $300,000, closes Jan 24, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 24, 2027",
+      "closes Jan 24, 2027",
+      "close Jan 24, 2027"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://greenroll.app/competitions/meshy-z-axis-awards",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:37.100364+00:00"
+  },
+  "01b3dee2637ffa": {
+    "summary": "SandBase Happywan Video Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh SandBase AI (via SandBase) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Try trending AI use cases online, install them as Skills, or run them in your own agent.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: model HappyWan / Topview."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Periode jadwal: Limited-time SandBase Event"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.sandbase.ai/event/happywan",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:37.342032+00:00"
+  },
+  "4e7f7d9083a2d9": {
+    "summary": "Microsoft Imagine Cup 2027 — Global AI & Startup Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Microsoft for Startups (via Microsoft) dengan total hadiah $250,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Bring your ideas to life. Step Onto the World Stage with Microsoft Imagine Cup.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($250,000) dengan persaingan global ketat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $250,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Kling AI.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Periode jadwal: 2026–2027 Season Open"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://imaginecup.microsoft.com/en-us",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-19T16:59:38.122547+00:00"
   }
 }

@@ -255,6 +255,10 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "hackernoon.com": "HackerNoon",
         "hashnode.com": "Hashnode",
         "metaculus.com": "Metaculus",
+        "greenroll.app": "Greenroll",
+        "sandbase.ai": "SandBase",
+        "flova.ai": "Flova AI",
+        "microsoft.com": "Microsoft",
         "news.google.com": "Google News",
     }
     for k, v in mapping.items():
