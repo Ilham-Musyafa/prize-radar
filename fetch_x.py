@@ -47,22 +47,23 @@ X_QUERIES = [
     },
     {
         "name": "akun_utama_1b",
-        "label": "Query Akun Utama 1B (AI Video, Kaggle, Microsoft & Web3)",
+        "label": "Query Akun Utama 1B (AI Video, Creative, Kaggle, Microsoft & Web3)",
         "default_category": "",
         "query": (
             "(from:CuriousRefuge OR from:LumaLabsAI OR from:Hailuo_AI OR from:pika_labs "
-            "OR from:SandbaseAI OR from:flova_ai OR from:MSFTReactor "
+            "OR from:SandbaseAI OR from:flova_ai OR from:Picsart OR from:PixVerse_ "
+            "OR from:MeshyAI OR from:Krea_AI OR from:OpenArt_AI OR from:MSFTReactor "
             "OR from:encodeclub OR from:akindo_io OR from:taikainetwork "
             "OR from:kaggle OR from:ETHGlobal) -filter:replies"
         ),
     },
     {
         "name": "ai_video",
-        "label": "Query AI Build & Video Contest",
+        "label": "Query AI Build, Image & Video Contest",
         "default_category": "AI Build",
         "query": (
-            '("AI hackathon" OR "video contest" OR "AI film contest" OR "buildathon" OR "video challenge") '
-            '("$" OR "prize pool" OR "prizes") -filter:replies lang:en'
+            '("AI hackathon" OR "video contest" OR "AI film contest" OR "buildathon" OR "video challenge" OR "image challenge") '
+            '("$" OR "prize pool" OR "prizes" OR "in rewards") -filter:replies lang:en'
         ),
     },
     {

@@ -166,6 +166,13 @@ DDG_QUERIES = [
         "query": '("writing contest" OR "blogging contest" OR "DEV challenge" OR "Hashnode" OR "HackerNoon" OR "Metaculus tournament") "$" 2026 2027',
         "max_results": 15,
     },
+    {
+        "name": "ddg_picsart_challenges",
+        "label": "Search: Picsart AI Image & Video Challenges",
+        "default_category": "Video Contest",
+        "query": 'site:picsart.com/challenges "$" 2026 2027',
+        "max_results": 10,
+    },
 ]
 
 SKIP_SEARCH_DOMAINS = (
@@ -192,7 +199,7 @@ NOISE_TITLE_PATTERNS = (
 
 REQUIRED_TOPIC_RE = re.compile(
     r"\b(hackathon|buildathon|ai\s+film|ai\s+video|video\s+contest|video\s+challenge|"
-    r"film\s+contest|film\s+challenge|ai\s+challenge|ai\s+competition|developer\s+challenge|"
+    r"film\s+contest|film\s+challenge|image\s+challenge|picsart|ai\s+challenge|ai\s+competition|developer\s+challenge|"
     r"web3\s+bounty|solana\s+bounty|crypto\s+bounty|coding\s+challenge|agent\s+challenge|"
     r"developer\s+grant|ai\s+grant|builder\s+grant|ecosystem\s+grant|indie\s+game\s+grant|"
     r"game\s+dev\s+grant|micro-?grant|megagrants|grant\s+program|fellowship\s+program|"
@@ -258,6 +265,7 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "greenroll.app": "Greenroll",
         "sandbase.ai": "SandBase",
         "flova.ai": "Flova AI",
+        "picsart.com": "Picsart",
         "microsoft.com": "Microsoft",
         "news.google.com": "Google News",
     }

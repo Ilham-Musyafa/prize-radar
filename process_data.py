@@ -265,7 +265,7 @@ def classify_category(title: str, description: str, tags: list[str], source_site
         return "Game Dev"
 
     # 6. Strong Video Contest signals
-    if source_site in ("Higgsfield", "Runway", "Greenroll", "SandBase", "Flova AI"):
+    if source_site in ("Higgsfield", "Runway", "Greenroll", "SandBase", "Flova AI", "Picsart"):
         return "Video Contest"
     if any(kw in blob for kw in VIDEO_KEYWORDS):
         # Distinguish ElevenLabs developer hackathons vs video/creative challenges
