@@ -8737,5 +8737,153 @@
     "resolved_url": "https://imaginecup.microsoft.com/en-us",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-19T16:59:38.122547+00:00"
+  },
+  "8d9091e3588f94": {
+    "summary": "12 days of AI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Westwood AI Club (via Devpost) dengan total hadiah $86,680 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $86,680 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 14 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 25, 2026 - Jan 14, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://12-days-of-ai.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:10.888409+00:00"
+  },
+  "2ac102aead20d7": {
+    "summary": "JerseyJam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh NJhackers (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Gaming\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 30 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 23 - 30, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://jerseyjam.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:10.988380+00:00"
+  },
+  "33396dc8c083e6": {
+    "summary": "XPRIZE Launches Hackathon With $2 Million Prize Pool, Backed ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh xprize.org (via xprize.org) dengan total hadiah $2 (Cash). Fokus utama tantangan ini meliputi: \"XPRIZE Launches Hackathon With $2 Million Prize Pool, Backed by Google\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.xprize.org/news/xprize-launches-hackathon-with-2-million-prize-pool-backed-by-google",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:11.130299+00:00"
+  },
+  "35f3581d90fcf7": {
+    "summary": "Epic AI MegaJam 2026: AI Is Optional, $65K Cash Prizes and ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh windowsforum.com (via windowsforum.com) dengan total hadiah $65,000 (Cash). Fokus utama tantangan ini meliputi: \"Epic’s 2026 AI MegaJam runs November 12–15; AI use is optional, with $65,000 in cash prizes and separate continuation grants of up to $50,000 per team.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "first, $5,000 for second and $2,500",
+      "first place, $25,000 for second and $10,000",
+      "$50,000 per team",
+      "$50,000 per team and sponsor prizes",
+      "$7,500 for first, $5,000 for second and $2,500 for third:",
+      "$2,500 each for one Unreal Engine winner and one UEFN winner"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Wajib menggunakan / berintegrasi dengan: API atau MCP Server.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "runs November 12–15"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://windowsforum.com/news/epic-ai-megajam-2026-ai-is-optional-65k-cash-prizes-and-unreal-engine-submission-rules.449768/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:11.368879+00:00"
+  },
+  "c30ff49a925aa6": {
+    "summary": "Global Game Jam and Zoud launch financial literacy jam with ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh pocketgamer.biz (via pocketgamer.biz) dengan total hadiah $140,000 (Cash). Fokus utama tantangan ini meliputi: \"Global Game Jam (GGJ) and Zoud have launched Zoud GameLab, an international game jam challenging developers and creators to build games around financial literacy.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $140,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Kling AI."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.pocketgamer.biz/global-game-jam-and-zoud-launch-financial-literacy-jam-with-140k-prize-pool/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:11.596807+00:00"
+  },
+  "e52e3219178b13": {
+    "summary": "BountyOS — GitHub Bounty Radar | Algora, Opire, IssueHunt Alerts adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh bountyos.rovidev.com (via bountyos.rovidev.com) dengan total hadiah $18,900 (Cash). Fokus utama tantangan ini meliputi: \"Anti-fraud radar for GitHub bounties: only bounties verified against the platform, 0-115 scoring and alerts when a new one appears. Algora, Opire, IssueHunt.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu memahami codebase open-source terkait dan mengirimkan Pull Request yang bersih serta teruji.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $18,900 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://bountyos.rovidev.com/en/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-20T04:01:12.352751+00:00"
   }
 }
