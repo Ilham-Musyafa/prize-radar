@@ -9102,5 +9102,107 @@
     "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-21T04:30:02.779538+00:00"
+  },
+  "175e98fdc10a35": {
+    "summary": "Arbiter Hacks V1 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Arbiter (via HackList) dengan total hadiah $7,800 (Cash). Fokus utama tantangan ini meliputi: \"Online beginner-friendly hackathon for students aged 13 and over, with a General Track for any project and a Theme Track on reducing, sorting or recycling waste. Teams of\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $7,800 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 21 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 21, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/55e6df8e-65c5-49ef-b8de-ba2b821542d1",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T23:25:26.416887+00:00"
+  },
+  "90253fb574a9f8": {
+    "summary": "Learn AR with SPECS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devpost (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Design\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026 - Jan 25, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://learn-specs.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T23:25:26.529798+00:00"
+  },
+  "56df130f29f85f": {
+    "summary": "United Hacks V10 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack United (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 09 Jan 2028, 23:59 UTC",
+      "Periode jadwal: Jan 07 - 09, 2028 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://unitedhacksv10.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T23:25:26.621749+00:00"
+  },
+  "387c2203fc7c60": {
+    "summary": "AI Film Contests Closing Over the Holidays: 26 Deadlines From ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Every AI film contest closing Dec 20 to Jan 21, by week: AKOOL ($50K, today), ReelFlix ($100K, Dec 31), Chroma ($450K+, Jan 7), Flick ($10K, Jan 15). Nine are free. Check\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "$100,000 for AI series) closes December 31"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Kling AI, Runway.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat.",
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "closes December 31",
+      "closes January 7",
+      "closes January 15",
+      "close December 28"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/topics/ai-film-contests-closing-over-the-holidays-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T23:25:26.779410+00:00"
   }
 }
