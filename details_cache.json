@@ -8909,5 +8909,198 @@
     "resolved_url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-20T20:27:51.698524+00:00"
+  },
+  "94cccc9aa17168": {
+    "summary": "Hackstead: Winterfest adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hackstead (via HackList) dengan total hadiah $2,930 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by Hackstead. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,930 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 21 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 21, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/c35bcbfb-835b-447c-8af7-5f9cc0a92887",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:29:58.744096+00:00"
+  },
+  "06d50699b77b3e": {
+    "summary": "CiV Advent Mini-CTF Week adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh CiV (via Devpost) dengan total hadiah $10 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Cybersecurity, Low/No Code\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 26 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 20 - 26, 2026 (6 days left)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://civ-advent-mini-ctf-week.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:29:58.787102+00:00"
+  },
+  "92dd654aaaa3fe": {
+    "summary": "NeuroAI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NeuroAI Initiative (via HackList) dengan total hadiah $50 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by NeuroAI Initiative. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 27, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/9581c078-1b10-41f1-9bc5-91d574f10bbf",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:29:59.675900+00:00"
+  },
+  "32220133e2c581": {
+    "summary": "ConstructEd 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh LeapOn (via HackList) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by LeapOn. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 29, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/23bde10d-135d-4515-935f-d63078cd75b2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:30:00.667515+00:00"
+  },
+  "87f29185abd75d": {
+    "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Stellar Development Foundation (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Online hackathon for individuals and teams age 18+ (sanctions-excluded countries ineligible) to build any project on Stellar testnet or mainnet with no required theme. Re\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 29, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/0a9aff86-7e3c-4029-9d84-d500aff4ae50",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:30:01.572901+00:00"
+  },
+  "9fb7ac7782501e": {
+    "summary": "Prezenti Grants Season 3 (Celo) adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Prezenti (for Celo Community) (via HackList) dengan total hadiah $15,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Celo's direct grants program, Season 3. Frontier funds AI and agent-economy infrastructure deployed on Celo, with grants of up to $15,000. Anchor funds proven products th\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Celo.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 29, 2026",
+      "close Dec 29, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/9ff87d6f-97b2-498c-8a70-d7d571c2f92a",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:30:02.039996+00:00"
+  },
+  "9d814af602dd20": {
+    "summary": "Slapjam #4 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Slapjam (via HackList) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by Slapjam. Online. Runs Dec 29, 2026 to Dec 31, 2026. Listed on slapjam.ai; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026",
+      "Runs Dec 29, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/c238ec82-245f-45ae-afea-a4475d72afd9",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:30:02.691800+00:00"
+  },
+  "c62a9b7c93ad3a": {
+    "summary": "Anna Game Jam 2026 — $600 Prize Pool, Existing Games Welcome ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh indiedb.com (via indiedb.com) dengan total hadiah $600 (Cash). Fokus utama tantangan ini meliputi: \"5 days ago · We’re excited to announce the Anna Game Jam 2026, inviting developers, indie game creators, AI builders, and creative minds from around the world to build, p\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $600 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-21T04:30:02.779538+00:00"
   }
 }
