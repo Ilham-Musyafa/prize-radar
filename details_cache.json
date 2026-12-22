@@ -9421,5 +9421,78 @@
     "resolved_url": "https://hub.crunchdao.com/competitions/synth",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-22T06:26:47.917840+00:00"
+  },
+  "aeb14eeb174c78": {
+    "summary": "CodeStorm Karachi - Hack Day 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh MLH (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"IoT, Enterprise, Fintech\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Saylani IT Training.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 22 - 24, 2026 (2 days left)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://codestorm-karachi-hack-day.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T21:47:22.815855+00:00"
+  },
+  "df1403cea3e3ec": {
+    "summary": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Bezi (via itch.io) dengan total hadiah $400 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2027-01-22 to 2027-01-26 hosted by Bezi. Welcome! Bezi Jam 16 is here , and it fits in your pocket. We are heading to PG Connects London , so this jam is\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $400 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 26 Jan 2027, 06:59 UTC",
+      "Periode jadwal: 2027-01-22 07:00:00 UTC | 2027-01-26 06:59:59 UTC"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/bezi-jam-16",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T21:47:23.091100+00:00"
+  },
+  "556f0f3f033220": {
+    "summary": "Santa Auditions 2026: Magnific x Kling's $50,000 AI Film ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Free Magnific x Kling contest: make a 15-60s Santa audition film with Kling 4.0, post it with #SantaByMagnific, submit in Magnific by Dec 25. $25K/$15K/$10K. Full rules\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "first, $15,000 for second and $10,000",
+      "$25,000 for first, $15,000 for second and $10,000 for third, paid in US dolla"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Kling AI."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "close December 25, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/topics/santa-auditions-magnific-kling-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T21:47:23.219590+00:00"
   }
 }
