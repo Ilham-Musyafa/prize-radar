@@ -9102,5 +9102,226 @@
     "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-21T04:30:02.779538+00:00"
+  },
+  "f254e29f00aaef": {
+    "summary": "FlagOS Open Computing Global Challenge Season 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FlagOS (Kaggle) (via HackList) dengan total hadiah $14,925 (Cash). Fokus utama tantangan ini meliputi: \"Compile and optimize open-weight LLMs so they run across different chip architectures. Two tracks on Kaggle; Track 2: kaggle.com/competitions/flag-os-open-computing-globa\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $14,925 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Kaggle."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/517ed986-c257-4833-b5dd-882df55f28d4",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:45.840344+00:00"
+  },
+  "341583cbae3849": {
+    "summary": "Zyrelyx Global AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zyrelyx (via HackList) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Online AI engineering hackathon for students: architect, build and deploy autonomous agents, multi-agent orchestration systems and production-ready AI apps. The build and\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026",
+      "runs Dec 1–31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/3f6a8305-7ad4-467d-9d66-d42bee2bd039",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:46.372924+00:00"
+  },
+  "3c9461c7682e02": {
+    "summary": "HackTheFashion Global'26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI SKILLS LAB KIET (via HackList) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by AI SKILLS LAB KIET. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/1f4489b6-3907-4ae5-be34-4ac80b973f8a",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:46.881612+00:00"
+  },
+  "9e2083c392c963": {
+    "summary": "SafePal x Solana Builder Growth Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh SafePal × Solana Ecosystem (via HackList) dengan total hadiah $3,000,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"A $3M in-kind growth grant for Solana projects with real users, active communities and a clear growth plan. Part A: $2M in SafePal X1 hardware wallet sponsorship (up to 3\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "$100K per project) for user incentives, airdrops and campaign prizes",
+      "$10K per package, up to 100 projects, 2M+ estimated impressions)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Solana.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/9c3cc342-980d-47f3-9c00-b041461f5cc2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:47.275919+00:00"
+  },
+  "311bf34708a6e4": {
+    "summary": "IOTA Bug Bounty adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh IOTA and Sherlock (via HackList) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"Bug bounty covering selected source files in IOTA's monorepo and companion SDK. Rewards: Critical $15,000–$25,000, High $5,000–$15,000.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Bug bounty.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/bounty/4e6a838a-6ff4-4ae0-acf8-ad9661b9e5b9",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:47.661942+00:00"
+  },
+  "defafc14a3754e": {
+    "summary": "Decentraland Creator Fund (Beta Season) adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Decentraland Foundation x DCL Regenesis Labs (via HackList) dengan total hadiah $10,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"A rewards program for indie creators and small teams with live games in Decentraland. Each cycle's pool is shared based on how players engage with your game: new players\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "10,000 USDC each (Nov 15–30, Dec 1–15, Dec 16–31)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Rewards Program.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026",
+      "runs Nov 15",
+      "ends Dec 31, 2026"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/bounty/5117c157-3662-414a-ba1f-9aebccdddc1c",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:48.048097+00:00"
+  },
+  "90253fb574a9f8": {
+    "summary": "Learn AR with SPECS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devpost (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Design\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Dec 22, 2026 - Jan 25, 2027 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://learn-specs.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:48.161227+00:00"
+  },
+  "56df130f29f85f": {
+    "summary": "United Hacks V10 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack United (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 09 Jan 2028, 23:59 UTC",
+      "Periode jadwal: Jan 07 - 09, 2028 (Upcoming)"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://unitedhacksv10.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:48.257133+00:00"
+  },
+  "6a35532cb600c7": {
+    "summary": "PICSART X SEEDANCE: NIGHTMARE CHALLENGE adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Halloween is calling: bring your wildest nightmare to life! 🎃 Join the Picsart × Seedance: Nightmare Challenge and create a Halloween-themed video using any Se\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://picsart.com/challenges/picsart-x-seedance-nightmare-challenge-6ad0a4eb3ee643115ac1d678/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T05:54:48.702418+00:00"
   }
 }
