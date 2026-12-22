@@ -708,6 +708,83 @@ def save_cache(cache: dict[str, Any]) -> None:
     CACHE_PATH.write_text(json.dumps(cache, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+IN_PERSON_CITIES_RE = re.compile(
+    r"\b(in-person|san\s+francisco|vietnam|tokyo|london|new\s+york|paris|berlin|"
+    r"singapore|austin|texas|california|bremen|syria|shanghai|warsaw|vienna|mumbai|bangalore)\b",
+    flags=re.I,
+)
+
+STUDENT_ONLY_RE = re.compile(
+    r"\b(pelajar/mahasiswa|student\s+only|students\s+only|high\s+school\s+students|"
+    r"student\s+challenge|student\s+hackathon|university\s+students\s+only|undergraduate\s+only|khusus\s+pelajar)\b",
+    flags=re.I,
+)
+
+
+def compute_match_profile(item: dict[str, Any]) -> tuple[int, bool, bool]:
+    """Compute personal Match Score (0-100), is_student_only, and is_online_global."""
+    det = item.get("details") or {}
+    reqs = " ".join(det.get("requirements") or [])
+    blob = f"{item.get('title', '')} {item.get('description', '')} {reqs}".lower()
+    loc = (item.get("location") or "Online").lower()
+
+    is_student_only = bool(STUDENT_ONLY_RE.search(blob))
+    is_online_global = True
+    if IN_PERSON_CITIES_RE.search(loc) and not any(w in loc for w in ("online", "remote", "global", "virtual", "hybrid")):
+        is_online_global = False
+    elif "lokasi / cakupan:" in reqs.lower() and IN_PERSON_CITIES_RE.search(reqs.lower()) and "online" not in reqs.lower():
+        is_online_global = False
+
+    score = 0
+    # 1. Prize type (max 30)
+    pt = det.get("prize_type") or "Cash"
+    score += {"Cash": 30, "Token/Crypto": 25, "Cash + Credits": 16, "Credits/Grants": 10}.get(pt, 15)
+
+    # 2. Time window (max 25)
+    dl = item.get("deadline_iso")
+    if dl:
+        try:
+            dt = datetime.fromisoformat(dl.replace("Z", "+00:00"))
+            days = (dt - datetime.now(timezone.utc)).total_seconds() / 86400.0
+            if 7 <= days <= 35:
+                score += 25
+            elif 3 <= days < 7 or 35 < days <= 60:
+                score += 16
+            elif days > 60:
+                score += 12
+            else:
+                score += 6
+        except Exception:
+            score += 12
+    else:
+        score += 12
+
+    # 3. Difficulty fit for solo + AI coding (max 20)
+    diff = item.get("difficulty") or det.get("difficulty") or "Medium"
+    score += {"Medium": 20, "Easy": 18, "Hard": 11}.get(diff, 15)
+
+    # 4. Prize pool size (max 15)
+    prize = float(item.get("prize_usd") or 0)
+    if prize >= 25_000:
+        score += 15
+    elif prize >= 5_000:
+        score += 12
+    elif prize >= 1_000:
+        score += 8
+    else:
+        score += 4
+
+    # 5. Global & eligibility fit (max 10)
+    if is_online_global:
+        score += 10
+    else:
+        score -= 25
+    if is_student_only:
+        score -= 18
+
+    return max(0, min(100, int(round(score)))), is_student_only, is_online_global
+
+
 def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
     enriched_count = 0
     cache_updated = False
@@ -739,6 +816,12 @@ def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
         else:
             diff, _ = estimate_difficulty(item, item.get("description", ""))
             item["difficulty"] = diff
+
+        match_score, is_student_only, is_online_global = compute_match_profile(item)
+        item["match_score"] = match_score
+        item["is_student_only"] = is_student_only
+        item["is_online_global"] = is_online_global
+
     if cache_updated:
         save_cache(cache)
     payload.setdefault("stats", {})["enriched_count"] = enriched_count

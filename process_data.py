@@ -532,10 +532,19 @@ def normalize_x_item(raw: dict[str, Any]) -> dict[str, Any] | None:
     }
 
 
+DIRECT_PLATFORMS = {
+    "Devpost", "Kaggle", "DoraHacks", "Superteam Earn", "Superteam Grants",
+    "itch.io", "DEV.to", "Zindi", "DrivenData", "HeroX", "Higgsfield",
+    "lablab.ai", "Flova AI", "SandBase", "Microsoft", "Algora / GitHub",
+}
+
+
 def completeness_score(item: dict[str, Any]) -> int:
     score = 0
     if "Web" in item["sources"]:
         score += 5
+    if item.get("platform") in DIRECT_PLATFORMS:
+        score += 3
     if item.get("deadline_iso"):
         score += 4
     if item.get("prize_usd", 0) > 0:
@@ -545,6 +554,33 @@ def completeness_score(item: dict[str, Any]) -> int:
     if "x.com/" not in (item.get("url") or ""):
         score += 2
     return score
+
+
+def is_past_event_blob(text: str) -> bool:
+    """Detect clearly ended 2026 events in dateless search/news snippets (e.g., 'runs November 12-15', 'Ended Dec 5')."""
+    if not text:
+        return False
+    low = text.lower()
+    if re.search(r"\bended\s+(?:on\s+)?(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", low):
+        return True
+    # Check explicit 'runs <Month> <day>' or '<Month> <day>-<day>, 2026' that is > 3 days in the past
+    for m in re.finditer(
+        r"\b(?:runs?|held|took\s+place|dates?)\s*[:\-]?\s*((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+\d{1,2}(?:\s*[-–]\s*\d{1,2})?(?:,?\s*2026)?)",
+        low,
+    ):
+        part = re.sub(r"[-–]\s*\d{1,2}", "", m.group(1))
+        if "202" not in part:
+            part = f"{part} {NOW_UTC.year}"
+        try:
+            dt = dateparser.parse(part, fuzzy=True)
+            if dt:
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                if (NOW_UTC - dt).days > 4:
+                    return True
+        except Exception:
+            continue
+    return False
 
 
 def event_signature(item: dict[str, Any]) -> str | None:
@@ -560,6 +596,8 @@ def event_signature(item: dict[str, Any]) -> str | None:
         ("tapeout_accelerate", r"tapeout\s*accelerate"),
         ("raenest_bounty", r"raenest\s*global\s*(?:creator\s*)?bounty"),
         ("twilio_voice_ai", r"twilio\s*voice\s*ai\s*hackathon"),
+        ("codegeist_2026", r"codegeist\s*2026"),
+        ("mozilla_fellowship_2027", r"mozilla(?:\s+foundation)?\s+fellowships?\s*2027"),
     ]
     for sig, pat in known_patterns:
         if re.search(pat, blob, flags=re.I):
@@ -567,9 +605,29 @@ def event_signature(item: dict[str, Any]) -> str | None:
     return None
 
 
+def _deadlines_close(d1: str | None, d2: str | None, max_days: int = 5) -> bool:
+    if not d1 or not d2:
+        return True
+    try:
+        dt1 = dateparser.parse(d1)
+        dt2 = dateparser.parse(d2)
+        if not dt1 or not dt2:
+            return True
+        if dt1.tzinfo is None:
+            dt1 = dt1.replace(tzinfo=timezone.utc)
+        if dt2.tzinfo is None:
+            dt2 = dt2.replace(tzinfo=timezone.utc)
+        return abs((dt1 - dt2).days) <= max_days
+    except Exception:
+        return True
+
+
 def deduplicate(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     merged: list[dict[str, Any]] = []
     for item in items:
+        # Drop clearly ended dateless news articles (e.g. Epic AI MegaJam Nov 12-15)
+        if not item.get("deadline_iso") and is_past_event_blob(f"{item.get('title', '')} {item.get('description', '')}"):
+            continue
         toks = title_tokens(item["title"])
         sig = event_signature(item)
         matched_idx = None
@@ -582,12 +640,17 @@ def deduplicate(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
             if sig and sig == event_signature(existing):
                 matched_idx = idx
                 break
-            # 3. High title token overlap (e.g., X post announcing a Devpost/DoraHacks hackathon)
+            # 3. High title token overlap or subset containment (merges Devpost + HackList + X duplicates)
             ex_toks = title_tokens(existing["title"])
             if toks and ex_toks and len(toks) >= 2 and len(ex_toks) >= 2:
                 inter = len(toks & ex_toks)
                 union = len(toks | ex_toks)
-                if inter >= 2 and (inter / union) >= 0.65:
+                min_len = min(len(toks), len(ex_toks))
+                jaccard = inter / union
+                contain = inter / min_len
+                if (inter >= 2 and jaccard >= 0.65) or (
+                    inter >= 2 and contain >= 0.80 and _deadlines_close(item.get("deadline_iso"), existing.get("deadline_iso"))
+                ):
                     matched_idx = idx
                     break
 

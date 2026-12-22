@@ -779,6 +779,8 @@
     .badge-source { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--border); font-weight: 600; }
     .badge-prize-type { background: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; }
     .badge-partial { background: #fefce8; color: #854d0e; border: 1px solid #fde047; }
+    .badge-match-high { background: #ecfdf5; color: #047857; border: 1px solid #6ee7b7; font-weight: 700; }
+    .badge-match-mid { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; font-weight: 700; }
 
     .badge-diff-easy { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
     .badge-diff-medium { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
@@ -1468,8 +1470,16 @@
             <option value="dated">Punya Tanggal Pasti</option>
           </select>
 
+          <select id="eligibility-filter" class="sort-select" aria-label="Filter berdasarkan kelayakan">
+            <option value="all">Kelayakan: Semua</option>
+            <option value="ideal-solo">Ideal Solo (Online + Non-Pelajar)</option>
+            <option value="online-global">Online Global Only</option>
+            <option value="non-student">Bukan Khusus Pelajar</option>
+          </select>
+
           <select id="sort-select" class="sort-select" aria-label="Urutkan berdasarkan">
-            <option value="deadline-asc">Urut: Deadline Terdekat</option>
+            <option value="match-desc">Urut: Paling Cocok (Match)</option>
+            <option value="deadline-asc" selected>Urut: Deadline Terdekat</option>
             <option value="deadline-desc">Urut: Deadline Terjauh</option>
             <option value="prize">Urut: Hadiah Terbesar</option>
             <option value="newest">Urut: Terbaru Diposting</option>
@@ -1629,6 +1639,8 @@
         <button type="button" class="status-btn" data-status="Hide" aria-pressed="false">Hide</button>
       </div>
       <div class="drawer-cta-row">
+        <button type="button" id="drawer-copy-gemini" class="btn-outline-neutral" title="Salin ringkasan & prompt brainstorming untuk Gemini">Copy untuk Gemini</button>
+        <button type="button" id="drawer-ics-btn" class="btn-outline-neutral" title="Simpan deadline + pengingat H-7 & H-2 ke kalender">+ Kalender (.ics)</button>
         <a id="drawer-x-link" class="btn-outline-x" href="#" target="_blank" rel="noopener noreferrer">Lihat di X</a>
         <a id="drawer-official-link" class="btn-outline-theme" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi</a>
       </div>
@@ -1708,6 +1720,7 @@
         prizeTypeFilter: "all",
         difficultyFilter: "all",
         deadlineFilter: "all",
+        eligibilityFilter: "all",
         query: "",
         sort: "deadline-asc",
         view: "grid",
@@ -1825,6 +1838,13 @@
         applyView();
       }
 
+      function matchBadgeHtml(score) {
+        const s = Number(score);
+        if (!Number.isFinite(s) || s < 65) return "";
+        const cls = s >= 80 ? "badge-match-high" : "badge-match-mid";
+        return `<span class="badge ${cls} tabular" title="Skor kecocokan solo + AI coding">Match ${s}%</span>`;
+      }
+
       function buildCardNode(item) {
         const card = document.createElement("article");
         card.className = "card";
@@ -1847,6 +1867,7 @@
             <div class="badges">
               ${item.is_new ? '<span class="badge badge-new">NEW</span>' : ""}
               <span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>
+              ${matchBadgeHtml(item.match_score)}
               ${difficultyBadgeHtml(diff)}
               ${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}
               <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
@@ -2015,6 +2036,7 @@
         const badgesHtml = [
           item.is_new ? '<span class="badge badge-new">NEW</span>' : "",
           `<span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>`,
+          matchBadgeHtml(item.match_score),
           difficultyBadgeHtml(diff),
           det.prize_type ? `<span class="badge badge-prize-type">${escapeHtml(det.prize_type)}</span>` : "",
           `<span class="badge badge-source">${escapeHtml(srcLabel)}</span>`,
@@ -2034,6 +2056,12 @@
 
         document.getElementById("drawer-official-link").href = det.resolved_url || item.url;
 
+        const icsBtn = document.getElementById("drawer-ics-btn");
+        if (icsBtn) icsBtn.hidden = !parseDeadlineMs(item.deadline_iso);
+
+        const copyBtn = document.getElementById("drawer-copy-gemini");
+        if (copyBtn) copyBtn.textContent = "Copy untuk Gemini";
+
         const xLink = document.getElementById("drawer-x-link");
         if (item.x_url) {
           xLink.href = item.x_url;
@@ -2048,6 +2076,122 @@
         syncDrawerStatusButtons(itemId);
         document.getElementById("drawer-body").scrollTop = 0;
         if (!elDrawer.open) elDrawer.showModal();
+      }
+
+      function buildGeminiPrompt(item) {
+        const det = item.details || {};
+        const url = det.resolved_url || item.url;
+        const cd = formatCountdown(item.deadline_iso);
+        const reqs = (det.requirements || []).map((r) => `- ${r}`).join("\n") || "- Cek syarat di halaman resmi";
+        const delivs = (det.deliverables || []).map((d) => `- ${d}`).join("\n") || "- Cek deliverables di halaman resmi";
+        const prizes = (det.prize_breakdown || []).map((p) => `- ${p}`).join("\n") || `- ${item.prize_display || formatUSD(item.prize_usd)}`;
+        return [
+          `Saya tertarik mengikuti kompetisi **${item.title}** (${item.category} · ${item.platform}). Tolong bantu saya membedah strategi menang, ide proyek MVP yang realistis untuk dikerjakan solo dengan bantuan AI tools, serta pembagian milestone sampai deadline.`,
+          ``,
+          `### Info Kompetisi`,
+          `- **Penyelenggara:** ${item.organizer || item.platform}`,
+          `- **Hadiah:** ${item.prize_display || formatUSD(item.prize_usd)} (${det.prize_type || "Cash"})`,
+          `- **Deadline:** ${cd.text}${item.deadline_iso ? ` (${item.deadline_iso.slice(0, 10)})` : ""}`,
+          `- **Tingkat Kesulitan:** ${item.difficulty || det.difficulty || "Medium"}${item.match_score ? ` (Match Score: ${item.match_score}%)` : ""}`,
+          `- **Link Resmi:** ${url}`,
+          ``,
+          `### Ringkasan`,
+          det.summary || item.description || "-",
+          ``,
+          `### Rincian Hadiah`,
+          prizes,
+          ``,
+          `### Syarat & Ketentuan`,
+          reqs,
+          ``,
+          `### Yang Harus Dikumpulkan`,
+          delivs,
+          ``,
+          `### Pertanyaan Diskusi`,
+          `1. Menurutmu apakah kompetisi ini layak saya ikuti (peluang menang vs effort)?`,
+          `2. Berikan 3 ide proyek/karya paling menonjol sesuai tema & kriteria juri.`,
+          `3. Buatkan rencana kerja harian singkat hingga deadline.`,
+        ].join("\n");
+      }
+
+      function downloadCalendarIcs(item) {
+        const ms = parseDeadlineMs(item.deadline_iso);
+        if (!ms) return;
+        const pad = (n) => String(n).padStart(2, "0");
+        const toIcsUtc = (d) =>
+          `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}${pad(d.getUTCSeconds())}Z`;
+        const endDt = new Date(ms);
+        const startDt = new Date(ms - 3600000);
+        const nowDt = new Date();
+        const url = (item.details && item.details.resolved_url) || item.url || "";
+        const esc = (s) => String(s || "").replace(/[\\,;]/g, "\\$&").replace(/\r?\n/g, "\\n");
+        const ics = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Prize Radar//Competition Deadline//ID",
+          "BEGIN:VEVENT",
+          `UID:prize-radar-${item.id}@ilham-musyafa.github.io`,
+          `DTSTAMP:${toIcsUtc(nowDt)}`,
+          `DTSTART:${toIcsUtc(startDt)}`,
+          `DTEND:${toIcsUtc(endDt)}`,
+          `SUMMARY:Deadline: ${esc(item.title)} (${esc(item.prize_display || formatUSD(item.prize_usd))})`,
+          `DESCRIPTION:${esc(`Kategori: ${item.category}\nPlatform: ${item.platform}\nLink: ${url}`)}`,
+          `URL:${url}`,
+          "BEGIN:VALARM",
+          "TRIGGER:-P7D",
+          "ACTION:DISPLAY",
+          `DESCRIPTION:H-7 Deadline ${esc(item.title)}`,
+          "END:VALARM",
+          "BEGIN:VALARM",
+          "TRIGGER:-P2D",
+          "ACTION:DISPLAY",
+          `DESCRIPTION:H-2 Deadline ${esc(item.title)}`,
+          "END:VALARM",
+          "END:VEVENT",
+          "END:VCALENDAR",
+        ].join("\r\n");
+        const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `${item.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 48)}-deadline.ics`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }
+
+      document.getElementById("drawer-copy-gemini")?.addEventListener("click", async () => {
+        const item = state.itemsById.get(state.activeDrawerId);
+        if (!item) return;
+        const text = buildGeminiPrompt(item);
+        const btn = document.getElementById("drawer-copy-gemini");
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (_) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        }
+        if (btn) {
+          btn.textContent = "Tersalin!";
+          setTimeout(() => { btn.textContent = "Copy untuk Gemini"; }, 2000);
+        }
+      });
+
+      document.getElementById("drawer-ics-btn")?.addEventListener("click", () => {
+        const item = state.itemsById.get(state.activeDrawerId);
+        if (item) downloadCalendarIcs(item);
+      });
+
+      const elEligibilityFilter = document.getElementById("eligibility-filter");
+      if (elEligibilityFilter) {
+        elEligibilityFilter.addEventListener("change", () => {
+          state.eligibilityFilter = elEligibilityFilter.value;
+          applyView();
+        });
       }
 
       // Modern Web Guidance: reorder existing DOM nodes with moveBefore() + append() fallback
@@ -2081,6 +2225,9 @@
           if (state.onlyTarget && !["Target", "On Progress"].includes(uSt)) return false;
           if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
+          if (state.eligibilityFilter === "online-global" && item.is_online_global === false) return false;
+          if (state.eligibilityFilter === "non-student" && item.is_student_only === true) return false;
+          if (state.eligibilityFilter === "ideal-solo" && (item.is_online_global === false || item.is_student_only === true)) return false;
           if (state.prizeTypeFilter !== "all") {
             const pt = (item.details && item.details.prize_type) || "Cash";
             if (state.prizeTypeFilter === "cash-token") {
@@ -2111,6 +2258,11 @@
         });
 
         visible.sort((a, b) => {
+          if (state.sort === "match-desc") {
+            const diff = (b.match_score || 0) - (a.match_score || 0);
+            if (diff !== 0) return diff;
+            return (b.prize_usd || 0) - (a.prize_usd || 0);
+          }
           if (state.sort === "prize") return (b.prize_usd || 0) - (a.prize_usd || 0);
           if (state.sort === "newest") return (Date.parse(b.posted_at || "") || 0) - (Date.parse(a.posted_at || "") || 0);
           const aMs = parseDeadlineMs(a.deadline_iso);
