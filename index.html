@@ -1448,10 +1448,21 @@
 
         <div class="secondary-filters" id="secondary-filters">
           <select id="prize-type-filter" class="sort-select" aria-label="Filter berdasarkan tipe hadiah">
-            <option value="all">Hadiah: Semua</option>
+            <option value="all">Tipe Hadiah: Semua</option>
             <option value="cash-token">Cash &amp; Token Murni</option>
             <option value="Cash + Credits">Cash + Credits</option>
             <option value="Credits/Grants">Credits / Grants</option>
+          </select>
+
+          <select id="prize-amount-filter" class="sort-select" aria-label="Filter berdasarkan total jumlah hadiah">
+            <option value="all">Jumlah Hadiah: Semua</option>
+            <option value="1000">&ge; $1,000</option>
+            <option value="5000">&ge; $5,000</option>
+            <option value="10000">&ge; $10,000</option>
+            <option value="25000">&ge; $25,000</option>
+            <option value="50000">&ge; $50,000</option>
+            <option value="100000">&ge; $100,000</option>
+            <option value="lt1000">&lt; $1,000</option>
           </select>
 
           <select id="difficulty-filter" class="sort-select" aria-label="Filter berdasarkan tingkat kesulitan">
@@ -1718,6 +1729,7 @@
         onlyTarget: false,
         showHidden: false,
         prizeTypeFilter: "all",
+        prizeAmountFilter: "all",
         difficultyFilter: "all",
         deadlineFilter: "all",
         eligibilityFilter: "all",
@@ -2194,6 +2206,14 @@
         });
       }
 
+      const elPrizeAmountFilter = document.getElementById("prize-amount-filter");
+      if (elPrizeAmountFilter) {
+        elPrizeAmountFilter.addEventListener("change", () => {
+          state.prizeAmountFilter = elPrizeAmountFilter.value;
+          applyView();
+        });
+      }
+
       // Modern Web Guidance: reorder existing DOM nodes with moveBefore() + append() fallback
       function reorderNodes(container, orderedNodes) {
         const move = Object.hasOwn(Element.prototype, "moveBefore")
@@ -2233,6 +2253,14 @@
             if (state.prizeTypeFilter === "cash-token") {
               if (pt !== "Cash" && pt !== "Token/Crypto") return false;
             } else if (pt !== state.prizeTypeFilter) {
+              return false;
+            }
+          }
+          if (state.prizeAmountFilter !== "all") {
+            const pUsd = Number(item.prize_usd) || 0;
+            if (state.prizeAmountFilter === "lt1000") {
+              if (pUsd >= 1000) return false;
+            } else if (pUsd < Number(state.prizeAmountFilter)) {
               return false;
             }
           }
@@ -2295,9 +2323,10 @@
           reorderWithTransition(elTableBody, orderedRows);
         }
 
+        const visiblePrize = visible.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
         elEmpty.hidden = visible.length > 0;
-        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length}`;
-        elStatus.textContent = `Menampilkan ${visible.length} lomba.`;
+        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length} · ${formatUSD(visiblePrize)}`;
+        elStatus.textContent = `Menampilkan ${visible.length} lomba dengan total hadiah ${formatUSD(visiblePrize)}.`;
       }
 
       function hydrate(payload) {
