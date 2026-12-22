@@ -9323,5 +9323,103 @@
     "resolved_url": "https://picsart.com/challenges/picsart-x-seedance-nightmare-challenge-6ad0a4eb3ee643115ac1d678/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-22T05:54:48.702418+00:00"
+  },
+  "93348165bef243": {
+    "summary": "ContextCon: Remember Everything adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackerEarth (via HackerEarth) dengan total hadiah $26,600 (Cash). Fokus utama tantangan ini meliputi: \"Works with Claude, Cursor and Codex\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Grand prize $4,000",
+      "Second runner-up $1,500"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 17:30 UTC",
+      "Periode jadwal: 2027-01-17 17:30"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.hackerearth.com/lp/challenges/contextcon",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T06:26:46.106317+00:00"
+  },
+  "c62464b5923b41": {
+    "summary": "Metabolic Liver Disease ML Competition - Part 1 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Eric and Wendy Schmidt Center (via CrunchDAO) dengan total hadiah $7,000 (Cash). Fokus utama tantangan ini meliputi: \"Metabolic Liver Disease Machine Learning Competition - Part 1\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $7,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Mar 2027, 16:00 UTC",
+      "Periode jadwal: 2027-03-01"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T06:26:46.715347+00:00"
+  },
+  "b033d04f4c7f8e": {
+    "summary": "DataCrunch #2 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crunch Capital (via CrunchDAO) dengan total hadiah $52,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "Total Prize Pool: $52,000 (Token/Crypto)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Periode jadwal: Ongoing / Weekly Rewards"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T06:26:47.180620+00:00"
+  },
+  "acd261fdd43bda": {
+    "summary": "Synth: Synthetic Price Data adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Synth (via CrunchDAO) dengan total hadiah $30,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Forecast prices of Bitcoin, Ethereum, Solana, Tether Gold, and tokenized stocks (Apple, Nvidia, Tesla, Alphabet, S&P 500).\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Token/Crypto)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana, ekosistem Ethereum."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Periode jadwal: Ongoing / Weekly Rewards",
+      "run every 39"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hub.crunchdao.com/competitions/synth",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-22T06:26:47.917840+00:00"
   }
 }

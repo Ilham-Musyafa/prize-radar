@@ -148,6 +148,7 @@ def fetch_devpost(max_pages: int = 14) -> list[dict[str, Any]]:
     seen_ids: set[int] = set()
     queries = [
         ("", max_pages, "AI Build"),
+        ("&order_by=recently-added", 3, "AI Build"),
         ("&themes[]=Gaming", 3, "Game Dev"),
     ]
     for extra_qs, pages, default_cat in queries:
@@ -1872,6 +1873,163 @@ def fetch_microsoft_imaginecup() -> list[dict[str, Any]]:
     return items
 
 
+# ---------------------------------------------------------------------------
+# 19. CRUNCHDAO ML & QUANT COMPETITIONS (Direct JSON API)
+# ---------------------------------------------------------------------------
+def fetch_crunchdao() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    resp = requests.get("https://api.hub.crunchdao.com/v1/competitions", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    rows = resp.json()
+    if not isinstance(rows, list):
+        return items
+
+    for c in rows:
+        status = str(c.get("status") or "").upper()
+        if status not in ("OPEN", "ACTIVE", "UPCOMING"):
+            continue
+        prize_usd = c.get("prizePoolUsd")
+        prize_text = (c.get("prizePoolText") or c.get("prizePoolShortText") or "").strip()
+        if not prize_usd and not prize_text:
+            continue
+        slug = (c.get("name") or "").strip()
+        title = re.sub(r"\s+", " ", (c.get("displayName") or c.get("fullName") or slug)).strip()
+        url = f"https://hub.crunchdao.com/competitions/{slug}" if slug else (c.get("url") or "https://hub.crunchdao.com/")
+        end_raw = c.get("end")
+        deadline_iso = parse_date_iso(end_raw) if end_raw else None
+        items.append(
+            make_item(
+                source_site="CrunchDAO",
+                title=title,
+                url=url,
+                prize_raw=prize_text or (f"${float(prize_usd):,.0f}" if prize_usd else ""),
+                prize_usd=float(prize_usd) if isinstance(prize_usd, (int, float)) and prize_usd > 0 else None,
+                currency="USD",
+                deadline_iso=deadline_iso,
+                deadline_raw=str(end_raw)[:10] if end_raw else "Ongoing / Weekly Rewards",
+                status="open",
+                organizer=c.get("hostedByName") or "CrunchDAO",
+                description=(c.get("shortDescription") or prize_text)[:320],
+                tags=["AI Build", "ML", "Quant", "CrunchDAO"],
+                default_category="AI Build",
+                location="Online",
+            )
+        )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 20. HACKEREARTH HACKATHONS (Official Events JSON API + Prize Verification)
+# ---------------------------------------------------------------------------
+def fetch_hackerearth() -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    resp = requests.get("https://www.hackerearth.com/chrome-extension/events/", headers=HTTP_HEADERS, timeout=20)
+    resp.raise_for_status()
+    rows = (resp.json() or {}).get("response") or []
+    for e in rows:
+        if str(e.get("status") or "").upper() not in ("ONGOING", "UPCOMING"):
+            continue
+        if str(e.get("challenge_type") or "").lower() == "hiring":
+            continue
+        url = (e.get("url") or "").strip()
+        if not url or url in seen_urls:
+            continue
+        seen_urls.add(url)
+        try:
+            rp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+            if rp.status_code != 200:
+                continue
+            dollars = re.findall(r"\$\s*([\d,]+(?:\.\d+)?)", rp.text)
+            best_val = max((float(x.replace(",", "")) for x in dollars), default=0.0)
+            if best_val < 100:
+                continue
+            end_raw = e.get("end_utc_tz") or e.get("end_timestamp") or ""
+            deadline_iso = parse_date_iso(end_raw) if end_raw else None
+            items.append(
+                make_item(
+                    source_site="HackerEarth",
+                    title=(e.get("title") or "").strip(),
+                    url=url,
+                    prize_raw=f"${best_val:,.0f}",
+                    prize_usd=best_val,
+                    currency="USD",
+                    deadline_iso=deadline_iso,
+                    deadline_raw=str(end_raw)[:16],
+                    status="open",
+                    organizer="HackerEarth",
+                    description=(e.get("description") or f"HackerEarth {e.get('challenge_type', 'Hackathon')}")[:320],
+                    tags=["AI Build", "HackerEarth", "Hackathon"],
+                    default_category="AI Build",
+                    location="Online",
+                )
+            )
+        except Exception:
+            continue
+    return items
+
+
+# ---------------------------------------------------------------------------
+# 21. UNSTOP ONLINE GLOBAL USD HACKATHONS (Direct Public JSON API)
+# ---------------------------------------------------------------------------
+def fetch_unstop_usd(max_pages: int = 3) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    for page in range(1, max_pages + 1):
+        url = (
+            "https://unstop.com/api/public/opportunity/search-result"
+            f"?opportunity=hackathons&page={page}&per_page=30&oppstatus=open"
+        )
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=20)
+        if resp.status_code != 200:
+            break
+        rows = ((resp.json() or {}).get("data") or {}).get("data") or []
+        if not rows:
+            break
+        for x in rows:
+            oid = x.get("id") or x.get("seo_url")
+            if not oid or oid in seen_ids:
+                continue
+            seen_ids.add(oid)
+            if str(x.get("region") or "").lower() != "online":
+                continue
+            prizes = x.get("prizes") or []
+            usd_total = 0.0
+            for p in prizes:
+                curr = str(p.get("currency") or "").lower()
+                if curr in ("fa-dollar", "usd", "$"):
+                    cash = p.get("cash")
+                    if isinstance(cash, (int, float)) and cash > 0:
+                        usd_total += float(cash)
+            if usd_total < 100:
+                continue
+            seo_url = (x.get("seo_url") or x.get("public_url") or "").strip()
+            if seo_url and not seo_url.startswith("http"):
+                seo_url = f"https://unstop.com/{seo_url.lstrip('/')}"
+            org = (x.get("organisation") or {}).get("name") or "Unstop"
+            end_raw = x.get("end_date") or ""
+            deadline_iso = parse_date_iso(end_raw) if end_raw else None
+            items.append(
+                make_item(
+                    source_site="Unstop",
+                    title=(x.get("title") or "").strip(),
+                    url=seo_url or "https://unstop.com/hackathons",
+                    prize_raw=f"${usd_total:,.0f}",
+                    prize_usd=usd_total,
+                    currency="USD",
+                    deadline_iso=deadline_iso,
+                    deadline_raw=str(end_raw)[:10],
+                    status="open",
+                    organizer=org,
+                    description=f"Global online USD hackathon by {org} on Unstop.",
+                    tags=["AI Build", "Unstop", "Hackathon"],
+                    default_category="AI Build",
+                    location="Online",
+                )
+            )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -1888,6 +2046,9 @@ def run_all() -> dict[str, Any]:
         ("SandBase AI Events", fetch_sandbase_events),
         ("Flova AI Contests", fetch_flova_events),
         ("Microsoft Imagine Cup", fetch_microsoft_imaginecup),
+        ("CrunchDAO ML/Quant", fetch_crunchdao),
+        ("HackerEarth", fetch_hackerearth),
+        ("Unstop USD Online", fetch_unstop_usd),
         ("Algora / GitHub Bounties", fetch_github_bounties),
         ("DEV.to Challenges", fetch_devto_challenges),
         ("Cantina Security", fetch_cantina),

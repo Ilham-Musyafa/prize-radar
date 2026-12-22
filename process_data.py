@@ -536,6 +536,7 @@ DIRECT_PLATFORMS = {
     "Devpost", "Kaggle", "DoraHacks", "Superteam Earn", "Superteam Grants",
     "itch.io", "DEV.to", "Zindi", "DrivenData", "HeroX", "Higgsfield",
     "lablab.ai", "Flova AI", "SandBase", "Microsoft", "Algora / GitHub",
+    "CrunchDAO", "HackerEarth", "Unstop",
 }
 
 

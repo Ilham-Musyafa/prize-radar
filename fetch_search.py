@@ -173,6 +173,13 @@ DDG_QUERIES = [
         "query": 'site:picsart.com/challenges "$" 2026 2027',
         "max_results": 10,
     },
+    {
+        "name": "ddg_niche_innovation",
+        "label": "Search: Solafune, Agorize, Wazoku & Topcoder",
+        "default_category": "AI Build",
+        "query": '(site:solafune.com OR site:agorize.com OR site:topcoder.com OR "Wazoku Crowd") (challenge OR competition OR hackathon) "$" 2026 2027',
+        "max_results": 12,
+    },
 ]
 
 SKIP_SEARCH_DOMAINS = (
@@ -207,7 +214,8 @@ REQUIRED_TOPIC_RE = re.compile(
     r"indie\s+game\s+contest|game\s+challenge|gamedev\.js|unreal\s+engine\s+challenge|unity\s+grant|"
     r"open\s+source\s+bounty|github\s+bounty|algora|opire|pr\s+bounty|issue\s+bounty|"
     r"red\s+teaming|audit\s+competition|audit\s+contest|bug\s+bounty|jailbreak\s+challenge|capture\s+the\s+flag|\bctf\b|cantina|immunefi|gray\s+swan|"
-    r"writing\s+contest|blogging\s+contest|technical\s+writing|essay\s+contest|forecasting\s+tournament|metaculus|dev\.to\s+challenge|hackernoon)\b",
+    r"writing\s+contest|blogging\s+contest|technical\s+writing|essay\s+contest|forecasting\s+tournament|metaculus|dev\.to\s+challenge|hackernoon|"
+    r"solafune|agorize|wazoku|topcoder|crunchdao|innovation\s+challenge)\b",
     flags=re.I,
 )
 
@@ -267,6 +275,12 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "flova.ai": "Flova AI",
         "picsart.com": "Picsart",
         "microsoft.com": "Microsoft",
+        "crunchdao.com": "CrunchDAO",
+        "unstop.com": "Unstop",
+        "solafune.com": "Solafune",
+        "agorize.com": "Agorize",
+        "wazoku.com": "Wazoku",
+        "topcoder.com": "Topcoder",
         "news.google.com": "Google News",
     }
     for k, v in mapping.items():

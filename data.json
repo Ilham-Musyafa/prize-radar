@@ -1,13 +1,13 @@
 {
   "generated_at": "2026-12-22T05:50:42.517932+00:00",
   "stats": {
-    "total_active": 157,
-    "new_count": 9,
-    "total_prize_usd": 29555173.0,
+    "total_active": 161,
+    "new_count": 4,
+    "total_prize_usd": 29670773.0,
     "by_category": {
-      "AI Build": 84,
+      "AI Build": 85,
       "Video Contest": 21,
-      "Crypto": 20,
+      "Crypto": 23,
       "Grants": 7,
       "Game Dev": 11,
       "Dev Bounties": 6,
@@ -22,10 +22,10 @@
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 15,
-    "enriched_count": 157,
+    "enriched_count": 161,
     "by_difficulty": {
       "Easy": 40,
-      "Medium": 92,
+      "Medium": 96,
       "Hard": 25
     }
   },
@@ -2179,7 +2179,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Hard",
       "details": {
         "summary": "FlagOS Open Computing Global Challenge Season 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FlagOS (Kaggle) (via HackList) dengan total hadiah $14,925 (Cash). Fokus utama tantangan ini meliputi: \"Compile and optimize open-weight LLMs so they run across different chip architectures. Two tracks on Kaggle; Track 2: kaggle.com/competitions/flag-os-open-computing-globa\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2235,7 +2235,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Zyrelyx Global AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zyrelyx (via HackList) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Online AI engineering hackathon for students: architect, build and deploy autonomous agents, multi-agent orchestration systems and production-ready AI apps. The build and\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2291,7 +2291,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "HackTheFashion Global'26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI SKILLS LAB KIET (via HackList) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by AI SKILLS LAB KIET. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2345,7 +2345,7 @@
       ],
       "location": "Solana",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "SafePal x Solana Builder Growth Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh SafePal × Solana Ecosystem (via HackList) dengan total hadiah $3,000,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"A $3M in-kind growth grant for Solana projects with real users, active communities and a clear growth plan. Part A: $2M in SafePal X1 hardware wallet sponsorship (up to 3\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2401,7 +2401,7 @@
       ],
       "location": "Bug bounty",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "IOTA Bug Bounty adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh IOTA and Sherlock (via HackList) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"Bug bounty covering selected source files in IOTA's monorepo and companion SDK. Rewards: Critical $15,000–$25,000, High $5,000–$15,000.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2455,7 +2455,7 @@
       ],
       "location": "Rewards Program",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "Decentraland Creator Fund (Beta Season) adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Decentraland Foundation x DCL Regenesis Labs (via HackList) dengan total hadiah $10,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"A rewards program for indie creators and small teams with live games in Decentraland. Each cycle's pool is shared based on how players engage with your game: new players\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3700,6 +3700,62 @@
       "is_online_global": true
     },
     {
+      "id": "93348165bef243",
+      "title": "ContextCon: Remember Everything",
+      "category": "AI Build",
+      "prize_usd": 26600.0,
+      "prize_display": "$26,600",
+      "deadline_iso": "2027-01-17T17:30:00+00:00",
+      "deadline_raw": "2027-01-17 17:30",
+      "status": "open",
+      "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "organizer": "HackerEarth",
+      "platform": "HackerEarth",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Meko solves the three problems that hold agentic apps back: the retrieval quality paradox ..",
+      "tags": [
+        "AI Build",
+        "HackerEarth",
+        "Hackathon"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-22T06:26:33.999896+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "ContextCon: Remember Everything adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackerEarth (via HackerEarth) dengan total hadiah $26,600 (Cash). Fokus utama tantangan ini meliputi: \"Works with Claude, Cursor and Codex\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Grand prize $4,000",
+          "Second runner-up $1,500"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 17:30 UTC",
+          "Periode jadwal: 2027-01-17 17:30"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.hackerearth.com/lp/challenges/contextcon",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-22T06:26:46.106317+00:00"
+      },
+      "match_score": 100,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "663d609caae1a3",
       "title": "FrostByte",
       "category": "AI Build",
@@ -4235,7 +4291,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Learn AR with SPECS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devpost (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Design\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5468,6 +5524,61 @@
       "is_online_global": false
     },
     {
+      "id": "c62464b5923b41",
+      "title": "Metabolic Liver Disease ML Competition - Part 1",
+      "category": "Crypto",
+      "prize_usd": 7000.0,
+      "prize_display": "$7,000",
+      "deadline_iso": "2027-03-01T16:00:00+00:00",
+      "deadline_raw": "2027-03-01",
+      "status": "open",
+      "url": "https://hub.crunchdao.com/competitions/broad-liver-1",
+      "organizer": "Eric and Wendy Schmidt Center",
+      "platform": "CrunchDAO",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Predict the two disease-relevant held-out image channels showing lipid droplets and mitochondria from the two observed landmark channels and brightfield image in each cell, under different conditions: baseline, FFA, low-oxygen exposure, or both.",
+      "tags": [
+        "AI Build",
+        "ML",
+        "Quant",
+        "CrunchDAO"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-22T06:26:33.999896+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Metabolic Liver Disease ML Competition - Part 1 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Eric and Wendy Schmidt Center (via CrunchDAO) dengan total hadiah $7,000 (Cash). Fokus utama tantangan ini meliputi: \"Metabolic Liver Disease Machine Learning Competition - Part 1\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $7,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 01 Mar 2027, 16:00 UTC",
+          "Periode jadwal: 2027-03-01"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-22T06:26:46.715347+00:00"
+      },
+      "match_score": 84,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "a90363ced7774f",
       "title": "FarmEdge TinyML Challenge",
       "category": "AI Build",
@@ -6617,7 +6728,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.507797+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "United Hacks V10 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack United (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6644,6 +6755,116 @@
         "enriched_at": "2026-12-22T05:54:48.257133+00:00"
       },
       "match_score": 74,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "b033d04f4c7f8e",
+      "title": "DataCrunch #2",
+      "category": "Crypto",
+      "prize_usd": 52000.0,
+      "prize_display": "$52,000",
+      "deadline_iso": null,
+      "deadline_raw": "Ongoing / Weekly Rewards",
+      "status": "open",
+      "url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+      "organizer": "Crunch Capital",
+      "platform": "CrunchDAO",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.",
+      "tags": [
+        "AI Build",
+        "ML",
+        "Quant",
+        "CrunchDAO"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-22T06:26:33.999896+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "DataCrunch #2 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crunch Capital (via CrunchDAO) dengan total hadiah $52,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "Total Prize Pool: $52,000 (Token/Crypto)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Periode jadwal: Ongoing / Weekly Rewards"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-22T06:26:47.180620+00:00"
+      },
+      "match_score": 82,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "acd261fdd43bda",
+      "title": "Synth: Synthetic Price Data",
+      "category": "Crypto",
+      "prize_usd": 30000.0,
+      "prize_display": "$30,000",
+      "deadline_iso": null,
+      "deadline_raw": "Ongoing / Weekly Rewards",
+      "status": "open",
+      "url": "https://hub.crunchdao.com/competitions/synth",
+      "organizer": "Synth",
+      "platform": "CrunchDAO",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Forecast prices of Bitcoin, Ethereum, Solana, Tether Gold, and tokenized stocks (Apple, Nvidia, Tesla, Alphabet, S&P 500).",
+      "tags": [
+        "AI Build",
+        "ML",
+        "Quant",
+        "CrunchDAO"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-22T06:26:33.999896+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Synth: Synthetic Price Data adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Synth (via CrunchDAO) dengan total hadiah $30,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Forecast prices of Bitcoin, Ethereum, Solana, Tether Gold, and tokenized stocks (Apple, Nvidia, Tesla, Alphabet, S&P 500).\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "Total Prize Pool: $30,000 (Token/Crypto)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: ekosistem Solana, ekosistem Ethereum."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Periode jadwal: Ongoing / Weekly Rewards",
+          "run every 39"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://hub.crunchdao.com/competitions/synth",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-22T06:26:47.917840+00:00"
+      },
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -7743,7 +7964,7 @@
       ],
       "location": "Online",
       "posted_at": "2026-12-22T05:50:42.309025+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "PICSART X SEEDANCE: NIGHTMARE CHALLENGE adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Halloween is calling: bring your wildest nightmare to life! 🎃 Join the Picsart × Seedance: Nightmare Challenge and create a Halloween-themed video using any Se\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
