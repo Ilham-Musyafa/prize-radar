@@ -11107,5 +11107,169 @@
       "WebGL / itch.io"
     ],
     "sponsors": []
+  },
+  "2911dec239c9c6": {
+    "summary": "FrontierOR Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FrontierOR × MIT (via HackList) dengan total hadiah $21,000 (Cash). Fokus utama tantangan ini meliputi: \"An operations research competition: build agentic workflows that design, test and improve algorithms for optimization problems. Stage 1 runs four weekly rounds of 10 prob\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "000 winner, $5,000 runner-up, $1,500",
+      "$1,500 each for 3rd–6th, plus Best New Problem and Best Write-Up awards"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 27 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 27, 2026",
+      "close Dec 27"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "FrontierOR × MIT"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/ca97cdce-abc9-493a-a2fa-ab4d8291e725",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T21:46:28.433739+00:00"
+  },
+  "476f758d0c56d6": {
+    "summary": "Solieum - Solana Layer2 Testnet Builder Bounty adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Layer 2,Developer Tools,Testnet,Solana, Solana,Solieum\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 18:29 UTC",
+      "Periode jadwal: 1800901740"
+    ],
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T21:46:29.012503+00:00"
+  },
+  "1f71e0362691a0": {
+    "summary": "Bionic Awards Season 2 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Curious Refuge (via Curious Refuge) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Bionic Awards is the independent AI Film Festival that invites all finalists to London.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 28 Feb 2027, 23:59 UTC",
+      "Periode jadwal: Feb 28th 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://curiousrefuge.com/all-events/bionicawards-season2-london",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T21:46:29.701732+00:00"
+  },
+  "d286bca6c99ebb": {
+    "summary": "EU–China Film Festival — AI Cinema & Future Storytelling: Global Call for Entries adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Curious Refuge (via Curious Refuge) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Open call: 8 December 2026–15 March 2027. Submission deadline: 15 March 2027, 23:59 CET (Europe/Brussels). Awards and screenings: late May 2027, exact dates to be announc\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 15 Mar 2027, 23:59 UTC",
+      "Periode jadwal: March 15, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://curiousrefuge.com/all-events/euchina-film-festival",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T21:46:30.341671+00:00"
+  },
+  "e0c5ce9c6fe4f6": {
+    "summary": "SourceHacks V2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh SourceHacks (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 10 Apr 2027, 23:59 UTC",
+      "Periode jadwal: Apr 09 - 10, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "SourceHacks"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://sourcehacksv2.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T21:46:30.462889+00:00"
   }
 }
