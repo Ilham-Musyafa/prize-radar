@@ -9494,5 +9494,79 @@
     "resolved_url": "https://aifilmcontests.com/topics/santa-auditions-magnific-kling-2026",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-22T21:47:23.219590+00:00"
+  },
+  "b8468a350038db": {
+    "summary": "Telegraph Season II Hackathon: Part 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Telegraph Protocol (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Part 2 of Telegraph's $10,000 Season II hackathon, with $3,000 in remaining prizes across 18 missions and eight awards. Telegraph is a network that turns intelligence int\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 1, 2027"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/ff01aff9-33e8-4db4-b59d-2d3329c54074",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T05:09:08.118401+00:00"
+  },
+  "e6824c4176806f": {
+    "summary": "AI & Social Science Prediction League adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: AI & Social Science Prediction League. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T05:09:08.430510+00:00"
+  },
+  "aa9c2a709305d1": {
+    "summary": "Anna Game Jam 2026 — Build Games, Reach Players | $600 Prize ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $600 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Have a game idea you've always wanted to bring to life? Or an existing game you'd love to get in front of more players? We're excited to announce the Anna Game…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "First Place $300 USD",
+      "Second Place $200 USD",
+      "Third Place $100 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/h64ssdwi",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-23T05:09:08.693286+00:00"
   }
 }
