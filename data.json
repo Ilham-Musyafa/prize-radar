@@ -80,7 +80,17 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/d46966d6-9db6-4b21-b52a-10d498ba5271",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:05.001616+00:00"
+        "enriched_at": "2026-12-19T04:18:05.001616+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "WeMakeDevs"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -136,7 +146,15 @@
         "detail_status": "complete",
         "resolved_url": "https://dev.to/challenges/openclaw-2026-12-16",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T19:27:35.475631+00:00"
+        "enriched_at": "2026-12-17T19:27:35.475631+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": []
       },
       "match_score": 78,
       "is_student_only": false,
@@ -188,7 +206,14 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
-        "enriched_at": "2026-12-09T21:53:33.822252+00:00"
+        "enriched_at": "2026-12-09T21:53:33.822252+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": []
       },
       "match_score": 81,
       "is_student_only": false,
@@ -243,7 +268,19 @@
         "resolved_url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
         "enriched_at": "2026-12-09T19:37:08.294141+00:00",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "required_tools": [
+          "MCP",
+          "Solana"
+        ],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "OOBE Protocol"
+        ]
       },
       "match_score": 56,
       "is_student_only": false,
@@ -297,7 +334,16 @@
         "detail_status": "partial",
         "resolved_url": "https://codestorm-karachi-hack-day.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T21:47:22.815855+00:00"
+        "enriched_at": "2026-12-22T21:47:22.815855+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "MLH"
+        ]
       },
       "match_score": 70,
       "is_student_only": false,
@@ -354,7 +400,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/6e37a991-ddf3-4362-a76e-3a0780dabaf6",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:06.709694+00:00"
+        "enriched_at": "2026-12-19T04:18:06.709694+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "OMdotfun"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -414,7 +469,16 @@
         "resolved_url": "https://slayy-hacks.devpost.com/",
         "enriched_at": "2026-12-09T19:37:09.752800+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "cite & slayy"
+        ]
       },
       "match_score": 56,
       "is_student_only": true,
@@ -468,7 +532,16 @@
         "resolved_url": "https://perceive-drawing-challenge.devpost.com/",
         "enriched_at": "2026-12-09T19:37:06.138625+00:00",
         "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat."
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Perceive"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -522,7 +595,16 @@
         "detail_status": "partial",
         "resolved_url": "https://civ-advent-mini-ctf-week.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:29:58.787102+00:00"
+        "enriched_at": "2026-12-21T04:29:58.787102+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Foundry / Hardhat",
+          "Slither / Echidna",
+          "Python PoC"
+        ],
+        "sponsors": [
+          "CiV"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -577,7 +659,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/6085057e-0982-4a86-a123-1b59bb462ddd",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:07.963951+00:00"
+        "enriched_at": "2026-12-19T04:18:07.963951+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "GenHacks"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -632,7 +723,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/a451d273-e9c0-4e82-ad31-175f26bfe704",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:08.543586+00:00"
+        "enriched_at": "2026-12-19T04:18:08.543586+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "BuildX"
+        ]
       },
       "match_score": 66,
       "is_student_only": false,
@@ -691,7 +791,18 @@
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:18.165803+00:00"
+        "enriched_at": "2026-12-17T15:54:18.165803+00:00",
+        "required_tools": [
+          "Solana"
+        ],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "MeteoraMY"
+        ]
       },
       "match_score": 73,
       "is_student_only": false,
@@ -755,7 +866,16 @@
         "detail_status": "complete",
         "resolved_url": "https://forgehacks-december-2026.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:04.950738+00:00"
+        "enriched_at": "2026-12-13T22:26:04.950738+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "ForgeHacks"
+        ]
       },
       "match_score": 57,
       "is_student_only": true,
@@ -809,7 +929,16 @@
         "detail_status": "partial",
         "resolved_url": "https://checkpoint-x-lineage.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.229305+00:00"
+        "enriched_at": "2026-12-17T01:16:37.229305+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Checkpoint"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -867,7 +996,17 @@
         "detail_status": "complete",
         "resolved_url": "https://neuroai-hackathon.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:03.665916+00:00"
+        "enriched_at": "2026-12-13T22:26:03.665916+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NeuroAI Initiative"
+        ]
       },
       "match_score": 60,
       "is_student_only": true,
@@ -922,7 +1061,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/9581c078-1b10-41f1-9bc5-91d574f10bbf",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:29:59.675900+00:00"
+        "enriched_at": "2026-12-21T04:29:59.675900+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NeuroAI Initiative"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,
@@ -978,7 +1126,18 @@
         "detail_status": "complete",
         "resolved_url": "https://greenroll.app/competitions/pixverse-ptc-weekly",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:36.033838+00:00"
+        "enriched_at": "2026-12-19T16:59:36.033838+00:00",
+        "required_tools": [
+          "PixVerse"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "PixVerse"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -1035,7 +1194,15 @@
         "detail_status": "complete",
         "resolved_url": "https://dev.to/challenges/presage-2026-12-09",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T19:27:35.606569+00:00"
+        "enriched_at": "2026-12-17T19:27:35.606569+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": []
       },
       "match_score": 82,
       "is_student_only": false,
@@ -1091,7 +1258,15 @@
         "detail_status": "complete",
         "resolved_url": "https://dev.to/challenges/sentry-2026-12-02",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T19:27:35.734266+00:00"
+        "enriched_at": "2026-12-17T19:27:35.734266+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": []
       },
       "match_score": 82,
       "is_student_only": false,
@@ -1145,7 +1320,16 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/micro-jam-072",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:16.409744+00:00"
+        "enriched_at": "2026-12-18T04:23:16.409744+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "tommy"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,
@@ -1207,7 +1391,19 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
-        "enriched_at": "2026-12-13T10:23:39.373444+00:00"
+        "enriched_at": "2026-12-13T10:23:39.373444+00:00",
+        "required_tools": [
+          "Solana",
+          "Ethereum / Solidity"
+        ],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Transit Finance"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -1261,7 +1457,16 @@
         "detail_status": "partial",
         "resolved_url": "https://agora-edtech-sprint-hcm.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.317725+00:00"
+        "enriched_at": "2026-12-17T01:16:37.317725+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "VisionTech"
+        ]
       },
       "match_score": 53,
       "is_student_only": false,
@@ -1313,7 +1518,14 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-        "enriched_at": "2026-12-13T10:23:39.454550+00:00"
+        "enriched_at": "2026-12-13T10:23:39.454550+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": []
       },
       "match_score": 88,
       "is_student_only": false,
@@ -1371,7 +1583,17 @@
         "resolved_url": "https://constructed-2026.devpost.com/",
         "enriched_at": "2026-12-09T19:37:11.173670+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "LeapOn"
+        ]
       },
       "match_score": 62,
       "is_student_only": true,
@@ -1426,7 +1648,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/23bde10d-135d-4515-935f-d63078cd75b2",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:30:00.667515+00:00"
+        "enriched_at": "2026-12-21T04:30:00.667515+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "LeapOn"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,
@@ -1480,7 +1711,17 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/grant/9ff87d6f-97b2-498c-8a70-d7d571c2f92a",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:30:02.039996+00:00"
+        "enriched_at": "2026-12-21T04:30:02.039996+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana",
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "Prezenti (for Celo Community)"
+        ]
       },
       "match_score": 68,
       "is_student_only": false,
@@ -1533,7 +1774,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/EPICpitchcompetitions",
-        "enriched_at": "2026-12-13T10:23:39.161775+00:00"
+        "enriched_at": "2026-12-13T10:23:39.161775+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ]
       },
       "match_score": 100,
       "is_student_only": false,
@@ -1587,7 +1837,16 @@
         "detail_status": "partial",
         "resolved_url": "https://cracklehacks.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.412112+00:00"
+        "enriched_at": "2026-12-17T01:16:37.412112+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Hyperlattice"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -1640,7 +1899,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/YESBremen",
-        "enriched_at": "2026-12-13T10:23:39.454627+00:00"
+        "enriched_at": "2026-12-13T10:23:39.454627+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "YES Bremen"
+        ]
       },
       "match_score": 93,
       "is_student_only": false,
@@ -1698,7 +1966,17 @@
         "detail_status": "complete",
         "resolved_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:06.169149+00:00"
+        "enriched_at": "2026-12-13T22:26:06.169149+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Zyrelyx"
+        ]
       },
       "match_score": 97,
       "is_student_only": false,
@@ -1755,7 +2033,17 @@
         "resolved_url": "https://hackthefashion-global-26.devpost.com/",
         "enriched_at": "2026-12-09T19:37:12.598432+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "AI SKILLS LAB KIET"
+        ]
       },
       "match_score": 83,
       "is_student_only": false,
@@ -1808,7 +2096,17 @@
         "detail_status": "complete",
         "resolved_url": "https://csai-research-winter-26.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:07.459023+00:00"
+        "enriched_at": "2026-12-13T22:26:07.459023+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Cal Poly San Luis Obispo"
+        ]
       },
       "match_score": 93,
       "is_student_only": false,
@@ -1861,7 +2159,16 @@
         "detail_status": "partial",
         "resolved_url": "https://evensonarisnord.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.494875+00:00"
+        "enriched_at": "2026-12-17T01:16:37.494875+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "HoustonHacks2026"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -1917,7 +2224,17 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/3f6a8305-7ad4-467d-9d66-d42bee2bd039",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:46.372924+00:00"
+        "enriched_at": "2026-12-22T05:54:46.372924+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Zyrelyx"
+        ]
       },
       "match_score": 79,
       "is_student_only": true,
@@ -1972,7 +2289,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/1f4489b6-3907-4ae5-be34-4ac80b973f8a",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:46.881612+00:00"
+        "enriched_at": "2026-12-22T05:54:46.881612+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "AI SKILLS LAB KIET"
+        ]
       },
       "match_score": 97,
       "is_student_only": false,
@@ -2028,7 +2354,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/c238ec82-245f-45ae-afea-a4475d72afd9",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:30:02.691800+00:00"
+        "enriched_at": "2026-12-21T04:30:02.691800+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Slapjam"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -2084,7 +2419,18 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/517ed986-c257-4833-b5dd-882df55f28d4",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:45.840344+00:00"
+        "enriched_at": "2026-12-22T05:54:45.840344+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "FlagOS (Kaggle)"
+        ]
       },
       "match_score": 88,
       "is_student_only": false,
@@ -2140,7 +2486,19 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/grant/9c3cc342-980d-47f3-9c00-b041461f5cc2",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:47.275919+00:00"
+        "enriched_at": "2026-12-22T05:54:47.275919+00:00",
+        "required_tools": [
+          "Solana"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "SafePal × Solana Ecosystem"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,
@@ -2194,7 +2552,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/bounty/4e6a838a-6ff4-4ae0-acf8-ad9661b9e5b9",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:47.661942+00:00"
+        "enriched_at": "2026-12-22T05:54:47.661942+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Foundry / Hardhat",
+          "Slither / Echidna",
+          "Python PoC"
+        ],
+        "sponsors": [
+          "IOTA and Sherlock"
+        ]
       },
       "match_score": 100,
       "is_student_only": false,
@@ -2250,7 +2617,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/bounty/5117c157-3662-414a-ba1f-9aebccdddc1c",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:48.048097+00:00"
+        "enriched_at": "2026-12-22T05:54:48.048097+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Decentraland Foundation x DCL Regenesis Labs"
+        ]
       },
       "match_score": 90,
       "is_student_only": false,
@@ -2307,7 +2683,16 @@
         "detail_status": "complete",
         "resolved_url": "https://greenroll.app/competitions/asiam-holiday-challenge-2026",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:36.216374+00:00"
+        "enriched_at": "2026-12-19T16:59:36.216374+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "As I Am"
+        ]
       },
       "match_score": 83,
       "is_student_only": false,
@@ -2362,7 +2747,18 @@
         "detail_status": "complete",
         "resolved_url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:36.601212+00:00"
+        "enriched_at": "2026-12-19T16:59:36.601212+00:00",
+        "required_tools": [
+          "Flova AI"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Flova AI"
+        ]
       },
       "match_score": 77,
       "is_student_only": false,
@@ -2418,7 +2814,18 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/ff01aff9-33e8-4db4-b59d-2d3329c54074",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-23T05:09:08.118401+00:00"
+        "enriched_at": "2026-12-23T05:09:08.118401+00:00",
+        "required_tools": [
+          "MCP"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Telegraph Protocol"
+        ]
       },
       "match_score": 97,
       "is_student_only": false,
@@ -2475,7 +2882,16 @@
         "detail_status": "complete",
         "resolved_url": "https://greenroll.app/competitions/dreamina-merchant-rewards-2026",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:36.733154+00:00"
+        "enriched_at": "2026-12-19T16:59:36.733154+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Dreamina"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -2529,7 +2945,16 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/ai-jam-6",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:16.689474+00:00"
+        "enriched_at": "2026-12-18T04:23:16.689474+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Focaccai"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -2592,7 +3017,19 @@
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:18.920921+00:00"
+        "enriched_at": "2026-12-17T15:54:18.920921+00:00",
+        "required_tools": [
+          "Solana",
+          "Ethereum / Solidity"
+        ],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "TokenPocket_TP"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -2645,7 +3082,15 @@
         "detail_status": "partial",
         "resolved_url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:07.874275+00:00"
+        "enriched_at": "2026-12-13T22:26:07.874275+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": []
       },
       "match_score": 93,
       "is_student_only": false,
@@ -2698,7 +3143,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:07.809840+00:00"
+        "enriched_at": "2026-12-13T22:26:07.809840+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 91,
       "is_student_only": false,
@@ -2748,7 +3204,17 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://x.com/Truunik/status/2129301110749856034",
-        "enriched_at": "2026-12-13T10:23:39.455118+00:00"
+        "enriched_at": "2026-12-13T10:23:39.455118+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Arbitrum",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "@Truunik"
+        ]
       },
       "match_score": 95,
       "is_student_only": false,
@@ -2801,7 +3267,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:08.184832+00:00"
+        "enriched_at": "2026-12-13T22:26:08.184832+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 91,
       "is_student_only": false,
@@ -2859,7 +3336,17 @@
         "detail_status": "complete",
         "resolved_url": "https://greenroll.app/competitions/chroma-awards-season-2",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:36.940528+00:00"
+        "enriched_at": "2026-12-19T16:59:36.940528+00:00",
+        "required_tools": [
+          "ElevenLabs"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Chroma Awards"
+        ]
       },
       "match_score": 68,
       "is_student_only": true,
@@ -2914,7 +3401,16 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/unremarkable-game-jam-3",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:23.635441+00:00"
+        "enriched_at": "2026-12-17T15:54:23.635441+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Unremarkable1"
+        ]
       },
       "match_score": 55,
       "is_student_only": true,
@@ -2969,7 +3465,16 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/club-club-jam-jam-2",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:16.839635+00:00"
+        "enriched_at": "2026-12-18T04:23:16.839635+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Game Dev Club Club"
+        ]
       },
       "match_score": 77,
       "is_student_only": true,
@@ -3021,7 +3526,16 @@
         "resolved_url": "https://x.com/shelleymaeph/status/2130508297266737161",
         "enriched_at": "2026-12-09T19:37:12.598748+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@shelleymaeph"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -3075,7 +3589,16 @@
         "detail_status": "partial",
         "resolved_url": "https://checkpoint-1.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-16T11:16:34.916033+00:00"
+        "enriched_at": "2026-12-16T11:16:34.916033+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Checkpoint"
+        ]
       },
       "match_score": 97,
       "is_student_only": false,
@@ -3132,7 +3655,18 @@
         "resolved_url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
         "enriched_at": "2026-12-09T19:37:12.792622+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [
+          "Solana"
+        ],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "MultiHopper"
+        ]
       },
       "match_score": 92,
       "is_student_only": false,
@@ -3191,7 +3725,17 @@
         "detail_status": "complete",
         "resolved_url": "https://cognizant-agenticweb.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:09.411807+00:00"
+        "enriched_at": "2026-12-13T22:26:09.411807+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Cognizant"
+        ]
       },
       "match_score": 97,
       "is_student_only": false,
@@ -3251,7 +3795,16 @@
         "resolved_url": "https://cloud9.devpost.com/",
         "enriched_at": "2026-12-09T19:37:14.177637+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Cloud9"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -3305,7 +3858,16 @@
         "detail_status": "partial",
         "resolved_url": "https://itch.io/jam/meat-on-mars",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:16.957111+00:00"
+        "enriched_at": "2026-12-18T04:23:16.957111+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Clean Meat Alliance"
+        ]
       },
       "match_score": 93,
       "is_student_only": false,
@@ -3359,7 +3921,16 @@
         "detail_status": "partial",
         "resolved_url": "https://12-days-of-ai.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-20T04:01:10.888409+00:00"
+        "enriched_at": "2026-12-20T04:01:10.888409+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Westwood AI Club"
+        ]
       },
       "match_score": 98,
       "is_student_only": false,
@@ -3412,7 +3983,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/name-that-llm",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:12.459107+00:00"
+        "enriched_at": "2026-12-13T22:26:12.459107+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 91,
       "is_student_only": false,
@@ -3466,7 +4048,16 @@
         "detail_status": "partial",
         "resolved_url": "https://itch.io/jam/forbidden-finds-fighting-games",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:17.066101+00:00"
+        "enriched_at": "2026-12-18T04:23:17.066101+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Forbidden Fruit Productions"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -3519,7 +4110,14 @@
         "detail_status": "partial",
         "resolved_url": "https://dorahacks.io/hackathon/visionpsy/detail",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:11.980719+00:00"
+        "enriched_at": "2026-12-19T04:18:11.980719+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": []
       },
       "match_score": 93,
       "is_student_only": false,
@@ -3575,7 +4173,15 @@
         "detail_status": "complete",
         "resolved_url": "https://www.hackerearth.com/lp/challenges/contextcon",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T06:26:46.106317+00:00"
+        "enriched_at": "2026-12-22T06:26:46.106317+00:00",
+        "required_tools": [
+          "MCP"
+        ],
+        "allowed_tools": [
+          "Claude / Anthropic",
+          "Cursor"
+        ],
+        "sponsors": []
       },
       "match_score": 100,
       "is_student_only": false,
@@ -3629,7 +4235,16 @@
         "detail_status": "partial",
         "resolved_url": "https://itch.io/jam/quebles-jam-2027",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:17.175217+00:00"
+        "enriched_at": "2026-12-18T04:23:17.175217+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Queble"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -3683,7 +4298,16 @@
         "detail_status": "partial",
         "resolved_url": "https://frost-byte.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.656636+00:00"
+        "enriched_at": "2026-12-17T01:16:37.656636+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "FrostByte"
+        ]
       },
       "match_score": 98,
       "is_student_only": false,
@@ -3737,7 +4361,16 @@
         "detail_status": "partial",
         "resolved_url": "https://hackstorm3.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.566279+00:00"
+        "enriched_at": "2026-12-17T01:16:37.566279+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "HackStorm"
+        ]
       },
       "match_score": 62,
       "is_student_only": false,
@@ -3791,7 +4424,16 @@
         "detail_status": "partial",
         "resolved_url": "https://cruzhacks27.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.744886+00:00"
+        "enriched_at": "2026-12-17T01:16:37.744886+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "CruzHacks"
+        ]
       },
       "match_score": 98,
       "is_student_only": false,
@@ -3854,7 +4496,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://cosmohacks.devpost.com/",
-        "enriched_at": "2026-12-13T10:23:41.130887+00:00"
+        "enriched_at": "2026-12-13T10:23:41.130887+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Cosmo Hacks"
+        ]
       },
       "match_score": 59,
       "is_student_only": true,
@@ -3915,7 +4566,19 @@
         "resolved_url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
         "enriched_at": "2026-12-09T19:37:14.368758+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [
+          "Solana"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Superteam Vietnam"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -3968,7 +4631,14 @@
         "detail_status": "partial",
         "resolved_url": "https://dorahacks.io/hackathon/lnmhacks9/detail",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:09.478414+00:00"
+        "enriched_at": "2026-12-13T22:26:09.478414+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": []
       },
       "match_score": 97,
       "is_student_only": false,
@@ -4022,7 +4692,16 @@
         "detail_status": "partial",
         "resolved_url": "https://h-a-r-d-hack-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.848471+00:00"
+        "enriched_at": "2026-12-17T01:16:37.848471+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "HKN (Eta Kappa Nu)"
+        ]
       },
       "match_score": 52,
       "is_student_only": false,
@@ -4078,7 +4757,18 @@
         "detail_status": "complete",
         "resolved_url": "https://greenroll.app/competitions/meshy-z-axis-awards",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:37.100364+00:00"
+        "enriched_at": "2026-12-19T16:59:37.100364+00:00",
+        "required_tools": [
+          "Meshy 3D"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Meshy"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -4141,7 +4831,19 @@
         "detail_status": "complete",
         "resolved_url": "https://twilio.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:10.834340+00:00"
+        "enriched_at": "2026-12-13T22:26:10.834340+00:00",
+        "required_tools": [
+          "GitHub",
+          "Twilio"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Twilio"
+        ]
       },
       "match_score": 100,
       "is_student_only": false,
@@ -4195,7 +4897,14 @@
         "detail_status": "partial",
         "resolved_url": "https://learn-specs.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:48.161227+00:00"
+        "enriched_at": "2026-12-22T05:54:48.161227+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": []
       },
       "match_score": 93,
       "is_student_only": false,
@@ -4249,7 +4958,16 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/bezi-jam-16",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T21:47:23.091100+00:00"
+        "enriched_at": "2026-12-22T21:47:23.091100+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Bezi"
+        ]
       },
       "match_score": 89,
       "is_student_only": false,
@@ -4303,7 +5021,16 @@
         "detail_status": "partial",
         "resolved_url": "https://jerseyjam.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-20T04:01:10.988380+00:00"
+        "enriched_at": "2026-12-20T04:01:10.988380+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NJhackers"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -4358,7 +5085,16 @@
         "detail_status": "partial",
         "resolved_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:17.289648+00:00"
+        "enriched_at": "2026-12-18T04:23:17.289648+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Tripoai"
+        ]
       },
       "match_score": 91,
       "is_student_only": false,
@@ -4412,7 +5148,16 @@
         "detail_status": "partial",
         "resolved_url": "https://nsh-rpi-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:37.939552+00:00"
+        "enriched_at": "2026-12-17T01:16:37.939552+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NSBE-SHPE RPI"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -4466,7 +5211,16 @@
         "detail_status": "partial",
         "resolved_url": "https://build-for-illinois-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.043486+00:00"
+        "enriched_at": "2026-12-17T01:16:38.043486+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "School of Information Sciences"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -4527,7 +5281,17 @@
         "resolved_url": "https://pico-space-program.devpost.com/",
         "enriched_at": "2026-12-09T19:37:15.879288+00:00",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent.",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "XR Bootcamp"
+        ]
       },
       "match_score": 50,
       "is_student_only": true,
@@ -4587,7 +5351,16 @@
         "resolved_url": "https://hackout-branchout.devpost.com/",
         "enriched_at": "2026-12-09T19:37:17.346887+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "BranchOut!"
+        ]
       },
       "match_score": 66,
       "is_student_only": true,
@@ -4641,7 +5414,16 @@
         "detail_status": "partial",
         "resolved_url": "https://hacktitan.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-16T11:16:35.056013+00:00"
+        "enriched_at": "2026-12-16T11:16:35.056013+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "IWU"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -4695,7 +5477,16 @@
         "detail_status": "partial",
         "resolved_url": "https://tbd-hackathon.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.135281+00:00"
+        "enriched_at": "2026-12-17T01:16:38.135281+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Pennovation Works"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,
@@ -4755,7 +5546,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://developerweek-2027-hackathon.devpost.com/",
-        "enriched_at": "2026-12-13T10:23:42.489870+00:00"
+        "enriched_at": "2026-12-13T10:23:42.489870+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DevNetwork"
+        ]
       },
       "match_score": 88,
       "is_student_only": false,
@@ -4809,7 +5609,16 @@
         "detail_status": "partial",
         "resolved_url": "https://burhacks.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.221719+00:00"
+        "enriched_at": "2026-12-17T01:16:38.221719+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "BurHacks"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -4863,7 +5672,16 @@
         "detail_status": "partial",
         "resolved_url": "https://aiforhumanimpact.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.323208+00:00"
+        "enriched_at": "2026-12-17T01:16:38.323208+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "AI for Human Impact"
+        ]
       },
       "match_score": 86,
       "is_student_only": false,
@@ -4916,7 +5734,16 @@
         "detail_status": "partial",
         "resolved_url": "https://ntu-beyond-binary-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.414662+00:00"
+        "enriched_at": "2026-12-17T01:16:38.414662+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NTU Women In Tech"
+        ]
       },
       "match_score": 51,
       "is_student_only": false,
@@ -4970,7 +5797,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
-        "enriched_at": "2026-12-13T10:23:43.275510+00:00"
+        "enriched_at": "2026-12-13T10:23:43.275510+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Superteam UK"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -5023,7 +5859,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
-        "enriched_at": "2026-12-09T21:53:35.631171+00:00"
+        "enriched_at": "2026-12-09T21:53:35.631171+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Zindi"
+        ]
       },
       "match_score": 65,
       "is_student_only": false,
@@ -5076,7 +5921,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/DigitizingUtilitiesPrizeRound3",
-        "enriched_at": "2026-12-13T10:23:43.275608+00:00"
+        "enriched_at": "2026-12-13T10:23:43.275608+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ]
       },
       "match_score": 91,
       "is_student_only": false,
@@ -5129,7 +5983,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-15T18:46:34.017515+00:00"
+        "enriched_at": "2026-12-15T18:46:34.017515+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5182,7 +6047,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:11.162577+00:00"
+        "enriched_at": "2026-12-13T22:26:11.162577+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5236,7 +6112,16 @@
         "detail_status": "partial",
         "resolved_url": "https://civic-hacks-2027-32027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.595786+00:00"
+        "enriched_at": "2026-12-17T01:16:38.595786+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "BU Spark!"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -5290,7 +6175,16 @@
         "detail_status": "partial",
         "resolved_url": "https://rebelhacks-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.497589+00:00"
+        "enriched_at": "2026-12-17T01:16:38.497589+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Software Engineering Club"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5344,7 +6238,16 @@
         "detail_status": "partial",
         "resolved_url": "https://launchlyapp.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.681160+00:00"
+        "enriched_at": "2026-12-17T01:16:38.681160+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Launchly"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5399,7 +6302,16 @@
         "detail_status": "partial",
         "resolved_url": "https://x.com/shelleymaeph/status/2130143867584532752",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:10.834826+00:00"
+        "enriched_at": "2026-12-13T22:26:10.834826+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@shelleymaeph"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -5451,7 +6363,16 @@
         "detail_status": "partial",
         "resolved_url": "https://hook-em-hacks-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.776813+00:00"
+        "enriched_at": "2026-12-17T01:16:38.776813+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Hook Em Hacks"
+        ]
       },
       "match_score": 45,
       "is_student_only": false,
@@ -5506,7 +6427,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T06:26:46.715347+00:00"
+        "enriched_at": "2026-12-22T06:26:46.715347+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Eric and Wendy Schmidt Center"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -5560,7 +6490,17 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
-        "enriched_at": "2026-12-09T21:53:36.576136+00:00"
+        "enriched_at": "2026-12-09T21:53:36.576136+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "ITU"
+        ]
       },
       "match_score": 39,
       "is_student_only": true,
@@ -5614,7 +6554,16 @@
         "detail_status": "partial",
         "resolved_url": "https://techtotreasure.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:38.967456+00:00"
+        "enriched_at": "2026-12-17T01:16:38.967456+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "bin to better"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -5668,7 +6617,16 @@
         "detail_status": "partial",
         "resolved_url": "https://nebiusaibuilderhackathon.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:12.054171+00:00"
+        "enriched_at": "2026-12-19T04:18:12.054171+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "nebius"
+        ]
       },
       "match_score": 85,
       "is_student_only": false,
@@ -5722,7 +6680,16 @@
         "detail_status": "partial",
         "resolved_url": "https://eaglehacks2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.050739+00:00"
+        "enriched_at": "2026-12-17T01:16:39.050739+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "INIT FGCU"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -5776,7 +6743,16 @@
         "detail_status": "partial",
         "resolved_url": "https://build-beyond.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.150834+00:00"
+        "enriched_at": "2026-12-17T01:16:39.150834+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "OSC"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -5830,7 +6806,16 @@
         "detail_status": "partial",
         "resolved_url": "https://checkpoint-journeys-hanoi.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.218710+00:00"
+        "enriched_at": "2026-12-17T01:16:39.218710+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Checkpoint"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -5883,7 +6868,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:17.355585+00:00"
+        "enriched_at": "2026-12-18T04:23:17.355585+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5936,7 +6932,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/Complement-ARIE-RTP",
-        "enriched_at": "2026-12-13T10:23:43.277725+00:00"
+        "enriched_at": "2026-12-13T10:23:43.277725+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NASA Tournament Lab"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -5990,7 +6995,16 @@
         "detail_status": "partial",
         "resolved_url": "https://gnec-hackathon-2027-winter.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.333411+00:00"
+        "enriched_at": "2026-12-17T01:16:39.333411+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Global NGO Executive Committee"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -6043,7 +7057,16 @@
         "detail_status": "partial",
         "resolved_url": "https://bisv-hacks-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:12.109374+00:00"
+        "enriched_at": "2026-12-19T04:18:12.109374+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "BASIS Independent Silicon Valley"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -6095,7 +7118,16 @@
         "detail_status": "partial",
         "resolved_url": "https://machineage.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.432168+00:00"
+        "enriched_at": "2026-12-17T01:16:39.432168+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Paramam"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -6150,7 +7182,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hacklist.io/hackathon/9bc8577d-29db-4fc9-970f-c804471602fc",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T19:27:36.184843+00:00"
+        "enriched_at": "2026-12-17T19:27:36.184843+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "PWR"
+        ]
       },
       "match_score": 66,
       "is_student_only": false,
@@ -6203,7 +7244,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/GHPPATHS",
-        "enriched_at": "2026-12-13T10:23:43.277816+00:00"
+        "enriched_at": "2026-12-13T10:23:43.277816+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -6257,7 +7307,16 @@
         "detail_status": "partial",
         "resolved_url": "https://knightlytics.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.537330+00:00"
+        "enriched_at": "2026-12-17T01:16:39.537330+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "UCF"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -6310,7 +7369,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
-        "enriched_at": "2026-12-09T21:53:34.636631+00:00"
+        "enriched_at": "2026-12-09T21:53:34.636631+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Zindi"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -6363,7 +7431,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/KidneyAI",
-        "enriched_at": "2026-12-13T10:23:43.277884+00:00"
+        "enriched_at": "2026-12-13T10:23:43.277884+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NASA Tournament Lab"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -6416,7 +7493,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://www.herox.com/PRIMEPrize",
-        "enriched_at": "2026-12-13T10:23:43.277947+00:00"
+        "enriched_at": "2026-12-13T10:23:43.277947+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -6470,7 +7556,16 @@
         "detail_status": "partial",
         "resolved_url": "https://developerweek-new-york-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.632709+00:00"
+        "enriched_at": "2026-12-17T01:16:39.632709+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DevNetwork"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -6523,7 +7618,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/squares-in-squares",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:11.511359+00:00"
+        "enriched_at": "2026-12-13T22:26:11.511359+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -6577,7 +7683,16 @@
         "detail_status": "partial",
         "resolved_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.729147+00:00"
+        "enriched_at": "2026-12-17T01:16:39.729147+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DevNetwork"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -6631,7 +7746,16 @@
         "detail_status": "partial",
         "resolved_url": "https://sc-quantathon-v4.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.824169+00:00"
+        "enriched_at": "2026-12-17T01:16:39.824169+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Clemson Quantum"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -6685,7 +7809,16 @@
         "detail_status": "partial",
         "resolved_url": "https://youtube-automation-hackathon.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.908503+00:00"
+        "enriched_at": "2026-12-17T01:16:39.908503+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "n/a"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -6739,7 +7872,16 @@
         "detail_status": "partial",
         "resolved_url": "https://unitedhacksv10.devpost.com/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T05:54:48.257133+00:00"
+        "enriched_at": "2026-12-22T05:54:48.257133+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Hack United"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -6794,7 +7936,17 @@
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/grants/agentic-engineering",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:19.569936+00:00"
+        "enriched_at": "2026-12-17T15:54:19.569936+00:00",
+        "required_tools": [
+          "Solana"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": []
       },
       "match_score": 56,
       "is_student_only": false,
@@ -6848,7 +8000,17 @@
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/grants/touching-grass-indonesia",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:20.238025+00:00"
+        "enriched_at": "2026-12-17T15:54:20.238025+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "Superteam Indonesia"
+        ]
       },
       "match_score": 71,
       "is_student_only": false,
@@ -6902,7 +8064,17 @@
         "detail_status": "complete",
         "resolved_url": "https://superteam.fun/earn/grants/startup-accelerator-grant",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:20.950531+00:00"
+        "enriched_at": "2026-12-17T15:54:20.950531+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "DD.xyz by Webacy"
+        ]
       },
       "match_score": 55,
       "is_student_only": false,
@@ -6957,7 +8129,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.sandbase.ai/event/happywan",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:37.342032+00:00"
+        "enriched_at": "2026-12-19T16:59:37.342032+00:00",
+        "required_tools": [
+          "SandBase"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "SandBase AI"
+        ]
       },
       "match_score": 70,
       "is_student_only": false,
@@ -7014,7 +8197,20 @@
         "detail_status": "complete",
         "resolved_url": "https://imaginecup.microsoft.com/en-us",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T16:59:38.122547+00:00"
+        "enriched_at": "2026-12-19T16:59:38.122547+00:00",
+        "required_tools": [
+          "Kling AI"
+        ],
+        "allowed_tools": [
+          "Microsoft Azure",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Microsoft for Startups",
+          "Microsoft"
+        ]
       },
       "match_score": 46,
       "is_student_only": true,
@@ -7068,7 +8264,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T06:26:47.180620+00:00"
+        "enriched_at": "2026-12-22T06:26:47.180620+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Crunch Capital"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -7124,7 +8329,16 @@
         "detail_status": "complete",
         "resolved_url": "https://hub.crunchdao.com/competitions/synth",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T06:26:47.917840+00:00"
+        "enriched_at": "2026-12-22T06:26:47.917840+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "NVIDIA",
+          "Solana",
+          "Ethereum / Solidity"
+        ],
+        "sponsors": [
+          "Synth"
+        ]
       },
       "match_score": 82,
       "is_student_only": false,
@@ -7179,7 +8393,15 @@
         "detail_status": "complete",
         "resolved_url": "https://dev.to/challenges/postmark",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:36.666071+00:00"
+        "enriched_at": "2026-12-17T18:06:36.666071+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": []
       },
       "match_score": 78,
       "is_student_only": false,
@@ -7233,7 +8455,17 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
-        "enriched_at": "2026-12-09T21:55:33.518817+00:00"
+        "enriched_at": "2026-12-09T21:55:33.518817+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DrivenData"
+        ]
       },
       "match_score": 69,
       "is_student_only": true,
@@ -7285,7 +8517,16 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
-        "enriched_at": "2026-12-09T21:55:34.080326+00:00"
+        "enriched_at": "2026-12-09T21:55:34.080326+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DrivenData"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -7338,7 +8579,17 @@
         ],
         "detail_status": "complete",
         "resolved_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
-        "enriched_at": "2026-12-13T10:23:44.482671+00:00"
+        "enriched_at": "2026-12-13T10:23:44.482671+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DrivenData"
+        ]
       },
       "match_score": 60,
       "is_student_only": true,
@@ -7392,7 +8643,16 @@
         "detail_status": "complete",
         "resolved_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-23T05:09:08.430510+00:00"
+        "enriched_at": "2026-12-23T05:09:08.430510+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "DrivenData"
+        ]
       },
       "match_score": 69,
       "is_student_only": true,
@@ -7445,7 +8705,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/santa-2026",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:11.820925+00:00"
+        "enriched_at": "2026-12-13T22:26:11.820925+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -7498,7 +8769,18 @@
         "detail_status": "partial",
         "resolved_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:12.114417+00:00"
+        "enriched_at": "2026-12-13T22:26:12.114417+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -7552,7 +8834,18 @@
         "detail_status": "partial",
         "resolved_url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-16T11:16:35.736902+00:00"
+        "enriched_at": "2026-12-16T11:16:35.736902+00:00",
+        "required_tools": [
+          "Higgsfield"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Higgsfield AI"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -7605,7 +8898,18 @@
         "detail_status": "partial",
         "resolved_url": "https://higgsfield.ai/contests/arena",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:12.712455+00:00"
+        "enriched_at": "2026-12-19T04:18:12.712455+00:00",
+        "required_tools": [
+          "Higgsfield"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Higgsfield AI"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -7663,7 +8967,18 @@
         "detail_status": "complete",
         "resolved_url": "https://higgsfield.ai/contests/talent-contest",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:20.359172+00:00"
+        "enriched_at": "2026-12-19T04:18:20.359172+00:00",
+        "required_tools": [
+          "Higgsfield"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Higgsfield AI"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -7717,7 +9032,18 @@
         "detail_status": "complete",
         "resolved_url": "https://higgsfield.ai/contests/higgsfield-global-film-festival",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-19T04:18:23.524961+00:00"
+        "enriched_at": "2026-12-19T04:18:23.524961+00:00",
+        "required_tools": [
+          "Higgsfield"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Higgsfield AI"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -7768,7 +9094,17 @@
         "resolved_url": "https://app.akindo.io/hackathons/wKGl6O4EDU84OjND7",
         "enriched_at": "2026-12-09T19:50:54.931210+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Python",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "AKINDO"
+        ]
       },
       "match_score": 75,
       "is_student_only": false,
@@ -7819,7 +9155,16 @@
         "resolved_url": "https://app.akindo.io/hackathons/OVj10nn7puQ948Xl",
         "enriched_at": "2026-12-09T19:50:55.026786+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "AKINDO"
+        ]
       },
       "match_score": 71,
       "is_student_only": false,
@@ -7870,7 +9215,17 @@
         "resolved_url": "https://app.akindo.io/hackathons/VwZ1pL0xpTr9lNX6",
         "enriched_at": "2026-12-09T19:50:55.132187+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Python",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "AKINDO"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -7921,7 +9276,17 @@
         "resolved_url": "https://app.akindo.io/hackathons/27WABBdmRUvvOr1m",
         "enriched_at": "2026-12-09T19:50:55.227097+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Python",
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "AKINDO"
+        ]
       },
       "match_score": 79,
       "is_student_only": false,
@@ -7975,7 +9340,14 @@
         "detail_status": "complete",
         "resolved_url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:23.858566+00:00"
+        "enriched_at": "2026-12-17T15:54:23.858566+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": []
       },
       "match_score": 50,
       "is_student_only": true,
@@ -8028,7 +9400,16 @@
         "detail_status": "partial",
         "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:30:02.779538+00:00"
+        "enriched_at": "2026-12-21T04:30:02.779538+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "indiedb.com"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -8083,7 +9464,15 @@
         "detail_status": "complete",
         "resolved_url": "https://luma.com/h64ssdwi",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-23T05:09:08.693286+00:00"
+        "enriched_at": "2026-12-23T05:09:08.693286+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": []
       },
       "match_score": 62,
       "is_student_only": false,
@@ -8134,7 +9523,16 @@
         "resolved_url": "https://x.com/BifuGlobal/status/2130656267723215086",
         "enriched_at": "2026-12-09T19:37:18.191757+00:00",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat."
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@BifuGlobal"
+        ]
       },
       "match_score": 78,
       "is_student_only": false,
@@ -8184,7 +9582,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://x.com/PoorWhale0x/status/2130644093089022403",
-        "enriched_at": "2026-12-13T10:23:45.774233+00:00"
+        "enriched_at": "2026-12-13T10:23:45.774233+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "@PoorWhale0x"
+        ]
       },
       "match_score": 87,
       "is_student_only": false,
@@ -8235,7 +9642,16 @@
         "resolved_url": "https://x.com/Vivek_khudaniya/status/2130625505699237962",
         "enriched_at": "2026-12-09T19:50:55.227358+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@Vivek_khudaniya"
+        ]
       },
       "match_score": 66,
       "is_student_only": true,
@@ -8288,7 +9704,18 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://x.com/Kling_ai/status/2130564119715856493",
-        "enriched_at": "2026-12-13T10:23:45.774486+00:00"
+        "enriched_at": "2026-12-13T10:23:45.774486+00:00",
+        "required_tools": [
+          "Kling AI"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@Kling_ai"
+        ]
       },
       "match_score": 84,
       "is_student_only": false,
@@ -8338,7 +9765,18 @@
         "resolved_url": "https://x.com/popmemecoin/status/2130337095793135641",
         "enriched_at": "2026-12-09T19:50:55.228551+00:00",
         "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "required_tools": [
+          "Arbitrum"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@popmemecoin"
+        ]
       },
       "match_score": 67,
       "is_student_only": false,
@@ -8388,7 +9826,16 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://x.com/Paperusdc/status/2130329292689055928",
-        "enriched_at": "2026-12-13T10:23:46.196392+00:00"
+        "enriched_at": "2026-12-13T10:23:46.196392+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "@Paperusdc"
+        ]
       },
       "match_score": 71,
       "is_student_only": false,
@@ -8439,7 +9886,19 @@
         "resolved_url": "https://openhouse.arbitrum.io/?utm_source=twitter&utm_medium=social&utm_campaign=oh-sao-paulo-buildathon",
         "enriched_at": "2026-12-09T19:50:55.428600+00:00",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($335,000) dengan persaingan global ketat."
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($335,000) dengan persaingan global ketat.",
+        "required_tools": [
+          "Ethereum / Solidity",
+          "Arbitrum"
+        ],
+        "allowed_tools": [
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "@arbitrum"
+        ]
       },
       "match_score": 58,
       "is_student_only": false,
@@ -8489,7 +9948,18 @@
         ],
         "detail_status": "partial",
         "resolved_url": "https://x.com/chakerboy/status/2130285371934273975",
-        "enriched_at": "2026-12-13T10:23:46.196705+00:00"
+        "enriched_at": "2026-12-13T10:23:46.196705+00:00",
+        "required_tools": [
+          "OpenAI API"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@chakerboy"
+        ]
       },
       "match_score": 66,
       "is_student_only": false,
@@ -8539,7 +10009,16 @@
         "resolved_url": "https://x.com/Mapemaofweb3/status/2130280053258834343",
         "enriched_at": "2026-12-09T19:50:55.429168+00:00",
         "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($976,000) dengan persaingan global ketat."
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($976,000) dengan persaingan global ketat.",
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "@Mapemaofweb3"
+        ]
       },
       "match_score": 73,
       "is_student_only": false,
@@ -8597,7 +10076,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:42.694418+00:00"
+        "enriched_at": "2026-12-17T18:06:42.694418+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "SecureBananaLabs/bug-bounty"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -8654,7 +10143,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:45.011513+00:00"
+        "enriched_at": "2026-12-17T18:06:45.011513+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "SecureBananaLabs/bug-bounty"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -8712,7 +10211,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:47.774311+00:00"
+        "enriched_at": "2026-12-17T18:06:47.774311+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "SecureBananaLabs/bug-bounty"
+        ]
       },
       "match_score": 74,
       "is_student_only": false,
@@ -8768,7 +10277,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/30",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:49.763797+00:00"
+        "enriched_at": "2026-12-17T18:06:49.763797+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "SecureBananaLabs/bug-bounty"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -8825,7 +10344,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/845",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:51.104792+00:00"
+        "enriched_at": "2026-12-17T18:06:51.104792+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "UnsafeLabs/Bounty-Hunters"
+        ]
       },
       "match_score": 76,
       "is_student_only": false,
@@ -8880,7 +10409,17 @@
         "detail_status": "complete",
         "resolved_url": "https://github.com/microg/GmsCore/issues/2843",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:52.707396+00:00"
+        "enriched_at": "2026-12-17T18:06:52.707396+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "GitHub",
+          "GitHub PR / Git",
+          "TypeScript / Python / Rust",
+          "Unit Tests"
+        ],
+        "sponsors": [
+          "microg/GmsCore"
+        ]
       },
       "match_score": 80,
       "is_student_only": false,

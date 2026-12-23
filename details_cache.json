@@ -545,7 +545,16 @@
     "resolved_url": "https://perceive-drawing-challenge.devpost.com/",
     "enriched_at": "2026-12-09T19:37:06.138625+00:00",
     "difficulty": "Easy",
-    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat."
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Perceive"
+    ]
   },
   "48ae72d79f7d40": {
     "summary": "few more for the dec hack list adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @mittalparth_ (via X (@mittalparth_)) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"- @FireworksAI_HQ ultra-fast buildathon, up to $100k, closes dec 21, online\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -623,7 +632,19 @@
     "resolved_url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
     "enriched_at": "2026-12-09T19:37:08.294141+00:00",
     "difficulty": "Hard",
-    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent."
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "required_tools": [
+      "MCP",
+      "Solana"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "OOBE Protocol"
+    ]
   },
   "5282a043493cf6": {
     "summary": "SLAY HACKS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh cite & slayy (via Devpost) dengan total hadiah $4,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -653,7 +674,16 @@
     "resolved_url": "https://slayy-hacks.devpost.com/",
     "enriched_at": "2026-12-09T19:37:09.752800+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "cite & slayy"
+    ]
   },
   "aaba1d56befb84": {
     "summary": "ConstructEd 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh LeapOn (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Education, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -681,7 +711,17 @@
     "resolved_url": "https://constructed-2026.devpost.com/",
     "enriched_at": "2026-12-09T19:37:11.173670+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "LeapOn"
+    ]
   },
   "be95673ffed268": {
     "summary": "HackTheFashion Global'26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI SKILLS LAB KIET (via Devpost) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AR/VR, Beginner Friendly, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -708,7 +748,17 @@
     "resolved_url": "https://hackthefashion-global-26.devpost.com/",
     "enriched_at": "2026-12-09T19:37:12.598432+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "AI SKILLS LAB KIET"
+    ]
   },
   "1e4f6a4e60ccd2": {
     "summary": "$20,000 AI video challenge 🎬 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $20,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"🏆 $20,000 prize pool, plus 200,000 credits\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -731,7 +781,16 @@
     "resolved_url": "https://x.com/shelleymaeph/status/2130508297266737161",
     "enriched_at": "2026-12-09T19:37:12.598748+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif."
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@shelleymaeph"
+    ]
   },
   "f43e8447181764": {
     "summary": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh MultiHopper (via Superteam Earn) dengan total hadiah $5,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by MultiHopper\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -757,7 +816,18 @@
     "resolved_url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
     "enriched_at": "2026-12-09T19:37:12.792622+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "MultiHopper"
+    ]
   },
   "cc7f5004f0155e": {
     "summary": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cloud9 (via Devpost) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Databases, Gaming, Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -787,7 +857,16 @@
     "resolved_url": "https://cloud9.devpost.com/",
     "enriched_at": "2026-12-09T19:37:14.177637+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Cloud9"
+    ]
   },
   "636854ec9828f3": {
     "summary": "Build Station: Winter Challenge | Race Updates adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam Vietnam (via Superteam Earn) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Superteam Vietnam\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -817,7 +896,19 @@
     "resolved_url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
     "enriched_at": "2026-12-09T19:37:14.368758+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Superteam Vietnam"
+    ]
   },
   "40922a9e280ca5": {
     "summary": "Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @EntrepreneursAI (via X (@EntrepreneursAI)) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon. Google lets you turn a sketch into a playable game. New remote AI gigs pay $30–$120/h\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -871,7 +962,17 @@
     "resolved_url": "https://pico-space-program.devpost.com/",
     "enriched_at": "2026-12-09T19:37:15.879288+00:00",
     "difficulty": "Hard",
-    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent."
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent.",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "XR Bootcamp"
+    ]
   },
   "26c5fa630e9ddd": {
     "summary": "HackOut! 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BranchOut! (via Devpost) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"Quantum, Beginner Friendly, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -901,7 +1002,16 @@
     "resolved_url": "https://hackout-branchout.devpost.com/",
     "enriched_at": "2026-12-09T19:37:17.346887+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "BranchOut!"
+    ]
   },
   "771dbe36ffdb09": {
     "summary": "Enter the Arena adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Colosseum (via Colosseum) dengan total hadiah $250,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Create an account or sign in, finish your Arena profile, then start your 4-week Eternal sprint.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -946,7 +1056,16 @@
     "resolved_url": "https://x.com/BifuGlobal/status/2130656267723215086",
     "enriched_at": "2026-12-09T19:37:18.191757+00:00",
     "difficulty": "Hard",
-    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat."
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@BifuGlobal"
+    ]
   },
   "194a0aeef7f559": {
     "summary": "Free $10 funded account, no deposit needed adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @PoorWhale0x (via X (@PoorWhale0x)) dengan total hadiah $450,000 (Cash). Fokus utama tantangan ini meliputi: \"Free $10 funded account, no deposit needed.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1460,7 +1579,17 @@
     "resolved_url": "https://app.akindo.io/hackathons/wKGl6O4EDU84OjND7",
     "enriched_at": "2026-12-09T19:50:54.931210+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Python",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "AKINDO"
+    ]
   },
   "ee3b7a9d49b015": {
     "summary": "Voice AI Hackathon in Tokyo adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $100 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1482,7 +1611,16 @@
     "resolved_url": "https://app.akindo.io/hackathons/OVj10nn7puQ948Xl",
     "enriched_at": "2026-12-09T19:50:55.026786+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "AKINDO"
+    ]
   },
   "9d0acd80af10ce": {
     "summary": "東京AI祭ハッカソン2025 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $10,000 USDC (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1504,7 +1642,17 @@
     "resolved_url": "https://app.akindo.io/hackathons/VwZ1pL0xpTr9lNX6",
     "enriched_at": "2026-12-09T19:50:55.132187+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Python",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "AKINDO"
+    ]
   },
   "e5343d9189f7c7": {
     "summary": "XRPL Japan adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh AKINDO (via AKINDO) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"AKINDO is the place for any web3 protocol to build a developer community and create its own ecosystem.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1526,7 +1674,17 @@
     "resolved_url": "https://app.akindo.io/hackathons/27WABBdmRUvvOr1m",
     "enriched_at": "2026-12-09T19:50:55.227097+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Python",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "AKINDO"
+    ]
   },
   "c8a9cfbd0ceecd": {
     "summary": "AI developers and college students, here's an opportunity worth exploring adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @Vivek_khudaniya (via X (@Vivek_khudaniya)) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"AI developers and college students, here's an opportunity worth exploring.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1549,7 +1707,16 @@
     "resolved_url": "https://x.com/Vivek_khudaniya/status/2130625505699237962",
     "enriched_at": "2026-12-09T19:50:55.227358+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK."
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@Vivek_khudaniya"
+    ]
   },
   "70f8e34f119ac1": {
     "summary": "JUST IN: 🚨 Arbitrum and Robinhood Chain launch São Paulo buildathon with massive prizes adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @popmemecoin (via X (@popmemecoin)) dengan total hadiah $335,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"JUST IN: 🚨 Arbitrum and Robinhood Chain launch São Paulo buildathon with massive prizes.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1571,7 +1738,18 @@
     "resolved_url": "https://x.com/popmemecoin/status/2130337095793135641",
     "enriched_at": "2026-12-09T19:50:55.228551+00:00",
     "difficulty": "Medium",
-    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid."
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "required_tools": [
+      "Arbitrum"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@popmemecoin"
+    ]
   },
   "250b3aaf0535ed": {
     "summary": "$335K in prizes and grants up for grabs at Arbitrum Open House São Paulo in collaboration with Robinhood Chain adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @arbitrum (via X (@arbitrum)) dengan total hadiah $335,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Arbitrum Open House São Paulo in collaboration with Robinhood Chain: build online in the 3 week Buildathon, then join founders in person at Founder House. Advance from th\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1594,7 +1772,19 @@
     "resolved_url": "https://openhouse.arbitrum.io/?utm_source=twitter&utm_medium=social&utm_campaign=oh-sao-paulo-buildathon",
     "enriched_at": "2026-12-09T19:50:55.428600+00:00",
     "difficulty": "Hard",
-    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($335,000) dengan persaingan global ketat."
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($335,000) dengan persaingan global ketat.",
+    "required_tools": [
+      "Ethereum / Solidity",
+      "Arbitrum"
+    ],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "@arbitrum"
+    ]
   },
   "a06720d524bf6a": {
     "summary": "Free $100 OpenAI API credits adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @chakerboy (via X (@chakerboy)) dengan total hadiah $1,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Free $100 OpenAI API credits? Quick heads-up for builders 👇\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -1638,7 +1828,16 @@
     "resolved_url": "https://x.com/Mapemaofweb3/status/2130280053258834343",
     "enriched_at": "2026-12-09T19:50:55.429168+00:00",
     "difficulty": "Hard",
-    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($976,000) dengan persaingan global ketat."
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($976,000) dengan persaingan global ketat.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@Mapemaofweb3"
+    ]
   },
   "2089c1f9ab654f": {
     "summary": "⏳Closing this week: 4 crypto and AI deadlines in the next 7 days adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @dappingHQ (via X (@dappingHQ)) dengan total hadiah $10,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Free six-week online Encode Club program with Concordium: give an existing agent a verified human owner, x402 payments and an audit trail on Concordium…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2367,7 +2566,14 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/t3-build-scale-grant/detail",
-    "enriched_at": "2026-12-09T21:53:33.822252+00:00"
+    "enriched_at": "2026-12-09T21:53:33.822252+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": []
   },
   "fce514ee6df22f": {
     "summary": "Green Rising Methane Innovation Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Can you forecast daily methane concentrations at monitoring stations around the world five days ahead? Join 525 AI builders. Starting soon! (9 days to launch)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2390,7 +2596,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
-    "enriched_at": "2026-12-09T21:53:34.636631+00:00"
+    "enriched_at": "2026-12-09T21:53:34.636631+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Zindi"
+    ]
   },
   "b5132c682b32b4": {
     "summary": "AMD Global Physical AI Behavioral Safety Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zindi (via Zindi) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can you predict how a robot’s next action could affect the safety of people nearby? Join 864 AI builders. 2 months left\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2413,7 +2628,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
-    "enriched_at": "2026-12-09T21:53:35.631171+00:00"
+    "enriched_at": "2026-12-09T21:53:35.631171+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Zindi"
+    ]
   },
   "a90363ced7774f": {
     "summary": "FarmEdge TinyML Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ITU (via Zindi) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can low-cost, offline AI help smallholder farmers track crop growth and predict yields? Join 99 AI builders. 3 months left\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2437,7 +2661,17 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
-    "enriched_at": "2026-12-09T21:53:36.576136+00:00"
+    "enriched_at": "2026-12-09T21:53:36.576136+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "ITU"
+    ]
   },
   "529b76870b0892": {
     "summary": "The Geologic Enhanced Mapping System (GEMS) Prize Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: The Geologic Enhanced Mapping System (GEMS) Prize Challenge. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3149,7 +3383,17 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
-    "enriched_at": "2026-12-09T21:55:33.518817+00:00"
+    "enriched_at": "2026-12-09T21:55:33.518817+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DrivenData"
+    ]
   },
   "83a02c1f6626b3": {
     "summary": "Speaking Fast and Slow adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Speaking Fast and Slow. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3171,7 +3415,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
-    "enriched_at": "2026-12-09T21:55:34.080326+00:00"
+    "enriched_at": "2026-12-09T21:55:34.080326+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DrivenData"
+    ]
   },
   "0a2891d6feb724": {
     "summary": "Meet the Higgsfield RUN:TIME Hackathon. adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @higgsfield_ai (via X (@higgsfield_ai)) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"We're extending the deadline for the $500,000 Higgsfield RUN:TIME Hackathon.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3329,7 +3582,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/EPICpitchcompetitions",
-    "enriched_at": "2026-12-13T10:23:39.161775+00:00"
+    "enriched_at": "2026-12-13T10:23:39.161775+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ]
   },
   "95d26b842da3ca": {
     "summary": "Create & Earn with Transit: Share Your Trading Experience adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Transit Finance (via Superteam Earn) dengan total hadiah $1,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Transit Finance\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3360,7 +3622,19 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
-    "enriched_at": "2026-12-13T10:23:39.373444+00:00"
+    "enriched_at": "2026-12-13T10:23:39.373444+00:00",
+    "required_tools": [
+      "Solana",
+      "Ethereum / Solidity"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Transit Finance"
+    ]
   },
   "f1b02aa40e2bc6": {
     "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3383,7 +3657,14 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-    "enriched_at": "2026-12-13T10:23:39.454550+00:00"
+    "enriched_at": "2026-12-13T10:23:39.454550+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": []
   },
   "d29a9833a3bd44": {
     "summary": "Young Entrepreneur Summit adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh YES Bremen (via HeroX) dengan total hadiah $4,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by YES Bremen — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3406,7 +3687,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/YESBremen",
-    "enriched_at": "2026-12-13T10:23:39.454627+00:00"
+    "enriched_at": "2026-12-13T10:23:39.454627+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "YES Bremen"
+    ]
   },
   "7836b6bd659865": {
     "summary": "1. @PiCoreTeam Next Hackathon adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @Truunik (via X (@Truunik)) dengan total hadiah $200,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"200,000 USDT prize pool, open until 6 Jan\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3428,7 +3718,17 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Truunik/status/2129301110749856034",
-    "enriched_at": "2026-12-13T10:23:39.455118+00:00"
+    "enriched_at": "2026-12-13T10:23:39.455118+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Arbitrum",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "@Truunik"
+    ]
   },
   "e34be0553eda27": {
     "summary": "Cosmo Hacks 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cosmo Hacks (via Devpost) dengan total hadiah $705 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Education\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3461,7 +3761,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://cosmohacks.devpost.com/",
-    "enriched_at": "2026-12-13T10:23:41.130887+00:00"
+    "enriched_at": "2026-12-13T10:23:41.130887+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Cosmo Hacks"
+    ]
   },
   "65564455ac54e6": {
     "summary": "→ Twilio Voice AI Hackathon: $30K prizes. Build an AI people want to talk to. Deadline: Jan 25. adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @EntrepreneursAI (via X (@EntrepreneursAI)) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon. Google lets you turn a sketch into a playable game. New remote AI gigs pay $30–$120/h\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3514,7 +3823,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://developerweek-2027-hackathon.devpost.com/",
-    "enriched_at": "2026-12-13T10:23:42.489870+00:00"
+    "enriched_at": "2026-12-13T10:23:42.489870+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DevNetwork"
+    ]
   },
   "1cbb90d76a1249": {
     "summary": "Superteam UK Internships with Startups adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam UK (via Superteam Earn) dengan total hadiah $1,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Bounty on Superteam Earn | Superteam UK is seeking freelancers and builders to work on Superteam UK Internships with Startups\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3537,7 +3855,16 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
-    "enriched_at": "2026-12-13T10:23:43.275510+00:00"
+    "enriched_at": "2026-12-13T10:23:43.275510+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Superteam UK"
+    ]
   },
   "38c10864e46641": {
     "summary": "Digitizing Utilities Prize Round 3: Resilient Grid Innovation adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $2,400,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3560,7 +3887,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/DigitizingUtilitiesPrizeRound3",
-    "enriched_at": "2026-12-13T10:23:43.275608+00:00"
+    "enriched_at": "2026-12-13T10:23:43.275608+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ]
   },
   "459546ca4d169c": {
     "summary": "Complement-ARIE NAMs Reduction to Practice Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NASA Tournament Lab (via HeroX) dengan total hadiah $7,000,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by NASA Tournament Lab — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3583,7 +3919,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/Complement-ARIE-RTP",
-    "enriched_at": "2026-12-13T10:23:43.277725+00:00"
+    "enriched_at": "2026-12-13T10:23:43.277725+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NASA Tournament Lab"
+    ]
   },
   "d5a1797afff0d0": {
     "summary": "Geothermal Heat Pumps PATHs Prize adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $3,000,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3606,7 +3951,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/GHPPATHS",
-    "enriched_at": "2026-12-13T10:23:43.277816+00:00"
+    "enriched_at": "2026-12-13T10:23:43.277816+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ]
   },
   "6776081a67490b": {
     "summary": "Kidney Artificial Intelligence Discovery Challenge: From Nebulae to Nephrons adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NASA Tournament Lab (via HeroX) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by NASA Tournament Lab — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3629,7 +3983,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/KidneyAI",
-    "enriched_at": "2026-12-13T10:23:43.277884+00:00"
+    "enriched_at": "2026-12-13T10:23:43.277884+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NASA Tournament Lab"
+    ]
   },
   "eb8c04fa123383": {
     "summary": "Promoting Registration of Inverters and Modules with Ecolabel (PRIME) Prize adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $2,700,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -3652,7 +4015,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://www.herox.com/PRIMEPrize",
-    "enriched_at": "2026-12-13T10:23:43.277947+00:00"
+    "enriched_at": "2026-12-13T10:23:43.277947+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ]
   },
   "b17e4e71911b12": {
     "summary": "Data to Discovery: Advancing Space Crops & Astronaut Health adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $380,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: Data to Discovery: Advancing Space Crops & Astronaut Health. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -3675,7 +4047,17 @@
     ],
     "detail_status": "complete",
     "resolved_url": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
-    "enriched_at": "2026-12-13T10:23:44.482671+00:00"
+    "enriched_at": "2026-12-13T10:23:44.482671+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DrivenData"
+    ]
   },
   "147f167feefdc3": {
     "summary": "Artificial Intelligence + Origin of Life Prize, $10 Million USD adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Evolution 2 Prize (via HeroX) dengan total hadiah $10,000,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by Evolution 2 Prize — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4138,7 +4520,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/PoorWhale0x/status/2130644093089022403",
-    "enriched_at": "2026-12-13T10:23:45.774233+00:00"
+    "enriched_at": "2026-12-13T10:23:45.774233+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "@PoorWhale0x"
+    ]
   },
   "a82ac901114a45": {
     "summary": "The AZ8 × Kling AI Short Film Challenge — Christmas Edition, “The Unexpected Gift,” is officially open! adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @Kling_ai (via X (@Kling_ai)) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Ready to unwrap a new creative challenge? 🎅🎁 #KlingAI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4163,7 +4554,18 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Kling_ai/status/2130564119715856493",
-    "enriched_at": "2026-12-13T10:23:45.774486+00:00"
+    "enriched_at": "2026-12-13T10:23:45.774486+00:00",
+    "required_tools": [
+      "Kling AI"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@Kling_ai"
+    ]
   },
   "dc7639eea9d1b8": {
     "summary": "Our team will be helping @FireworksAI_HQ with their Ultra-fast Buildathon from Dec 14-20. Up to $100K in prizes up  adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh @FrenOneApp (via X (@FrenOneApp)) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Check out the Fireworks.ai community on Discord - hang out with 13353 other members and enjoy free voice and text chat.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4208,7 +4610,16 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/Paperusdc/status/2130329292689055928",
-    "enriched_at": "2026-12-13T10:23:46.196392+00:00"
+    "enriched_at": "2026-12-13T10:23:46.196392+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "@Paperusdc"
+    ]
   },
   "41548dfe0ae4fd": {
     "summary": "Free $100 OpenAI API credits? Quick heads-up for builders 👇 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @chakerboy (via X (@chakerboy)) dengan total hadiah $1,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Just spotted Merry Shipmas by NERDCONF — a free 7-day hackathon (Dec 12–19) for solo builders or duos, with a $1,500 Nebius credits prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4230,7 +4641,18 @@
     ],
     "detail_status": "partial",
     "resolved_url": "https://x.com/chakerboy/status/2130285371934273975",
-    "enriched_at": "2026-12-13T10:23:46.196705+00:00"
+    "enriched_at": "2026-12-13T10:23:46.196705+00:00",
+    "required_tools": [
+      "OpenAI API"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@chakerboy"
+    ]
   },
   "7a09b3ec8094e1": {
     "summary": "hsk chain horizon hackathon japan is calling builders working on ai and defi. prize: $12,000 usd. dates: june 18 to adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh @HackClubNITK (via X (@HackClubNITK)) dengan total hadiah $12,000 (Cash). Fokus utama tantangan ini meliputi: \"hsk chain horizon hackathon japan is calling builders working on ai and defi. prize: $12,000 usd. dates: june 18 to july 14, 2026.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4359,7 +4781,17 @@
     "detail_status": "complete",
     "resolved_url": "https://neuroai-hackathon.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:03.665916+00:00"
+    "enriched_at": "2026-12-13T22:26:03.665916+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NeuroAI Initiative"
+    ]
   },
   "32c3c981380f0c": {
     "summary": "ForgeHacks December 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh ForgeHacks (via Devpost) dengan total hadiah $29,961 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -4393,7 +4825,16 @@
     "detail_status": "complete",
     "resolved_url": "https://forgehacks-december-2026.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:04.950738+00:00"
+    "enriched_at": "2026-12-13T22:26:04.950738+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "ForgeHacks"
+    ]
   },
   "3ff79065fda59a": {
     "summary": "Zyrelyx Global AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zyrelyx (via Devpost) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Open Ended, Web\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -4421,7 +4862,17 @@
     "detail_status": "complete",
     "resolved_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:06.169149+00:00"
+    "enriched_at": "2026-12-13T22:26:06.169149+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Zyrelyx"
+    ]
   },
   "cf2b058d055e05": {
     "summary": "CSAI RESEARCH | WINTER 26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cal Poly San Luis Obispo (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -4446,7 +4897,17 @@
     "detail_status": "complete",
     "resolved_url": "https://csai-research-winter-26.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:07.459023+00:00"
+    "enriched_at": "2026-12-13T22:26:07.459023+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Cal Poly San Luis Obispo"
+    ]
   },
   "2010533964d8f9": {
     "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4469,7 +4930,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:07.809840+00:00"
+    "enriched_at": "2026-12-13T22:26:07.809840+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "5447173f275b61": {
     "summary": "Bytex Open-Source Trading Engine Hackathon adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"Open Source,Trading,Crypto,Backtesting,Quant,Good First Issue, C#,.NET,Algorithmic Trading\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4493,7 +4965,15 @@
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:07.874275+00:00"
+    "enriched_at": "2026-12-13T22:26:07.874275+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": []
   },
   "17df2f40f928e4": {
     "summary": "NFL Big Data Bowl 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4516,7 +4996,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:08.184832+00:00"
+    "enriched_at": "2026-12-13T22:26:08.184832+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "8ae1f2b05d9f98": {
     "summary": "Open Agentic Web Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Cognizant (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Web, Social Good\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -4545,7 +5036,17 @@
     "detail_status": "complete",
     "resolved_url": "https://cognizant-agenticweb.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:09.411807+00:00"
+    "enriched_at": "2026-12-13T22:26:09.411807+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Cognizant"
+    ]
   },
   "5be0c0f0234942": {
     "summary": "LNMHacks 9.0 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,AI,AI x Web3,Voice AI,Smart Healthcare, Generative AI,Voice AI,Healthcare,Blockchain,AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4569,7 +5070,14 @@
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/lnmhacks9/detail",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:09.478414+00:00"
+    "enriched_at": "2026-12-13T22:26:09.478414+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": []
   },
   "ec96abd9c3fe18": {
     "summary": "Twilio Voice AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Twilio (via Devpost) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Sunday Special #77 from AI Entrepreneurs: Twilio launched a $30K voice AI hackathon. Google lets you turn a sketch into a playable game. New remote AI gigs pay $30–$120/h\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -4601,7 +5109,19 @@
     "detail_status": "complete",
     "resolved_url": "https://twilio.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:10.834340+00:00"
+    "enriched_at": "2026-12-13T22:26:10.834340+00:00",
+    "required_tools": [
+      "GitHub",
+      "Twilio"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Twilio"
+    ]
   },
   "c8b19d423ab265": {
     "summary": "$18,000 monthly AI film contest adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh @shelleymaeph (via X (@shelleymaeph)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Plus $1,000, $500 and 5 × $100 prizes.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4628,7 +5148,16 @@
     "detail_status": "partial",
     "resolved_url": "https://x.com/shelleymaeph/status/2130143867584532752",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:10.834826+00:00"
+    "enriched_at": "2026-12-13T22:26:10.834826+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "@shelleymaeph"
+    ]
   },
   "91713095b114bd": {
     "summary": "Generalist Gaming Agent adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Build an agent that can play unfamiliar games\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4651,7 +5180,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:11.162577+00:00"
+    "enriched_at": "2026-12-13T22:26:11.162577+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "a8596ec1d3eae9": {
     "summary": "Squares in Squares adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Find the smallest enclosing square for N unit squares\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4674,7 +5214,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/squares-in-squares",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:11.511359+00:00"
+    "enriched_at": "2026-12-13T22:26:11.511359+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "98e0c55aa33d7f": {
     "summary": "Santa 2026 - The Elf Calculator adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Write arithmetic programs to build large target numbers from small starting values in the fewest steps\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4697,7 +5248,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/santa-2026",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:11.820925+00:00"
+    "enriched_at": "2026-12-13T22:26:11.820925+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "7e5e3111f0ebbf": {
     "summary": "Google Quantum AI - Verifiable Quantum Circuit Compilation adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $150,000 (Cash). Fokus utama tantangan ini meliputi: \"Reducing the resources required for quantum applications\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4720,7 +5282,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:12.114417+00:00"
+    "enriched_at": "2026-12-13T22:26:12.114417+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "0515996b28d7a1": {
     "summary": "Name That LLM adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Identify the model behind the text Featured · Code Competition · 9407 Teams · A month to go $50,000\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4743,7 +5316,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/name-that-llm",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-13T22:26:12.459107+00:00"
+    "enriched_at": "2026-12-13T22:26:12.459107+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "31d63f840a9ada": {
     "summary": "Enveda CASMI 2026 - Molecule ID From Mass Spectra adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Predict 2D chemical structures of small molecules detected in complex biological extracts\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4874,7 +5458,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-15T18:46:34.017515+00:00"
+    "enriched_at": "2026-12-15T18:46:34.017515+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "99e1e24ad34aae": {
     "summary": "checkpoint 1 — games for good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $15,560 (Cash). Fokus utama tantangan ini meliputi: \"Gaming, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4898,7 +5493,16 @@
     "detail_status": "partial",
     "resolved_url": "https://checkpoint-1.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-16T11:16:34.916033+00:00"
+    "enriched_at": "2026-12-16T11:16:34.916033+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Checkpoint"
+    ]
   },
   "af944011495e51": {
     "summary": "AI-Agentathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Artificial Intelligence Society (via Devpost) dengan total hadiah $375 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4946,7 +5550,16 @@
     "detail_status": "partial",
     "resolved_url": "https://hacktitan.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-16T11:16:35.056013+00:00"
+    "enriched_at": "2026-12-16T11:16:35.056013+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "IWU"
+    ]
   },
   "4d5d2f2afe51a5": {
     "summary": "Higgsfield SAKUGA adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $200,000 (Cash). Fokus utama tantangan ini meliputi: \"SAKUGA $200,000 prize pool Participate 8 3 : 4 4 : 2 2\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -4969,7 +5582,18 @@
     "detail_status": "partial",
     "resolved_url": "https://higgsfield.ai/contests/runtime-sakuga?participate=1",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-16T11:16:35.736902+00:00"
+    "enriched_at": "2026-12-16T11:16:35.736902+00:00",
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ]
   },
   "c050d405208be9": {
     "summary": "AI Film Festivals in the USA 2027: 9 Open Calls from Las Vegas to New York, by Deadline | AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Search: Global AI Video Contests (via Search: Global AI Video Contests) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"1 week ago - The AKOOL AI Film Challenge closes December 20, 2026 and pays a $50,000 grand prize, $25,000 second and $15,000 third.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5688,7 +6312,16 @@
     "detail_status": "partial",
     "resolved_url": "https://checkpoint-x-lineage.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.229305+00:00"
+    "enriched_at": "2026-12-17T01:16:37.229305+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Checkpoint"
+    ]
   },
   "861a9e9869b31b": {
     "summary": "Agora Edtech Sprint (HCM) adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh VisionTech (via Devpost) dengan total hadiah $8,000 (Cash). Fokus utama tantangan ini meliputi: \"Communication, DevOps, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5712,7 +6345,16 @@
     "detail_status": "partial",
     "resolved_url": "https://agora-edtech-sprint-hcm.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.317725+00:00"
+    "enriched_at": "2026-12-17T01:16:37.317725+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "VisionTech"
+    ]
   },
   "47d9511bcdb4e7": {
     "summary": "CrackleHacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hyperlattice (via Devpost) dengan total hadiah $335 (Cash). Fokus utama tantangan ini meliputi: \"Education, Gaming, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5736,7 +6378,16 @@
     "detail_status": "partial",
     "resolved_url": "https://cracklehacks.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.412112+00:00"
+    "enriched_at": "2026-12-17T01:16:37.412112+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Hyperlattice"
+    ]
   },
   "b0a5064f59df38": {
     "summary": "evensonarisnord adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HoustonHacks2026 (via Devpost) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"Communication, Databases\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5760,7 +6411,16 @@
     "detail_status": "partial",
     "resolved_url": "https://evensonarisnord.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.494875+00:00"
+    "enriched_at": "2026-12-17T01:16:37.494875+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "HoustonHacks2026"
+    ]
   },
   "8bbafb9aa81f96": {
     "summary": "HackStorm 3.0: Sense, Think and Act adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackStorm (via Devpost) dengan total hadiah $5,200 (Cash). Fokus utama tantangan ini meliputi: \"DevOps, IoT, Robotic Process Automation\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5784,7 +6444,16 @@
     "detail_status": "partial",
     "resolved_url": "https://hackstorm3.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.566279+00:00"
+    "enriched_at": "2026-12-17T01:16:37.566279+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "HackStorm"
+    ]
   },
   "663d609caae1a3": {
     "summary": "FrostByte adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FrostByte (via Devpost) dengan total hadiah $73,343 (Cash). Fokus utama tantangan ini meliputi: \"Health, Machine Learning/AI, Beginner Friendly\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5808,7 +6477,16 @@
     "detail_status": "partial",
     "resolved_url": "https://frost-byte.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.656636+00:00"
+    "enriched_at": "2026-12-17T01:16:37.656636+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "FrostByte"
+    ]
   },
   "dee5964a624a46": {
     "summary": "CruzHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh CruzHacks (via Devpost) dengan total hadiah $80,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5832,7 +6510,16 @@
     "detail_status": "partial",
     "resolved_url": "https://cruzhacks27.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.744886+00:00"
+    "enriched_at": "2026-12-17T01:16:37.744886+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "CruzHacks"
+    ]
   },
   "b329e2087828c9": {
     "summary": "H.A.R.D. Hack 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HKN (Eta Kappa Nu) (via Devpost) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Health\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5856,7 +6543,16 @@
     "detail_status": "partial",
     "resolved_url": "https://h-a-r-d-hack-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.848471+00:00"
+    "enriched_at": "2026-12-17T01:16:37.848471+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "HKN (Eta Kappa Nu)"
+    ]
   },
   "65d2c8f7075859": {
     "summary": "NSH @RPI 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NSBE-SHPE RPI (via Devpost) dengan total hadiah $3,600 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Productivity, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5880,7 +6576,16 @@
     "detail_status": "partial",
     "resolved_url": "https://nsh-rpi-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:37.939552+00:00"
+    "enriched_at": "2026-12-17T01:16:37.939552+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NSBE-SHPE RPI"
+    ]
   },
   "df8b74c909e657": {
     "summary": "Build for Illinois 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh School of Information Sciences (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5904,7 +6609,16 @@
     "detail_status": "partial",
     "resolved_url": "https://build-for-illinois-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.043486+00:00"
+    "enriched_at": "2026-12-17T01:16:38.043486+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "School of Information Sciences"
+    ]
   },
   "c62e82acbb4a33": {
     "summary": "Decisions Modeling for Greater Philadelphia adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Pennovation Works (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Web, Enterprise\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5928,7 +6642,16 @@
     "detail_status": "partial",
     "resolved_url": "https://tbd-hackathon.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.135281+00:00"
+    "enriched_at": "2026-12-17T01:16:38.135281+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Pennovation Works"
+    ]
   },
   "fad62bfe4caaba": {
     "summary": "BurHacks - AI For The Little Things adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BurHacks (via Devpost) dengan total hadiah $4,590 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5952,7 +6675,16 @@
     "detail_status": "partial",
     "resolved_url": "https://burhacks.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.221719+00:00"
+    "enriched_at": "2026-12-17T01:16:38.221719+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "BurHacks"
+    ]
   },
   "2a421ad97b3a8e": {
     "summary": "AI for Human Impact adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI for Human Impact (via Devpost) dengan total hadiah $10,200 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5976,7 +6708,16 @@
     "detail_status": "partial",
     "resolved_url": "https://aiforhumanimpact.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.323208+00:00"
+    "enriched_at": "2026-12-17T01:16:38.323208+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "AI for Human Impact"
+    ]
   },
   "ffebcb2c8c5624": {
     "summary": "NTU Beyond Binary Techathon 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NTU Women In Tech (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6000,7 +6741,16 @@
     "detail_status": "partial",
     "resolved_url": "https://ntu-beyond-binary-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.414662+00:00"
+    "enriched_at": "2026-12-17T01:16:38.414662+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NTU Women In Tech"
+    ]
   },
   "95289a63d68b84": {
     "summary": "RebelHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Software Engineering Club (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6024,7 +6774,16 @@
     "detail_status": "partial",
     "resolved_url": "https://rebelhacks-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.497589+00:00"
+    "enriched_at": "2026-12-17T01:16:38.497589+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Software Engineering Club"
+    ]
   },
   "7d50697ba43b2d": {
     "summary": "Civic Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BU Spark! (via Devpost) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"Databases, Machine Learning/AI, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6048,7 +6807,16 @@
     "detail_status": "partial",
     "resolved_url": "https://civic-hacks-2027-32027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.595786+00:00"
+    "enriched_at": "2026-12-17T01:16:38.595786+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "BU Spark!"
+    ]
   },
   "155555b2585930": {
     "summary": "Launchly Project Sprint adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Launchly (via Devpost) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6072,7 +6840,16 @@
     "detail_status": "partial",
     "resolved_url": "https://launchlyapp.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.681160+00:00"
+    "enriched_at": "2026-12-17T01:16:38.681160+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Launchly"
+    ]
   },
   "0d62740555785c": {
     "summary": "Hook Em Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hook Em Hacks (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6096,7 +6873,16 @@
     "detail_status": "partial",
     "resolved_url": "https://hook-em-hacks-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.776813+00:00"
+    "enriched_at": "2026-12-17T01:16:38.776813+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Hook Em Hacks"
+    ]
   },
   "eaa61654145798": {
     "summary": "LumaHacks adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Society of Asian Scientists and Engineer (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6144,7 +6930,16 @@
     "detail_status": "partial",
     "resolved_url": "https://techtotreasure.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.967456+00:00"
+    "enriched_at": "2026-12-17T01:16:38.967456+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "bin to better"
+    ]
   },
   "2f93b5b92d1fce": {
     "summary": "EagleHacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh INIT FGCU (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6168,7 +6963,16 @@
     "detail_status": "partial",
     "resolved_url": "https://eaglehacks2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.050739+00:00"
+    "enriched_at": "2026-12-17T01:16:39.050739+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "INIT FGCU"
+    ]
   },
   "84d1bd815a15a0": {
     "summary": "Build Beyond Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh OSC (via Devpost) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Productivity\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6192,7 +6996,16 @@
     "detail_status": "partial",
     "resolved_url": "https://build-beyond.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.150834+00:00"
+    "enriched_at": "2026-12-17T01:16:39.150834+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "OSC"
+    ]
   },
   "f3de0fefbe410e": {
     "summary": "checkpoint journeys — hanoi adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $9,934 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6216,7 +7029,16 @@
     "detail_status": "partial",
     "resolved_url": "https://checkpoint-journeys-hanoi.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.218710+00:00"
+    "enriched_at": "2026-12-17T01:16:39.218710+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Checkpoint"
+    ]
   },
   "1598edef23d4f1": {
     "summary": "GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Global NGO Executive Committee (via Devpost) dengan total hadiah $700 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6240,7 +7062,16 @@
     "detail_status": "partial",
     "resolved_url": "https://gnec-hackathon-2027-winter.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.333411+00:00"
+    "enriched_at": "2026-12-17T01:16:39.333411+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Global NGO Executive Committee"
+    ]
   },
   "e28a403c5374b7": {
     "summary": "MACHINE AGE adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Paramam (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6264,7 +7095,16 @@
     "detail_status": "partial",
     "resolved_url": "https://machineage.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.432168+00:00"
+    "enriched_at": "2026-12-17T01:16:39.432168+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Paramam"
+    ]
   },
   "77f6bf1c070b8a": {
     "summary": "Knightlytics adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh UCF (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Databases, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6288,7 +7128,16 @@
     "detail_status": "partial",
     "resolved_url": "https://knightlytics.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.537330+00:00"
+    "enriched_at": "2026-12-17T01:16:39.537330+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "UCF"
+    ]
   },
   "e1a98f7f54b0e2": {
     "summary": "DeveloperWeek New York 2027 Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DevNetwork (via Devpost) dengan total hadiah $12,500 (Cash). Fokus utama tantangan ini meliputi: \"DevOps, Enterprise, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6312,7 +7161,16 @@
     "detail_status": "partial",
     "resolved_url": "https://developerweek-new-york-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.632709+00:00"
+    "enriched_at": "2026-12-17T01:16:39.632709+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DevNetwork"
+    ]
   },
   "8c36fe7b9482f3": {
     "summary": "DevNetwork [API + Cloud + AI] Hackathon 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DevNetwork (via Devpost) dengan total hadiah $12,500 (Cash). Fokus utama tantangan ini meliputi: \"IoT, Low/No Code, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6336,7 +7194,16 @@
     "detail_status": "partial",
     "resolved_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.729147+00:00"
+    "enriched_at": "2026-12-17T01:16:39.729147+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DevNetwork"
+    ]
   },
   "a33728578a356e": {
     "summary": "SC Quantathon v4 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Clemson Quantum (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Quantum\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6360,7 +7227,16 @@
     "detail_status": "partial",
     "resolved_url": "https://sc-quantathon-v4.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.824169+00:00"
+    "enriched_at": "2026-12-17T01:16:39.824169+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Clemson Quantum"
+    ]
   },
   "588fa334d99768": {
     "summary": "hacks test adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh n/a (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Web\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -6384,7 +7260,16 @@
     "detail_status": "partial",
     "resolved_url": "https://youtube-automation-hackathon.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:39.908503+00:00"
+    "enriched_at": "2026-12-17T01:16:39.908503+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "n/a"
+    ]
   },
   "4dd702b255bbc1": {
     "summary": "SCBC Hackathon 2026 - Devfolio adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Devfolio (via Devfolio) dengan total hadiah $30,000 (Cash). Fokus utama tantangan ini meliputi: \"Official Hackathon for the Southern California Blockchain Sponsor\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6760,7 +7645,18 @@
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:18.165803+00:00"
+    "enriched_at": "2026-12-17T15:54:18.165803+00:00",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "MeteoraMY"
+    ]
   },
   "eaf6121a6a27fd": {
     "summary": "TokenPocket Holiday Creator Challenge 🎁 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh TokenPocket_TP (via Superteam Earn) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by TokenPocket_TP\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6792,7 +7688,19 @@
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:18.920921+00:00"
+    "enriched_at": "2026-12-17T15:54:18.920921+00:00",
+    "required_tools": [
+      "Solana",
+      "Ethereum / Solidity"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "TokenPocket_TP"
+    ]
   },
   "f9847015647803": {
     "summary": "Agentic Engineering Grants adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Superteam (via Superteam Grants) dengan total hadiah $200 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Agentic Engineering Grants by Superteam | Apply for funding between $200 in USDG on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6816,7 +7724,17 @@
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/grants/agentic-engineering",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:19.569936+00:00"
+    "enriched_at": "2026-12-17T15:54:19.569936+00:00",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": []
   },
   "214e3152aed477": {
     "summary": "The Touching Grass Fund (Indonesia) adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Superteam Indonesia (via Superteam Grants) dengan total hadiah $500 (Token/Crypto). Fokus utama tantangan ini meliputi: \"The Touching Grass Fund (Indonesia) by Superteam Indonesia | Apply for funding up to $500 in USDG on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6839,7 +7757,17 @@
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/grants/touching-grass-indonesia",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:20.238025+00:00"
+    "enriched_at": "2026-12-17T15:54:20.238025+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Superteam Indonesia"
+    ]
   },
   "6c5d316293982a": {
     "summary": "Startup Accelerator Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh DD.xyz by Webacy (via Superteam Grants) dengan total hadiah $10,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Startup Accelerator Grant by DD.xyz by Webacy | Apply for funding up to $10k in USDC on Superteam Earn\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6862,7 +7790,17 @@
     "detail_status": "complete",
     "resolved_url": "https://superteam.fun/earn/grants/startup-accelerator-grant",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:20.950531+00:00"
+    "enriched_at": "2026-12-17T15:54:20.950531+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "DD.xyz by Webacy"
+    ]
   },
   "e3814f2fa31586": {
     "summary": "Free AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Open AI film competitions with no entry fee. Verified daily.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6934,7 +7872,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/unremarkable-game-jam-3",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:23.635441+00:00"
+    "enriched_at": "2026-12-17T15:54:23.635441+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Unremarkable1"
+    ]
   },
   "cd3bed40a2f9bf": {
     "summary": "Games for Change Student Challenge Game Jam 2026–2027 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Games for Change Student Challenge Game Jam (January Edition)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -6958,7 +7905,14 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:23.858566+00:00"
+    "enriched_at": "2026-12-17T15:54:23.858566+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": []
   },
   "f9debd190a7c26": {
     "summary": "The Sandbox launches $20,000 ‘Steal a…’ game jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh BlockchainGamerBiz (via Google News (BlockchainGamerBiz)) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -7029,7 +7983,15 @@
     "detail_status": "complete",
     "resolved_url": "https://dev.to/challenges/postmark",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:36.666071+00:00"
+    "enriched_at": "2026-12-17T18:06:36.666071+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": []
   },
   "be7b467ca5a533": {
     "summary": "Veritas AI International High School Hackathon | Free 48-Hour ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh highschoolhackathon.org (via highschoolhackathon.org) dengan total hadiah $75,000 (Cash). Fokus utama tantangan ini meliputi: \"Free 48-hour virtual AI hackathon for high school students worldwide, Nov 14â15, 2026. Win an AI internship and scholarships from a $75,000+ prize pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7194,7 +8156,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:42.694418+00:00"
+    "enriched_at": "2026-12-17T18:06:42.694418+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "SecureBananaLabs/bug-bounty"
+    ]
   },
   "83f2089b6a36c6": {
     "summary": "Pixel Art Creation with high Creative Thinking (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $780 (Cash). Fokus utama tantangan ini meliputi: \"Pixel Art Creation with high Creative Thinking #80\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7218,7 +8190,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:45.011513+00:00"
+    "enriched_at": "2026-12-17T18:06:45.011513+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "SecureBananaLabs/bug-bounty"
+    ]
   },
   "1db524272ae886": {
     "summary": "Technical Poem Generation and Content Creation (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $430 (Cash). Fokus utama tantangan ini meliputi: \"Technical Poem Generation and Content Creation #76\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7243,7 +8225,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:47.774311+00:00"
+    "enriched_at": "2026-12-17T18:06:47.774311+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "SecureBananaLabs/bug-bounty"
+    ]
   },
   "f3575eb98ffa6c": {
     "summary": "Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB (SecureBananaLabs/bug-bounty) adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh SecureBananaLabs/bug-bounty (via Algora / GitHub) dengan total hadiah $750 (Cash). Fokus utama tantangan ini meliputi: \"Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB #30\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7266,7 +8258,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/SecureBananaLabs/bug-bounty/issues/30",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:49.763797+00:00"
+    "enriched_at": "2026-12-17T18:06:49.763797+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "SecureBananaLabs/bug-bounty"
+    ]
   },
   "c598ea5c06c9ea": {
     "summary": "[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpressure (UnsafeLabs/Bounty-Hunters) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh UnsafeLabs/Bounty-Hunters (via Algora / GitHub) dengan total hadiah $450 (Cash). Fokus utama tantangan ini meliputi: \"[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpressure #845\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7290,7 +8292,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/845",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:51.104792+00:00"
+    "enriched_at": "2026-12-17T18:06:51.104792+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "UnsafeLabs/Bounty-Hunters"
+    ]
   },
   "7ba782a65ec0e1": {
     "summary": "[BOUNTY] WearOS Support [$2340] (microg/GmsCore) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh microg/GmsCore (via Algora / GitHub) dengan total hadiah $2,340 (Cash). Fokus utama tantangan ini meliputi: \"[BOUNTY] WearOS Support [$2340] #2843\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7313,7 +8325,17 @@
     "detail_status": "complete",
     "resolved_url": "https://github.com/microg/GmsCore/issues/2843",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:52.707396+00:00"
+    "enriched_at": "2026-12-17T18:06:52.707396+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "microg/GmsCore"
+    ]
   },
   "edc5522a2d580e": {
     "summary": "Mozilla Foundation Fellowship 2027-2028 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Mozilla Foundation (via HackList) dengan total hadiah $125,000 (Cash). Fokus utama tantangan ini meliputi: \"Mozilla Foundation awards 10 Fellowships for 2027-2028 to builders working on emerging technology. Up to $125,000 each over 12 months with Letter of Intent deadline Decem\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7708,7 +8730,15 @@
     "detail_status": "complete",
     "resolved_url": "https://dev.to/challenges/openclaw-2026-12-16",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T19:27:35.475631+00:00"
+    "enriched_at": "2026-12-17T19:27:35.475631+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": []
   },
   "66523c33bc2acd": {
     "summary": "Presage SmartSpectra SDK Challenge: Round Two adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh DEV.to (via DEV.to) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"Presage SmartSpectra SDK Challenge: Round Two - DEV Challenge — DEV Community\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7735,7 +8765,15 @@
     "detail_status": "complete",
     "resolved_url": "https://dev.to/challenges/presage-2026-12-09",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T19:27:35.606569+00:00"
+    "enriched_at": "2026-12-17T19:27:35.606569+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": []
   },
   "ad949e76420d85": {
     "summary": "Sentry Agent Tracing Challenge adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh DEV.to (via DEV.to) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"Sentry Agent Tracing Challenge - DEV Challenge — DEV Community\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7761,7 +8799,15 @@
     "detail_status": "complete",
     "resolved_url": "https://dev.to/challenges/sentry-2026-12-02",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T19:27:35.734266+00:00"
+    "enriched_at": "2026-12-17T19:27:35.734266+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": []
   },
   "f6c5ab4cd4ba03": {
     "summary": "PWR Global Build Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh PWR (via HackList) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Your next weekend project could win you $1,000. The catch? AI agents write the code. With PWR, you describe your game idea and a team of AI agents plans, builds and tests\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7785,7 +8831,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/9bc8577d-29db-4fc9-970f-c804471602fc",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T19:27:36.184843+00:00"
+    "enriched_at": "2026-12-17T19:27:36.184843+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "PWR"
+    ]
   },
   "6c161c1653cbd1": {
     "summary": "Dark Factory Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Starfield Labs × BAND (via HackList) dengan total hadiah $3,500 (Cash). Fokus utama tantangan ini meliputi: \"Build an AI \"dark factory\" in BAND Desktop: at least three coding-agent seats that plan, build, hand off and check each other's work, then let it build one backend servic\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7933,7 +8988,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/micro-jam-072",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:16.409744+00:00"
+    "enriched_at": "2026-12-18T04:23:16.409744+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "tommy"
+    ]
   },
   "9aead9fbf2db80": {
     "summary": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh slapjam (via itch.io) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Slapjam #4: December 29â31, 2026 (UTC)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -7985,7 +9049,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/ai-jam-6",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:16.689474+00:00"
+    "enriched_at": "2026-12-18T04:23:16.689474+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Focaccai"
+    ]
   },
   "d8e756d54d520d": {
     "summary": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Game Dev Club Club (via itch.io) dengan total hadiah $5,800 (Cash). Fokus utama tantangan ini meliputi: \"We at Game Dev Club Club are super excited to announce CLUB CLUB JAM JAM 2!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8010,7 +9083,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/club-club-jam-jam-2",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:16.839635+00:00"
+    "enriched_at": "2026-12-18T04:23:16.839635+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Game Dev Club Club"
+    ]
   },
   "d421fcdb2c75b2": {
     "summary": "MEAT on MARS ($1000 in prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Clean Meat Alliance (via itch.io) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 203 Joined OverviewCommunity7 Submissions open from January 9th 2027 at 2:00 AM to January 13th\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8034,7 +9116,16 @@
     "detail_status": "partial",
     "resolved_url": "https://itch.io/jam/meat-on-mars",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:16.957111+00:00"
+    "enriched_at": "2026-12-18T04:23:16.957111+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Clean Meat Alliance"
+    ]
   },
   "0123df1618990d": {
     "summary": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Forbidden Fruit Productions (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 54 Joined OverviewCommunity5 Submissions open from Janu\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8058,7 +9149,16 @@
     "detail_status": "partial",
     "resolved_url": "https://itch.io/jam/forbidden-finds-fighting-games",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:17.066101+00:00"
+    "enriched_at": "2026-12-18T04:23:17.066101+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Forbidden Fruit Productions"
+    ]
   },
   "86e6eca215e7d1": {
     "summary": "Queble's Jam - 2027 ($100 prize) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Queble (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 279 Joined OverviewCommunity2 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:0\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8082,7 +9182,16 @@
     "detail_status": "partial",
     "resolved_url": "https://itch.io/jam/quebles-jam-2027",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:17.175217+00:00"
+    "enriched_at": "2026-12-18T04:23:17.175217+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Queble"
+    ]
   },
   "45f1960c876a55": {
     "summary": "[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Tripoai (via itch.io) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 351 Joined OverviewCommunity8 Submissions open from December\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8106,7 +9215,16 @@
     "detail_status": "partial",
     "resolved_url": "https://itch.io/jam/tripo-game-jam-chapter-zero",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:17.289648+00:00"
+    "enriched_at": "2026-12-18T04:23:17.289648+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Tripoai"
+    ]
   },
   "c4b36118766a1e": {
     "summary": "Novartis - Breast Cancer Progression Prediction adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Rank relative risk of earlier disease worsening from early clinical records\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8129,7 +9247,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:17.355585+00:00"
+    "enriched_at": "2026-12-18T04:23:17.355585+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Kaggle"
+    ]
   },
   "bed75b1f25c563": {
     "summary": "Jam for the Planet Game Jam IV ($100 in cash prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Jam for The Planet (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Want to know more about Jam for the Planet and our mission? Visit our website to learn about who we are, and the impact of our game jams. Some information on the website\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8202,7 +9331,17 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/d46966d6-9db6-4b21-b52a-10d498ba5271",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:05.001616+00:00"
+    "enriched_at": "2026-12-19T04:18:05.001616+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "WeMakeDevs"
+    ]
   },
   "a75ab583a15e19": {
     "summary": "OpenClaw Challenge: Round 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DEV Community × OpenClaw (via HackList) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build an integration or workflow with OpenClaw, the free open-source AI assistant that runs on your own machine. Three tracks: All I Want for Clawmas (everyday life agent\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8254,7 +9393,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/6e37a991-ddf3-4362-a76e-3a0780dabaf6",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:06.709694+00:00"
+    "enriched_at": "2026-12-19T04:18:06.709694+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "OMdotfun"
+    ]
   },
   "0621724b282887": {
     "summary": "Terminal 3 Build+Scale Agent Micro Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Terminal 3 (via HackList) dengan total hadiah $100,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"For trusted AI agents built on the T3 Developer Platform that solve a real problem and show early adoption. The top 2 builders share the $1,800 cash micro-grant pool. Sco\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8303,7 +9451,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/6085057e-0982-4a86-a123-1b59bb462ddd",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:07.963951+00:00"
+    "enriched_at": "2026-12-19T04:18:07.963951+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "GenHacks"
+    ]
   },
   "44427d85dff02c": {
     "summary": "HackTheFuture Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BuildX (via HackList) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build an agentic AI or full-stack product over three online rounds: a solution PDF, a functional product, then final improvements (Dec 25 – Jan 4). The top 3 teams share\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8327,7 +9484,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/a451d273-e9c0-4e82-ad31-175f26bfe704",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:08.543586+00:00"
+    "enriched_at": "2026-12-19T04:18:08.543586+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "BuildX"
+    ]
   },
   "483c2708ef89ed": {
     "summary": "Finished · Apr 14 HIGGSFIELD SEEDANCE 2.0 CONTEST $50,000 Higgsfield Seedance 2.0 Contest View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Finished · Apr 14 HIGGSFIELD SEEDANCE 2.0 CONTEST $50,000 Higgsfield Seedance 2.0 Contest View details\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8375,7 +9541,14 @@
     "detail_status": "partial",
     "resolved_url": "https://dorahacks.io/hackathon/visionpsy/detail",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:11.980719+00:00"
+    "enriched_at": "2026-12-19T04:18:11.980719+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": []
   },
   "1103927d2f0da6": {
     "summary": "Nebius AI Builder Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh nebius (via Devpost) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Machine Learning/AI, Beginner Friendly, Robotic Process Automation\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8399,7 +9572,16 @@
     "detail_status": "partial",
     "resolved_url": "https://nebiusaibuilderhackathon.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:12.054171+00:00"
+    "enriched_at": "2026-12-19T04:18:12.054171+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "nebius"
+    ]
   },
   "4e333c6d7d4661": {
     "summary": "BISV Hacks 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh BASIS Independent Silicon Valley (via Devpost) dengan total hadiah $250 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8423,7 +9605,16 @@
     "detail_status": "partial",
     "resolved_url": "https://bisv-hacks-2027.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:12.109374+00:00"
+    "enriched_at": "2026-12-19T04:18:12.109374+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "BASIS Independent Silicon Valley"
+    ]
   },
   "167367498b531c": {
     "summary": "Higgsfield Finished · Dec 18 $500,000 Prompt Battle View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"Finished · Dec 18 $500,000 Prompt Battle View details\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8446,7 +9637,18 @@
     "detail_status": "partial",
     "resolved_url": "https://higgsfield.ai/contests/arena",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:12.712455+00:00"
+    "enriched_at": "2026-12-19T04:18:12.712455+00:00",
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ]
   },
   "a7368ab54e985b": {
     "summary": "Higgsfield Finished · Nov 26 $1,000,000 Talent Contest View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Create a 3–7 minute AI film on any theme and compete for $1,000,000 in cash prizes. Join the Higgsfield Talent Contest and bring your story to life.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8474,7 +9676,18 @@
     "detail_status": "complete",
     "resolved_url": "https://higgsfield.ai/contests/talent-contest",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:20.359172+00:00"
+    "enriched_at": "2026-12-19T04:18:20.359172+00:00",
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ]
   },
   "4402490f10df01": {
     "summary": "Finished · Jul 30 GLOBAL FILM FESTIVAL $1,000,000 Higgsfield Festival View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Enter the Higgsfield Global Film Festival: any story, any genre, one $1,000,000 prize pool. Create your film with AI, submit it, and be judged by industry pros.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8498,7 +9711,18 @@
     "detail_status": "complete",
     "resolved_url": "https://higgsfield.ai/contests/higgsfield-global-film-festival",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:23.524961+00:00"
+    "enriched_at": "2026-12-19T04:18:23.524961+00:00",
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ]
   },
   "683aef79ccb966": {
     "summary": "AKOOL AI Film Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh AKOOL (via Greenroll) dengan total hadiah $50,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AKOOL AI Film Challenge by AKOOL: $50,000 grand prize, closes Dec 20, 2026. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8553,7 +9777,18 @@
     "detail_status": "complete",
     "resolved_url": "https://greenroll.app/competitions/pixverse-ptc-weekly",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:36.033838+00:00"
+    "enriched_at": "2026-12-19T16:59:36.033838+00:00",
+    "required_tools": [
+      "PixVerse"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "PixVerse"
+    ]
   },
   "b376996fb770b2": {
     "summary": "As I Am — Holiday Challenge (TikTok/Instagram) adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh As I Am (via Greenroll) dengan total hadiah $12,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Holiday Challenge (TikTok/Instagram) by As I Am: Up to $12,500, closes Dec 31, 2026. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8580,7 +9815,16 @@
     "detail_status": "complete",
     "resolved_url": "https://greenroll.app/competitions/asiam-holiday-challenge-2026",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:36.216374+00:00"
+    "enriched_at": "2026-12-19T16:59:36.216374+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "As I Am"
+    ]
   },
   "53975a37b55690": {
     "summary": "FlovaAI × HappyWan × Alibaba Cloud AI Video Creation adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Flova AI (via Flova AI) dengan total hadiah $70,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Create an AI video with HappyWan on FlovaAI for a chance to win $70,000. Explore the contest rules and submit your entry by December 31, 2026.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8605,7 +9849,18 @@
     "detail_status": "complete",
     "resolved_url": "https://www.flova.ai/en/activity/flova-happywan-aliyun-video-creation/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:36.601212+00:00"
+    "enriched_at": "2026-12-19T16:59:36.601212+00:00",
+    "required_tools": [
+      "Flova AI"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Flova AI"
+    ]
   },
   "ed4c867d631df3": {
     "summary": "Dreamina — $1M Marketing Studio Merchant Rewards adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Dreamina (via Greenroll) dengan total hadiah $1,000,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"$1M Marketing Studio Merchant Rewards by Dreamina: $1M cash + 160M credits pool, closes Jan 1, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8632,7 +9887,16 @@
     "detail_status": "complete",
     "resolved_url": "https://greenroll.app/competitions/dreamina-merchant-rewards-2026",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:36.733154+00:00"
+    "enriched_at": "2026-12-19T16:59:36.733154+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Dreamina"
+    ]
   },
   "c925259a66bf7c": {
     "summary": "Chroma Awards Season 2 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Chroma Awards (via Greenroll) dengan total hadiah $450,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Chroma Awards Season 2 by Chroma Awards: $450,000+, closes Jan 8, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8660,7 +9924,17 @@
     "detail_status": "complete",
     "resolved_url": "https://greenroll.app/competitions/chroma-awards-season-2",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:36.940528+00:00"
+    "enriched_at": "2026-12-19T16:59:36.940528+00:00",
+    "required_tools": [
+      "ElevenLabs"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Chroma Awards"
+    ]
   },
   "cbd25709a7ff69": {
     "summary": "Meshy — Z-Axis Awards adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Meshy (via Greenroll) dengan total hadiah $300,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Z-Axis Awards by Meshy: $300,000, closes Jan 24, 2027. Rules, who can enter, how to enter and the official link.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8686,7 +9960,18 @@
     "detail_status": "complete",
     "resolved_url": "https://greenroll.app/competitions/meshy-z-axis-awards",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:37.100364+00:00"
+    "enriched_at": "2026-12-19T16:59:37.100364+00:00",
+    "required_tools": [
+      "Meshy 3D"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Meshy"
+    ]
   },
   "01b3dee2637ffa": {
     "summary": "SandBase Happywan Video Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh SandBase AI (via SandBase) dengan total hadiah $5,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Try trending AI use cases online, install them as Skills, or run them in your own agent.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8710,7 +9995,18 @@
     "detail_status": "partial",
     "resolved_url": "https://www.sandbase.ai/event/happywan",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:37.342032+00:00"
+    "enriched_at": "2026-12-19T16:59:37.342032+00:00",
+    "required_tools": [
+      "SandBase"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "SandBase AI"
+    ]
   },
   "4e7f7d9083a2d9": {
     "summary": "Microsoft Imagine Cup 2027 — Global AI & Startup Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Microsoft for Startups (via Microsoft) dengan total hadiah $250,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Bring your ideas to life. Step Onto the World Stage with Microsoft Imagine Cup.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8736,7 +10032,20 @@
     "detail_status": "complete",
     "resolved_url": "https://imaginecup.microsoft.com/en-us",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T16:59:38.122547+00:00"
+    "enriched_at": "2026-12-19T16:59:38.122547+00:00",
+    "required_tools": [
+      "Kling AI"
+    ],
+    "allowed_tools": [
+      "Microsoft Azure",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Microsoft for Startups",
+      "Microsoft"
+    ]
   },
   "8d9091e3588f94": {
     "summary": "12 days of AI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Westwood AI Club (via Devpost) dengan total hadiah $86,680 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8760,7 +10069,16 @@
     "detail_status": "partial",
     "resolved_url": "https://12-days-of-ai.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-20T04:01:10.888409+00:00"
+    "enriched_at": "2026-12-20T04:01:10.888409+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Westwood AI Club"
+    ]
   },
   "2ac102aead20d7": {
     "summary": "JerseyJam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh NJhackers (via Devpost) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Gaming\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8784,7 +10102,16 @@
     "detail_status": "partial",
     "resolved_url": "https://jerseyjam.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-20T04:01:10.988380+00:00"
+    "enriched_at": "2026-12-20T04:01:10.988380+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NJhackers"
+    ]
   },
   "33396dc8c083e6": {
     "summary": "XPRIZE Launches Hackathon With $2 Million Prize Pool, Backed ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh xprize.org (via xprize.org) dengan total hadiah $2 (Cash). Fokus utama tantangan ini meliputi: \"XPRIZE Launches Hackathon With $2 Million Prize Pool, Backed by Google\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8956,7 +10283,16 @@
     "detail_status": "partial",
     "resolved_url": "https://civ-advent-mini-ctf-week.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:29:58.787102+00:00"
+    "enriched_at": "2026-12-21T04:29:58.787102+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "CiV"
+    ]
   },
   "92dd654aaaa3fe": {
     "summary": "NeuroAI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NeuroAI Initiative (via HackList) dengan total hadiah $50 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by NeuroAI Initiative. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8980,7 +10316,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/9581c078-1b10-41f1-9bc5-91d574f10bbf",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:29:59.675900+00:00"
+    "enriched_at": "2026-12-21T04:29:59.675900+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NeuroAI Initiative"
+    ]
   },
   "32220133e2c581": {
     "summary": "ConstructEd 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh LeapOn (via HackList) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by LeapOn. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9004,7 +10349,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/23bde10d-135d-4515-935f-d63078cd75b2",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:30:00.667515+00:00"
+    "enriched_at": "2026-12-21T04:30:00.667515+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "LeapOn"
+    ]
   },
   "87f29185abd75d": {
     "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Stellar Development Foundation (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Online hackathon for individuals and teams age 18+ (sanctions-excluded countries ineligible) to build any project on Stellar testnet or mainnet with no required theme. Re\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9053,7 +10407,17 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/grant/9ff87d6f-97b2-498c-8a70-d7d571c2f92a",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:30:02.039996+00:00"
+    "enriched_at": "2026-12-21T04:30:02.039996+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Prezenti (for Celo Community)"
+    ]
   },
   "9d814af602dd20": {
     "summary": "Slapjam #4 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Slapjam (via HackList) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by Slapjam. Online. Runs Dec 29, 2026 to Dec 31, 2026. Listed on slapjam.ai; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9078,7 +10442,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/c238ec82-245f-45ae-afea-a4475d72afd9",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:30:02.691800+00:00"
+    "enriched_at": "2026-12-21T04:30:02.691800+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Slapjam"
+    ]
   },
   "c62a9b7c93ad3a": {
     "summary": "Anna Game Jam 2026 — $600 Prize Pool, Existing Games Welcome ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh indiedb.com (via indiedb.com) dengan total hadiah $600 (Cash). Fokus utama tantangan ini meliputi: \"5 days ago · We’re excited to announce the Anna Game Jam 2026, inviting developers, indie game creators, AI builders, and creative minds from around the world to build, p\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -9101,7 +10474,16 @@
     "detail_status": "partial",
     "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-21T04:30:02.779538+00:00"
+    "enriched_at": "2026-12-21T04:30:02.779538+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "indiedb.com"
+    ]
   },
   "f254e29f00aaef": {
     "summary": "FlagOS Open Computing Global Challenge Season 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh FlagOS (Kaggle) (via HackList) dengan total hadiah $14,925 (Cash). Fokus utama tantangan ini meliputi: \"Compile and optimize open-weight LLMs so they run across different chip architectures. Two tracks on Kaggle; Track 2: kaggle.com/competitions/flag-os-open-computing-globa\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9126,7 +10508,18 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/517ed986-c257-4833-b5dd-882df55f28d4",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:45.840344+00:00"
+    "enriched_at": "2026-12-22T05:54:45.840344+00:00",
+    "required_tools": [
+      "Kaggle"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "FlagOS (Kaggle)"
+    ]
   },
   "341583cbae3849": {
     "summary": "Zyrelyx Global AI Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Zyrelyx (via HackList) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Online AI engineering hackathon for students: architect, build and deploy autonomous agents, multi-agent orchestration systems and production-ready AI apps. The build and\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9151,7 +10544,17 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/3f6a8305-7ad4-467d-9d66-d42bee2bd039",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:46.372924+00:00"
+    "enriched_at": "2026-12-22T05:54:46.372924+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Zyrelyx"
+    ]
   },
   "3c9461c7682e02": {
     "summary": "HackTheFashion Global'26 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AI SKILLS LAB KIET (via HackList) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by AI SKILLS LAB KIET. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9175,7 +10578,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/1f4489b6-3907-4ae5-be34-4ac80b973f8a",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:46.881612+00:00"
+    "enriched_at": "2026-12-22T05:54:46.881612+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "AI SKILLS LAB KIET"
+    ]
   },
   "9e2083c392c963": {
     "summary": "SafePal x Solana Builder Growth Grant adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh SafePal × Solana Ecosystem (via HackList) dengan total hadiah $3,000,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"A $3M in-kind growth grant for Solana projects with real users, active communities and a clear growth plan. Part A: $2M in SafePal X1 hardware wallet sponsorship (up to 3\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9201,7 +10613,19 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/grant/9c3cc342-980d-47f3-9c00-b041461f5cc2",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:47.275919+00:00"
+    "enriched_at": "2026-12-22T05:54:47.275919+00:00",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "SafePal × Solana Ecosystem"
+    ]
   },
   "311bf34708a6e4": {
     "summary": "IOTA Bug Bounty adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh IOTA and Sherlock (via HackList) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"Bug bounty covering selected source files in IOTA's monorepo and companion SDK. Rewards: Critical $15,000–$25,000, High $5,000–$15,000.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9225,7 +10649,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/bounty/4e6a838a-6ff4-4ae0-acf8-ad9661b9e5b9",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:47.661942+00:00"
+    "enriched_at": "2026-12-22T05:54:47.661942+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "IOTA and Sherlock"
+    ]
   },
   "defafc14a3754e": {
     "summary": "Decentraland Creator Fund (Beta Season) adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Decentraland Foundation x DCL Regenesis Labs (via HackList) dengan total hadiah $10,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"A rewards program for indie creators and small teams with live games in Decentraland. Each cycle's pool is shared based on how players engage with your game: new players\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9251,7 +10684,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/bounty/5117c157-3662-414a-ba1f-9aebccdddc1c",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:48.048097+00:00"
+    "enriched_at": "2026-12-22T05:54:48.048097+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Decentraland Foundation x DCL Regenesis Labs"
+    ]
   },
   "90253fb574a9f8": {
     "summary": "Learn AR with SPECS adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devpost (via Devpost) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"AR/VR, Machine Learning/AI, Design\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -9275,7 +10717,14 @@
     "detail_status": "partial",
     "resolved_url": "https://learn-specs.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:48.161227+00:00"
+    "enriched_at": "2026-12-22T05:54:48.161227+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": []
   },
   "56df130f29f85f": {
     "summary": "United Hacks V10 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack United (via Devpost) dengan total hadiah $1 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -9299,7 +10748,16 @@
     "detail_status": "partial",
     "resolved_url": "https://unitedhacksv10.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:48.257133+00:00"
+    "enriched_at": "2026-12-22T05:54:48.257133+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Hack United"
+    ]
   },
   "6a35532cb600c7": {
     "summary": "PICSART X SEEDANCE: NIGHTMARE CHALLENGE adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Halloween is calling: bring your wildest nightmare to life! 🎃 Join the Picsart × Seedance: Nightmare Challenge and create a Halloween-themed video using any Se\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9348,7 +10806,15 @@
     "detail_status": "complete",
     "resolved_url": "https://www.hackerearth.com/lp/challenges/contextcon",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T06:26:46.106317+00:00"
+    "enriched_at": "2026-12-22T06:26:46.106317+00:00",
+    "required_tools": [
+      "MCP"
+    ],
+    "allowed_tools": [
+      "Claude / Anthropic",
+      "Cursor"
+    ],
+    "sponsors": []
   },
   "c62464b5923b41": {
     "summary": "Metabolic Liver Disease ML Competition - Part 1 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Eric and Wendy Schmidt Center (via CrunchDAO) dengan total hadiah $7,000 (Cash). Fokus utama tantangan ini meliputi: \"Metabolic Liver Disease Machine Learning Competition - Part 1\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9372,7 +10838,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hub.crunchdao.com/competitions/broad-liver-1",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T06:26:46.715347+00:00"
+    "enriched_at": "2026-12-22T06:26:46.715347+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Eric and Wendy Schmidt Center"
+    ]
   },
   "b033d04f4c7f8e": {
     "summary": "DataCrunch #2 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crunch Capital (via CrunchDAO) dengan total hadiah $52,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9395,7 +10870,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T06:26:47.180620+00:00"
+    "enriched_at": "2026-12-22T06:26:47.180620+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Crunch Capital"
+    ]
   },
   "acd261fdd43bda": {
     "summary": "Synth: Synthetic Price Data adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Synth (via CrunchDAO) dengan total hadiah $30,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Forecast prices of Bitcoin, Ethereum, Solana, Tether Gold, and tokenized stocks (Apple, Nvidia, Tesla, Alphabet, S&P 500).\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9420,7 +10904,16 @@
     "detail_status": "complete",
     "resolved_url": "https://hub.crunchdao.com/competitions/synth",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T06:26:47.917840+00:00"
+    "enriched_at": "2026-12-22T06:26:47.917840+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "NVIDIA",
+      "Solana",
+      "Ethereum / Solidity"
+    ],
+    "sponsors": [
+      "Synth"
+    ]
   },
   "aeb14eeb174c78": {
     "summary": "CodeStorm Karachi - Hack Day 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh MLH (via Devpost) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"IoT, Enterprise, Fintech\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -9444,7 +10937,16 @@
     "detail_status": "partial",
     "resolved_url": "https://codestorm-karachi-hack-day.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T21:47:22.815855+00:00"
+    "enriched_at": "2026-12-22T21:47:22.815855+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "MLH"
+    ]
   },
   "df1403cea3e3ec": {
     "summary": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Bezi (via itch.io) dengan total hadiah $400 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2027-01-22 to 2027-01-26 hosted by Bezi. Welcome! Bezi Jam 16 is here , and it fits in your pocket. We are heading to PG Connects London , so this jam is\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9468,7 +10970,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/bezi-jam-16",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T21:47:23.091100+00:00"
+    "enriched_at": "2026-12-22T21:47:23.091100+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Bezi"
+    ]
   },
   "556f0f3f033220": {
     "summary": "Santa Auditions 2026: Magnific x Kling's $50,000 AI Film ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Free Magnific x Kling contest: make a 15-60s Santa audition film with Kling 4.0, post it with #SantaByMagnific, submit in Magnific by Dec 25. $25K/$15K/$10K. Full rules\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9518,7 +11029,18 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/hackathon/ff01aff9-33e8-4db4-b59d-2d3329c54074",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-23T05:09:08.118401+00:00"
+    "enriched_at": "2026-12-23T05:09:08.118401+00:00",
+    "required_tools": [
+      "MCP"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Telegraph Protocol"
+    ]
   },
   "e6824c4176806f": {
     "summary": "AI & Social Science Prediction League adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DrivenData (via DrivenData) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"Data science competition for social good: AI & Social Science Prediction League. Join now and compete!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9542,7 +11064,16 @@
     "detail_status": "complete",
     "resolved_url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-23T05:09:08.430510+00:00"
+    "enriched_at": "2026-12-23T05:09:08.430510+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DrivenData"
+    ]
   },
   "aa9c2a709305d1": {
     "summary": "Anna Game Jam 2026 — Build Games, Reach Players | $600 Prize ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $600 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Have a game idea you've always wanted to bring to life? Or an existing game you'd love to get in front of more players? We're excited to announce the Anna Game…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9567,6 +11098,14 @@
     "detail_status": "complete",
     "resolved_url": "https://luma.com/h64ssdwi",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-23T05:09:08.693286+00:00"
+    "enriched_at": "2026-12-23T05:09:08.693286+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": []
   }
 }

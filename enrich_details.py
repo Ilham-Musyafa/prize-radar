@@ -67,6 +67,18 @@ class GeminiCompetitionDetails(BaseModel):
     difficulty_reason: str = Field(
         description="1 kalimat Bahasa Indonesia menjelaskan alasan estimasi tingkat kesulitan tersebut."
     )
+    required_tools: list[str] = Field(
+        default_factory=list,
+        description="Daftar nama tool, API, SDK, atau platform yang WAJIB digunakan/diintegrasikan peserta jika disebutkan (maks 6 item, kosongkan jika bebas).",
+    )
+    allowed_tools: list[str] = Field(
+        default_factory=list,
+        description="Daftar nama tool, framework, model AI, atau platform yang BOLEH atau disarankan dipakai peserta (maks 6 item).",
+    )
+    sponsors: list[str] = Field(
+        default_factory=list,
+        description="Daftar nama sponsor, partner, atau penyelenggara resmi kompetisi yang disebut di teks (maks 8 item).",
+    )
 
 
 _GEMINI_CLIENT: Any = None
@@ -143,6 +155,9 @@ def enrich_with_gemini(
             "requirements": parsed.requirements[:5],
             "deliverables": parsed.deliverables[:5],
             "key_dates": parsed.key_dates[:4],
+            "required_tools": parsed.required_tools[:6],
+            "allowed_tools": parsed.allowed_tools[:6],
+            "sponsors": parsed.sponsors[:8],
             "detail_status": detail_status,
             "resolved_url": resolved_url,
             "enriched_by": f"gemini:{DEFAULT_GEMINI_MODEL}",
@@ -242,6 +257,13 @@ def extract_devpost(url: str) -> dict[str, Any]:
     req_el = soup.select_one("#challenge-requirements") or soup.select_one("#eligibility")
     req_text = clean_ws(req_el.get_text("\n", strip=True)) if req_el else ""
 
+    # Sponsors from Devpost sponsor section
+    sponsors: list[str] = []
+    for sp_el in soup.select("#sponsors img[alt], .sponsors img[alt], .sponsor-logo img[alt], #challenge-sponsors img[alt]"):
+        alt = clean_ws(sp_el.get("alt") or "")
+        if alt and len(alt) <= 60 and alt.lower() not in ("sponsor", "logo", "devpost") and alt not in sponsors:
+            sponsors.append(alt)
+
     # Full page body fallback
     main_text = clean_ws((desc_text + "\n" + req_text).strip())
     if not main_text:
@@ -253,6 +275,7 @@ def extract_devpost(url: str) -> dict[str, Any]:
         "resolved_url": final_url,
         "raw_text": main_text[:4000],
         "prize_breakdown": prize_breakdown[:8],
+        "sponsors": sponsors[:8],
     }
 
 
@@ -634,6 +657,166 @@ def estimate_difficulty(item: dict[str, Any], text: str) -> tuple[str, str]:
     return "Medium", reason
 
 
+TOOL_CATALOG: list[tuple[str, str]] = [
+    (r"\bgemini\b", "Gemini API"),
+    (r"\bgoogle\s+cloud\b|\bgcp\b|\bcloud\s+run\b", "Google Cloud"),
+    (r"\bvertex\s+ai\b", "Vertex AI"),
+    (r"\bgoogle\s+ai\s+studio\b", "Google AI Studio"),
+    (r"\bantigravity\b", "Antigravity"),
+    (r"\bopenai\b|\bgpt-?4\b|\bgpt-?5\b|\bchatgpt\b", "OpenAI API"),
+    (r"\bclaude\b|\banthropic\b", "Claude / Anthropic"),
+    (r"\batlassian\b|\bforge\b|\brovo\b|\bjira\b", "Atlassian Forge"),
+    (r"\baws\b|\bamazon\s+web\s+services\b|\bbedrock\b", "AWS / Bedrock"),
+    (r"\bazure\b|\bmicrosoft\s+foundry\b|\bcopilot\s+studio\b", "Microsoft Azure"),
+    (r"\bnvidia\b|\bcuda\b|\bnim\b", "NVIDIA"),
+    (r"\bhugging\s*face\b|\bgradio\b", "Hugging Face"),
+    (r"\blangchain\b|\blanggraph\b", "LangChain"),
+    (r"\bcrewai\b", "CrewAI"),
+    (r"\bmcp\b|\bmodel\s+context\s+protocol\b", "MCP"),
+    (r"\belevenlabs\b", "ElevenLabs"),
+    (r"\blivekit\b", "LiveKit"),
+    (r"\bsupabase\b", "Supabase"),
+    (r"\bvercel\b|\bv0\b", "Vercel"),
+    (r"\bcloudflare\b", "Cloudflare"),
+    (r"\bfirebase\b", "Firebase"),
+    (r"\bdocker\b", "Docker"),
+    (r"\bnext\.?js\b", "Next.js"),
+    (r"\breact\b", "React"),
+    (r"\bpython\b", "Python"),
+    (r"\bpytorch\b", "PyTorch"),
+    (r"\btensorflow\b", "TensorFlow"),
+    (r"\bstreamlit\b", "Streamlit"),
+    (r"\bsolana\b|\banchor\b", "Solana"),
+    (r"\bethereum\b|\bsolidity\b|\bfoundry\b", "Ethereum / Solidity"),
+    (r"\bbase\s+(?:chain|network|mainnet|sepolia|onchain)\b|\bonchainkit\b", "Base"),
+    (r"\bsui\s+(?:network|blockchain|move|sdk)\b", "Sui"),
+    (r"\baptos\b", "Aptos"),
+    (r"\barbitrum\b", "Arbitrum"),
+    (r"\bpolygon\b", "Polygon"),
+    (r"\bstarknet\b|\bcairo\b", "Starknet"),
+    (r"\brunway\b|\bgen-?[234]\b", "Runway"),
+    (r"\bkling\b", "Kling AI"),
+    (r"\bpixverse\b", "PixVerse"),
+    (r"\bhiggsfield\b", "Higgsfield"),
+    (r"\bveo\b", "Google Veo"),
+    (r"\bsora\b", "OpenAI Sora"),
+    (r"\bpika\s+(?:labs|art|video)\b|\bpika\s+2\b", "Pika"),
+    (r"\bhailuo\b|\bminimax\b", "Hailuo / MiniMax"),
+    (r"\bluma\s+(?:dream\s+machine|labs|ray)\b", "Luma Dream Machine"),
+    (r"\bflova\b", "Flova AI"),
+    (r"\bsandbase\b", "SandBase"),
+    (r"\bpicsart\b", "Picsart"),
+    (r"\bmeshy\b", "Meshy 3D"),
+    (r"\bunity\b", "Unity"),
+    (r"\bunreal\s+engine\b|\buefn\b", "Unreal Engine"),
+    (r"\bgodot\b", "Godot"),
+    (r"\broblox\b", "Roblox Studio"),
+    (r"\bthree\.?js\b", "Three.js"),
+    (r"\bphaser\b", "Phaser"),
+    (r"\bgithub\b", "GitHub"),
+    (r"\bstripe\b", "Stripe"),
+    (r"\btwilio\b", "Twilio"),
+    (r"\bmongodb\b", "MongoDB"),
+    (r"\bredis\b", "Redis"),
+    (r"\bsnowflake\b", "Snowflake"),
+    (r"\bdatabricks\b", "Databricks"),
+    (r"\bdigitalocean\b", "DigitalOcean"),
+    (r"\bgroq\b", "Groq"),
+    (r"\bperplexity\b", "Perplexity"),
+    (r"\bmistral\b", "Mistral"),
+    (r"\bdeepseek\b", "DeepSeek"),
+    (r"\bn8n\b", "n8n"),
+    (r"\bfigma\b", "Figma"),
+    (r"\bkaggle\b", "Kaggle"),
+    (r"\bcursor\b", "Cursor"),
+]
+
+CATEGORY_DEFAULT_ALLOWED_TOOLS: dict[str, list[str]] = {
+    "AI Build": ["Gemini / Claude / OpenAI API", "Python / Next.js", "Vercel / Cloud Run"],
+    "Video Contest": ["Runway / Kling / Veo / PixVerse", "ElevenLabs", "CapCut / DaVinci Resolve"],
+    "Crypto": ["Solana / EVM SDK", "Foundry / Anchor", "Next.js + TypeScript"],
+    "Grants": ["Open-Source Stack", "GitHub Repo", "Live Web Demo"],
+    "Game Dev": ["Godot / Unity / Unreal", "Phaser / Three.js", "WebGL / itch.io"],
+    "Dev Bounties": ["GitHub PR / Git", "TypeScript / Python / Rust", "Unit Tests"],
+    "Security": ["Foundry / Hardhat", "Slither / Echidna", "Python PoC"],
+    "Writing": ["Markdown / MDX", "Diagrams & Code Snippets", "Live Demo / GitHub"],
+}
+
+GENERIC_ORGANIZER_SKIP = {
+    "web", "online", "x", "devpost", "dorahacks", "hacklist", "greenroll",
+    "unstop", "hackerearth", "superteam", "superteam earn", "itch.io", "dev.to",
+    "curious refuge", "taikai", "luma", "google news", "unknown",
+}
+
+
+def extract_tools_and_sponsors(
+    item: dict[str, Any],
+    text: str,
+    dom_sponsors: list[str] | None = None,
+) -> tuple[list[str], list[str], list[str]]:
+    """Extract required_tools, allowed_tools, and sponsors from competition metadata and text."""
+    title_org = f"{item.get('title', '')} {item.get('organizer', '')}".lower()
+    full_blob = f"{title_org}\n{text or ''}".lower()
+
+    required_tools: list[str] = []
+    allowed_tools: list[str] = []
+
+    req_signal_re = re.compile(
+        r"(?:must\s+use|required\s+to\s+use|built\s+(?:with|on|using)|powered\s+by|"
+        r"wajib\s+(?:menggunakan|pakai)|using\s+the|integrate\s+with|sdk|api)",
+        flags=re.I,
+    )
+
+    for pattern, label in TOOL_CATALOG:
+        m_title = re.search(pattern, title_org, flags=re.I)
+        if m_title:
+            if label not in required_tools:
+                required_tools.append(label)
+            continue
+        m_full = re.search(pattern, full_blob, flags=re.I)
+        if m_full:
+            start = max(0, m_full.start() - 70)
+            end = min(len(full_blob), m_full.end() + 70)
+            window = full_blob[start:end]
+            if req_signal_re.search(window):
+                if label not in required_tools:
+                    required_tools.append(label)
+            else:
+                if label not in allowed_tools and label not in required_tools:
+                    allowed_tools.append(label)
+
+    # Supplement allowed_tools with practical category defaults if very sparse
+    cat = item.get("category") or "AI Build"
+    if len(allowed_tools) < 2:
+        for fallback_tool in CATEGORY_DEFAULT_ALLOWED_TOOLS.get(cat, []):
+            if fallback_tool not in allowed_tools and fallback_tool not in required_tools:
+                allowed_tools.append(fallback_tool)
+            if len(allowed_tools) >= 4:
+                break
+
+    # Extract sponsors from DOM + organizer + text patterns
+    sponsors: list[str] = []
+    for sp in dom_sponsors or []:
+        sp_clean = clean_ws(sp)
+        if sp_clean and sp_clean.lower() not in GENERIC_ORGANIZER_SKIP and sp_clean not in sponsors:
+            sponsors.append(sp_clean)
+
+    org = clean_ws(item.get("organizer") or "")
+    if org and org.lower() not in GENERIC_ORGANIZER_SKIP and org not in sponsors:
+        sponsors.append(org)
+
+    raw_text = text or ""
+    for sp_pat in (
+        r"(?:sponsored\s+by|powered\s+by|presented\s+by|hosted\s+by|in\s+partnership\s+with|co-?hosted\s+by|backed\s+by)\s+([A-Z][A-Za-z0-9&.\- ]{2,42})",
+    ):
+        for m in re.finditer(sp_pat, raw_text):
+            cand = re.split(r"\b(?:to|for|with|and\s+the|on|in|at|featuring|offering|is|are)\b|[.,;:\n|]", m.group(1), maxsplit=1)[0].strip(" -–—")
+            if 2 <= len(cand) <= 40 and cand.lower() not in GENERIC_ORGANIZER_SKIP and cand not in sponsors:
+                sponsors.append(cand)
+
+    return required_tools[:6], allowed_tools[:6], sponsors[:8]
+
+
 def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, Any]:
     url = item.get("url") or ""
     x_url = item.get("x_url") or ""
@@ -641,7 +824,7 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
     sources = item.get("sources") or ["Web"]
 
     full_tweet = raw_x_map.get(x_url, "") if x_url else ""
-    fetched: dict[str, Any] = {"ok": False, "resolved_url": url, "raw_text": "", "prize_breakdown": []}
+    fetched: dict[str, Any] = {"ok": False, "resolved_url": url, "raw_text": "", "prize_breakdown": [], "sponsors": []}
 
     is_x_only_link = "x.com/" in url.lower() or "twitter.com/" in url.lower()
 
@@ -660,12 +843,22 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
     detail_status = "complete" if fetched.get("ok") else "partial"
     resolved_url = fetched.get("resolved_url") or url
 
+    h_req_tools, h_allowed_tools, h_sponsors = extract_tools_and_sponsors(
+        item, combined_text, dom_sponsors=fetched.get("sponsors")
+    )
+
     # Try Gemini AI Enricher first when GEMINI_API_KEY is configured; fall back cleanly to heuristic
     ai_result = enrich_with_gemini(item, combined_text, detail_status, resolved_url)
     if ai_result:
         # Ensure at least one prize breakdown item exists
         if not ai_result.get("prize_breakdown"):
             ai_result["prize_breakdown"] = [f"Total Prize Pool: {item.get('prize_display', '')} ({ai_result['prize_type']})"]
+        if not ai_result.get("required_tools"):
+            ai_result["required_tools"] = h_req_tools
+        if not ai_result.get("allowed_tools"):
+            ai_result["allowed_tools"] = h_allowed_tools
+        if not ai_result.get("sponsors"):
+            ai_result["sponsors"] = h_sponsors
         return ai_result
 
     prize_type = detect_prize_type(item, combined_text)
@@ -688,6 +881,9 @@ def enrich_single(item: dict[str, Any], raw_x_map: dict[str, str]) -> dict[str, 
         "requirements": requirements,
         "deliverables": deliverables,
         "key_dates": key_dates,
+        "required_tools": h_req_tools,
+        "allowed_tools": h_allowed_tools,
+        "sponsors": h_sponsors,
         "detail_status": detail_status,
         "resolved_url": resolved_url,
         "enriched_by": "heuristic",
@@ -802,6 +998,18 @@ def merge_into_data(payload: dict[str, Any], cache: dict[str, Any]) -> None:
                 diff, diff_reason = estimate_difficulty(item, blob)
                 det["difficulty"] = diff
                 det["difficulty_reason"] = diff_reason
+                cache_updated = True
+            if "required_tools" not in det or "allowed_tools" not in det or "sponsors" not in det:
+                blob = " ".join([
+                    det.get("summary", ""),
+                    " ".join(det.get("requirements") or []),
+                    " ".join(det.get("deliverables") or []),
+                    item.get("description", ""),
+                ])
+                req_t, allow_t, sps = extract_tools_and_sponsors(item, blob)
+                det.setdefault("required_tools", req_t)
+                det.setdefault("allowed_tools", allow_t)
+                det.setdefault("sponsors", sps)
                 cache_updated = True
             item["difficulty"] = det["difficulty"]
             item["details"] = det

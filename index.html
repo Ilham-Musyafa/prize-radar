@@ -1861,6 +1861,92 @@
       .btn-primary-cta { width: 100%; }
     }
 
+    .drawer-section-tools {
+      grid-column: 1 / -1;
+      background: color-mix(in srgb, var(--drawer-accent, var(--accent)) 4%, var(--bg));
+      border-color: color-mix(in srgb, var(--drawer-accent, var(--accent)) 18%, var(--border));
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .tool-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .tool-group-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-soft);
+    }
+
+    .tool-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tool-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      line-height: 1.25;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .tool-chip-req {
+      background: color-mix(in srgb, var(--rose) 12%, var(--surface));
+      border-color: color-mix(in srgb, var(--rose) 36%, var(--border));
+      color: var(--rose);
+    }
+
+    .tool-chip-allow {
+      background: color-mix(in srgb, var(--accent) 9%, var(--surface));
+      border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+      color: var(--accent);
+    }
+
+    .tool-chip-sponsor {
+      background: color-mix(in srgb, var(--amber) 11%, var(--surface));
+      border-color: color-mix(in srgb, var(--amber) 34%, var(--border));
+      color: #b45309;
+    }
+
+    .tool-chip-empty {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      font-style: italic;
+    }
+
+    [data-theme="dark"] .drawer-section-tools {
+      background: rgba(99, 102, 241, 0.06);
+      border-color: rgba(148, 163, 184, 0.2);
+    }
+
+    [data-theme="dark"] .tool-chip-sponsor {
+      color: #fbbf24;
+    }
+
+    @media (max-width: 780px) {
+      .tools-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -2144,6 +2230,23 @@
     </div>
 
     <div class="drawer-body" id="drawer-body">
+      <section class="drawer-section drawer-section-tools" aria-label="Tool dan Sponsor Kompetisi">
+        <h3><span class="sec-icon" aria-hidden="true">&#128736;</span> Tool &amp; Sponsor</h3>
+        <div class="tools-grid">
+          <div class="tool-group">
+            <span class="tool-group-label">Wajib Digunakan</span>
+            <div class="tool-chips" id="drawer-required-tools"></div>
+          </div>
+          <div class="tool-group">
+            <span class="tool-group-label">Tool yang Bisa Dipakai</span>
+            <div class="tool-chips" id="drawer-allowed-tools"></div>
+          </div>
+          <div class="tool-group">
+            <span class="tool-group-label">Sponsor &amp; Partner</span>
+            <div class="tool-chips" id="drawer-sponsors"></div>
+          </div>
+        </div>
+      </section>
       <div class="drawer-col">
         <section class="drawer-section">
           <h3><span class="sec-icon" aria-hidden="true">&#128196;</span> Ringkasan</h3>
@@ -2688,6 +2791,24 @@
         document.getElementById("drawer-difficulty-reason").textContent =
           det.difficulty_reason || `Estimasi tingkat kesulitan: ${diff || "Medium"}.`;
 
+        function renderChipList(elId, arr, chipCls, emptyText) {
+          const el = document.getElementById(elId);
+          if (!el) return;
+          const list = Array.isArray(arr) ? arr.filter(Boolean) : [];
+          if (!list.length) {
+            el.innerHTML = `<span class="tool-chip-empty">${escapeHtml(emptyText)}</span>`;
+            return;
+          }
+          el.innerHTML = list.map((txt) => `<span class="tool-chip ${chipCls}">${escapeHtml(txt)}</span>`).join("");
+        }
+
+        renderChipList("drawer-required-tools", det.required_tools, "tool-chip-req", "Bebas (tidak ada tool wajib)");
+        renderChipList("drawer-allowed-tools", det.allowed_tools, "tool-chip-allow", "Bebas sesuai kebutuhan proyek");
+        const sponsorsList = Array.isArray(det.sponsors) && det.sponsors.length
+          ? det.sponsors
+          : (item.organizer && item.organizer !== item.platform ? [item.organizer] : []);
+        renderChipList("drawer-sponsors", sponsorsList, "tool-chip-sponsor", item.platform || "Lihat halaman resmi");
+
         renderListItems("drawer-prize-breakdown", det.prize_breakdown, `Total hadiah: ${item.prize_display || formatUSD(item.prize_usd)}`);
         renderListItems("drawer-requirements", det.requirements, "Lihat syarat & ketentuan lengkap pada halaman resmi kompetisi.");
         renderListItems("drawer-deliverables", det.deliverables, "Lihat daftar materi yang wajib dikumpulkan di halaman resmi.");
@@ -2724,11 +2845,16 @@
         const reqs = (det.requirements || []).map((r) => `- ${r}`).join("\n") || "- Cek syarat di halaman resmi";
         const delivs = (det.deliverables || []).map((d) => `- ${d}`).join("\n") || "- Cek deliverables di halaman resmi";
         const prizes = (det.prize_breakdown || []).map((p) => `- ${p}`).join("\n") || `- ${item.prize_display || formatUSD(item.prize_usd)}`;
+        const reqTools = (det.required_tools || []).join(", ") || "Bebas / tidak ditentukan";
+        const allowTools = (det.allowed_tools || []).join(", ") || "Bebas sesuai kebutuhan";
+        const sponsors = (det.sponsors || []).join(", ") || (item.organizer || item.platform);
         return [
           `Saya tertarik mengikuti kompetisi **${item.title}** (${item.category} · ${item.platform}). Tolong bantu saya membedah strategi menang, ide proyek MVP yang realistis untuk dikerjakan solo dengan bantuan AI tools, serta pembagian milestone sampai deadline.`,
           ``,
           `### Info Kompetisi`,
-          `- **Penyelenggara:** ${item.organizer || item.platform}`,
+          `- **Penyelenggara / Sponsor:** ${sponsors}`,
+          `- **Tool Wajib Digunakan:** ${reqTools}`,
+          `- **Tool yang Bisa Dipakai:** ${allowTools}`,
           `- **Hadiah:** ${item.prize_display || formatUSD(item.prize_usd)} (${det.prize_type || "Cash"})`,
           `- **Deadline:** ${cd.text}${item.deadline_iso ? ` (${item.deadline_iso.slice(0, 10)})` : ""}`,
           `- **Tingkat Kesulitan:** ${item.difficulty || det.difficulty || "Medium"}${item.match_score ? ` (Match Score: ${item.match_score}%)` : ""}`,
