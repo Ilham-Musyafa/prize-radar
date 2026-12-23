@@ -1598,6 +1598,269 @@
       -webkit-backdrop-filter: blur(6px);
       transition: opacity 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete;
     }
+    /* Detail Modal Visual Upgrade (1-5) */
+    dialog#detail-drawer {
+      position: relative;
+      --drawer-accent: var(--accent);
+    }
+    dialog#detail-drawer[data-tone="ai"] { --drawer-accent: #6366f1; }
+    dialog#detail-drawer[data-tone="video"] { --drawer-accent: #ec4899; }
+    dialog#detail-drawer[data-tone="crypto"] { --drawer-accent: #10b981; }
+    dialog#detail-drawer[data-tone="grants"] { --drawer-accent: #f59e0b; }
+    dialog#detail-drawer[data-tone="gamedev"] { --drawer-accent: #a855f7; }
+    dialog#detail-drawer[data-tone="bounties"] { --drawer-accent: #06b6d4; }
+    dialog#detail-drawer[data-tone="security"] { --drawer-accent: #f43f5e; }
+    dialog#detail-drawer[data-tone="writing"] { --drawer-accent: #14b8a6; }
+
+    dialog#detail-drawer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--drawer-accent);
+      z-index: 2;
+    }
+
+    dialog#detail-drawer .drawer-header {
+      padding: 22px 26px 16px;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--drawer-accent) 8%, var(--surface)) 0%,
+        var(--surface) 100%
+      );
+    }
+
+    .drawer-urgency-track {
+      height: 5px;
+      width: 100%;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--border) 85%, transparent);
+      overflow: hidden;
+      margin-top: 2px;
+    }
+
+    .drawer-section {
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .drawer-section h3 {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .sec-icon {
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .drawer-section-prize {
+      background: color-mix(in srgb, var(--emerald) 7%, var(--bg));
+      border-color: color-mix(in srgb, var(--emerald) 30%, var(--border));
+    }
+
+    .drawer-section-prize h3 {
+      color: var(--emerald);
+    }
+
+    .drawer-section-prize .sec-icon {
+      background: color-mix(in srgb, var(--emerald) 14%, var(--surface));
+      border-color: color-mix(in srgb, var(--emerald) 32%, var(--border));
+    }
+
+    .diff-meter-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .diff-meter-bars {
+      display: flex;
+      gap: 5px;
+      flex: 1;
+      max-width: 132px;
+    }
+
+    .diff-meter-bar {
+      height: 6px;
+      flex: 1;
+      border-radius: 999px;
+      background: var(--border);
+      transition: background 0.2s ease;
+    }
+
+    .diff-meter-wrap[data-level="easy"] .diff-meter-bar:nth-child(1) { background: var(--emerald); }
+    .diff-meter-wrap[data-level="medium"] .diff-meter-bar:nth-child(-n+2) { background: var(--amber); }
+    .diff-meter-wrap[data-level="hard"] .diff-meter-bar { background: var(--rose); }
+
+    .diff-meter-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .drawer-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 2px 0 2px 16px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.91rem;
+      color: var(--text);
+      line-height: 1.48;
+    }
+
+    .drawer-timeline::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--border-strong);
+      border-radius: 999px;
+    }
+
+    .drawer-timeline li {
+      position: relative;
+      padding-left: 6px;
+    }
+
+    .drawer-timeline li::before {
+      content: "";
+      position: absolute;
+      left: -16px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2.5px solid var(--drawer-accent, var(--accent));
+    }
+
+    .drawer-timeline li:first-child::before {
+      background: var(--drawer-accent, var(--accent));
+    }
+
+    dialog#detail-drawer .drawer-footer {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      padding: 14px 26px 18px;
+    }
+
+    .status-bar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-segmented {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .status-segmented .status-btn {
+      border-color: transparent;
+      background: transparent;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+    }
+
+    .status-segmented .status-btn:hover {
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .drawer-cta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .drawer-cta-secondary {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary-cta {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--drawer-accent, var(--accent));
+      background: var(--drawer-accent, var(--accent));
+      color: #ffffff;
+      font: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px color-mix(in srgb, var(--drawer-accent, var(--accent)) 28%, transparent);
+      transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .btn-primary-cta:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px color-mix(in srgb, var(--drawer-accent, var(--accent)) 36%, transparent);
+    }
+
+    [data-theme="dark"] .drawer-close:hover {
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    [data-theme="dark"] .drawer-section {
+      background: rgba(255, 255, 255, 0.025);
+      border-color: rgba(148, 163, 184, 0.16);
+    }
+
+    [data-theme="dark"] .drawer-section-prize {
+      background: rgba(16, 185, 129, 0.09);
+      border-color: rgba(16, 185, 129, 0.28);
+    }
+
+    [data-theme="dark"] .status-segmented {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(148, 163, 184, 0.18);
+    }
+
+    @media (max-width: 640px) {
+      dialog#detail-drawer .drawer-header { padding: 18px 16px 14px; }
+      dialog#detail-drawer .drawer-footer { padding: 12px 16px 16px; }
+      .drawer-cta-bar { flex-direction: column; align-items: stretch; }
+      .btn-primary-cta { width: 100%; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -1875,52 +2138,69 @@
         <div class="drawer-prize tabular" id="drawer-prize">$0</div>
         <span class="countdown unknown tabular" id="drawer-countdown"></span>
       </div>
+      <div class="drawer-urgency-track" aria-hidden="true">
+        <div class="urgency-bar-fill unknown" id="drawer-urgency-fill" style="width:22%"></div>
+      </div>
     </div>
 
     <div class="drawer-body" id="drawer-body">
       <div class="drawer-col">
         <section class="drawer-section">
-          <h3>Ringkasan</h3>
+          <h3><span class="sec-icon" aria-hidden="true">&#128196;</span> Ringkasan</h3>
           <p id="drawer-summary"></p>
         </section>
-        <section class="drawer-section">
-          <h3>Rincian Hadiah</h3>
+        <section class="drawer-section drawer-section-prize">
+          <h3><span class="sec-icon" aria-hidden="true">&#127942;</span> Rincian Hadiah</h3>
           <ul class="drawer-list" id="drawer-prize-breakdown"></ul>
+        </section>
+        <section class="drawer-section">
+          <h3><span class="sec-icon" aria-hidden="true">&#128197;</span> Jadwal Penting</h3>
+          <ul class="drawer-timeline" id="drawer-dates"></ul>
         </section>
       </div>
       <div class="drawer-col">
         <section class="drawer-section">
-          <h3>Perkiraan Tingkat Kesulitan</h3>
+          <h3><span class="sec-icon" aria-hidden="true">&#9889;</span> Perkiraan Tingkat Kesulitan</h3>
+          <div class="diff-meter-wrap" id="drawer-diff-meter" data-level="medium">
+            <div class="diff-meter-bars" aria-hidden="true">
+              <span class="diff-meter-bar"></span>
+              <span class="diff-meter-bar"></span>
+              <span class="diff-meter-bar"></span>
+            </div>
+            <span class="diff-meter-label" id="drawer-diff-label">Medium</span>
+          </div>
           <p id="drawer-difficulty-reason"></p>
         </section>
         <section class="drawer-section">
-          <h3>Syarat &amp; Ketentuan</h3>
+          <h3><span class="sec-icon" aria-hidden="true">&#9989;</span> Syarat &amp; Ketentuan</h3>
           <ul class="drawer-list" id="drawer-requirements"></ul>
         </section>
         <section class="drawer-section">
-          <h3>Yang Harus Dikumpulkan</h3>
+          <h3><span class="sec-icon" aria-hidden="true">&#128230;</span> Yang Harus Dikumpulkan</h3>
           <ul class="drawer-list" id="drawer-deliverables"></ul>
-        </section>
-        <section class="drawer-section">
-          <h3>Jadwal Penting</h3>
-          <ul class="drawer-list" id="drawer-dates"></ul>
         </section>
       </div>
     </div>
 
     <div class="drawer-footer">
-      <div class="status-group" role="group" aria-label="Status Personal">
-        <span class="status-label">Status:</span>
-        <button type="button" class="status-btn" data-status="Target" aria-pressed="false">Target</button>
-        <button type="button" class="status-btn" data-status="On Progress" aria-pressed="false">On Progress</button>
-        <button type="button" class="status-btn" data-status="Submitted" aria-pressed="false">Submitted</button>
-        <button type="button" class="status-btn" data-status="Hide" aria-pressed="false">Hide</button>
+      <div class="status-bar-row">
+        <div class="status-group" role="group" aria-label="Status Personal">
+          <span class="status-label">Status:</span>
+          <div class="status-segmented">
+            <button type="button" class="status-btn" data-status="Target" aria-pressed="false">Target</button>
+            <button type="button" class="status-btn" data-status="On Progress" aria-pressed="false">On Progress</button>
+            <button type="button" class="status-btn" data-status="Submitted" aria-pressed="false">Submitted</button>
+            <button type="button" class="status-btn" data-status="Hide" aria-pressed="false">Hide</button>
+          </div>
+        </div>
       </div>
-      <div class="drawer-cta-row">
-        <button type="button" id="drawer-copy-gemini" class="btn-outline-neutral" title="Salin ringkasan & prompt brainstorming untuk Gemini">Copy untuk Gemini</button>
-        <button type="button" id="drawer-ics-btn" class="btn-outline-neutral" title="Simpan deadline + pengingat H-7 & H-2 ke kalender">+ Kalender (.ics)</button>
-        <a id="drawer-x-link" class="btn-outline-x" href="#" target="_blank" rel="noopener noreferrer">Lihat di X</a>
-        <a id="drawer-official-link" class="btn-outline-theme" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi</a>
+      <div class="drawer-cta-bar">
+        <div class="drawer-cta-secondary">
+          <button type="button" id="drawer-copy-gemini" class="btn-outline-neutral" title="Salin ringkasan & prompt brainstorming untuk Gemini">Copy untuk Gemini</button>
+          <button type="button" id="drawer-ics-btn" class="btn-outline-neutral" title="Simpan deadline + pengingat H-7 & H-2 ke kalender">+ Kalender (.ics)</button>
+          <a id="drawer-x-link" class="btn-outline-x" href="#" target="_blank" rel="noopener noreferrer">Lihat di X</a>
+        </div>
+        <a id="drawer-official-link" class="btn-primary-cta" href="#" target="_blank" rel="noopener noreferrer">Buka Halaman Resmi</a>
       </div>
     </div>
   </dialog>
@@ -2364,6 +2644,8 @@
         const srcLabel = (item.sources || ["Web"]).join(" + ");
         const diff = item.difficulty || det.difficulty || "";
 
+        elDrawer.dataset.tone = catTone(item.category);
+
         document.getElementById("drawer-title").textContent = item.title;
         document.getElementById("drawer-org").textContent = `${item.organizer || item.platform} · ${item.location || "Online"}`;
         document.getElementById("drawer-prize").textContent = item.prize_display || formatUSD(item.prize_usd);
@@ -2371,6 +2653,24 @@
         const cdEl = document.getElementById("drawer-countdown");
         cdEl.className = `countdown ${cd.cls} tabular`;
         cdEl.textContent = cd.text;
+
+        const urgEl = document.getElementById("drawer-urgency-fill");
+        if (urgEl) {
+          urgEl.className = `urgency-bar-fill ${cd.cls}`;
+          urgEl.style.width = `${cd.pct}%`;
+        }
+
+        const diffKey = String(diff || "Medium").toLowerCase();
+        const diffLevel = diffKey === "easy" ? "easy" : (diffKey === "hard" ? "hard" : "medium");
+        const diffLabelMap = {
+          easy: "Easy · Ramah Pemula",
+          medium: "Medium · Menengah",
+          hard: "Hard · Tingkat Lanjut",
+        };
+        const meterEl = document.getElementById("drawer-diff-meter");
+        const meterLabel = document.getElementById("drawer-diff-label");
+        if (meterEl) meterEl.dataset.level = diffLevel;
+        if (meterLabel) meterLabel.textContent = diffLabelMap[diffLevel];
 
         const badgesHtml = [
           item.is_new ? '<span class="badge badge-new">NEW</span>' : "",
