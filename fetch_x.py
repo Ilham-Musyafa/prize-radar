@@ -53,7 +53,7 @@ X_QUERIES = [
             "(from:CuriousRefuge OR from:LumaLabsAI OR from:Hailuo_AI OR from:pika_labs "
             "OR from:SandbaseAI OR from:flova_ai OR from:Picsart OR from:PixVerse_ "
             "OR from:MeshyAI OR from:Krea_AI OR from:OpenArt_AI OR from:MSFTReactor "
-            "OR from:encodeclub OR from:akindo_io OR from:taikainetwork "
+            "OR from:encodeclub OR from:akindo_io OR from:taikainetwork OR from:devfolio "
             "OR from:kaggle OR from:ETHGlobal) -filter:replies"
         ),
     },
@@ -77,10 +77,10 @@ X_QUERIES = [
     },
     {
         "name": "luma_global",
-        "label": "Query Luma & Hackathon AI/Global",
+        "label": "Query Luma, Devfolio & Hackathon AI/Global",
         "default_category": "AI Build",
         "query": (
-            '("lu.ma" OR "devpost.com" OR "dorahacks.io") (hackathon OR "buildathon" OR "ai contest") '
+            '("lu.ma" OR "luma.com" OR "devfolio.co" OR "devpost.com" OR "dorahacks.io") (hackathon OR "buildathon" OR "ai contest") '
             '("$" OR "prize") -filter:replies lang:en'
         ),
     },

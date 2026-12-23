@@ -2030,6 +2030,295 @@ def fetch_unstop_usd(max_pages: int = 3) -> list[dict[str, Any]]:
     return items
 
 
+def fetch_taikai(max_pages: int = 5) -> list[dict[str, Any]]:
+    """Fetch active/open hackathons from TAIKAI public GraphQL API."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+    endpoint = "https://api.taikai.network/api/graphql"
+
+    for page in range(1, max_pages + 1):
+        query = (
+            f"{{ challenges(page: {page}) {{ id name slug shortDescription prize "
+            "prizeCurrency { name } isClosed organization { name slug } steps { name startDate } } }"
+        )
+        try:
+            r = requests.post(endpoint, json={"query": query}, headers=HTTP_HEADERS, timeout=15)
+            if not r.ok:
+                break
+            challenges = (r.json().get("data") or {}).get("challenges") or []
+        except Exception:
+            break
+        if not challenges:
+            break
+
+        for ch in challenges:
+            if ch.get("isClosed"):
+                continue
+            cid = str(ch.get("id") or "")
+            if not cid or cid in seen:
+                continue
+            seen.add(cid)
+
+            title = (ch.get("name") or "").strip()
+            slug = (ch.get("slug") or "").strip()
+            if not title or not slug:
+                continue
+
+            org_obj = ch.get("organization") or {}
+            org_name = (org_obj.get("name") or "TAIKAI").strip()
+            org_slug = (org_obj.get("slug") or "").strip()
+            url = f"https://taikai.network/{org_slug}/hackathons/{slug}" if org_slug else f"https://taikai.network/hackathons"
+
+            # Determine latest deadline from steps
+            deadline_iso = None
+            deadline_raw = ""
+            steps = ch.get("steps") or []
+            future_dates: list[tuple[datetime, str]] = []
+            for st in steps:
+                sd = st.get("startDate")
+                if not sd:
+                    continue
+                iso = parse_date_iso(sd)
+                if iso:
+                    try:
+                        dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+                        future_dates.append((dt, iso))
+                    except Exception:
+                        pass
+            if future_dates:
+                future_dates.sort(key=lambda t: t[0])
+                # Pick latest step date (or first future submission deadline)
+                latest_dt, latest_iso = future_dates[-1]
+                if latest_dt < now_utc:
+                    continue
+                deadline_iso = latest_iso
+                deadline_raw = latest_iso[:10]
+
+            prize_val = float(ch.get("prize") or 0)
+            currency = ((ch.get("prizeCurrency") or {}).get("name") or "USD").upper()
+            if currency in ("EUR", "€"):
+                prize_usd = round(prize_val * 1.08, 2)
+                prize_raw = f"€{prize_val:,.0f}" if prize_val > 0 else "See Details"
+            else:
+                prize_usd = prize_val
+                prize_raw = f"${prize_val:,.0f}" if prize_val > 0 else "See Details"
+
+            desc = (ch.get("shortDescription") or f"Open hackathon by {org_name} on TAIKAI.").strip()
+            low = (title + " " + desc).lower()
+            default_cat = "AI Build" if any(k in low for k in ("ai", "agent", "llm", "machine learning", "genai")) else "Crypto"
+
+            items.append(
+                make_item(
+                    source_site="Taikai",
+                    title=title,
+                    url=url,
+                    prize_raw=prize_raw,
+                    prize_usd=prize_usd,
+                    currency="USD" if currency not in ("EUR", "€") else "EUR",
+                    deadline_iso=deadline_iso,
+                    deadline_raw=deadline_raw,
+                    status="open",
+                    organizer=org_name,
+                    description=desc[:320],
+                    tags=[default_cat, "Taikai", "Hackathon"],
+                    default_category=default_cat,
+                    location="Online",
+                )
+            )
+    return items
+
+
+def fetch_ethglobal() -> list[dict[str, Any]]:
+    """Fetch upcoming online/async hackathons from ETHGlobal events page."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+
+    r = requests.get("https://ethglobal.com/events", headers=HTTP_HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+
+    for a in soup.select('a[href^="/events/"]'):
+        href = (a.get("href") or "").strip()
+        if not href or href in seen:
+            continue
+        txt = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+        low = txt.lower()
+        # Keep only Online / Async / Virtual hackathons (skip IRL cities & Pragma conferences)
+        if "conference" in low or "pragma" in low or "irl hackathon" in low:
+            continue
+        if not any(k in low for k in ("online", "async", "virtual")):
+            continue
+
+        # Parse date from text (e.g. "Dec 3rd – Dec 10th, 2026" or "Feb 12 - Feb 28, 2027")
+        m_date = re.search(
+            r"((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:st|nd|rd|th)?,?\s+202[6-9])",
+            txt,
+            re.I,
+        )
+        # Prefer the LAST date match (end date of range)
+        all_dates = re.findall(
+            r"((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:st|nd|rd|th)?,?\s+202[6-9])",
+            txt,
+            re.I,
+        )
+        deadline_iso = None
+        deadline_raw = ""
+        if all_dates:
+            deadline_raw = all_dates[-1]
+            deadline_iso = parse_date_iso(deadline_raw)
+            if deadline_iso:
+                try:
+                    dt = datetime.fromisoformat(deadline_iso.replace("Z", "+00:00"))
+                    if dt < now_utc:
+                        continue
+                except Exception:
+                    pass
+        elif not any(y in txt for y in ("2026", "2027", "2028")):
+            continue
+
+        seen.add(href)
+        # Extract clean title (strip date/trailing labels)
+        title = re.split(
+            r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d",
+            txt,
+            maxsplit=1,
+            flags=re.I,
+        )[0].strip(" -–—·|")
+        if len(title) < 4:
+            title = href.split("/")[-1].replace("-", " ").title()
+        if "ethglobal" not in title.lower():
+            title = f"ETHGlobal {title}"
+
+        default_cat = "AI Build" if any(k in low for k in ("ai", "agent")) else "Crypto"
+        items.append(
+            make_item(
+                source_site="ETHGlobal",
+                title=title,
+                url=f"https://ethglobal.com{href}",
+                prize_raw="$50,000+ (ETHGlobal Pool)",
+                prize_usd=50000.0,
+                currency="USD",
+                deadline_iso=deadline_iso,
+                deadline_raw=deadline_raw,
+                status="open",
+                organizer="ETHGlobal",
+                description=f"Global online hackathon by ETHGlobal ({txt[:180]}).",
+                tags=[default_cat, "ETHGlobal", "Online Hackathon"],
+                default_category=default_cat,
+                location="Online",
+            )
+        )
+    return items
+
+
+def fetch_curious_refuge(max_events: int = 12) -> list[dict[str, Any]]:
+    """Fetch active global AI film/video contests listed on Curious Refuge."""
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+
+    r = requests.get("https://curiousrefuge.com/ai-contests", headers=HTTP_HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+
+    event_links: list[tuple[str, str]] = []
+    for a in soup.select('a[href^="/all-events/"]'):
+        href = (a.get("href") or "").strip()
+        if not href or href in seen_urls:
+            continue
+        txt = a.get_text(" ", strip=True)
+        if not txt or txt.lower().startswith("read more"):
+            continue
+        seen_urls.add(href)
+        event_links.append((txt, f"https://curiousrefuge.com{href}"))
+
+    for title, url in event_links[:max_events]:
+        try:
+            dr = requests.get(url, headers=HTTP_HEADERS, timeout=15)
+            if not dr.ok:
+                continue
+            dsoup = BeautifulSoup(dr.text, "html.parser")
+            h1 = dsoup.select_one("h1")
+            if h1 and len(h1.get_text(" ", strip=True)) > 4:
+                title = h1.get_text(" ", strip=True)
+            else:
+                og_t = dsoup.select_one('meta[property="og:title"]')
+                if og_t and og_t.get("content"):
+                    title = str(og_t.get("content")).split("—")[0].split("|")[0].strip()
+            main = dsoup.select_one("main") or dsoup.body
+            body_text = re.sub(r"\s+", " ", main.get_text(" ", strip=True)) if main else ""
+        except Exception:
+            continue
+
+        # Parse deadline date ("until January 7th, 2027" or event header date)
+        m_until = re.search(
+            r"(?:open until|deadline[:\s]+|closes[:\s]+|ends[:\s]+)"
+            r"([A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,?\s+202[6-9])",
+            body_text,
+            re.I,
+        )
+        m_any = re.search(
+            r"((?:January|February|March|April|May|June|July|August|September|October|November|December)"
+            r"\s+\d{1,2}(?:st|nd|rd|th)?,?\s+202[6-9])",
+            body_text,
+            re.I,
+        )
+        deadline_raw = (m_until.group(1) if m_until else (m_any.group(1) if m_any else "")).strip()
+        deadline_iso = parse_date_iso(deadline_raw) if deadline_raw else None
+        if deadline_iso:
+            try:
+                dt = datetime.fromisoformat(deadline_iso.replace("Z", "+00:00"))
+                if dt < now_utc:
+                    continue
+            except Exception:
+                pass
+        else:
+            continue
+
+        # Parse prize amount if mentioned (e.g. "$50,000", "$10K", "$5,000")
+        prize_usd = 0.0
+        for m_p in re.finditer(r"\$\s*([\d,]+(?:\.\d+)?)\s*([KkMm])?", body_text):
+            try:
+                val = float(m_p.group(1).replace(",", ""))
+                suf = (m_p.group(2) or "").lower()
+                if suf == "k":
+                    val *= 1_000
+                elif suf == "m":
+                    val *= 1_000_000
+                if 100 <= val <= 10_000_000 and val > prize_usd:
+                    prize_usd = val
+            except Exception:
+                pass
+        prize_raw = f"${prize_usd:,.0f}" if prize_usd > 0 else "Cash Prizes & Awards"
+        if prize_usd <= 0 and any(k in body_text.lower() for k in ("cash prize", "prize pool", "awards", "prize")):
+            prize_usd = 1000.0
+
+        # Clean summary snippet
+        snippet = re.sub(r"^Back to All Events\s*", "", body_text)[:280].strip()
+
+        items.append(
+            make_item(
+                source_site="Curious Refuge",
+                title=title,
+                url=url,
+                prize_raw=prize_raw,
+                prize_usd=prize_usd,
+                currency="USD",
+                deadline_iso=deadline_iso,
+                deadline_raw=deadline_raw,
+                status="open",
+                organizer="Curious Refuge",
+                description=snippet or f"Global AI film & video competition listed on Curious Refuge: {title}.",
+                tags=["Video Contest", "AI Film", "Curious Refuge"],
+                default_category="Video Contest",
+                location="Online",
+            )
+        )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -2043,12 +2332,15 @@ def run_all() -> dict[str, Any]:
         ("Superteam Grants", fetch_superteam_grants),
         ("HackList", fetch_hacklist),
         ("Greenroll AI Video", fetch_greenroll),
+        ("Curious Refuge AI Film", fetch_curious_refuge),
         ("SandBase AI Events", fetch_sandbase_events),
         ("Flova AI Contests", fetch_flova_events),
         ("Microsoft Imagine Cup", fetch_microsoft_imaginecup),
         ("CrunchDAO ML/Quant", fetch_crunchdao),
         ("HackerEarth", fetch_hackerearth),
         ("Unstop USD Online", fetch_unstop_usd),
+        ("TAIKAI GraphQL", fetch_taikai),
+        ("ETHGlobal Online", fetch_ethglobal),
         ("Algora / GitHub Bounties", fetch_github_bounties),
         ("DEV.to Challenges", fetch_devto_challenges),
         ("Cantina Security", fetch_cantina),
@@ -2090,16 +2382,6 @@ def run_all() -> dict[str, Any]:
                 ("lablab.ai", lambda: fetch_lablab(context, max_events=20)),
                 ("MLH", lambda: fetch_mlh(context)),
                 ("itch.io Game Jams", lambda: fetch_itch_jams(context)),
-                (
-                    "Taikai",
-                    lambda: fetch_generic_dom(
-                        context,
-                        source_site="Taikai",
-                        url="https://taikai.network/hackathons",
-                        default_category="Crypto",
-                        organizer="Taikai",
-                    ),
-                ),
                 (
                     "Encode Club",
                     lambda: fetch_generic_dom(
