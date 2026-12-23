@@ -1359,6 +1359,251 @@
         line-height: 1;
       }
     }
+
+    /* === Visual Immersion Upgrade (1-5): Dark Mode, Ambient Mesh, Frosted Glass & 60fps Micro-Interactions === */
+    :root {
+      --topbar-glass: rgba(255, 255, 255, 0.78);
+      --nav-glass: rgba(255, 255, 255, 0.86);
+      --mesh-bg:
+        radial-gradient(900px 420px at 8% -4%, rgba(99, 102, 241, 0.11), transparent 62%),
+        radial-gradient(760px 380px at 94% 0%, rgba(16, 185, 129, 0.09), transparent 60%),
+        var(--bg);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-subtle: #1e293b;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.30);
+      --text: #f8fafc;
+      --text-muted: #cbd5e1;
+      --text-soft: #94a3b8;
+
+      --accent: #818cf8;
+      --accent-hover: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.18);
+      --accent-border: #818cf8;
+      --focus: #a5b4fc;
+
+      --emerald: #34d399;
+      --emerald-soft: rgba(16, 185, 129, 0.16);
+      --emerald-border: rgba(52, 211, 153, 0.36);
+
+      --cat-ai-bg: rgba(99, 102, 241, 0.18);
+      --cat-ai-fg: #c7d2fe;
+      --cat-ai-bd: rgba(129, 140, 248, 0.35);
+
+      --cat-video-bg: rgba(236, 72, 153, 0.18);
+      --cat-video-fg: #fbcfe8;
+      --cat-video-bd: rgba(244, 114, 182, 0.35);
+
+      --cat-crypto-bg: rgba(16, 185, 129, 0.18);
+      --cat-crypto-fg: #a7f3d0;
+      --cat-crypto-bd: rgba(52, 211, 153, 0.35);
+
+      --cat-grants-bg: rgba(245, 158, 11, 0.18);
+      --cat-grants-fg: #fde68a;
+      --cat-grants-bd: rgba(251, 191, 36, 0.35);
+
+      --cat-gamedev-bg: rgba(168, 85, 247, 0.18);
+      --cat-gamedev-fg: #e9d5ff;
+      --cat-gamedev-bd: rgba(192, 132, 252, 0.35);
+
+      --cat-bounties-bg: rgba(6, 182, 212, 0.18);
+      --cat-bounties-fg: #a5f3fc;
+      --cat-bounties-bd: rgba(34, 211, 238, 0.35);
+
+      --cat-security-bg: rgba(244, 63, 94, 0.18);
+      --cat-security-fg: #fecdd3;
+      --cat-security-bd: rgba(251, 113, 133, 0.35);
+
+      --cat-writing-bg: rgba(20, 184, 166, 0.18);
+      --cat-writing-fg: #99f6e4;
+      --cat-writing-bd: rgba(45, 212, 191, 0.35);
+
+      --new-bg: rgba(245, 158, 11, 0.22);
+      --new-fg: #fde68a;
+      --new-bd: rgba(251, 191, 36, 0.42);
+
+      --urgent-bg: rgba(244, 63, 94, 0.18);
+      --urgent-fg: #fda4af;
+      --soon-bg: rgba(245, 158, 11, 0.18);
+      --soon-fg: #fcd34d;
+      --safe-bg: rgba(34, 197, 94, 0.18);
+      --safe-fg: #86efac;
+
+      --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.32);
+      --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.48);
+      --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.68);
+      --topbar-glass: rgba(15, 23, 42, 0.78);
+      --nav-glass: rgba(15, 23, 42, 0.88);
+      --mesh-bg:
+        radial-gradient(960px 460px at 10% -6%, rgba(99, 102, 241, 0.20), transparent 60%),
+        radial-gradient(820px 420px at 92% 0%, rgba(16, 185, 129, 0.14), transparent 58%),
+        var(--bg);
+    }
+
+    body {
+      background: var(--mesh-bg);
+      transition: background-color 0.25s ease, color 0.2s ease;
+    }
+
+    .topbar {
+      background: var(--topbar-glass);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+    }
+
+    .mobile-bottom-nav {
+      background: var(--nav-glass);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+    }
+
+    [data-theme="dark"] .new-alert-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14) 0%, rgba(99, 102, 241, 0.16) 100%);
+      border-color: rgba(251, 191, 36, 0.35);
+    }
+    [data-theme="dark"] .new-alert-text strong { color: #fde68a; }
+    [data-theme="dark"] .badge-prize-type { background: rgba(14, 165, 233, 0.16); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.35); }
+    [data-theme="dark"] .badge-match-high { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.38); }
+    [data-theme="dark"] .badge-match-mid { background: rgba(99, 102, 241, 0.18); color: #c7d2fe; border-color: rgba(129, 140, 248, 0.38); }
+    [data-theme="dark"] .badge-diff-easy { background: rgba(34, 197, 94, 0.16); color: #86efac; border-color: rgba(74, 222, 128, 0.35); }
+    [data-theme="dark"] .badge-diff-medium { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border-color: rgba(251, 191, 36, 0.35); }
+    [data-theme="dark"] .badge-diff-hard { background: rgba(244, 63, 94, 0.16); color: #fda4af; border-color: rgba(251, 113, 133, 0.35); }
+    [data-theme="dark"] .btn-outline-x { background: #f8fafc; color: #0f172a; border-color: #f8fafc; }
+    [data-theme="dark"] .btn-outline-x:hover { background: #e2e8f0; }
+    [data-theme="dark"] .search-input,
+    [data-theme="dark"] .sort-select,
+    [data-theme="dark"] .token-input {
+      background: var(--surface-subtle);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .theme-toggle-btn {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border-radius: 10px;
+      font-size: 1rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    /* Card top accent stripe & cleaner visual hierarchy */
+    .card {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--card-accent, var(--accent));
+      opacity: 0.85;
+      transition: opacity 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--card-accent, var(--accent-border));
+    }
+    .card:hover::before { opacity: 1; }
+    .card[data-tone="ai"] { --card-accent: #6366f1; }
+    .card[data-tone="video"] { --card-accent: #ec4899; }
+    .card[data-tone="crypto"] { --card-accent: #10b981; }
+    .card[data-tone="grants"] { --card-accent: #f59e0b; }
+    .card[data-tone="gamedev"] { --card-accent: #a855f7; }
+    .card[data-tone="bounties"] { --card-accent: #06b6d4; }
+    .card[data-tone="security"] { --card-accent: #f43f5e; }
+    .card[data-tone="writing"] { --card-accent: #14b8a6; }
+
+    .card-sub-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: -3px;
+    }
+    .card-sub-pills .badge {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+    }
+
+    /* Interactive Spotlight Carousel controls */
+    .spotlight-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .spotlight-nav-btn {
+      appearance: none;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+    .spotlight-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.28);
+      transform: scale(1.06);
+    }
+    .spotlight-counter {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.84);
+      min-width: 28px;
+      text-align: center;
+    }
+
+    /* Native 60fps Modal / Sheet Transitions */
+    dialog.drawer,
+    dialog.update-modal {
+      opacity: 0;
+      transform: translateY(14px) scale(0.98);
+      transition:
+        opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+        overlay 0.24s allow-discrete,
+        display 0.24s allow-discrete;
+    }
+    dialog.drawer[open],
+    dialog.update-modal[open] {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    @starting-style {
+      dialog.drawer[open],
+      dialog.update-modal[open] {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+      }
+    }
+    dialog::backdrop {
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: opacity 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1374,6 +1619,9 @@
       </div>
       <div class="header-actions">
         <span class="updated-pill" id="updated-at">Memuat data...</span>
+        <button type="button" id="theme-toggle-btn" class="btn-outline-neutral theme-toggle-btn" title="Ganti tema Light / Dark" aria-label="Ganti tema Light atau Dark">
+          &#9790;
+        </button>
         <button type="button" id="open-update-btn" class="btn-outline-theme" title="Trigger update data lomba baru">
           &#8635; Update Data
         </button>
@@ -1411,7 +1659,14 @@
         </div>
         <div class="spotlight-bottom">
           <div class="spotlight-prize tabular" id="spotlight-prize">$0</div>
-          <button type="button" class="btn-spotlight" id="spotlight-open-btn">Lihat Detail</button>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div class="spotlight-nav" id="spotlight-nav" aria-label="Navigasi sorotan">
+              <button type="button" class="spotlight-nav-btn" id="spotlight-prev" aria-label="Sorotan sebelumnya">&#8249;</button>
+              <span class="spotlight-counter tabular" id="spotlight-counter">1/1</span>
+              <button type="button" class="spotlight-nav-btn" id="spotlight-next" aria-label="Sorotan berikutnya">&#8250;</button>
+            </div>
+            <button type="button" class="btn-spotlight" id="spotlight-open-btn">Lihat Detail</button>
+          </div>
         </div>
       </article>
 
@@ -1731,11 +1986,39 @@
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch (_) {}
       }
 
+      const THEME_KEY = "prize_radar_theme_v1";
+      const elThemeToggle = document.getElementById("theme-toggle-btn");
+
+      function applyTheme(theme) {
+        const t = theme === "dark" ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+        if (elThemeToggle) {
+          elThemeToggle.innerHTML = t === "dark" ? "&#9728;" : "&#9790;";
+          elThemeToggle.title = t === "dark" ? "Ganti ke Light Mode" : "Ganti ke Dark Mode";
+          elThemeToggle.setAttribute("aria-pressed", String(t === "dark"));
+        }
+      }
+
+      (function initTheme() {
+        let saved = null;
+        try { saved = localStorage.getItem(THEME_KEY); } catch (_) {}
+        const preferred = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        applyTheme(preferred);
+      })();
+
+      elThemeToggle?.addEventListener("click", () => {
+        const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        applyTheme(next);
+        try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
+      });
+
       const state = {
         items: [],
         itemsById: new Map(),
         stats: {},
         spotlightId: null,
+        spotlightList: [],
+        spotlightIdx: 0,
         category: "All",
         onlyNew: false,
         onlyTarget: false,
@@ -1798,6 +2081,17 @@
         if (cat === "Security") return "badge-security";
         if (cat === "Writing") return "badge-writing";
         return "badge-ai";
+      }
+
+      function catTone(cat) {
+        if (cat === "Video Contest") return "video";
+        if (cat === "Crypto") return "crypto";
+        if (cat === "Grants") return "grants";
+        if (cat === "Game Dev") return "gamedev";
+        if (cat === "Dev Bounties") return "bounties";
+        if (cat === "Security") return "security";
+        if (cat === "Writing") return "writing";
+        return "ai";
       }
 
       function parseDeadlineMs(isoStr) {
@@ -1873,6 +2167,7 @@
         const card = document.createElement("article");
         card.className = "card";
         card.dataset.id = item.id;
+        card.dataset.tone = catTone(item.category);
         card.tabIndex = 0;
 
         const cd = formatCountdown(item.deadline_iso);
@@ -1885,6 +2180,9 @@
         const xBtn = item.x_url
           ? `<a class="btn-outline-neutral" href="${escapeHtml(item.x_url)}" target="_blank" rel="noopener noreferrer">Post X</a>`
           : "";
+        const subPillsHtml = (diff || pType)
+          ? `<div class="card-sub-pills">${difficultyBadgeHtml(diff)}${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}</div>`
+          : "";
 
         card.innerHTML = `
           <div class="card-top">
@@ -1892,8 +2190,6 @@
               ${item.is_new ? '<span class="badge badge-new">NEW</span>' : ""}
               <span class="badge ${catClass(item.category)}">${escapeHtml(item.category)}</span>
               ${matchBadgeHtml(item.match_score)}
-              ${difficultyBadgeHtml(diff)}
-              ${pType ? `<span class="badge badge-prize-type">${escapeHtml(pType)}</span>` : ""}
               <span class="personal-slot">${statusBadgeHtml(uStatus)}</span>
             </div>
             <button type="button" class="bookmark-btn" aria-pressed="${isTarget}" title="Tandai sebagai Target">
@@ -1901,6 +2197,7 @@
             </button>
           </div>
           <h2 class="card-title">${escapeHtml(item.title)}</h2>
+          ${subPillsHtml}
           <div class="card-meta-row">
             <div class="card-org">${escapeHtml(item.organizer || item.platform)} &middot; ${escapeHtml(srcLabel)}</div>
             <div class="prize-tag tabular">${escapeHtml(item.prize_display || formatUSD(item.prize_usd))}</div>
@@ -1968,6 +2265,28 @@
         return tr;
       }
 
+      function showSpotlightAt(idx) {
+        const list = state.spotlightList || [];
+        const navEl = document.getElementById("spotlight-nav");
+        const counterEl = document.getElementById("spotlight-counter");
+        if (!list.length) {
+          state.spotlightId = null;
+          if (navEl) navEl.style.display = "none";
+          return;
+        }
+        const safeIdx = ((idx % list.length) + list.length) % list.length;
+        state.spotlightIdx = safeIdx;
+        const pick = list[safeIdx];
+        state.spotlightId = pick.id;
+        const cd = formatCountdown(pick.deadline_iso);
+        document.getElementById("spotlight-title").textContent = pick.title;
+        document.getElementById("spotlight-org").textContent = `${pick.organizer || pick.platform} · ${pick.category}`;
+        document.getElementById("spotlight-prize").textContent = pick.prize_display || formatUSD(pick.prize_usd);
+        document.getElementById("spotlight-cd").textContent = cd.text;
+        if (counterEl) counterEl.textContent = `${safeIdx + 1}/${list.length}`;
+        if (navEl) navEl.style.display = list.length > 1 ? "inline-flex" : "none";
+      }
+
       function renderSpotlight() {
         const now = Date.now();
         const soonCandidates = state.items.filter((it) => {
@@ -1975,22 +2294,18 @@
           const ms = parseDeadlineMs(it.deadline_iso);
           return ms !== null && ms > now && (ms - now) <= 10 * 86400000;
         });
-        let pick = null;
+        let pool = [];
         if (soonCandidates.length) {
           soonCandidates.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
-          pick = soonCandidates[0];
+          pool = soonCandidates.slice(0, 5);
         } else {
           const allActive = state.items.filter((it) => state.userStatus[it.id] !== "Hide");
           allActive.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
-          pick = allActive[0];
+          pool = allActive.slice(0, 5);
         }
-        if (!pick) return;
-        state.spotlightId = pick.id;
-        const cd = formatCountdown(pick.deadline_iso);
-        document.getElementById("spotlight-title").textContent = pick.title;
-        document.getElementById("spotlight-org").textContent = `${pick.organizer || pick.platform} · ${pick.category}`;
-        document.getElementById("spotlight-prize").textContent = pick.prize_display || formatUSD(pick.prize_usd);
-        document.getElementById("spotlight-cd").textContent = cd.text;
+        state.spotlightList = pool;
+        state.spotlightIdx = 0;
+        showSpotlightAt(0);
       }
 
       function renderListItems(elId, arr, fallbackText) {
@@ -2341,6 +2656,26 @@
         elStatus.textContent = `Menampilkan ${visible.length} lomba dengan total hadiah ${formatUSD(visiblePrize)}.`;
       }
 
+      function animateStat(el, targetVal, formatter) {
+        if (!el) return;
+        const target = Number(targetVal) || 0;
+        const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduced || target <= 0) {
+          el.textContent = formatter(target);
+          return;
+        }
+        const duration = 420;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = formatter(target * eased);
+          if (p < 1) requestAnimationFrame(step);
+          else el.textContent = formatter(target);
+        }
+        requestAnimationFrame(step);
+      }
+
       function hydrate(payload) {
         state.items = Array.isArray(payload.items) ? payload.items : [];
         state.itemsById = new Map(state.items.map((it) => [it.id, it]));
@@ -2364,9 +2699,9 @@
         const newCount = state.items.filter((x) => x.is_new).length;
         const totalPrize = state.items.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
 
-        elTotal.textContent = totalActive.toLocaleString("id-ID");
-        elNew.textContent = newCount.toLocaleString("id-ID");
-        elPrize.textContent = formatUSD(totalPrize);
+        animateStat(elTotal, totalActive, (v) => Math.round(v).toLocaleString("id-ID"));
+        animateStat(elNew, newCount, (v) => Math.round(v).toLocaleString("id-ID"));
+        animateStat(elPrize, totalPrize, (v) => formatUSD(v));
 
         document.getElementById("cnt-all").textContent = totalActive;
         document.getElementById("cnt-ai").textContent = state.items.filter((x) => x.category === "AI Build").length;
@@ -2442,11 +2777,31 @@
         });
       }
 
-      // Spotlight click
-      document.getElementById("spotlight-card").addEventListener("click", () => {
+      // Spotlight click & carousel navigation
+      document.getElementById("spotlight-prev")?.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        showSpotlightAt(state.spotlightIdx - 1);
+      });
+      document.getElementById("spotlight-next")?.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        showSpotlightAt(state.spotlightIdx + 1);
+      });
+      document.getElementById("spotlight-card").addEventListener("click", (ev) => {
+        if (ev.target.closest("#spotlight-nav")) return;
         if (state.spotlightId) openDrawer(state.spotlightId);
       });
       document.getElementById("spotlight-card").addEventListener("keydown", (ev) => {
+        if (ev.target !== ev.currentTarget) return;
+        if (ev.key === "ArrowLeft") {
+          ev.preventDefault();
+          showSpotlightAt(state.spotlightIdx - 1);
+          return;
+        }
+        if (ev.key === "ArrowRight") {
+          ev.preventDefault();
+          showSpotlightAt(state.spotlightIdx + 1);
+          return;
+        }
         if ((ev.key === "Enter" || ev.key === " ") && state.spotlightId) {
           ev.preventDefault();
           openDrawer(state.spotlightId);
