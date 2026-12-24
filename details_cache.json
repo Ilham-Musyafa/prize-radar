@@ -7293,7 +7293,18 @@
     "detail_status": "complete",
     "resolved_url": "https://scbc-hackathon.devfolio.co/prizes",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:40.552374+00:00"
+    "enriched_at": "2026-12-17T01:16:40.552374+00:00",
+    "required_tools": [
+      "Solana"
+    ],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Devfolio"
+    ]
   },
   "12dc340c2b6a75": {
     "summary": "FutureForge Hackathon 2026 - Devfolio adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Devfolio (via Devfolio) dengan total hadiah $5,300 (Cash). Fokus utama tantangan ini meliputi: \"FutureForge Hackathon 2026 $5,300 Prizes $5,300 (Open): Winner Filters Filters FutureForge Hackathon 2026 $5,300\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -8061,7 +8072,16 @@
     "detail_status": "partial",
     "resolved_url": "https://globalgamejam.org/2026",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:38.784531+00:00"
+    "enriched_at": "2026-12-17T18:06:38.784531+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "globalgamejam.org"
+    ]
   },
   "b87acd9daa386e": {
     "summary": "Game jam - EdenSpark - Open Source AI-assisted platform for ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh edenspark.io (via edenspark.io) dengan total hadiah $250,000 (Cash). Fokus utama tantangan ini meliputi: \"Unleash your creativity and bring your game ideas to life with our help\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -8084,7 +8104,16 @@
     "detail_status": "complete",
     "resolved_url": "https://edenspark.io/en/gamejam",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:39.798704+00:00"
+    "enriched_at": "2026-12-17T18:06:39.798704+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "edenspark.io"
+    ]
   },
   "f6561ff0ea9cc5": {
     "summary": "AI Red Teaming Market worth $1.92 billion by 2031 - Exclusive Report by MarketsandMarkets™ adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh PR Newswire (via Google News (PR Newswire)) dengan total hadiah $2 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -11004,7 +11033,18 @@
     "detail_status": "complete",
     "resolved_url": "https://aifilmcontests.com/topics/santa-auditions-magnific-kling-2026",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T21:47:23.219590+00:00"
+    "enriched_at": "2026-12-22T21:47:23.219590+00:00",
+    "required_tools": [
+      "Kling AI"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "aifilmcontests.com"
+    ]
   },
   "b8468a350038db": {
     "summary": "Telegraph Season II Hackathon: Part 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Telegraph Protocol (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Part 2 of Telegraph's $10,000 Season II hackathon, with $3,000 in remaining prizes across 18 missions and eight awards. Telegraph is a network that turns intelligence int\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -11649,5 +11689,343 @@
     "resolved_url": "https://skills.github.com/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-24T00:53:28.017845+00:00"
+  },
+  "37e8560c48027b": {
+    "summary": "Neighborhood Hacks: Accessibility Challenge 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Neighborhood Hacks (via Devpost) dengan total hadiah $2,560 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,560 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 19 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 15 - 19, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Neighborhood Hacks"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://neighborhood-hacks-access-27.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:06.418006+00:00"
+  },
+  "6a19ccbc2a0838": {
+    "summary": "Higgsfield Active 13d 16h left $50,000 Arena Zero View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $1,000,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"The ultimate AI-powered camera control for creators by creators\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Results announced Jan 16",
+      "Submissions close Jan 6"
+    ],
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://higgsfield.ai/contests/arena-zero",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:07.134724+00:00"
+  },
+  "edbb97bac832bf": {
+    "summary": "Free Oracle 2027 New Certifications — oracle-mosc adalah kompetisi internasional yang diselenggarakan oleh Oracle University (via Oracle University) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Jul 31, 2026 · Oracle University just released their 2026 free certification lineup, focusing heavily on Agentic AI and Cloud Infrastructure.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Oracle Cloud (OCI)"
+    ],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "Oracle University"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://community.oracle.com/mosc/discussion/4600350/free-oracle-2027-new-certifications",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:07.232409+00:00"
+  },
+  "61f77aa5a8333d": {
+    "summary": "AWS Free Training 2027: Skill Builder Courses and Badges adalah kompetisi internasional yang diselenggarakan oleh masaischool.com (via masaischool.com) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"What AWS Skill Builder gives free in 2027: courses, Credly badges at 80%, AWS Educate, Free Tier credits, and what the 100 USD exam adds. Read 19 Dec 2026.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "AWS / Bedrock"
+    ],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "masaischool.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.masaischool.com/resources/aws-skill-builder-free-training-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:07.935726+00:00"
+  },
+  "5a4fef52e9d803": {
+    "summary": "Eazo AI 2026 Global Hackathon: Silicon Valley | $300K Prize ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Have an app idea? Build it this weekend🥳 On May 23 & 24 2026, creators around the world will come together to turn everyday ideas into real, live apps. Not…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/frw43jmv",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:08.319656+00:00"
+  },
+  "1a669cb4aeeca3": {
+    "summary": "Global Innovation Challenge 2026 - Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $1,500 (Cash). Fokus utama tantangan ini meliputi: \"About The Global Innovation Challenge 2026 The Global Innovation Challenge 2026 is a virtual business, entrepreneurship and social impact competition for high…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Format tim (team of 2–3) — cek detail aturan anggota di halaman resmi.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/globalinnovationchallenge",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:08.577021+00:00"
+  },
+  "f98a21166129b5": {
+    "summary": "AI Film Festivals and Competitions in 2026: How to Enter adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh studiolist.co (via studiolist.co) dengan total hadiah $1,000,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A directory of AI film festivals, competitions, and awards in 2026, from the $1M Google Gemini prize to micro-short contests, with deadlines and how to enter.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Grand Prize: $150,000 Total Pool: $500,000",
+      "$2,500 each + 3-year CapCut Pro + direct entry to WAiFF Cannes Requirements:",
+      "Total Prize Pool: $135,000+ across categories Categories: Film, Gaming, Design"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield, Runway."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini API",
+      "Runway",
+      "Higgsfield"
+    ],
+    "sponsors": [
+      "studiolist.co"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://studiolist.co/guides/ai-film-festivals-competitions-2026/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:08.779822+00:00"
+  },
+  "09994254c9d5de": {
+    "summary": "Hodi launches African Cloud Certified, offering free certification to 300 African cloud professionals adalah kompetisi internasional yang diselenggarakan oleh Techpoint Africa (via Google News (Techpoint Africa)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "Techpoint Africa"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUVVwN3VPdDlyNkt4MFRwRHVSeVhxRHB5dDlHSjRndHppUVhiSTVxSnFUQWhKVWFGajJFZ2hHeGpaMEpWLUVsem1yVHB0Z3U2eVI5QkFJdEpVaUttRVhyNjRSUlJTbGVEd0NUSFRKZFdYT014VmJlRVUzN0lYMEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:08.939283+00:00"
+  },
+  "ca2a537dd6c0b2": {
+    "summary": "Oracle Offers Free Training and Certification Program as Demand for Cloud and AI Accelerates adalah kompetisi internasional yang diselenggarakan oleh HPCwire (via Google News (HPCwire)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Oracle Cloud (OCI)"
+    ],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "HPCwire"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVHBuX2s5cVlfZlV3NHBFSGdUNFl0a3JjUzd0eE5oY3lwdXlscEtvYmtCRy0xakVhTHphSGFtQVJCRU1nQzYyMzYxdXBmdGpROWhNZHFxenVaMkJTaHhBMnhhVmt3SHItTWs3akE1ajhvT0hsUlA2Tkx5TWEzSmZhYWhRbjNqeS10M21GeGdtcFdNVjRUOGNVLUhtT0JlWmM2OUQzTENyMjFyMl9rRjFoQktlNERoY0NRY0w4dkdYUjdDY3BoRmZKckE2bk8wYmdaMWJGNkl3b0tUZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:09.084005+00:00"
+  },
+  "8adcb9243fd822": {
+    "summary": "Celebrating 30 Years of MySQL: Free Training & Certification Results adalah kompetisi internasional yang diselenggarakan oleh Oracle Blogs (via Google News (Oracle Blogs)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Oracle Cloud (OCI)"
+    ],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "Oracle Blogs"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2YzV0d6R1QxMS0zSnZaZ1Q1bk9fc2RKbFlXTHhYaHJ4WHRmMXRrWEZHeW9aX19BR3o0aHlTWmlaUGhHQUluenk4TU5UejRvX25HeXNLbWhvNm5WU2NoS2Fva3IzVEdOSzRBRXUyOHgzMzl0cW1xbnAwOVNGRXktTUZWVWZUOGlnOFVBNlEyVTZVRDdIRUVwS1k1S2s?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T05:18:09.238173+00:00"
   }
 }
