@@ -3366,14 +3366,46 @@
 
       document.getElementById("reload-data-btn").addEventListener("click", async () => {
         showUpdateMsg("Mengambil data.json terbaru...", "info");
+        const ts = Date.now();
+        const candidates = [];
+        if (window.location.protocol !== "file:") {
+          candidates.push({ label: "server lokal", url: `./data.json?t=${ts}` });
+        }
+        candidates.push(
+          { label: "GitHub Raw", url: `https://raw.githubusercontent.com/${GH_REPO}/main/data.json?t=${ts}` },
+          { label: "GitHub Pages", url: `https://ilham-musyafa.github.io/prize-radar/data.json?t=${ts}` }
+        );
+
+        let fresh = null;
+        let usedSource = "";
+        let lastErr = "";
+
+        for (const cand of candidates) {
+          try {
+            const resp = await fetch(cand.url, { cache: "no-store" });
+            if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+            fresh = await resp.json();
+            usedSource = cand.label;
+            break;
+          } catch (err) {
+            lastErr = `${cand.label}: ${err && err.message ? err.message : err}`;
+          }
+        }
+
+        if (!fresh) {
+          showUpdateMsg(`Gagal memuat data terbaru (${lastErr || "cek koneksi internet"}).`, "error");
+          return;
+        }
+
         try {
-          const resp = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
-          if (!resp.ok) throw new Error("HTTP " + resp.status);
-          const fresh = await resp.json();
           hydrate(fresh);
-          showUpdateMsg(`Berhasil memuat ulang! Total ${(fresh.items || []).length} lomba aktif.`, "success");
+          showUpdateMsg(
+            `Berhasil memuat ulang dari ${usedSource}! Total ${(fresh.items || []).length} lomba aktif.`,
+            "success"
+          );
         } catch (err) {
-          showUpdateMsg("Gagal memuat via fetch (normal jika dibuka via file:// lokal — silakan refresh halaman).", "error");
+          console.error("hydrate error:", err);
+          showUpdateMsg(`Data berhasil diunduh, tapi gagal merender tampilan: ${err && err.message ? err.message : err}`, "error");
         }
       });
 
