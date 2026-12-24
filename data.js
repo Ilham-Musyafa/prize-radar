@@ -1,7 +1,7 @@
 window.PRIZE_RADAR_DATA = {
   "generated_at": "2026-12-23T21:42:48.166132+00:00",
   "stats": {
-    "total_active": 159,
+    "total_active": 170,
     "new_count": 5,
     "total_prize_usd": 28867783.0,
     "by_category": {
@@ -12,7 +12,8 @@ window.PRIZE_RADAR_DATA = {
       "Game Dev": 12,
       "Dev Bounties": 6,
       "Security": 2,
-      "Writing": 5
+      "Writing": 5,
+      "Free Training": 11
     },
     "raw_web_count": 263,
     "raw_search_count": 1,
@@ -22,9 +23,9 @@ window.PRIZE_RADAR_DATA = {
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 9,
-    "enriched_count": 159,
+    "enriched_count": 170,
     "by_difficulty": {
-      "Easy": 39,
+      "Easy": 50,
       "Medium": 98,
       "Hard": 22
     }
@@ -543,7 +544,7 @@ window.PRIZE_RADAR_DATA = {
           "Perceive"
         ]
       },
-      "match_score": 78,
+      "match_score": 68,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -606,7 +607,7 @@ window.PRIZE_RADAR_DATA = {
           "CiV"
         ]
       },
-      "match_score": 78,
+      "match_score": 68,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -670,7 +671,7 @@ window.PRIZE_RADAR_DATA = {
           "GenHacks"
         ]
       },
-      "match_score": 82,
+      "match_score": 72,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -734,7 +735,7 @@ window.PRIZE_RADAR_DATA = {
           "BuildX"
         ]
       },
-      "match_score": 66,
+      "match_score": 56,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1851,7 +1852,7 @@ window.PRIZE_RADAR_DATA = {
           "American-Made Program"
         ]
       },
-      "match_score": 100,
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1914,7 +1915,7 @@ window.PRIZE_RADAR_DATA = {
           "Hyperlattice"
         ]
       },
-      "match_score": 89,
+      "match_score": 80,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6123,7 +6124,7 @@ window.PRIZE_RADAR_DATA = {
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6187,7 +6188,7 @@ window.PRIZE_RADAR_DATA = {
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6250,7 +6251,7 @@ window.PRIZE_RADAR_DATA = {
           "BU Spark!"
         ]
       },
-      "match_score": 76,
+      "match_score": 80,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6313,7 +6314,7 @@ window.PRIZE_RADAR_DATA = {
           "Software Engineering Club"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -10245,6 +10246,735 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 80,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "d8522d07870045",
+      "title": "AMD Developer Cloud & ROCm AI Developer Program",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free GPU Credits & Training",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+      "canonical_url": "amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+      "organizer": "AMD",
+      "platform": "AMD Developer",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Program global gratis dari AMD Developer: akses AMD Instinct GPU cloud credits, workshop ROCm/AI, dan materi training developer resmi.",
+      "tags": [
+        "Free Training",
+        "AMD",
+        "GPU Credits",
+        "ROCm"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "AMD Developer Cloud & ROCm AI Developer Program adalah kompetisi internasional yang diselenggarakan oleh AMD (via AMD Developer) dengan total hadiah Free GPU Credits & Training (Credits/Grants). Fokus utama tantangan ini meliputi: \"Test Drive AMD Instinct GPUs Instantly\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free GPU Credits & Training (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "GitHub",
+          "AMD ROCm / Instinct"
+        ],
+        "allowed_tools": [
+          "Docker",
+          "Python"
+        ],
+        "sponsors": [
+          "AMD"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:23.984191+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "331176a11887a0",
+      "title": "AWS Skill Builder — Free Cloud & Generative AI Training + Exam Prep",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Courses & Cert Prep",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://aws.amazon.com/training/digital/",
+      "canonical_url": "aws.amazon.com/training/digital",
+      "organizer": "AWS",
+      "platform": "AWS Training",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "600+ kursus digital gratis resmi AWS (Cloud, Generative AI, Bedrock, Serverless), AWS Cloud Quest, dan persiapan sertifikasi global.",
+      "tags": [
+        "Free Training",
+        "AWS",
+        "Cloud",
+        "AI"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "AWS Skill Builder — Free Cloud & Generative AI Training + Exam Prep adalah kompetisi internasional yang diselenggarakan oleh AWS (via AWS Training) dengan total hadiah Free Courses & Cert Prep (Credits/Grants). Fokus utama tantangan ini meliputi: \"Learn AWS online with digital training by AWS experts. Over 500 free digital courses are available on AWS Skill Builder.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Courses & Cert Prep (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "AWS / Bedrock"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "AWS"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://aws.amazon.com/training/digital/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:24.322406+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "3d0352770208d5",
+      "title": "AWS Educate — Free Self-Paced Cloud & AI Labs + Digital Badges",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Labs & Badges",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://aws.amazon.com/education/awseducate/",
+      "canonical_url": "aws.amazon.com/education/awseducate",
+      "organizer": "AWS",
+      "platform": "AWS Educate",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Pelatihan cloud & AI gratis terbuka global tanpa kartu kredit, dilengkapi hands-on labs dan digital badge resmi dari Amazon Web Services.",
+      "tags": [
+        "Free Training",
+        "AWS",
+        "Hands-On Labs"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "AWS Educate — Free Self-Paced Cloud & AI Labs + Digital Badges adalah kompetisi internasional yang diselenggarakan oleh AWS (via AWS Educate) dengan total hadiah Free Labs & Badges (Credits/Grants). Fokus utama tantangan ini meliputi: \"AWS Educate provides students and educators with no-cost access to cloud computing skills training developed by AWS experts, plus career pathways for students.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Labs & Badges (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "AWS / Bedrock"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "AWS"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://aws.amazon.com/education/awseducate/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:24.611017+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "7d4cf87ce16bc4",
+      "title": "Google Cloud Skills Boost & Cloud Arcade (Free Labs, Badges & Swag)",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Labs, Badges & Perks",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://www.cloudskillsboost.google/",
+      "canonical_url": "cloudskillsboost.google",
+      "organizer": "Google Cloud",
+      "platform": "Google Cloud",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Program pelatihan resmi Google Cloud & Gemini/Vertex AI gratis (termasuk Cloud Arcade & Study Jams) dengan skill badges dan poin hadiah/perks.",
+      "tags": [
+        "Free Training",
+        "Google Cloud",
+        "Gemini",
+        "Vertex AI"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Google Cloud Skills Boost & Cloud Arcade (Free Labs, Badges & Swag) adalah kompetisi internasional yang diselenggarakan oleh Google Cloud (via Google Cloud) dengan total hadiah Free Labs, Badges & Perks (Credits/Grants). Fokus utama tantangan ini meliputi: \"Program pelatihan resmi Google Cloud & Gemini/Vertex AI gratis (termasuk Cloud Arcade & Study Jams) dengan skill badges dan poin hadiah/perks.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Labs, Badges & Perks (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "Google Cloud"
+        ],
+        "allowed_tools": [
+          "Gemini API",
+          "Vertex AI"
+        ],
+        "sponsors": [
+          "Google Cloud"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.cloudskillsboost.google/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:24.802761+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "a013868deb1b64",
+      "title": "Microsoft Learn — Free Azure, AI Skills & Applied Skills Credentials",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Credentials & Challenges",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://learn.microsoft.com/en-us/training/",
+      "canonical_url": "learn.microsoft.com/en-us/training",
+      "organizer": "Microsoft",
+      "platform": "Microsoft Learn",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Jalur belajar gratis resmi Microsoft Learn (Azure AI, Copilot, GitHub, Python) plus kredensial Applied Skills gratis & Cloud Skills Challenge berkala.",
+      "tags": [
+        "Free Training",
+        "Microsoft Azure",
+        "AI",
+        "Cert"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Microsoft Learn — Free Azure, AI Skills & Applied Skills Credentials adalah kompetisi internasional yang diselenggarakan oleh Microsoft (via Microsoft Learn) dengan total hadiah Free Credentials & Challenges (Credits/Grants). Fokus utama tantangan ini meliputi: \"Develop practical skills through interactive modules and paths or register to learn from an instructor. Master core concepts at your speed and on your schedule.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Credentials & Challenges (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "Microsoft Azure"
+        ],
+        "allowed_tools": [
+          "Python",
+          "GitHub"
+        ],
+        "sponsors": [
+          "Microsoft"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://learn.microsoft.com/en-us/training/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:25.010001+00:00"
+      },
+      "match_score": 36,
+      "is_student_only": true,
+      "is_online_global": true
+    },
+    {
+      "id": "b5ffb0610003f5",
+      "title": "NVIDIA Deep Learning Institute (DLI) — Free Self-Paced AI & GPU Courses",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free AI Courses & Certs",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://www.nvidia.com/en-us/training/self-paced-courses/",
+      "canonical_url": "nvidia.com/en-us/training/self-paced-courses",
+      "organizer": "NVIDIA",
+      "platform": "NVIDIA DLI",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Kursus self-paced gratis dari NVIDIA DLI mencakup Generative AI, LLM, RAG, CUDA, dan Robotics beserta sertifikat kompetensi resmi.",
+      "tags": [
+        "Free Training",
+        "NVIDIA",
+        "LLM",
+        "CUDA"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "NVIDIA Deep Learning Institute (DLI) — Free Self-Paced AI & GPU Courses adalah kompetisi internasional yang diselenggarakan oleh NVIDIA (via NVIDIA DLI) dengan total hadiah Free AI Courses & Certs (Credits/Grants). Fokus utama tantangan ini meliputi: \"Whether you’re an individual looking for self-paced training or an organization wanting to bring new skills to your workforce, training from NVIDIA can help.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free AI Courses & Certs (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "NVIDIA"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "NVIDIA"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.nvidia.com/en-us/training/self-paced-courses/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:25.440785+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "b5597c357a1086",
+      "title": "Hugging Face Learn — Free LLM, AI Agents, MCP & Diffusion Courses",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Courses + Official Cert",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://huggingface.co/learn",
+      "canonical_url": "huggingface.co/learn",
+      "organizer": "Hugging Face",
+      "platform": "Hugging Face",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Kursus open-source gratis berstandar industri (LLM Course, AI Agents Course, MCP Course, Deep RL, Diffusion) dengan sertifikat resmi Hugging Face.",
+      "tags": [
+        "Free Training",
+        "Hugging Face",
+        "AI Agents",
+        "MCP"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Hugging Face Learn — Free LLM, AI Agents, MCP & Diffusion Courses adalah kompetisi internasional yang diselenggarakan oleh Hugging Face (via Hugging Face) dengan total hadiah Free Courses + Official Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"We’re on a journey to advance and democratize artificial intelligence through open source and open science.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Courses + Official Cert (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "Hugging Face",
+          "MCP"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "Hugging Face"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://huggingface.co/learn",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:25.588400+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "0f113bade03556",
+      "title": "Oracle University — Free OCI & Generative AI Training / Cert Programs",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Training & Cert Promos",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://education.oracle.com/learning-explorer",
+      "canonical_url": "education.oracle.com/learning-explorer",
+      "organizer": "Oracle",
+      "platform": "Oracle University",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Pelatihan gratis Oracle Cloud Infrastructure (OCI), Generative AI, dan Database — sering membuka program Race to Certification dengan voucher ujian gratis.",
+      "tags": [
+        "Free Training",
+        "Oracle",
+        "Cloud",
+        "Cert"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Oracle University — Free OCI & Generative AI Training / Cert Programs adalah kompetisi internasional yang diselenggarakan oleh Oracle (via Oracle University) dengan total hadiah Free Training & Cert Promos (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build skills and earn certifications across the Oracle ecosystem\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Training & Cert Promos (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "Oracle Cloud (OCI)"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "Oracle"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.oracle.com/education/training/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:26.154001+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "e1df65129490c5",
+      "title": "DeepLearning.AI — Free Short Courses (Agents, RAG, Fine-Tuning & AI Coding)",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Short Courses",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://www.deeplearning.ai/short-courses/",
+      "canonical_url": "deeplearning.ai/short-courses",
+      "organizer": "DeepLearning.AI",
+      "platform": "DeepLearning.AI",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Puluhan kursus praktis gratis kolaborasi langsung dengan OpenAI, Anthropic, Google, LangChain, dan CrewAI untuk membangun aplikasi AI modern.",
+      "tags": [
+        "Free Training",
+        "AI Agents",
+        "LLM",
+        "RAG"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "DeepLearning.AI — Free Short Courses (Agents, RAG, Fine-Tuning & AI Coding) adalah kompetisi internasional yang diselenggarakan oleh DeepLearning.AI (via DeepLearning.AI) dengan total hadiah Free Short Courses (Credits/Grants). Fokus utama tantangan ini meliputi: \"News The Batch Andrew's Letter Data Points ML Research Blog\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Short Courses (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "OpenAI API",
+          "Claude / Anthropic",
+          "LangChain",
+          "CrewAI",
+          "Python",
+          "PyTorch"
+        ],
+        "sponsors": [
+          "DeepLearning.AI"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.deeplearning.ai/courses",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:27.737413+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "ceecb53c1929bb",
+      "title": "MongoDB University — Free Developer Courses & Certification Prep",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Courses & Cert Prep",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://learn.mongodb.com/",
+      "canonical_url": "learn.mongodb.com",
+      "organizer": "MongoDB",
+      "platform": "MongoDB University",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Kursus gratis resmi MongoDB (Atlas Vector Search, AI Apps, Node.js, Python) lengkap dengan lab interaktif dan jalur sertifikasi developer.",
+      "tags": [
+        "Free Training",
+        "MongoDB",
+        "Vector Search",
+        "Backend"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "MongoDB University — Free Developer Courses & Certification Prep adalah kompetisi internasional yang diselenggarakan oleh MongoDB (via MongoDB University) dengan total hadiah Free Courses & Cert Prep (Credits/Grants). Fokus utama tantangan ini meliputi: \"Discover our MongoDB Database Management courses and begin improving your CV with MongoDB certificates. Start training with MongoDB University for free today.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Courses & Cert Prep (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "MongoDB"
+        ],
+        "allowed_tools": [
+          "Python",
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "MongoDB"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://learn.mongodb.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:27.914016+00:00"
+      },
+      "match_score": 36,
+      "is_student_only": true,
+      "is_online_global": true
+    },
+    {
+      "id": "ada295efe59e45",
+      "title": "GitHub Skills — Free Interactive Git, Actions & Copilot Courses",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Interactive Courses",
+      "deadline_iso": null,
+      "deadline_raw": "Open / Rolling",
+      "status": "open",
+      "url": "https://skills.github.com/",
+      "canonical_url": "skills.github.com",
+      "organizer": "GitHub",
+      "platform": "GitHub Skills",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Pelatihan interaktif langsung di repositori GitHub secara gratis: CI/CD GitHub Actions, Copilot, Security, dan kolaborasi open-source.",
+      "tags": [
+        "Free Training",
+        "GitHub",
+        "CI/CD",
+        "DevOps"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-24T00:53:18.583557+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "GitHub Skills — Free Interactive Git, Actions & Copilot Courses adalah kompetisi internasional yang diselenggarakan oleh GitHub (via GitHub Skills) dengan total hadiah Free Interactive Courses (Credits/Grants). Fokus utama tantangan ini meliputi: \"Pelatihan interaktif langsung di repositori GitHub secara gratis: CI/CD GitHub Actions, Copilot, Security, dan kolaborasi open-source.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Interactive Courses (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Periode jadwal: Open / Rolling"
+        ],
+        "required_tools": [
+          "GitHub"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "GitHub"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://skills.github.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T00:53:28.017845+00:00"
+      },
+      "match_score": 54,
       "is_student_only": false,
       "is_online_global": true
     }

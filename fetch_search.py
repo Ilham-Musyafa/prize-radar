@@ -72,9 +72,29 @@ GOOGLE_NEWS_QUERIES = [
         "default_category": "Writing",
         "query": '("writing contest" OR "blogging contest" OR "technical writing challenge" OR "forecasting tournament" OR "essay contest") ("$" OR "prize pool" OR "cash prize") (developer OR AI OR tech) when:21d',
     },
+    {
+        "name": "gnews_training",
+        "label": "Google News: Free Global Tech Training, Cert Vouchers & Cloud Credits",
+        "default_category": "Free Training",
+        "query": '("AWS" OR "Microsoft Learn" OR "Google Cloud" OR "AMD" OR "NVIDIA" OR "Oracle" OR "Hugging Face") ("free certification" OR "certification voucher" OR "cloud skills challenge" OR "free AI course" OR "free developer training" OR "GPU credits") when:21d',
+    },
 ]
 
 DDG_QUERIES = [
+    {
+        "name": "ddg_free_training_cloud",
+        "label": "Search: Free Cloud, GPU & Cert Programs (AMD, AWS, GCP, Azure, Oracle, NVIDIA)",
+        "default_category": "Free Training",
+        "query": '("AMD Developer" OR "AWS Skill Builder" OR "Microsoft Learn" OR "Google Cloud Arcade" OR "Oracle" OR "NVIDIA DLI") ("free certification" OR "free voucher" OR "cloud skills challenge" OR "free training" OR "GPU credits") 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_free_training_ai",
+        "label": "Search: Free AI & Developer Courses/Certs (Hugging Face, DeepLearning.AI, Databricks)",
+        "default_category": "Free Training",
+        "query": '("Hugging Face" OR "DeepLearning.AI" OR "Databricks" OR "Snowflake" OR "MongoDB" OR "GitHub") ("free course" OR "free certification" OR "certification voucher" OR "free bootcamp") 2026 2027',
+        "max_results": 15,
+    },
     {
         "name": "ddg_luma",
         "label": "Search: Luma Hackathons",
@@ -236,7 +256,17 @@ REQUIRED_TOPIC_RE = re.compile(
     r"open\s+source\s+bounty|github\s+bounty|algora|opire|pr\s+bounty|issue\s+bounty|"
     r"red\s+teaming|audit\s+competition|audit\s+contest|bug\s+bounty|jailbreak\s+challenge|capture\s+the\s+flag|\bctf\b|cantina|immunefi|gray\s+swan|"
     r"writing\s+contest|blogging\s+contest|technical\s+writing|essay\s+contest|forecasting\s+tournament|metaculus|dev\.to\s+challenge|hackernoon|"
-    r"solafune|agorize|wazoku|topcoder|crunchdao|innovation\s+challenge)\b",
+    r"solafune|agorize|wazoku|topcoder|crunchdao|innovation\s+challenge|"
+    r"free\s+certification|certification\s+voucher|free\s+voucher|cloud\s+skills\s+challenge|ai\s+skills\s+fest|"
+    r"free\s+course|free\s+ai\s+course|free\s+training|developer\s+training|gpu\s+credits|cloud\s+credits|"
+    r"aws\s+skill\s+builder|aws\s+educate|cloud\s+arcade|amd\s+developer|nvidia\s+dli|oracle.*certification|huggingface\.co/learn)\b",
+    flags=re.I,
+)
+
+FREE_TRAINING_BENEFIT_RE = re.compile(
+    r"\b(free\s+certification|certification\s+voucher|exam\s+voucher|free\s+voucher|free\s+course|free\s+training|"
+    r"cloud\s+skills\s+challenge|ai\s+skills\s+fest|gpu\s+credits|cloud\s+credits|developer\s+credits|"
+    r"free\s+labs|skill\s+badge|free\s+bootcamp|scholarship|cloud\s+arcade|race\s+to\s+certification)\b",
     flags=re.I,
 )
 
@@ -247,7 +277,7 @@ def clean_text(text: str | None) -> str:
     return re.sub(r"\s+", " ", BeautifulSoup(str(text), "html.parser").get_text(" ", strip=True)).strip()
 
 
-def is_noise_search_item(title: str, snippet: str, url: str) -> bool:
+def is_noise_search_item(title: str, snippet: str, url: str, default_category: str = "") -> bool:
     if not url.startswith(("http://", "https://")):
         return True
     host = (urlparse(url).netloc or "").lower().removeprefix("www.")
@@ -262,6 +292,10 @@ def is_noise_search_item(title: str, snippet: str, url: str) -> bool:
     # Reject clearly old-year-only articles (2020-2025 without 2026/2027)
     if re.search(r"\b202[0-5]\b", blob) and not re.search(r"\b202[6-7]\b", blob):
         return True
+    if default_category == "Free Training":
+        if not FREE_TRAINING_BENEFIT_RE.search(blob):
+            return True
+        return False
     # Must mention a prize amount in $ / USD / USDC / USDT / SOL / ETH
     if not re.search(r"(\$\s*[\d,]+|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", blob, flags=re.I):
         return True
@@ -282,6 +316,19 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "hailuoai.video": "Hailuo AI",
         "lumalabs.ai": "Luma Labs",
         "pika.art": "Pika",
+        "amd.com": "AMD Developer",
+        "aws.amazon.com": "AWS Training",
+        "skillbuilder.aws": "AWS Training",
+        "cloudskillsboost.google": "Google Cloud",
+        "cloud.google.com": "Google Cloud",
+        "learn.microsoft.com": "Microsoft Learn",
+        "nvidia.com": "NVIDIA DLI",
+        "huggingface.co": "Hugging Face",
+        "oracle.com": "Oracle University",
+        "mongodb.com": "MongoDB University",
+        "deeplearning.ai": "DeepLearning.AI",
+        "databricks.com": "Databricks",
+        "snowflake.com": "Snowflake",
         "hackerearth.com": "HackerEarth",
         "devpost.com": "Devpost",
         "dorahacks.io": "DoraHacks",
@@ -375,7 +422,7 @@ def fetch_google_news() -> tuple[list[dict[str, Any]], dict[str, Any]]:
 
                 if not link or link in seen_urls:
                     continue
-                if is_noise_search_item(title, desc, link):
+                if is_noise_search_item(title, desc, link, q["default_category"]):
                     continue
                 seen_urls.add(link)
                 prize_m = re.search(r"(\$\s*[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?|\b[\d,]+\s*(?:USD|USDC|USDT|SOL|ETH)\b)", f"{title} {desc}", re.I)
@@ -384,8 +431,8 @@ def fetch_google_news() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                     "source_site": f"Google News ({publisher})",
                     "title": title[:130],
                     "url": link,
-                    "prize_raw": prize_m.group(1) if prize_m else "",
-                    "prize_usd": None,
+                    "prize_raw": prize_m.group(1) if prize_m else ("Free Training / Cert" if q["default_category"] == "Free Training" else ""),
+                    "prize_usd": 0.0 if (not prize_m and q["default_category"] == "Free Training") else None,
                     "currency": "USD",
                     "deadline_iso": extract_deadline_hint(f"{title} {desc}"),
                     "deadline_raw": "",
@@ -430,7 +477,7 @@ def fetch_ddg_search() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                 body = clean_text(r.get("body") or r.get("snippet"))
                 if not url or url in seen_urls or not title:
                     continue
-                if is_noise_search_item(title, body, url):
+                if is_noise_search_item(title, body, url, q["default_category"]):
                     continue
                 seen_urls.add(url)
                 platform = guess_platform(url, q["label"])
@@ -440,8 +487,8 @@ def fetch_ddg_search() -> tuple[list[dict[str, Any]], dict[str, Any]]:
                     "source_site": platform,
                     "title": title[:130],
                     "url": url,
-                    "prize_raw": prize_m.group(1) if prize_m else "",
-                    "prize_usd": None,
+                    "prize_raw": prize_m.group(1) if prize_m else ("Free Training / Cert" if q["default_category"] == "Free Training" else ""),
+                    "prize_usd": 0.0 if (not prize_m and q["default_category"] == "Free Training") else None,
                     "currency": "USD",
                     "deadline_iso": extract_deadline_hint(f"{title} {body}"),
                     "deadline_raw": "",

@@ -359,6 +359,8 @@ def extract_generic_landing(url: str) -> dict[str, Any]:
 # STRUCTURED INDONESIAN SYNTHESIZER
 # ---------------------------------------------------------------------------
 def detect_prize_type(item: dict[str, Any], text: str) -> str:
+    if item.get("category") == "Free Training":
+        return "Credits/Grants"
     prize_blob = f"{item.get('prize_display', '')} {item.get('platform', '')}".lower()
     full_blob = f"{prize_blob} {text}".lower()
 
@@ -587,6 +589,11 @@ def estimate_difficulty(item: dict[str, Any], text: str) -> tuple[str, str]:
     tags = " ".join(item.get("tags") or []).lower()
     platform = (item.get("platform") or "").lower()
     cat = item.get("category") or ""
+    if cat == "Free Training":
+        return (
+            "Easy",
+            "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        )
     prize = float(item.get("prize_usd") or 0)
     blob = f" {title} {tags} {platform} {text} ".lower()
 
@@ -729,6 +736,8 @@ TOOL_CATALOG: list[tuple[str, str]] = [
     (r"\bfigma\b", "Figma"),
     (r"\bkaggle\b", "Kaggle"),
     (r"\bcursor\b", "Cursor"),
+    (r"\bamd\b|\brocm\b|\binstinct\b", "AMD ROCm / Instinct"),
+    (r"\boracle\b|\boci\b", "Oracle Cloud (OCI)"),
 ]
 
 CATEGORY_DEFAULT_ALLOWED_TOOLS: dict[str, list[str]] = {
@@ -740,6 +749,7 @@ CATEGORY_DEFAULT_ALLOWED_TOOLS: dict[str, list[str]] = {
     "Dev Bounties": ["GitHub PR / Git", "TypeScript / Python / Rust", "Unit Tests"],
     "Security": ["Foundry / Hardhat", "Slither / Echidna", "Python PoC"],
     "Writing": ["Markdown / MDX", "Diagrams & Code Snippets", "Live Demo / GitHub"],
+    "Free Training": ["Cloud Console / Free Sandbox", "GitHub Account", "Browser / CLI"],
 }
 
 GENERIC_ORGANIZER_SKIP = {

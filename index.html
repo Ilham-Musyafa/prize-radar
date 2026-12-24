@@ -769,6 +769,8 @@
     .badge-bounties { background: var(--cat-bounties-bg); color: var(--cat-bounties-fg); border: 1px solid var(--cat-bounties-bd); }
     .badge-security { background: var(--cat-security-bg); color: var(--cat-security-fg); border: 1px solid var(--cat-security-bd); }
     .badge-writing { background: var(--cat-writing-bg); color: var(--cat-writing-fg); border: 1px solid var(--cat-writing-bd); }
+    .badge-training { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+    [data-theme="dark"] .badge-training { background: rgba(14, 165, 233, 0.16); color: #38bdf8; border-color: rgba(56, 189, 248, 0.34); }
 
     .new-alert-banner {
       display: none;
@@ -1523,6 +1525,7 @@
     .card[data-tone="bounties"] { --card-accent: #06b6d4; }
     .card[data-tone="security"] { --card-accent: #f43f5e; }
     .card[data-tone="writing"] { --card-accent: #14b8a6; }
+    .card[data-tone="training"] { --card-accent: #0284c7; }
 
     .card-sub-pills {
       display: flex;
@@ -1611,6 +1614,7 @@
     dialog#detail-drawer[data-tone="bounties"] { --drawer-accent: #06b6d4; }
     dialog#detail-drawer[data-tone="security"] { --drawer-accent: #f43f5e; }
     dialog#detail-drawer[data-tone="writing"] { --drawer-accent: #14b8a6; }
+    dialog#detail-drawer[data-tone="training"] { --drawer-accent: #0284c7; }
 
     dialog#detail-drawer::before {
       content: "";
@@ -2148,6 +2152,9 @@
           <button type="button" class="pill-btn" data-cat="Writing" aria-pressed="false">
             Writing <span class="pill-count tabular" id="cnt-writing">0</span>
           </button>
+          <button type="button" class="pill-btn" data-cat="Free Training" aria-pressed="false">
+            Free Training <span class="pill-count tabular" id="cnt-training">0</span>
+          </button>
           <button type="button" class="pill-btn" id="only-target-btn" aria-pressed="false">
             &#9733; Target Saya <span class="pill-count tabular" id="cnt-target">0</span>
           </button>
@@ -2463,6 +2470,7 @@
         if (cat === "Dev Bounties") return "badge-bounties";
         if (cat === "Security") return "badge-security";
         if (cat === "Writing") return "badge-writing";
+        if (cat === "Free Training") return "badge-training";
         return "badge-ai";
       }
 
@@ -2474,6 +2482,7 @@
         if (cat === "Dev Bounties") return "bounties";
         if (cat === "Security") return "security";
         if (cat === "Writing") return "writing";
+        if (cat === "Free Training") return "training";
         return "ai";
       }
 
@@ -3138,6 +3147,7 @@
         document.getElementById("cnt-bounties").textContent = state.items.filter((x) => x.category === "Dev Bounties").length;
         document.getElementById("cnt-security").textContent = state.items.filter((x) => x.category === "Security").length;
         document.getElementById("cnt-writing").textContent = state.items.filter((x) => x.category === "Writing").length;
+        document.getElementById("cnt-training").textContent = state.items.filter((x) => x.category === "Free Training").length;
 
         if (payload.generated_at) {
           const d = new Date(payload.generated_at);

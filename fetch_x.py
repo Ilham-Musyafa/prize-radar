@@ -129,6 +129,15 @@ X_QUERIES = [
             '("$" OR "prize pool" OR "cash prize") -filter:replies lang:en'
         ),
     },
+    {
+        "name": "free_training",
+        "label": "Query Free Global Developer Training, Cert Vouchers & Cloud Credits",
+        "default_category": "Free Training",
+        "query": (
+            '(from:AMDDevCentral OR from:awscloud OR from:googlecloud OR from:MicrosoftLearn OR from:NVIDIAAIDev OR from:huggingface OR from:Oracle) '
+            '("free certification" OR "free voucher" OR "free course" OR "cloud skills challenge" OR "free credits" OR "free training") -filter:replies lang:en'
+        ),
+    },
 ]
 
 EXTRACT_TWEETS_JS = """() => {

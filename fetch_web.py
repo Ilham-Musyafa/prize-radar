@@ -2319,6 +2319,145 @@ def fetch_curious_refuge(max_events: int = 12) -> list[dict[str, Any]]:
     return items
 
 
+def fetch_free_training_programs() -> list[dict[str, Any]]:
+    """Fetch & verify live global free developer training, certification, and cloud/GPU credit programs."""
+    catalog = [
+        {
+            "source_site": "AMD Developer",
+            "title": "AMD Developer Cloud & ROCm AI Developer Program",
+            "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+            "prize_raw": "Free GPU Credits & Training",
+            "organizer": "AMD",
+            "description": "Program global gratis dari AMD Developer: akses AMD Instinct GPU cloud credits, workshop ROCm/AI, dan materi training developer resmi.",
+            "tags": ["Free Training", "AMD", "GPU Credits", "ROCm"],
+        },
+        {
+            "source_site": "AWS Training",
+            "title": "AWS Skill Builder — Free Cloud & Generative AI Training + Exam Prep",
+            "url": "https://aws.amazon.com/training/digital/",
+            "prize_raw": "Free Courses & Cert Prep",
+            "organizer": "AWS",
+            "description": "600+ kursus digital gratis resmi AWS (Cloud, Generative AI, Bedrock, Serverless), AWS Cloud Quest, dan persiapan sertifikasi global.",
+            "tags": ["Free Training", "AWS", "Cloud", "AI"],
+        },
+        {
+            "source_site": "AWS Educate",
+            "title": "AWS Educate — Free Self-Paced Cloud & AI Labs + Digital Badges",
+            "url": "https://aws.amazon.com/education/awseducate/",
+            "prize_raw": "Free Labs & Badges",
+            "organizer": "AWS",
+            "description": "Pelatihan cloud & AI gratis terbuka global tanpa kartu kredit, dilengkapi hands-on labs dan digital badge resmi dari Amazon Web Services.",
+            "tags": ["Free Training", "AWS", "Hands-On Labs"],
+        },
+        {
+            "source_site": "Google Cloud",
+            "title": "Google Cloud Skills Boost & Cloud Arcade (Free Labs, Badges & Swag)",
+            "url": "https://www.cloudskillsboost.google/",
+            "prize_raw": "Free Labs, Badges & Perks",
+            "organizer": "Google Cloud",
+            "description": "Program pelatihan resmi Google Cloud & Gemini/Vertex AI gratis (termasuk Cloud Arcade & Study Jams) dengan skill badges dan poin hadiah/perks.",
+            "tags": ["Free Training", "Google Cloud", "Gemini", "Vertex AI"],
+        },
+        {
+            "source_site": "Microsoft Learn",
+            "title": "Microsoft Learn — Free Azure, AI Skills & Applied Skills Credentials",
+            "url": "https://learn.microsoft.com/en-us/training/",
+            "prize_raw": "Free Credentials & Challenges",
+            "organizer": "Microsoft",
+            "description": "Jalur belajar gratis resmi Microsoft Learn (Azure AI, Copilot, GitHub, Python) plus kredensial Applied Skills gratis & Cloud Skills Challenge berkala.",
+            "tags": ["Free Training", "Microsoft Azure", "AI", "Cert"],
+        },
+        {
+            "source_site": "NVIDIA DLI",
+            "title": "NVIDIA Deep Learning Institute (DLI) — Free Self-Paced AI & GPU Courses",
+            "url": "https://www.nvidia.com/en-us/training/self-paced-courses/",
+            "prize_raw": "Free AI Courses & Certs",
+            "organizer": "NVIDIA",
+            "description": "Kursus self-paced gratis dari NVIDIA DLI mencakup Generative AI, LLM, RAG, CUDA, dan Robotics beserta sertifikat kompetensi resmi.",
+            "tags": ["Free Training", "NVIDIA", "LLM", "CUDA"],
+        },
+        {
+            "source_site": "Hugging Face",
+            "title": "Hugging Face Learn — Free LLM, AI Agents, MCP & Diffusion Courses",
+            "url": "https://huggingface.co/learn",
+            "prize_raw": "Free Courses + Official Cert",
+            "organizer": "Hugging Face",
+            "description": "Kursus open-source gratis berstandar industri (LLM Course, AI Agents Course, MCP Course, Deep RL, Diffusion) dengan sertifikat resmi Hugging Face.",
+            "tags": ["Free Training", "Hugging Face", "AI Agents", "MCP"],
+        },
+        {
+            "source_site": "Oracle University",
+            "title": "Oracle University — Free OCI & Generative AI Training / Cert Programs",
+            "url": "https://education.oracle.com/learning-explorer",
+            "prize_raw": "Free Training & Cert Promos",
+            "organizer": "Oracle",
+            "description": "Pelatihan gratis Oracle Cloud Infrastructure (OCI), Generative AI, dan Database — sering membuka program Race to Certification dengan voucher ujian gratis.",
+            "tags": ["Free Training", "Oracle", "Cloud", "Cert"],
+        },
+        {
+            "source_site": "DeepLearning.AI",
+            "title": "DeepLearning.AI — Free Short Courses (Agents, RAG, Fine-Tuning & AI Coding)",
+            "url": "https://www.deeplearning.ai/short-courses/",
+            "prize_raw": "Free Short Courses",
+            "organizer": "DeepLearning.AI",
+            "description": "Puluhan kursus praktis gratis kolaborasi langsung dengan OpenAI, Anthropic, Google, LangChain, dan CrewAI untuk membangun aplikasi AI modern.",
+            "tags": ["Free Training", "AI Agents", "LLM", "RAG"],
+        },
+        {
+            "source_site": "MongoDB University",
+            "title": "MongoDB University — Free Developer Courses & Certification Prep",
+            "url": "https://learn.mongodb.com/",
+            "prize_raw": "Free Courses & Cert Prep",
+            "organizer": "MongoDB",
+            "description": "Kursus gratis resmi MongoDB (Atlas Vector Search, AI Apps, Node.js, Python) lengkap dengan lab interaktif dan jalur sertifikasi developer.",
+            "tags": ["Free Training", "MongoDB", "Vector Search", "Backend"],
+        },
+        {
+            "source_site": "GitHub Skills",
+            "title": "GitHub Skills — Free Interactive Git, Actions & Copilot Courses",
+            "url": "https://skills.github.com/",
+            "prize_raw": "Free Interactive Courses",
+            "organizer": "GitHub",
+            "description": "Pelatihan interaktif langsung di repositori GitHub secara gratis: CI/CD GitHub Actions, Copilot, Security, dan kolaborasi open-source.",
+            "tags": ["Free Training", "GitHub", "CI/CD", "DevOps"],
+        },
+    ]
+
+    items: list[dict[str, Any]] = []
+    for entry in catalog:
+        # Lightweight HEAD/GET liveness check (never blocks pipeline if one vendor times out)
+        live_ok = True
+        try:
+            r = requests.head(entry["url"], headers=HTTP_HEADERS, timeout=8, allow_redirects=True)
+            if r.status_code >= 500:
+                live_ok = False
+        except Exception:
+            live_ok = True  # Keep official evergreen URL even on transient timeout
+
+        if not live_ok:
+            continue
+
+        items.append(
+            make_item(
+                source_site=entry["source_site"],
+                title=entry["title"],
+                url=entry["url"],
+                prize_raw=entry["prize_raw"],
+                prize_usd=0.0,
+                currency="USD",
+                deadline_iso=None,
+                deadline_raw="Open / Rolling",
+                status="open",
+                organizer=entry["organizer"],
+                description=entry["description"],
+                tags=entry["tags"],
+                default_category="Free Training",
+                location="Online",
+            )
+        )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -2333,6 +2472,7 @@ def run_all() -> dict[str, Any]:
         ("HackList", fetch_hacklist),
         ("Greenroll AI Video", fetch_greenroll),
         ("Curious Refuge AI Film", fetch_curious_refuge),
+        ("Free Global Training & Certs", fetch_free_training_programs),
         ("SandBase AI Events", fetch_sandbase_events),
         ("Flova AI Contests", fetch_flova_events),
         ("Microsoft Imagine Cup", fetch_microsoft_imaginecup),

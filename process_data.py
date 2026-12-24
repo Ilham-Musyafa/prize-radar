@@ -130,6 +130,15 @@ CRYPTO_KEYWORDS = [
     "nft", "dao", "dapp", "bounty", "protocol",
 ]
 
+FREE_TRAINING_KEYWORDS = [
+    "free certification", "certification voucher", "exam voucher", "free voucher",
+    "cloud skills challenge", "ai skills fest", "aws skill builder", "aws educate",
+    "google cloud arcade", "cloud skills boost", "amd developer cloud", "nvidia dli",
+    "deep learning institute", "huggingface.co/learn", "oracle university",
+    "race to certification", "mongodb university", "github skills", "deeplearning.ai",
+    "free developer training", "free ai course", "free self-paced", "free short courses",
+]
+
 VALID_CATEGORIES = (
     "AI Build",
     "Video Contest",
@@ -139,6 +148,7 @@ VALID_CATEGORIES = (
     "Dev Bounties",
     "Security",
     "Writing",
+    "Free Training",
 )
 
 STOPWORDS = {
@@ -228,6 +238,16 @@ def classify_category(title: str, description: str, tags: list[str], source_site
     title_low = title.lower()
     tags_low = [t.lower() for t in tags]
     blob = f" {title} {description} {' '.join(tags)} {source_site} ".lower()
+
+    # 0. Strong Free Global Developer Training / Cert Vouchers / Cloud Credits signals
+    if default_cat == "Free Training" or source_site in (
+        "AMD Developer", "AWS Training", "AWS Educate", "Google Cloud",
+        "Microsoft Learn", "NVIDIA DLI", "Hugging Face", "Oracle University",
+        "DeepLearning.AI", "MongoDB University", "GitHub Skills",
+    ):
+        return "Free Training"
+    if any(kw in blob for kw in FREE_TRAINING_KEYWORDS):
+        return "Free Training"
 
     # 1. Strong Open Source Dev Bounties signals (by platform first)
     if source_site in ("Algora / GitHub", "Algora", "Opire", "IssueHunt"):
@@ -420,13 +440,24 @@ def normalize_web_item(raw: dict[str, Any], source_label: str = "Web") -> dict[s
     if is_spam_or_inactive(full_text, "Web"):
         return None
 
+    category = classify_category(
+        title, desc, raw.get("tags") or [], raw.get("source_site", ""), raw.get("default_category", "")
+    )
+
     prize_usd, prize_display = parse_prize_usd(
         raw.get("prize_raw", ""),
         fallback_text=desc,
         explicit_usd=raw.get("prize_usd"),
         currency=raw.get("currency", "USD"),
     )
-    if prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
+    if category == "Free Training":
+        if prize_usd <= 0:
+            prize_usd = 0.0
+            prize_display = (raw.get("prize_raw") or "Free Training & Cert").strip()
+        elif prize_usd > MAX_REALISTIC_PRIZE_USD:
+            prize_usd = 0.0
+            prize_display = (raw.get("prize_raw") or "Free Training & Cert").strip()
+    elif prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
         return None
 
     deadline_iso = raw.get("deadline_iso")
@@ -441,10 +472,6 @@ def normalize_web_item(raw: dict[str, Any], source_label: str = "Web") -> dict[s
                 deadline_iso = dt.isoformat()
         except Exception:
             deadline_iso = None
-
-    category = classify_category(
-        title, desc, raw.get("tags") or [], raw.get("source_site", ""), raw.get("default_category", "")
-    )
 
     return {
         "id": make_stable_id(url, title),
@@ -485,19 +512,24 @@ def normalize_x_item(raw: dict[str, Any]) -> dict[str, Any] | None:
     if is_spam_or_inactive(main_clean or text, "X"):
         return None
 
-    # Prefer prize found in main tweet; only fall back to quoted text if main tweet has none
-    prize_usd, prize_display = parse_prize_usd("", fallback_text=main_clean)
-    if prize_usd <= 0 and quoted_part:
-        prize_usd, prize_display = parse_prize_usd("", fallback_text=quoted_part)
-    if prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
-        return None
-
     # Prefer external registration link over tweet link if present
     ext_links = [u for u in (raw.get("external_links") or []) if u and not any(x in u.lower() for x in ("pic.twitter", "x.com", "twitter.com"))]
     primary_url = ext_links[0] if ext_links else tweet_url
 
     # Derive a clean competition title instead of generic clickbait hooks
     title = extract_clean_x_title(raw_text, main_part)
+    category = classify_category(title, text, [], "X", raw.get("default_category", ""))
+
+    # Prefer prize found in main tweet; only fall back to quoted text if main tweet has none
+    prize_usd, prize_display = parse_prize_usd("", fallback_text=main_clean)
+    if prize_usd <= 0 and quoted_part:
+        prize_usd, prize_display = parse_prize_usd("", fallback_text=quoted_part)
+    if category == "Free Training":
+        if prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
+            prize_usd = 0.0
+            prize_display = "Free Training & Cert"
+    elif prize_usd <= 0 or prize_usd > MAX_REALISTIC_PRIZE_USD:
+        return None
 
     posted_at = raw.get("posted_at") or NOW_UTC.isoformat()
     deadline_iso = extract_deadline_from_text(main_clean, posted_at) or extract_deadline_from_text(text, posted_at)
@@ -507,8 +539,6 @@ def normalize_x_item(raw: dict[str, Any]) -> dict[str, Any] | None:
                 return None
         except Exception:
             deadline_iso = None
-
-    category = classify_category(title, text, [], "X", raw.get("default_category", ""))
 
     return {
         "id": make_stable_id(primary_url, title),
