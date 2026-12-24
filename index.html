@@ -1951,6 +1951,136 @@
       }
     }
 
+    /* Top-Level Mode Switcher (Kompetisi vs Free Training) */
+    .mode-switcher-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .mode-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mode-tab {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .mode-tab:hover {
+      color: var(--text);
+      background: var(--surface-subtle);
+    }
+
+    .mode-tab[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 28%, transparent);
+    }
+
+    .mode-tab[data-mode="training"][aria-pressed="true"] {
+      background: #0284c7;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+    }
+
+    .mode-tab-count {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.18);
+      color: inherit;
+    }
+
+    .mode-tab[aria-pressed="true"] .mode-tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .training-hero {
+      display: none;
+      padding: 22px 24px;
+      border-radius: var(--radius-lg);
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #0369a1 0%, #0284c7 52%, #0d9488 100%);
+      color: #ffffff;
+      box-shadow: 0 12px 28px rgba(2, 132, 199, 0.22);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .training-hero.visible {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .training-hero-title {
+      margin: 0 0 6px;
+      font-size: clamp(1.18rem, 2.2vw, 1.48rem);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .training-hero-sub {
+      margin: 0;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 68ch;
+      line-height: 1.5;
+    }
+
+    .training-hero-stat {
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      text-align: center;
+      min-width: 124px;
+    }
+
+    .training-hero-stat-val {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .training-hero-stat-lbl {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+      margin-top: 3px;
+    }
+
+    @media (max-width: 640px) {
+      .mode-switcher { width: 100%; }
+      .mode-tab { flex: 1; justify-content: center; padding: 8px 10px; font-size: 0.82rem; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -1999,8 +2129,34 @@
       </div>
     </div>
 
+    <!-- Top-Level Menu Switcher: Kompetisi vs Free Training -->
+    <div class="mode-switcher-wrap">
+      <div class="mode-switcher" role="tablist" aria-label="Menu Utama">
+        <button type="button" class="mode-tab" data-mode="competitions" aria-pressed="true">
+          &#127942; Kompetisi Berhadiah <span class="mode-tab-count tabular" id="cnt-mode-comp">0</span>
+        </button>
+        <button type="button" class="mode-tab" data-mode="training" aria-pressed="false">
+          &#127891; Free Training &amp; Certs <span class="mode-tab-count tabular" id="cnt-mode-training">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dedicated Hero Banner for Free Training Menu -->
+    <section class="training-hero" id="training-hero" aria-label="Ringkasan Pelatihan Gratis Global">
+      <div>
+        <h2 class="training-hero-title">&#127891; Free Global Developer Training &amp; Certifications</h2>
+        <p class="training-hero-sub">
+          Kumpulan program pelatihan resmi gratis, voucher sertifikasi global, dan GPU/cloud credits dari AMD Developer, AWS, Google Cloud, Microsoft Learn, NVIDIA DLI, Hugging Face, Oracle, &amp; lainnya.
+        </p>
+      </div>
+      <div class="training-hero-stat">
+        <div class="training-hero-stat-val tabular" id="training-stat-total">0</div>
+        <div class="training-hero-stat-lbl">Program Aktif</div>
+      </div>
+    </section>
+
     <!-- Bento Hero Spotlight + Compact Stats -->
-    <section class="bento-hero" aria-label="Sorotan dan Ringkasan">
+    <section class="bento-hero" id="bento-hero" aria-label="Sorotan dan Ringkasan">
       <article class="spotlight-card" id="spotlight-card" tabindex="0" aria-label="Sorotan lomba hampir tutup">
         <div class="spotlight-top">
           <span class="spotlight-tag">&#128293; Ending Soon Spotlight</span>
@@ -2124,7 +2280,7 @@
       </div>
 
       <div class="pills-row">
-        <div class="filter-pills" role="group" aria-label="Filter Kategori">
+        <div class="filter-pills" id="comp-category-pills" role="group" aria-label="Filter Kategori Kompetisi">
           <button type="button" class="pill-btn" data-cat="All" aria-pressed="true">
             All <span class="pill-count tabular" id="cnt-all">0</span>
           </button>
@@ -2152,11 +2308,23 @@
           <button type="button" class="pill-btn" data-cat="Writing" aria-pressed="false">
             Writing <span class="pill-count tabular" id="cnt-writing">0</span>
           </button>
-          <button type="button" class="pill-btn" data-cat="Free Training" aria-pressed="false">
-            Free Training <span class="pill-count tabular" id="cnt-training">0</span>
-          </button>
           <button type="button" class="pill-btn" id="only-target-btn" aria-pressed="false">
             &#9733; Target Saya <span class="pill-count tabular" id="cnt-target">0</span>
+          </button>
+        </div>
+
+        <div class="filter-pills" id="training-topic-pills" role="group" aria-label="Filter Topik Pelatihan" hidden>
+          <button type="button" class="pill-btn" data-training-topic="all" aria-pressed="true">
+            Semua Program <span class="pill-count tabular" id="cnt-training">0</span>
+          </button>
+          <button type="button" class="pill-btn" data-training-topic="cloud-gpu" aria-pressed="false">
+            Cloud &amp; GPU
+          </button>
+          <button type="button" class="pill-btn" data-training-topic="ai-agents" aria-pressed="false">
+            AI, LLM &amp; Agents
+          </button>
+          <button type="button" class="pill-btn" data-training-topic="dev-cert" aria-pressed="false">
+            Dev &amp; Cert
           </button>
         </div>
 
@@ -2202,7 +2370,11 @@
   <nav class="mobile-bottom-nav" aria-label="Navigasi Mobile">
     <button type="button" class="bottom-nav-btn" data-nav="explore" aria-pressed="true">
       <span class="bottom-nav-icon">&#127968;</span>
-      <span>Explore</span>
+      <span>Kompetisi</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-nav="training" aria-pressed="false">
+      <span class="bottom-nav-icon">&#127891;</span>
+      <span>Training</span>
     </button>
     <button type="button" class="bottom-nav-btn" data-nav="new" aria-pressed="false">
       <span class="bottom-nav-icon">&#10024;</span>
@@ -2409,6 +2581,8 @@
         spotlightId: null,
         spotlightList: [],
         spotlightIdx: 0,
+        mode: "competitions",
+        trainingTopic: "all",
         category: "All",
         onlyNew: false,
         onlyTarget: false,
@@ -2682,6 +2856,7 @@
       function renderSpotlight() {
         const now = Date.now();
         const soonCandidates = state.items.filter((it) => {
+          if (it.category === "Free Training") return false;
           if (state.userStatus[it.id] === "Hide") return false;
           const ms = parseDeadlineMs(it.deadline_iso);
           return ms !== null && ms > now && (ms - now) <= 10 * 86400000;
@@ -2691,7 +2866,7 @@
           soonCandidates.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
           pool = soonCandidates.slice(0, 5);
         } else {
-          const allActive = state.items.filter((it) => state.userStatus[it.id] !== "Hide");
+          const allActive = state.items.filter((it) => it.category !== "Free Training" && state.userStatus[it.id] !== "Hide");
           allActive.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
           pool = allActive.slice(0, 5);
         }
@@ -3002,42 +3177,60 @@
         const dayMs = 86400000;
 
         const visible = state.items.filter((item) => {
+          const isTraining = item.category === "Free Training";
+          if (state.mode === "training" && !isTraining) return false;
+          if (state.mode !== "training" && isTraining) return false;
+
           const uSt = state.userStatus[item.id] || "";
           if (uSt === "Hide" && !state.showHidden) return false;
-          if (state.onlyTarget && !["Target", "On Progress"].includes(uSt)) return false;
-          if (state.category !== "All" && item.category !== state.category) return false;
           if (state.onlyNew && !item.is_new) return false;
-          if (state.eligibilityFilter === "online-global" && item.is_online_global === false) return false;
-          if (state.eligibilityFilter === "non-student" && item.is_student_only === true) return false;
-          if (state.eligibilityFilter === "ideal-solo" && (item.is_online_global === false || item.is_student_only === true)) return false;
-          if (state.prizeTypeFilter !== "all") {
-            const pt = (item.details && item.details.prize_type) || "Cash";
-            if (state.prizeTypeFilter === "cash-token") {
-              if (pt !== "Cash" && pt !== "Token/Crypto") return false;
-            } else if (pt !== state.prizeTypeFilter) {
-              return false;
+
+          if (state.mode === "training") {
+            if (state.trainingTopic !== "all") {
+              const tBlob = `${item.title} ${item.organizer} ${item.platform} ${(item.tags || []).join(" ")} ${item.description}`.toLowerCase();
+              if (state.trainingTopic === "cloud-gpu" && !/(amd|rocm|aws|google cloud|gcp|azure|microsoft|oracle|oci|cloud|gpu)/.test(tBlob)) return false;
+              if (state.trainingTopic === "ai-agents" && !/(nvidia|hugging face|deeplearning|llm|agent|mcp|rag|genai|generative ai|diffusion)/.test(tBlob)) return false;
+              if (state.trainingTopic === "dev-cert" && !/(github|mongodb|voucher|cert|credential|badge|exam|skills)/.test(tBlob)) return false;
             }
-          }
-          if (state.prizeAmountFilter !== "all") {
-            const pUsd = Number(item.prize_usd) || 0;
-            if (state.prizeAmountFilter === "lt1000") {
-              if (pUsd >= 1000) return false;
-            } else if (pUsd < Number(state.prizeAmountFilter)) {
-              return false;
+            if (state.difficultyFilter !== "all") {
+              const diff = item.difficulty || (item.details && item.details.difficulty) || "Easy";
+              if (diff !== state.difficultyFilter) return false;
             }
-          }
-          if (state.difficultyFilter !== "all") {
-            const diff = item.difficulty || (item.details && item.details.difficulty) || "Medium";
-            if (diff !== state.difficultyFilter) return false;
-          }
-          if (state.deadlineFilter !== "all") {
-            const dMs = parseDeadlineMs(item.deadline_iso);
-            if (dMs === null) return false;
-            const daysLeft = (dMs - nowMs) / dayMs;
-            if (state.deadlineFilter === "3d" && !(daysLeft >= -0.5 && daysLeft <= 3)) return false;
-            if (state.deadlineFilter === "7d" && !(daysLeft >= -0.5 && daysLeft <= 7)) return false;
-            if (state.deadlineFilter === "30d" && !(daysLeft >= -0.5 && daysLeft <= 30)) return false;
-            if (state.deadlineFilter === "gt30d" && !(daysLeft > 30)) return false;
+          } else {
+            if (state.onlyTarget && !["Target", "On Progress"].includes(uSt)) return false;
+            if (state.category !== "All" && item.category !== state.category) return false;
+            if (state.eligibilityFilter === "online-global" && item.is_online_global === false) return false;
+            if (state.eligibilityFilter === "non-student" && item.is_student_only === true) return false;
+            if (state.eligibilityFilter === "ideal-solo" && (item.is_online_global === false || item.is_student_only === true)) return false;
+            if (state.prizeTypeFilter !== "all") {
+              const pt = (item.details && item.details.prize_type) || "Cash";
+              if (state.prizeTypeFilter === "cash-token") {
+                if (pt !== "Cash" && pt !== "Token/Crypto") return false;
+              } else if (pt !== state.prizeTypeFilter) {
+                return false;
+              }
+            }
+            if (state.prizeAmountFilter !== "all") {
+              const pUsd = Number(item.prize_usd) || 0;
+              if (state.prizeAmountFilter === "lt1000") {
+                if (pUsd >= 1000) return false;
+              } else if (pUsd < Number(state.prizeAmountFilter)) {
+                return false;
+              }
+            }
+            if (state.difficultyFilter !== "all") {
+              const diff = item.difficulty || (item.details && item.details.difficulty) || "Medium";
+              if (diff !== state.difficultyFilter) return false;
+            }
+            if (state.deadlineFilter !== "all") {
+              const dMs = parseDeadlineMs(item.deadline_iso);
+              if (dMs === null) return false;
+              const daysLeft = (dMs - nowMs) / dayMs;
+              if (state.deadlineFilter === "3d" && !(daysLeft >= -0.5 && daysLeft <= 3)) return false;
+              if (state.deadlineFilter === "7d" && !(daysLeft >= -0.5 && daysLeft <= 7)) return false;
+              if (state.deadlineFilter === "30d" && !(daysLeft >= -0.5 && daysLeft <= 30)) return false;
+              if (state.deadlineFilter === "gt30d" && !(daysLeft > 30)) return false;
+            }
           }
           if (q) {
             const det = item.details || {};
@@ -3086,9 +3279,17 @@
         }
 
         const visiblePrize = visible.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
+        const modeTotal = state.mode === "training"
+          ? state.items.filter((x) => x.category === "Free Training").length
+          : state.items.filter((x) => x.category !== "Free Training").length;
         elEmpty.hidden = visible.length > 0;
-        elShowing.textContent = `Menampilkan ${visible.length} dari ${state.items.length} · ${formatUSD(visiblePrize)}`;
-        elStatus.textContent = `Menampilkan ${visible.length} lomba dengan total hadiah ${formatUSD(visiblePrize)}.`;
+        if (state.mode === "training") {
+          elShowing.textContent = `Menampilkan ${visible.length} dari ${modeTotal} program gratis`;
+          elStatus.textContent = `Menampilkan ${visible.length} program pelatihan gratis.`;
+        } else {
+          elShowing.textContent = `Menampilkan ${visible.length} dari ${modeTotal} · ${formatUSD(visiblePrize)}`;
+          elStatus.textContent = `Menampilkan ${visible.length} lomba dengan total hadiah ${formatUSD(visiblePrize)}.`;
+        }
       }
 
       function animateStat(el, targetVal, formatter) {
@@ -3130,24 +3331,34 @@
           elTableBody.append(row);
         }
 
-        const totalActive = state.items.length;
-        const newCount = state.items.filter((x) => x.is_new).length;
-        const totalPrize = state.items.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
+        const compItems = state.items.filter((x) => x.category !== "Free Training");
+        const trainItems = state.items.filter((x) => x.category === "Free Training");
+        const totalActive = compItems.length;
+        const newCount = compItems.filter((x) => x.is_new).length;
+        const totalPrize = compItems.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
 
         animateStat(elTotal, totalActive, (v) => Math.round(v).toLocaleString("id-ID"));
         animateStat(elNew, newCount, (v) => Math.round(v).toLocaleString("id-ID"));
         animateStat(elPrize, totalPrize, (v) => formatUSD(v));
 
+        const elModeComp = document.getElementById("cnt-mode-comp");
+        const elModeTrain = document.getElementById("cnt-mode-training");
+        const elTrainStat = document.getElementById("training-stat-total");
+        if (elModeComp) elModeComp.textContent = totalActive;
+        if (elModeTrain) elModeTrain.textContent = trainItems.length;
+        if (elTrainStat) elTrainStat.textContent = trainItems.length;
+
         document.getElementById("cnt-all").textContent = totalActive;
-        document.getElementById("cnt-ai").textContent = state.items.filter((x) => x.category === "AI Build").length;
-        document.getElementById("cnt-video").textContent = state.items.filter((x) => x.category === "Video Contest").length;
-        document.getElementById("cnt-crypto").textContent = state.items.filter((x) => x.category === "Crypto").length;
-        document.getElementById("cnt-grants").textContent = state.items.filter((x) => x.category === "Grants").length;
-        document.getElementById("cnt-gamedev").textContent = state.items.filter((x) => x.category === "Game Dev").length;
-        document.getElementById("cnt-bounties").textContent = state.items.filter((x) => x.category === "Dev Bounties").length;
-        document.getElementById("cnt-security").textContent = state.items.filter((x) => x.category === "Security").length;
-        document.getElementById("cnt-writing").textContent = state.items.filter((x) => x.category === "Writing").length;
-        document.getElementById("cnt-training").textContent = state.items.filter((x) => x.category === "Free Training").length;
+        document.getElementById("cnt-ai").textContent = compItems.filter((x) => x.category === "AI Build").length;
+        document.getElementById("cnt-video").textContent = compItems.filter((x) => x.category === "Video Contest").length;
+        document.getElementById("cnt-crypto").textContent = compItems.filter((x) => x.category === "Crypto").length;
+        document.getElementById("cnt-grants").textContent = compItems.filter((x) => x.category === "Grants").length;
+        document.getElementById("cnt-gamedev").textContent = compItems.filter((x) => x.category === "Game Dev").length;
+        document.getElementById("cnt-bounties").textContent = compItems.filter((x) => x.category === "Dev Bounties").length;
+        document.getElementById("cnt-security").textContent = compItems.filter((x) => x.category === "Security").length;
+        document.getElementById("cnt-writing").textContent = compItems.filter((x) => x.category === "Writing").length;
+        const elCntTrain = document.getElementById("cnt-training");
+        if (elCntTrain) elCntTrain.textContent = trainItems.length;
 
         if (payload.generated_at) {
           const d = new Date(payload.generated_at);
@@ -3275,6 +3486,56 @@
         elMobFilterBtn.setAttribute("aria-expanded", String(isOpen));
       });
 
+      function setMode(nextMode) {
+        const mode = nextMode === "training" ? "training" : "competitions";
+        state.mode = mode;
+        const isTrain = mode === "training";
+
+        document.querySelectorAll(".mode-tab").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.mode === mode));
+        });
+
+        const bentoEl = document.getElementById("bento-hero");
+        const trainHeroEl = document.getElementById("training-hero");
+        const compPillsEl = document.getElementById("comp-category-pills");
+        const trainPillsEl = document.getElementById("training-topic-pills");
+
+        if (bentoEl) bentoEl.hidden = isTrain;
+        if (trainHeroEl) trainHeroEl.classList.toggle("visible", isTrain);
+        if (compPillsEl) compPillsEl.hidden = isTrain;
+        if (trainPillsEl) trainPillsEl.hidden = !isTrain;
+
+        // Hide competition-only dropdowns when browsing Free Training
+        ["prize-type-filter", "prize-amount-filter", "deadline-filter", "eligibility-filter"].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.hidden = isTrain;
+        });
+
+        if (elSearch) {
+          elSearch.placeholder = isTrain
+            ? "Cari training gratis (AMD, AWS, Azure, NVIDIA, Hugging Face, Oracle)..."
+            : "Cari lomba, platform, atau kata kunci (Gemini, Solana, Video, AWS)...";
+        }
+
+        syncBottomNav(isTrain ? "training" : "explore");
+        applyView();
+      }
+
+      document.querySelectorAll(".mode-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setMode(btn.dataset.mode);
+        });
+      });
+
+      document.querySelectorAll("#training-topic-pills .pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#training-topic-pills .pill-btn").forEach((b) => b.setAttribute("aria-pressed", "false"));
+          btn.setAttribute("aria-pressed", "true");
+          state.trainingTopic = btn.dataset.trainingTopic || "all";
+          applyView();
+        });
+      });
+
       // Mobile Bottom Nav wiring
       document.querySelectorAll(".bottom-nav-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -3284,10 +3545,15 @@
             state.onlyTarget = false;
             elOnlyNew.checked = false;
             elOnlyTarget.setAttribute("aria-pressed", "false");
-            syncBottomNav("explore");
-            applyView();
+            setMode("competitions");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          } else if (nav === "training") {
+            state.onlyNew = false;
+            elOnlyNew.checked = false;
+            setMode("training");
             window.scrollTo({ top: 0, behavior: "smooth" });
           } else if (nav === "new") {
+            if (state.mode === "training") setMode("competitions");
             state.onlyNew = !state.onlyNew;
             state.onlyTarget = false;
             elOnlyNew.checked = state.onlyNew;
@@ -3295,6 +3561,7 @@
             syncBottomNav(state.onlyNew ? "new" : "explore");
             applyView();
           } else if (nav === "target") {
+            if (state.mode === "training") setMode("competitions");
             state.onlyTarget = !state.onlyTarget;
             state.onlyNew = false;
             elOnlyNew.checked = false;
@@ -3311,11 +3578,18 @@
 
       elOnlyNew.addEventListener("change", () => {
         state.onlyNew = elOnlyNew.checked;
-        syncBottomNav(state.onlyNew ? "new" : "explore");
+        syncBottomNav(state.mode === "training" ? "training" : (state.onlyNew ? "new" : "explore"));
         applyView();
       });
 
-      elSearch.addEventListener("input", () => { state.query = elSearch.value; applyView(); });
+      let searchTimer = null;
+      elSearch.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          state.query = elSearch.value;
+          applyView();
+        }, 120);
+      });
       elPrizeTypeFilter.addEventListener("change", () => { state.prizeTypeFilter = elPrizeTypeFilter.value; applyView(); });
       elDifficultyFilter.addEventListener("change", () => { state.difficultyFilter = elDifficultyFilter.value; applyView(); });
       elDeadlineFilter.addEventListener("change", () => { state.deadlineFilter = elDeadlineFilter.value; applyView(); });
