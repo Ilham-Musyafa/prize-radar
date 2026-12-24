@@ -8026,7 +8026,16 @@
     "detail_status": "complete",
     "resolved_url": "https://highschoolhackathon.org/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T18:06:36.978276+00:00"
+    "enriched_at": "2026-12-17T18:06:36.978276+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "highschoolhackathon.org"
+    ]
   },
   "b264f75dd11a7a": {
     "summary": "GDDC Winter Game Jam - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-04 to 2027-01-18 hosted by Recnats. Welcome to the Winter GDDC Game Jam! The Theme Is: \"You don't know the rules until you break them\" Rules: - Yo\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -9456,7 +9465,17 @@
     "detail_status": "complete",
     "resolved_url": "https://hacklist.io/grant/8183e994-d03d-4c9e-9ccc-27b45f081ee3",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-19T04:18:07.080942+00:00"
+    "enriched_at": "2026-12-19T04:18:07.080942+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Terminal 3"
+    ]
   },
   "19e0d3583fafb8": {
     "summary": "GenHacks Open Innovation 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh GenHacks (via HackList) dengan total hadiah $1,050 (Cash). Fokus utama tantangan ini meliputi: \"Open build covering software, dev tools and agent systems. Students aged 13+ only.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -10809,7 +10828,18 @@
     "detail_status": "complete",
     "resolved_url": "https://picsart.com/challenges/picsart-x-seedance-nightmare-challenge-6ad0a4eb3ee643115ac1d678/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-22T05:54:48.702418+00:00"
+    "enriched_at": "2026-12-22T05:54:48.702418+00:00",
+    "required_tools": [
+      "Picsart"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Picsart"
+    ]
   },
   "93348165bef243": {
     "summary": "ContextCon: Remember Everything adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackerEarth (via HackerEarth) dengan total hadiah $26,600 (Cash). Fokus utama tantangan ini meliputi: \"Works with Claude, Cursor and Codex\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -12027,5 +12057,143 @@
     "resolved_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2YzV0d6R1QxMS0zSnZaZ1Q1bk9fc2RKbFlXTHhYaHJ4WHRmMXRrWEZHeW9aX19BR3o0aHlTWmlaUGhHQUluenk4TU5UejRvX25HeXNLbWhvNm5WU2NoS2Fva3IzVEdOSzRBRXUyOHgzMzl0cW1xbnAwOVNGRXktTUZWVWZUOGlnOFVBNlEyVTZVRDdIRUVwS1k1S2s?oc=5&hl=en-US&gl=US&ceid=US:en",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-24T05:18:09.238173+00:00"
+  },
+  "90fa79baedad09": {
+    "summary": "AI in Action: Share Your Workflows, Strategies & Setups adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Superteam Ukraine (via Superteam Earn) dengan total hadiah $750 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by Superteam Ukraine\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1: 250 USDG",
+      "2: 250 USDG",
+      "3: 250 USDG"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 21:59 UTC",
+      "Periode jadwal: 2026-12-31T21:59:59.999Z"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "Superteam Ukraine"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T21:47:59.905977+00:00"
+  },
+  "c1b854e399d75a": {
+    "summary": "Beyond Tomorrow Summit Chapter 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh DataNovathon (via Unstop) dengan total hadiah $1,750 (Cash). Fokus utama tantangan ini meliputi: \"Global online USD hackathon by DataNovathon on Unstop.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,750 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 05:23 UTC",
+      "Periode jadwal: 2027-01-25"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "DataNovathon"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T21:48:00.722252+00:00"
+  },
+  "276692fa5a1bda": {
+    "summary": "Enter the Arena adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Colosseum (via Colosseum) dengan total hadiah $250,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"What 2,973 projects across eight ecosystems tell us about crypto's past, present, and future.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($250,000) dengan persaingan global ketat.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $250,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana, ekosistem Ethereum."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "OpenAI API",
+      "Claude / Anthropic",
+      "Solana",
+      "Ethereum / Solidity",
+      "Arbitrum",
+      "Oracle Cloud (OCI)"
+    ],
+    "sponsors": [
+      "Colosseum"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://colosseum.com/reports/worlds-fair",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T21:48:01.180435+00:00"
+  },
+  "38e7f0fb8fe18d": {
+    "summary": "Epic's $50,000 game jam requires AI. One dev said no thanks adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Boing Boing (via Google News (Boing Boing)) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Boing Boing"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFk3RHZZaXFzemdZNDFBV2JMNkxCaXczMlFOVHhUX19lOEFfRVhwNno1LURGS1pRM0NzNlY4cUV1bEZzNXNqeG9SMGlaMUwyV2hwcXhpMGU3blBnbTBubGRPbXAycGN3cmR4QlFoMS1IN3F2dUFaMnM1YXpqWDJzSVF1WGhTTjUtTHJ5SGVBZkl1LW5aRy00c3NR0gGfAUFVX3lxTFA1WmJMOU9KdFhZb01uWVV6R3Q5N1I1SjAwQjZXeW9LQ24tNGx4WUo2bC1nbnJ0R3dlU3VBTkFCclJ5dFdUZjZDaC1nYUZ4NlRpWWxJM0dqcDZzSHhoQjJCc1d2ODBZNmN3RXhadkJPUzdkUE1vTnA5NmFWM3ZGYkI3Ti1rNzNnUVFWcVhiRmNOSUcxeHJVUWk2Vmh1VVhxdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-24T21:48:01.358906+00:00"
   }
 }
