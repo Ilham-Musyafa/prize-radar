@@ -7859,7 +7859,17 @@
     "detail_status": "complete",
     "resolved_url": "https://www.startgrants.com/how-to-get-video-game-grants.php",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:23.400021+00:00"
+    "enriched_at": "2026-12-17T15:54:23.400021+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Unity",
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "startgrants.com"
+    ]
   },
   "8f257c5e6c6571": {
     "summary": "$40 Unremarkable Game Jam 3 - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $40 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-26 to 2027-01-10 hosted by Unremarkable1. Hello! My name is Mark, and I'm just some indie game developer trying to host my third Game Jam! And jus\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -10283,7 +10293,14 @@
     "detail_status": "partial",
     "resolved_url": "https://itch.io/jam/g4c-student-challenge-game-jam-2026-2027",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-20T20:27:51.698524+00:00"
+    "enriched_at": "2026-12-20T20:27:51.698524+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": []
   },
   "94cccc9aa17168": {
     "summary": "Hackstead: Winterfest adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hackstead (via HackList) dengan total hadiah $2,930 (Cash). Fokus utama tantangan ini meliputi: \"Hackathon by Hackstead. Online. Listed on Devpost; check the official page for tracks, rules, prizes and eligibility.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -12338,5 +12355,104 @@
     "resolved_url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-25T01:26:13.141356+00:00"
+  },
+  "b0ee89340b0549": {
+    "summary": "Data Engineering Zoomcamp 2027: Free 12-Week Data Engineering ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Docker",
+      "Python"
+    ],
+    "sponsors": [
+      "datatalks.club"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://datatalks.club/courses/de-zoomcamp",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-25T05:01:16.965569+00:00"
+  },
+  "c3a1bf0a269f6b": {
+    "summary": "Upcoming ML Challenge 2027 — Free ML Hackathon, ₹2.25L Prizes adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh annoting.com (via annoting.com) dengan total hadiah $2,500 (Cash). Fokus utama tantangan ini meliputi: \"Upcoming ML challenge: register free in December 2026 for an online ML hackathon in January 2027. Open worldwide. ₹2.25L (≈ US$2,500) prizes + ML jobs.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st ₹1,00,000 ≈ US$1,100",
+      "2nd ₹50,000 ≈ US$550",
+      "3rd ₹25,000 ≈ US$280"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "closes Sat 2"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Python",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "annoting.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://annoting.com/ml-challenge",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-25T05:01:17.200428+00:00"
+  },
+  "7ee965d7cd7c1a": {
+    "summary": "Civic Engagement Microgrants - Research!America2026-2027 Government Grants: Latest Opportunities, Agencies ...Targeted Grants to M adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh researchamerica.org (via researchamerica.org) dengan total hadiah $4,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Civic Engagement Microgrants Read our report looking at the impact of the first four years of Civic Engagement Microgrants. Microgrants of up to $4,000 will be awarded to\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $4,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "researchamerica.org"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.researchamerica.org/civic-science/microgrants/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-25T05:01:17.444445+00:00"
   }
 }
