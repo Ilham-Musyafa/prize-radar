@@ -12454,5 +12454,39 @@
     "resolved_url": "https://www.researchamerica.org/civic-science/microgrants/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-25T05:01:17.444445+00:00"
+  },
+  "b686ae0d045434": {
+    "summary": "Fly.io Hack-mas adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Fly.io (via HackList) dengan total hadiah $6,500 (Cash). Fokus utama tantangan ini meliputi: \"Build a personal agent that runs on a Fly.io Sprite (a hardware-isolated Linux computer) and uses at least one Sprites connector, which lets the agent call a service whil\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Grand Prize $2,500, Second Place $1,500, Ugliest Sweater Award $1,000,"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 1, 2027",
+      "Winners announced Jan 4"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini API",
+      "Claude / Anthropic",
+      "Cursor"
+    ],
+    "sponsors": [
+      "Fly.io"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/f5837059-f9ce-4c06-ad40-b4ec40d8dec2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-25T21:48:45.392423+00:00"
   }
 }
