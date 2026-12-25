@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-24T21:44:06.126877+00:00",
   "stats": {
-    "total_active": 183,
+    "total_active": 186,
     "new_count": 4,
     "total_prize_usd": 30738163.0,
     "by_category": {
@@ -23,11 +23,11 @@
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 5,
-    "enriched_count": 183,
+    "enriched_count": 186,
     "by_difficulty": {
       "Easy": 56,
-      "Medium": 104,
-      "Hard": 23
+      "Medium": 106,
+      "Hard": 24
     }
   },
   "items": [
@@ -820,7 +820,7 @@
           "ForgeHacks"
         ]
       },
-      "match_score": 57,
+      "match_score": 47,
       "is_student_only": true,
       "is_online_global": true
     },
@@ -883,7 +883,7 @@
           "Checkpoint"
         ]
       },
-      "match_score": 89,
+      "match_score": 79,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -951,7 +951,7 @@
           "NeuroAI Initiative"
         ]
       },
-      "match_score": 60,
+      "match_score": 50,
       "is_student_only": true,
       "is_online_global": true
     },
@@ -1017,7 +1017,7 @@
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-23T21:46:28.433739+00:00"
       },
-      "match_score": 88,
+      "match_score": 78,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1081,7 +1081,7 @@
           "NeuroAI Initiative"
         ]
       },
-      "match_score": 80,
+      "match_score": 70,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1148,7 +1148,7 @@
           "PixVerse"
         ]
       },
-      "match_score": 74,
+      "match_score": 64,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1213,7 +1213,7 @@
         ],
         "sponsors": []
       },
-      "match_score": 82,
+      "match_score": 72,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1277,7 +1277,7 @@
         ],
         "sponsors": []
       },
-      "match_score": 82,
+      "match_score": 72,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1925,7 +1925,7 @@
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-24T21:47:59.905977+00:00"
       },
-      "match_score": 82,
+      "match_score": 73,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1993,7 +1993,7 @@
           "Zyrelyx"
         ]
       },
-      "match_score": 97,
+      "match_score": 88,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2056,7 +2056,7 @@
           "Cal Poly San Luis Obispo"
         ]
       },
-      "match_score": 93,
+      "match_score": 84,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2118,7 +2118,7 @@
           "HoustonHacks2026"
         ]
       },
-      "match_score": 89,
+      "match_score": 80,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2184,7 +2184,7 @@
           "Zyrelyx"
         ]
       },
-      "match_score": 79,
+      "match_score": 70,
       "is_student_only": true,
       "is_online_global": true
     },
@@ -2248,7 +2248,7 @@
           "AI SKILLS LAB KIET"
         ]
       },
-      "match_score": 97,
+      "match_score": 88,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2315,7 +2315,7 @@
           "FlagOS (Kaggle)"
         ]
       },
-      "match_score": 88,
+      "match_score": 79,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2380,7 +2380,7 @@
           "Slapjam"
         ]
       },
-      "match_score": 89,
+      "match_score": 80,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2448,7 +2448,7 @@
           "SafePal × Solana Ecosystem"
         ]
       },
-      "match_score": 80,
+      "match_score": 71,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2511,7 +2511,7 @@
           "IOTA and Sherlock"
         ]
       },
-      "match_score": 100,
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2576,7 +2576,7 @@
           "Decentraland Foundation x DCL Regenesis Labs"
         ]
       },
-      "match_score": 90,
+      "match_score": 81,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2642,7 +2642,7 @@
           "As I Am"
         ]
       },
-      "match_score": 83,
+      "match_score": 74,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2708,7 +2708,7 @@
           "Flova AI"
         ]
       },
-      "match_score": 77,
+      "match_score": 68,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6324,7 +6324,7 @@
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6388,7 +6388,7 @@
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -9834,8 +9834,8 @@
       "category": "AI Build",
       "prize_usd": 50000.0,
       "prize_display": "$50,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
+      "deadline_iso": "2027-01-28T23:59:00+00:00",
+      "deadline_raw": "2027-01-28",
       "status": "open",
       "url": "https://www.kaggle.com/competitions/santa-2026",
       "organizer": "Kaggle",
@@ -9888,7 +9888,7 @@
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -11811,6 +11811,209 @@
         ]
       },
       "match_score": 80,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "fe0cd110523323",
+      "title": "PICSART X SEEDANCE 2.6: MY BEST CREATION Challenge",
+      "category": "Video Contest",
+      "prize_usd": 25000.0,
+      "prize_display": "$25,000",
+      "deadline_iso": "2027-01-04T15:00:00+00:00",
+      "deadline_raw": "Jan 4, 2027 15:00 UTC",
+      "status": "open",
+      "url": "https://picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6b292c3ffc49c0cd042b5f66/",
+      "canonical_url": "picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6b292c3ffc49c0cd042b5f66",
+      "organizer": "Picsart",
+      "platform": "Picsart",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Create an original 15s–4m 1080p AI video using Seedance 2.6 on any theme. Up to 3 entries per account. Jury picks 5 winners x $5,000 USD cash ($25,000 total prize pool).",
+      "tags": [
+        "Video Contest",
+        "Picsart",
+        "Seedance 2.6"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-25T00:53:58.759281+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "PICSART X SEEDANCE 2.6: MY BEST CREATION Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"What would you make if the theme were entirely up to you? A trailer for a movie that doesn’t exist. A story with a twist nobody sees coming. A world that runs\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "5 winners x $5,000 USD cash ($25,000",
+          "5,000 USD each to five creators from a $25,000 USD prize pool"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 15:00 UTC",
+          "Periode jadwal: Jan 4, 2027 15:00 UTC",
+          "runs January 4–7"
+        ],
+        "required_tools": [
+          "Picsart"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Picsart"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://picsart.com/challenges/picsart-x-seedance-26-my-best-creation-6b292c3ffc49c0cd042b5f66/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-25T00:54:00.692612+00:00"
+      },
+      "match_score": 100,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "4d411a01729e29",
+      "title": "MADE WITH FIREGOAT 1.0 Challenge",
+      "category": "Video Contest",
+      "prize_usd": 25000.0,
+      "prize_display": "$25,000",
+      "deadline_iso": "2027-01-07T15:00:00+00:00",
+      "deadline_raw": "Jan 7, 2027 15:00 UTC",
+      "status": "open",
+      "url": "https://picsart.com/challenges/made-with-firegoat10-6b2a8a15fc49c0cd045e480f/",
+      "canonical_url": "picsart.com/challenges/made-with-firegoat10-6b2a8a15fc49c0cd045e480f",
+      "organizer": "Picsart",
+      "platform": "Picsart",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Create an original AI video (10s+) with core visuals generated by Firegoat 1.0 in Picsart Playground or uploaded. Up to 3 entries. Jury picks 5 winners x $5,000 USD cash ($25,000 total).",
+      "tags": [
+        "Video Contest",
+        "Picsart",
+        "Firegoat 1.0"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-25T00:53:58.759281+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "MADE WITH FIREGOAT 1.0 Challenge adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"What’s the one scene you wish existed? Make it. Turn a wild idea into a tiny movie, bring an imaginary world to life, or make something so funny people have to\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "5 winners x $5,000 USD cash ($25,000"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Karya video / film AI sesuai tema dan durasi lomba."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 07 Jan 2027, 15:00 UTC",
+          "Periode jadwal: Jan 7, 2027 15:00 UTC",
+          "close January 7, 2027"
+        ],
+        "required_tools": [
+          "Picsart"
+        ],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [
+          "Picsart"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://picsart.com/challenges/made-with-firegoat10-6b2a8a15fc49c0cd045e480f/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-25T00:54:01.045759+00:00"
+      },
+      "match_score": 100,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "74c1113455deee",
+      "title": "NeurIPS 2026 Smart Buildings Competition",
+      "category": "AI Build",
+      "prize_usd": 40000.0,
+      "prize_display": "$40,000",
+      "deadline_iso": "2027-01-15T23:59:00+00:00",
+      "deadline_raw": "Jan 15, 2027 (Entry by Jan 3)",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+      "canonical_url": "kaggle.com/competitions/neurips-2026-smart-buildings",
+      "organizer": "NeurIPS / Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "NeurIPS 2026 Smart Buildings Competition on Kaggle: $25,000 main leaderboard prizes (Top 8) + $15,000 paper track awards. Entry deadline Jan 3, 2027; Final submission Jan 15, 2027.",
+      "tags": [
+        "AI Build",
+        "Kaggle",
+        "NeurIPS",
+        "Machine Learning"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-25T00:53:58.759281+00:00",
+      "is_new": true,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "NeurIPS 2026 Smart Buildings Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NeurIPS / Kaggle (via Kaggle) dengan total hadiah $40,000 (Cash). Fokus utama tantangan ini meliputi: \"Train an efficient HVAC control system that generalizes to buildings it hasn't seen before.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $40,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: platform Kaggle."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 15 Jan 2027, 23:59 UTC",
+          "Periode jadwal: Jan 15, 2027 (Entry by Jan 3)"
+        ],
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "NeurIPS / Kaggle"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-25T00:54:01.193769+00:00"
+      },
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     }

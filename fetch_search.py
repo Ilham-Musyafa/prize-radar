@@ -211,8 +211,15 @@ DDG_QUERIES = [
         "name": "ddg_picsart_challenges",
         "label": "Search: Picsart AI Image & Video Challenges",
         "default_category": "Video Contest",
-        "query": 'site:picsart.com/challenges "$" 2026 2027',
-        "max_results": 10,
+        "query": 'site:picsart.com/challenges ("$" OR "prize pool" OR "$25,000" OR "USD") 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_kaggle_prizes",
+        "label": "Search: Kaggle Active USD Competitions",
+        "default_category": "AI Build",
+        "query": 'site:kaggle.com/competitions ("$25,000" OR "$40,000" OR "$50,000" OR "$100,000" OR "Prizes") 2026 2027',
+        "max_results": 15,
     },
     {
         "name": "ddg_niche_innovation",

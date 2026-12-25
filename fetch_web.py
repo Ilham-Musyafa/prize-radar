@@ -1064,7 +1064,7 @@ def fetch_mlh(context: BrowserContext) -> list[dict[str, Any]]:
 # ---------------------------------------------------------------------------
 # 7. KAGGLE COMPETITIONS (Active USD Prize Competitions via Chrome Network/DOM)
 # ---------------------------------------------------------------------------
-def fetch_kaggle(context: BrowserContext) -> list[dict[str, Any]]:
+def fetch_kaggle(context: BrowserContext, max_pages: int = 3) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     page = context.new_page()
     api_comps: list[dict[str, Any]] = []
@@ -1081,8 +1081,14 @@ def fetch_kaggle(context: BrowserContext) -> list[dict[str, Any]]:
 
     page.on("response", on_resp)
     try:
-        page.goto("https://www.kaggle.com/competitions?listOption=active", wait_until="domcontentloaded", timeout=30000)
-        page.wait_for_timeout(5000)
+        # Sort by prize so ALL active USD-prize competitions (Featured, Research, Community) appear first
+        for pg in range(1, max_pages + 1):
+            url = f"https://www.kaggle.com/competitions?listOption=active&sortBy=prize&page={pg}"
+            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(4000)
+            # Scroll down once to ensure lazy cards render
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            page.wait_for_timeout(1200)
 
         seen_urls: set[str] = set()
         for c in api_comps:
@@ -1131,26 +1137,35 @@ def fetch_kaggle(context: BrowserContext) -> list[dict[str, Any]]:
                         seen.add(href);
                         out.push({ href, text: text.slice(0, 400) });
                     }
-                    return out.slice(0, 35);
+                    return out.slice(0, 50);
                 }"""
             )
             for c in cards:
                 lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
                 if not lines:
                     continue
-                # Match $ amount with optional k/m ONLY on the same line with word boundary (avoid matching 'more_vert')
                 prize_m = re.search(r"(\$[\d,]+(?:\.\d+)?(?:[ \t]*[kKmM]\b)?)", c["text"])
                 if not prize_m:
                     continue
                 title = lines[0][:120]
-                # Try to parse relative deadline like '2 months to go' or '18 days to go' from Kaggle card
+                # Parse relative deadlines including singular 'a month to go', 'a day to go', 'weeks to go', 'hours to go'
                 deadline_iso = None
-                m_days = re.search(r"\b(\d+)\s+days?\s+to\s+go\b", c["text"], re.I)
-                m_months = re.search(r"\b(\d+)\s+months?\s+to\s+go\b", c["text"], re.I)
-                if m_days:
-                    deadline_iso = (NOW_UTC + timedelta(days=int(m_days.group(1)))).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                txt_c = c["text"]
+                m_hours = re.search(r"\b(\d+|an?)\s+hours?\s+to\s+go\b", txt_c, re.I)
+                m_days = re.search(r"\b(\d+|a)\s+days?\s+to\s+go\b", txt_c, re.I)
+                m_weeks = re.search(r"\b(\d+|a)\s+weeks?\s+to\s+go\b", txt_c, re.I)
+                m_months = re.search(r"\b(\d+|a)\s+months?\s+to\s+go\b", txt_c, re.I)
+                if m_hours:
+                    deadline_iso = (NOW_UTC + timedelta(days=1)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                elif m_days:
+                    n = 1 if m_days.group(1).lower() == "a" else int(m_days.group(1))
+                    deadline_iso = (NOW_UTC + timedelta(days=n)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                elif m_weeks:
+                    n = 1 if m_weeks.group(1).lower() == "a" else int(m_weeks.group(1))
+                    deadline_iso = (NOW_UTC + timedelta(days=n * 7)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
                 elif m_months:
-                    deadline_iso = (NOW_UTC + timedelta(days=int(m_months.group(1)) * 30)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
+                    n = 1 if m_months.group(1).lower() == "a" else int(m_months.group(1))
+                    deadline_iso = (NOW_UTC + timedelta(days=n * 30)).replace(hour=23, minute=59, second=0, microsecond=0).isoformat()
                 items.append(
                     make_item(
                         source_site="Kaggle",
