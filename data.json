@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-24T21:44:06.126877+00:00",
   "stats": {
-    "total_active": 186,
+    "total_active": 187,
     "new_count": 4,
     "total_prize_usd": 30738163.0,
     "by_category": {
@@ -23,10 +23,10 @@
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 5,
-    "enriched_count": 186,
+    "enriched_count": 187,
     "by_difficulty": {
       "Easy": 56,
-      "Medium": 106,
+      "Medium": 107,
       "Hard": 24
     }
   },
@@ -1340,7 +1340,7 @@
           "tommy"
         ]
       },
-      "match_score": 80,
+      "match_score": 70,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -12015,6 +12015,72 @@
       },
       "match_score": 91,
       "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "449d37ce6a24b5",
+      "title": "Create AI Agents Championship — Dubai Chamber of Digital Economy",
+      "category": "AI Build",
+      "prize_usd": 750000.0,
+      "prize_display": "$750,000",
+      "deadline_iso": "2027-01-31T23:59:00+00:00",
+      "deadline_raw": "January 2027 (Registration & Submission)",
+      "status": "open",
+      "url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+      "canonical_url": "dubaichamberdigital.com/en/create-ai-agents",
+      "organizer": "Dubai Chamber of Digital Economy",
+      "platform": "Dubai Chamber Digital",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Kompetisi global resmi dari Dubai Chamber of Digital Economy ($750,000 equity-free grants: 4 pemenang kategori masing-masing $150,000 + Dubai AI Agent of the Year). Terbuka global (solo/tim maks 6), submit prototipe AI Agent, pitch deck, & demo video. Finalis tampil di Dubai (Mei 2027) & pencairan grant memerlukan trad",
+      "tags": [
+        "AI Build",
+        "AI Agents",
+        "Grants",
+        "Dubai"
+      ],
+      "location": "Online (Grand Final in Dubai)",
+      "posted_at": "2026-12-25T01:26:10.407911+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Create AI Agents Championship — Dubai Chamber of Digital Economy adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Dubai Chamber of Digital Economy (via Dubai Chamber Digital) dengan total hadiah $750,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Below are simple instructions on how to clear your cache depending on your browser\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: $750,000 (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Video demo proyek / presentasi singkat."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 23:59 UTC",
+          "Periode jadwal: January 2027 (Registration & Submission)"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Dubai Chamber of Digital Economy"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-25T01:26:13.141356+00:00"
+      },
+      "match_score": 53,
+      "is_student_only": true,
       "is_online_global": true
     }
   ]

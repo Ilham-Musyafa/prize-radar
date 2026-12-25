@@ -12304,5 +12304,39 @@
     "resolved_url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-25T00:54:01.193769+00:00"
+  },
+  "449d37ce6a24b5": {
+    "summary": "Create AI Agents Championship — Dubai Chamber of Digital Economy adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Dubai Chamber of Digital Economy (via Dubai Chamber Digital) dengan total hadiah $750,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Below are simple instructions on how to clear your cache depending on your browser\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $750,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 23:59 UTC",
+      "Periode jadwal: January 2027 (Registration & Submission)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Dubai Chamber of Digital Economy"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-25T01:26:13.141356+00:00"
   }
 }
