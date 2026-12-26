@@ -89,8 +89,8 @@ X_QUERIES = [
         "label": "Query Grants (AI, Dev, Web3 & Indie)",
         "default_category": "Grants",
         "query": (
-            '("developer grant" OR "AI grant" OR "builder grant" OR "microgrant" OR "grant program" OR "indie game grant") '
-            '("$" OR "USDC" OR "funding") (apply OR open OR applications) -filter:replies lang:en'
+            '("developer grant" OR "AI grant" OR "builder grant" OR "microgrant" OR "grant program" OR "indie game grant" OR from:questbookapp OR from:gitcoin) '
+            '("$" OR "USDC" OR "funding") (apply OR open OR applications OR grant) -filter:replies lang:en'
         ),
     },
     {
@@ -107,8 +107,8 @@ X_QUERIES = [
         "label": "Query Open Source Dev Bounties",
         "default_category": "Dev Bounties",
         "query": (
-            '("algora.io" OR "opire.dev" OR "open source bounty" OR "github bounty" OR "PR bounty") '
-            '("$" OR "USD") -filter:replies lang:en'
+            '("algora.io" OR "opire.dev" OR "onlydust" OR from:OnlyDust_com OR "open source bounty" OR "github bounty" OR "PR bounty") '
+            '("$" OR "USD" OR "USDC") -filter:replies lang:en'
         ),
     },
     {
@@ -116,7 +116,7 @@ X_QUERIES = [
         "label": "Query AI Red Teaming & Security Audits",
         "default_category": "Security",
         "query": (
-            '("AI red teaming" OR "audit competition" OR "audit contest" OR "jailbreak challenge" OR from:code4rena OR from:sherlockdefi OR from:cantinaxyz OR from:immunefi) '
+            '("AI red teaming" OR "audit competition" OR "audit contest" OR "attackathon" OR "jailbreak challenge" OR from:code4rena OR from:sherlockdefi OR from:cantinaxyz OR from:immunefi OR from:CodeHawks OR from:HackenProof) '
             '("$" OR "USDC" OR "prize pool") -filter:replies lang:en'
         ),
     },
@@ -125,7 +125,7 @@ X_QUERIES = [
         "label": "Query Technical Writing & Forecasting Contests",
         "default_category": "Writing",
         "query": (
-            '("writing contest" OR "blogging contest" OR "DEV challenge" OR "Hashnode" OR "HackerNoon" OR "Metaculus") '
+            '("writing contest" OR "blogging contest" OR "DEV challenge" OR "Hashnode" OR "HackerNoon" OR "Metaculus" OR from:hackernoon OR from:metaculus) '
             '("$" OR "prize pool" OR "cash prize") -filter:replies lang:en'
         ),
     },

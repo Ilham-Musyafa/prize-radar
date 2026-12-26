@@ -1080,15 +1080,41 @@ def fetch_kaggle(context: BrowserContext, max_pages: int = 3) -> list[dict[str, 
                 pass
 
     page.on("response", on_resp)
+    dom_cards: list[dict[str, str]] = []
+    seen_dom_hrefs: set[str] = set()
     try:
-        # Sort by prize so ALL active USD-prize competitions (Featured, Research, Community) appear first
-        for pg in range(1, max_pages + 1):
-            url = f"https://www.kaggle.com/competitions?listOption=active&sortBy=prize&page={pg}"
-            page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            page.wait_for_timeout(4000)
-            # Scroll down once to ensure lazy cards render
-            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-            page.wait_for_timeout(1200)
+        # Visit default active list first (proven reliable), then sortBy=prize to catch additional prize competitions
+        for url in (
+            "https://www.kaggle.com/competitions?listOption=active",
+            "https://www.kaggle.com/competitions?listOption=active&sortBy=prize",
+        ):
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(4500)
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(1200)
+                page_cards = page.evaluate(
+                    """() => {
+                        const out = [];
+                        const seen = new Set();
+                        for (const a of document.querySelectorAll('a[href*="/competitions/"]')) {
+                            const href = a.href || '';
+                            if (seen.has(href) || /\\/competitions\\/?(\\?|$)/.test(href)) continue;
+                            const box = a.closest('li, div[role="listitem"], div') || a;
+                            const text = (box.innerText || a.innerText || '').trim();
+                            if (!/\\$[\\d,]+/.test(text)) continue;
+                            seen.add(href);
+                            out.push({ href, text: text.slice(0, 400) });
+                        }
+                        return out.slice(0, 50);
+                    }"""
+                )
+                for pc in page_cards:
+                    if pc["href"] not in seen_dom_hrefs:
+                        seen_dom_hrefs.add(pc["href"])
+                        dom_cards.append(pc)
+            except Exception:
+                continue
 
         seen_urls: set[str] = set()
         for c in api_comps:
@@ -1123,24 +1149,8 @@ def fetch_kaggle(context: BrowserContext, max_pages: int = 3) -> list[dict[str, 
             )
 
         # DOM fallback if API response wasn't intercepted
-        if not items:
-            cards = page.evaluate(
-                """() => {
-                    const out = [];
-                    const seen = new Set();
-                    for (const a of document.querySelectorAll('a[href*="/competitions/"]')) {
-                        const href = a.href || '';
-                        if (seen.has(href) || /\\/competitions\\/?(\\?|$)/.test(href)) continue;
-                        const box = a.closest('li, div[role="listitem"], div') || a;
-                        const text = (box.innerText || a.innerText || '').trim();
-                        if (!/\\$[\\d,]+/.test(text)) continue;
-                        seen.add(href);
-                        out.push({ href, text: text.slice(0, 400) });
-                    }
-                    return out.slice(0, 50);
-                }"""
-            )
-            for c in cards:
+        if not items and dom_cards:
+            for c in dom_cards:
                 lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
                 if not lines:
                     continue
@@ -2473,6 +2483,221 @@ def fetch_free_training_programs() -> list[dict[str, Any]]:
     return items
 
 
+def fetch_mlcontests() -> list[dict[str, Any]]:
+    """Fetch active global ML/AI USD prize competitions from MLContests JSON feed."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+
+    r = requests.get(
+        "https://raw.githubusercontent.com/mlcontests/mlcontests.github.io/master/competitions.json",
+        headers=HTTP_HEADERS,
+        timeout=20,
+    )
+    r.raise_for_status()
+    comps = (r.json() or {}).get("data") or []
+
+    for c in comps:
+        url = re.sub(r"[?&]ref=mlcontests\b", "", (c.get("url") or "").strip()).rstrip("?&")
+        title = (c.get("name") or "").strip()
+        if not url or not title or url in seen:
+            continue
+        prize_raw = str(c.get("prize") or "").strip()
+        if "$" not in prize_raw:
+            continue
+        m_p = re.search(r"\$\s*([\d,]+(?:\.\d+)?)\s*([kKmM])?", prize_raw)
+        if not m_p:
+            continue
+        prize_usd = float(m_p.group(1).replace(",", ""))
+        suf = (m_p.group(2) or "").lower()
+        if suf == "k":
+            prize_usd *= 1_000
+        elif suf == "m":
+            prize_usd *= 1_000_000
+        if prize_usd <= 0:
+            continue
+
+        dl_raw = str(c.get("deadline") or "").strip()
+        dl_iso = parse_date_iso(dl_raw) if dl_raw else None
+        if not dl_iso:
+            continue
+        try:
+            dt = datetime.fromisoformat(dl_iso.replace("Z", "+00:00"))
+            if dt < now_utc:
+                continue
+        except Exception:
+            continue
+
+        seen.add(url)
+        platform = (c.get("platform") or "MLContests").strip()
+        sponsor = (c.get("sponsor") or platform).strip()
+        tags = list(c.get("tags") or []) + ["MLContests", platform]
+        note = (c.get("note") or f"Global ML/AI competition on {platform} sponsored by {sponsor}.").strip()
+
+        items.append(
+            make_item(
+                source_site=platform,
+                title=title,
+                url=url,
+                prize_raw=f"${prize_usd:,.0f}",
+                prize_usd=prize_usd,
+                currency="USD",
+                deadline_iso=dl_iso,
+                deadline_raw=dl_raw,
+                status="open",
+                organizer=sponsor,
+                description=note[:320],
+                tags=tags[:6],
+                default_category="AI Build",
+                location="Online",
+            )
+        )
+    return items
+
+
+def fetch_metaculus(max_days_ahead: int = 365) -> list[dict[str, Any]]:
+    """Fetch active USD prize forecasting & AI-bot tournaments from Metaculus public API."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+    cutoff_utc = now_utc + timedelta(days=max_days_ahead)
+
+    r = requests.get(
+        "https://www.metaculus.com/api/projects/tournaments/?limit=60",
+        headers=HTTP_HEADERS,
+        timeout=20,
+    )
+    r.raise_for_status()
+    data = r.json()
+    tournaments = data.get("results", data) if isinstance(data, dict) else data
+
+    for t in tournaments or []:
+        slug = (t.get("slug") or "").strip()
+        title = (t.get("name") or "").strip()
+        if not slug or not title or slug in seen:
+            continue
+        try:
+            prize_usd = float(t.get("prize_pool") or 0)
+        except Exception:
+            prize_usd = 0.0
+        if prize_usd <= 0:
+            continue
+
+        close_raw = str(t.get("close_date") or "").strip()
+        dl_iso = parse_date_iso(close_raw) if close_raw else None
+        if dl_iso:
+            try:
+                dt = datetime.fromisoformat(dl_iso.replace("Z", "+00:00"))
+                if dt < now_utc or dt > cutoff_utc:
+                    continue
+            except Exception:
+                continue
+        else:
+            continue
+
+        seen.add(slug)
+        url = f"https://www.metaculus.com/tournament/{slug}/"
+        desc = clean_html(t.get("subtitle") or t.get("description") or "")
+        if not desc:
+            desc = f"Global USD forecasting tournament on Metaculus with ${prize_usd:,.0f} prize pool."
+        low = (title + " " + desc).lower()
+        default_cat = "AI Build" if any(k in low for k in ("bot", "ai ", "llm", "agent", "futureeval")) else "Writing"
+
+        items.append(
+            make_item(
+                source_site="Metaculus",
+                title=title,
+                url=url,
+                prize_raw=f"${prize_usd:,.0f}",
+                prize_usd=prize_usd,
+                currency="USD",
+                deadline_iso=dl_iso,
+                deadline_raw=close_raw[:10],
+                status="open",
+                organizer="Metaculus",
+                description=desc[:320],
+                tags=["Metaculus", "Forecasting", default_cat],
+                default_category=default_cat,
+                location="Online",
+            )
+        )
+    return items
+
+
+def fetch_hn_hackathons(days_back: int = 21) -> list[dict[str, Any]]:
+    """Fetch recent startup AI hackathons & prize challenges from Hacker News Algolia API."""
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    since_ts = int((datetime.now(timezone.utc) - timedelta(days=days_back)).timestamp())
+
+    queries = [
+        ("AI hackathon", "AI Build"),
+        ("hackathon prize", "AI Build"),
+        ("bug bounty contest", "Security"),
+        ("open source bounty", "Dev Bounties"),
+    ]
+    for q, default_cat in queries:
+        try:
+            r = requests.get(
+                "https://hn.algolia.com/api/v1/search_by_date",
+                params={
+                    "query": q,
+                    "tags": "story",
+                    "numericFilters": f"created_at_i>{since_ts}",
+                    "hitsPerPage": 15,
+                },
+                headers=HTTP_HEADERS,
+                timeout=12,
+            )
+            if not r.ok:
+                continue
+            hits = (r.json() or {}).get("hits") or []
+        except Exception:
+            continue
+
+        for h in hits:
+            title = (h.get("title") or "").strip()
+            url = (h.get("url") or "").strip()
+            if not title or not url or url in seen_urls:
+                continue
+            story_txt = f"{title} {clean_html(h.get('story_text') or '')}"
+            if not re.search(r"(\$\s*[\d,]+|\b[\d,]+\s*(?:USD|USDC)\b)", story_txt, re.I):
+                continue
+            if not re.search(r"\b(hackathon|buildathon|bounty|contest|challenge|competition|grant)\b", story_txt, re.I):
+                continue
+            seen_urls.add(url)
+            m_p = re.search(r"\$\s*([\d,]+(?:\.\d+)?)\s*([kKmM])?", story_txt)
+            prize_usd = 0.0
+            if m_p:
+                prize_usd = float(m_p.group(1).replace(",", ""))
+                if (m_p.group(2) or "").lower() == "k":
+                    prize_usd *= 1_000
+                elif (m_p.group(2) or "").lower() == "m":
+                    prize_usd *= 1_000_000
+            if prize_usd < 100 or prize_usd > 10_000_000:
+                continue
+
+            items.append(
+                make_item(
+                    source_site="Hacker News",
+                    title=title[:130],
+                    url=url,
+                    prize_raw=f"${prize_usd:,.0f}",
+                    prize_usd=prize_usd,
+                    currency="USD",
+                    deadline_iso=None,
+                    deadline_raw="",
+                    status="open",
+                    organizer="Hacker News Discovery",
+                    description=f"Discovered on Hacker News: {story_txt[:260]}",
+                    tags=["Hacker News", default_cat],
+                    default_category=default_cat,
+                    location="Online",
+                )
+            )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -2485,6 +2710,9 @@ def run_all() -> dict[str, Any]:
         ("Superteam Earn", fetch_superteam),
         ("Superteam Grants", fetch_superteam_grants),
         ("HackList", fetch_hacklist),
+        ("MLContests AI/ML", fetch_mlcontests),
+        ("Metaculus Forecasting", fetch_metaculus),
+        ("Hacker News Radar", fetch_hn_hackathons),
         ("Greenroll AI Video", fetch_greenroll),
         ("Curious Refuge AI Film", fetch_curious_refuge),
         ("Free Global Training & Certs", fetch_free_training_programs),

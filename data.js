@@ -1,33 +1,23 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2026-12-26T20:33:50.355213+00:00",
+  "generated_at": "2026-12-26T22:28:49.691766+00:00",
   "stats": {
-    "total_active": 165,
-    "new_count": 2,
-    "total_prize_usd": 28075644.0,
+    "total": 182,
     "by_category": {
-      "AI Build": 81,
+      "Security": 2,
+      "AI Build": 90,
+      "Writing": 13,
       "Video Contest": 16,
+      "Game Dev": 14,
       "Crypto": 22,
       "Grants": 5,
-      "Game Dev": 13,
-      "Dev Bounties": 6,
-      "Security": 2,
-      "Writing": 6,
-      "Free Training": 14
+      "Free Training": 14,
+      "Dev Bounties": 6
     },
-    "raw_web_count": 267,
-    "raw_search_count": 6,
-    "raw_x_count": 5,
-    "web_fetched_at": "2026-12-26T20:33:50.346882+00:00",
-    "search_fetched_at": "2026-12-26T20:33:50.186621+00:00",
-    "x_fetched_at": null,
-    "x_auth_required": false,
-    "x_preserved_from_prev": 5,
-    "enriched_count": 165,
+    "enriched_count": 182,
     "by_difficulty": {
-      "Easy": 55,
-      "Medium": 98,
-      "Hard": 12
+      "Easy": 61,
+      "Medium": 100,
+      "Hard": 21
     }
   },
   "items": [
@@ -2453,6 +2443,132 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "b033d04f4c7f8e",
+      "title": "Predict Cross-sectional Equity Returns",
+      "category": "Crypto",
+      "prize_usd": 52000.0,
+      "prize_display": "$52,000",
+      "deadline_iso": "2026-12-31T23:59:59+00:00",
+      "deadline_raw": "31 Dec 2026",
+      "status": "open",
+      "url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+      "organizer": "Crunch Capital",
+      "platform": "CrunchDAO",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on CrunchDAO sponsored by Crunch Capital.",
+      "tags": [
+        "supervised",
+        "tabular",
+        "timeseries",
+        "forecasting",
+        "measurable",
+        "regression"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "DataCrunch #2 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crunch Capital (via CrunchDAO) dengan total hadiah $52,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Token/Crypto",
+        "prize_breakdown": [
+          "Total Prize Pool: $52,000 (Token/Crypto)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Periode jadwal: Ongoing / Weekly Rewards"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-22T06:26:47.180620+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": [
+          "Crunch Capital"
+        ]
+      },
+      "match_score": 86,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "37dad42cc51e7e",
+      "title": "ACX 2026 Prediction Contest",
+      "category": "Writing",
+      "prize_usd": 10000.0,
+      "prize_display": "$10,000",
+      "deadline_iso": "2027-01-01T18:00:00+00:00",
+      "deadline_raw": "2027-01-01",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/ACX2026/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $10,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "ACX 2026 Prediction Contest adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $10,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 18:00 UTC",
+          "Periode jadwal: 2027-01-01"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/ACX2026/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:01.400677+00:00"
+      },
+      "match_score": 86,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "b686ae0d045434",
       "title": "Fly.io Hack-mas",
       "category": "AI Build",
@@ -2858,6 +2974,196 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "d7593c1c96678a",
+      "title": "Metaculus Cup Fall 2026",
+      "category": "Writing",
+      "prize_usd": 5000.0,
+      "prize_display": "$5,000",
+      "deadline_iso": "2027-01-04T23:59:59+00:00",
+      "deadline_raw": "2027-01-04",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/metaculus-cup-fall-2026/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $5,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Metaculus Cup Fall 2026 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $5,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 23:59 UTC",
+          "Periode jadwal: 2027-01-04"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/metaculus-cup-fall-2026/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:01.492850+00:00"
+      },
+      "match_score": 95,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "2010533964d8f9",
+      "title": "Build Autonomous Agent Harnesses for Physical Engineering",
+      "category": "AI Build",
+      "prize_usd": 400000.0,
+      "prize_display": "$400,000",
+      "deadline_iso": "2027-01-05T23:59:59+00:00",
+      "deadline_raw": "5 Jan 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "organizer": "Google",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Google.",
+      "tags": [
+        "engineering",
+        "nlp",
+        "llm",
+        "agents",
+        "subjective",
+        "measurable"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $400,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:07.809840+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 91,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "d8cd5e59a8f33c",
+      "title": "Market Pulse Challenge 26Q4",
+      "category": "Writing",
+      "prize_usd": 7500.0,
+      "prize_display": "$7,500",
+      "deadline_iso": "2027-01-06T18:00:00+00:00",
+      "deadline_raw": "2027-01-06",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/market-pulse-26q4/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $7,500 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Market Pulse Challenge 26Q4 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $7,500 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $7,500 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $7,500 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 18:00 UTC",
+          "Periode jadwal: 2027-01-06"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/market-pulse-26q4/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:01.596049+00:00"
+      },
+      "match_score": 95,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "5447173f275b61",
       "title": "Bytex Open-Source Trading Engine Hackathon",
       "category": "Crypto",
@@ -2975,6 +3281,71 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 95,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "17df2f40f928e4",
+      "title": "NFL Big Data Bowl 2027",
+      "category": "AI Build",
+      "prize_usd": 100000.0,
+      "prize_display": "$100,000",
+      "deadline_iso": "2027-01-06T23:59:59+00:00",
+      "deadline_raw": "6 Jan 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+      "organizer": "The National Football League",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by The National Football League.",
+      "tags": [
+        "sports",
+        "analysis",
+        "subjective",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "NFL Big Data Bowl 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Uncover non-obvious linkages between Combine sensor tracking and regular-season NFL game performance\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($100,000) dengan persaingan global ketat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $100,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:08.184832+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -3563,6 +3934,72 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 93,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "0515996b28d7a1",
+      "title": "Identify Which LLM Generated Text Samples",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-01-13T23:59:59+00:00",
+      "deadline_raw": "13 Jan 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/name-that-llm",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Kaggle.",
+      "tags": [
+        "classification",
+        "measurable",
+        "llm",
+        "nlp",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Name That LLM adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Identify the model behind the text Featured · Code Competition · 9407 Teams · A month to go $50,000\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/name-that-llm",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:12.459107+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -4276,6 +4713,72 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "7e5e3111f0ebbf",
+      "title": "Optimise Quantum Circuits",
+      "category": "AI Build",
+      "prize_usd": 150000.0,
+      "prize_display": "$150,000",
+      "deadline_iso": "2027-01-20T23:59:59+00:00",
+      "deadline_raw": "20 Jan 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+      "organizer": "Google Quantum AI",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Google Quantum AI.",
+      "tags": [
+        "computer science",
+        "agents",
+        "code",
+        "optimisation",
+        "physics",
+        "science"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Google Quantum AI - Verifiable Quantum Circuit Compilation adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $150,000 (Cash). Fokus utama tantangan ini meliputi: \"Reducing the resources required for quantum applications\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($150,000) dengan persaingan global ketat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $150,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:12.114417+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 91,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "be95673ffed268",
       "title": "HackTheFashion Global'26",
       "category": "AI Build",
@@ -4917,6 +5420,72 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 89,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "98e0c55aa33d7f",
+      "title": "Santa 2026: Write Short Programs To Solve Arithmetic Puzzles",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-01-28T23:59:59+00:00",
+      "deadline_raw": "28 Jan 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/santa-2026",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Kaggle.",
+      "tags": [
+        "optimisation",
+        "efficiency",
+        "programming",
+        "code",
+        "custom metric",
+        "MLContests"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Santa 2026 - The Elf Calculator adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Write arithmetic programs to build large target numbers from small starting values in the fewest steps\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/santa-2026",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:11.820925+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 91,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6258,6 +6827,132 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "81795538f7984a",
+      "title": "Build a Fundraising System for Pet Shelters",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-02-28T23:59:59+00:00",
+      "deadline_raw": "28 Feb 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "organizer": "PetFinder.my",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by PetFinder.my.",
+      "tags": [
+        "hackathon",
+        "subjective",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "PetFinder.my - AI Fur Good adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Use AI to help PetFinder.my, shelters, and rescuers fundraise online\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Feb 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-15T18:46:34.017515+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 78,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "a1196d3d2c63b7",
+      "title": "Climate Tipping Points",
+      "category": "Writing",
+      "prize_usd": 5000.0,
+      "prize_display": "$5,000",
+      "deadline_iso": "2027-03-01T12:00:00+00:00",
+      "deadline_raw": "2027-03-01",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/climate/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $5,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Climate Tipping Points adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $5,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 01 Mar 2027, 12:00 UTC",
+          "Periode jadwal: 2027-03-01"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/climate/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:01.711484+00:00"
+      },
+      "match_score": 82,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "c62464b5923b41",
       "title": "Metabolic Liver Disease ML Competition - Part 1",
       "category": "Crypto",
@@ -6383,6 +7078,133 @@ window.PRIZE_RADAR_DATA = {
       },
       "match_score": 39,
       "is_student_only": true,
+      "is_online_global": true
+    },
+    {
+      "id": "91713095b114bd",
+      "title": "Build an Agent That Plays New Browser Games",
+      "category": "Game Dev",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-03-01T23:59:59+00:00",
+      "deadline_raw": "1 Mar 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+      "organizer": "GARC (Generalist Agent Research Collective)",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by GARC (Generalist Agent Research Collective).",
+      "tags": [
+        "agents",
+        "measurable",
+        "control",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Generalist Gaming Agent adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Build an agent that can play unfamiliar games\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 13 Mar 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:11.162577+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 78,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "748c203210466d",
+      "title": "Fall 2026 FutureEval Bot Tournament",
+      "category": "Writing",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-03-05T23:59:59+00:00",
+      "deadline_raw": "2027-03-05",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/fall-futureeval-2026/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $50,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Fall 2026 FutureEval Bot Tournament adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $50,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 05 Mar 2027, 23:59 UTC",
+          "Periode jadwal: 2027-03-05"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/fall-futureeval-2026/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:01.801104+00:00"
+      },
+      "match_score": 87,
+      "is_student_only": false,
       "is_online_global": true
     },
     {
@@ -6695,6 +7517,72 @@ window.PRIZE_RADAR_DATA = {
         "enriched_at": "2026-12-23T21:46:30.341671+00:00"
       },
       "match_score": 80,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "c4b36118766a1e",
+      "title": "Predict Cancer Risk from Clinical and Biomarker Factors",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-03-18T23:59:59+00:00",
+      "deadline_raw": "18 Mar 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+      "organizer": "Novartis",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Novartis.",
+      "tags": [
+        "healthcare",
+        "medicine",
+        "tabular",
+        "measurable",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Novartis - Breast Cancer Progression Prediction adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Rank relative risk of earlier disease worsening from early clinical records\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 18 Mar 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-18T04:23:17.355585+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 78,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -7074,6 +7962,71 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "3ee2c6c1933f0c",
+      "title": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+      "category": "AI Build",
+      "prize_usd": 27000.0,
+      "prize_display": "$27,000",
+      "deadline_iso": "2027-03-31T23:59:59+00:00",
+      "deadline_raw": "31 Mar 2027",
+      "status": "open",
+      "url": "https://www.aphp-data-challenges.org/en/myocardia/",
+      "organizer": "MIRACL.ai (AP-HP), Health Data Hub",
+      "platform": "Independent",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
+      "tags": [
+        "medical",
+        "cardiology",
+        "vision",
+        "segmentation",
+        "supervised",
+        "measurable"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh MIRACL.ai (AP-HP), Health Data Hub (via Independent) dengan total hadiah $27,000 (Cash). Fokus utama tantangan ini meliputi: \"From January 11 to March 31, 2027. Registration is open.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $27,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Mar 2027, 23:59 UTC"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "MIRACL.ai (AP-HP), Health Data Hub"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://www.aphp-data-challenges.org/en/myocardia/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:02.570729+00:00"
+      },
+      "match_score": 69,
+      "is_student_only": true,
+      "is_online_global": true
+    },
+    {
       "id": "d5a1797afff0d0",
       "title": "Geothermal Heat Pumps PATHs Prize",
       "category": "AI Build",
@@ -7386,6 +8339,68 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "d8a55be2918f35",
+      "title": "Forecasting Our World in Data",
+      "category": "Writing",
+      "prize_usd": 20000.0,
+      "prize_display": "$20,000",
+      "deadline_iso": "2027-05-01T14:34:53+00:00",
+      "deadline_raw": "2027-05-01",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/forecasting-Our-World-in-Data/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $20,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Forecasting Our World in Data adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $20,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $20,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 01 May 2027, 14:34 UTC",
+          "Periode jadwal: 2027-05-01"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/forecasting-Our-World-in-Data/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:02.672197+00:00"
+      },
+      "match_score": 82,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "eb8c04fa123383",
       "title": "Promoting Registration of Inverters and Modules with Ecolabel (PRIME) Prize",
       "category": "AI Build",
@@ -7507,6 +8522,71 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 84,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "a8596ec1d3eae9",
+      "title": "Optimal Square Packing",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-07-18T23:59:59+00:00",
+      "deadline_raw": "18 Jul 2027",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/squares-in-squares",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global ML/AI competition on Kaggle sponsored by Kaggle.",
+      "tags": [
+        "optimisation",
+        "mathematics",
+        "measurable",
+        "MLContests",
+        "Kaggle"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Squares in Squares adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Find the smallest enclosing square for N unit squares\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 11 Jul 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/squares-in-squares",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:11.511359+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 78,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -7633,6 +8713,68 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 76,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "07e0a0d9c0fded",
+      "title": "Flucasting Tournament 2026/27",
+      "category": "Writing",
+      "prize_usd": 5000.0,
+      "prize_display": "$5,000",
+      "deadline_iso": "2027-10-31T23:59:59+00:00",
+      "deadline_raw": "2027-10-31",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/flucasting-2026/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $5,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-26T22:28:47.720965+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Flucasting Tournament 2026/27 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $5,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Oct 2027, 23:59 UTC",
+          "Periode jadwal: 2027-10-31"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/flucasting-2026/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-26T22:29:02.788279+00:00"
+      },
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -8807,69 +9949,6 @@ window.PRIZE_RADAR_DATA = {
       },
       "match_score": 46,
       "is_student_only": true,
-      "is_online_global": true
-    },
-    {
-      "id": "b033d04f4c7f8e",
-      "title": "DataCrunch #2",
-      "category": "Crypto",
-      "prize_usd": 52000.0,
-      "prize_display": "$52,000",
-      "deadline_iso": null,
-      "deadline_raw": "Ongoing / Weekly Rewards",
-      "status": "open",
-      "url": "https://hub.crunchdao.com/competitions/datacrunch-2",
-      "organizer": "Crunch Capital",
-      "platform": "CrunchDAO",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.",
-      "tags": [
-        "AI Build",
-        "ML",
-        "Quant",
-        "CrunchDAO"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-26T20:33:50.346882+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "DataCrunch #2 adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Crunch Capital (via CrunchDAO) dengan total hadiah $52,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"This weekly cross-sectional problem target the expected returns of the 3000 most liquid US equities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
-        "prize_type": "Token/Crypto",
-        "prize_breakdown": [
-          "Total Prize Pool: $52,000 (Token/Crypto)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
-        ],
-        "key_dates": [
-          "Periode jadwal: Ongoing / Weekly Rewards"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://hub.crunchdao.com/competitions/datacrunch-2",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-22T06:26:47.180620+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Solana / EVM SDK",
-          "Foundry / Anchor",
-          "Next.js + TypeScript"
-        ],
-        "sponsors": [
-          "Crunch Capital"
-        ]
-      },
-      "match_score": 82,
-      "is_student_only": false,
       "is_online_global": true
     },
     {
@@ -10662,5 +11741,6 @@ window.PRIZE_RADAR_DATA = {
       "is_student_only": false,
       "is_online_global": true
     }
-  ]
+  ],
+  "total": 182
 };

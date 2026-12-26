@@ -228,6 +228,34 @@ DDG_QUERIES = [
         "query": '(site:solafune.com OR site:agorize.com OR site:topcoder.com OR "Wazoku Crowd") (challenge OR competition OR hackathon) "$" 2026 2027',
         "max_results": 12,
     },
+    {
+        "name": "ddg_security_codehawks",
+        "label": "Search: CodeHawks, HackenProof & Immunefi Attackathons",
+        "default_category": "Security",
+        "query": '(site:codehawks.cyfrin.io OR site:hackenproof.com OR site:immunefi.com) ("audit" OR "attackathon" OR "competition" OR "contest") ("$" OR "USDC") 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_bounties_onlydust",
+        "label": "Search: OnlyDust, Opire, IssueHunt & Bountycaster",
+        "default_category": "Dev Bounties",
+        "query": '(site:app.onlydust.com OR site:opire.dev OR site:issuehunt.io OR "onlydust" OR "bountycaster") ("bounty" OR "rewards" OR "USDC") "$" 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_grants_questbook",
+        "label": "Search: Questbook, Gitcoin & Karma GAP Ecosystem Grants",
+        "default_category": "Grants",
+        "query": '(site:questbook.app OR site:grants.gitcoin.co OR "Karma GAP" OR "Optimism grant" OR "Arbitrum grant" OR "Base grant") ("$" OR "USDC" OR "grant") 2026 2027',
+        "max_results": 15,
+    },
+    {
+        "name": "ddg_hackernoon_contests",
+        "label": "Search: HackerNoon Writing Contests",
+        "default_category": "Writing",
+        "query": 'site:hackernoon.com ("writing contest" OR "contests") ("$" OR "prize") 2026 2027',
+        "max_results": 15,
+    },
 ]
 
 SKIP_SEARCH_DOMAINS = (
@@ -260,8 +288,9 @@ REQUIRED_TOPIC_RE = re.compile(
     r"game\s+dev\s+grant|micro-?grant|megagrants|grant\s+program|fellowship\s+program|"
     r"game\s+jam|gamejam|game\s+dev\s+contest|game\s+dev\s+competition|game\s+development\s+competition|"
     r"indie\s+game\s+contest|game\s+challenge|gamedev\.js|unreal\s+engine\s+challenge|unity\s+grant|"
-    r"open\s+source\s+bounty|github\s+bounty|algora|opire|pr\s+bounty|issue\s+bounty|"
-    r"red\s+teaming|audit\s+competition|audit\s+contest|bug\s+bounty|jailbreak\s+challenge|capture\s+the\s+flag|\bctf\b|cantina|immunefi|gray\s+swan|"
+    r"open\s+source\s+bounty|github\s+bounty|algora|opire|onlydust|issuehunt|bountycaster|pr\s+bounty|issue\s+bounty|"
+    r"red\s+teaming|audit\s+competition|audit\s+contest|attackathon|bug\s+bounty|jailbreak\s+challenge|capture\s+the\s+flag|\bctf\b|cantina|immunefi|codehawks|hackenproof|gray\s+swan|"
+    r"questbook|gitcoin|karma\s+gap|optimism\s+grant|arbitrum\s+grant|base\s+grant|"
     r"writing\s+contest|blogging\s+contest|technical\s+writing|essay\s+contest|forecasting\s+tournament|metaculus|dev\.to\s+challenge|hackernoon|"
     r"solafune|agorize|wazoku|topcoder|crunchdao|innovation\s+challenge|"
     r"free\s+certification|certification\s+voucher|free\s+voucher|cloud\s+skills\s+challenge|ai\s+skills\s+fest|"
@@ -344,10 +373,20 @@ def guess_platform(url: str, fallback_label: str) -> str:
         "gamedevjs.com": "GameDev.js",
         "algora.io": "Algora",
         "opire.dev": "Opire",
+        "onlydust.com": "OnlyDust",
+        "issuehunt.io": "IssueHunt",
+        "bountycaster.xyz": "Bountycaster",
         "github.com": "GitHub",
         "cantina.xyz": "Cantina",
         "immunefi.com": "Immunefi",
+        "codehawks.cyfrin.io": "CodeHawks",
+        "hackenproof.com": "HackenProof",
         "grayswan.ai": "Gray Swan",
+        "questbook.app": "Questbook",
+        "gitcoin.co": "Gitcoin",
+        "karmahq.xyz": "Karma GAP",
+        "mlcontests.com": "MLContests",
+        "news.ycombinator.com": "Hacker News",
         "dev.to": "DEV.to",
         "hackernoon.com": "HackerNoon",
         "hashnode.com": "Hashnode",

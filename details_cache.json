@@ -12657,5 +12657,269 @@
     "resolved_url": "https://hackcwru2027.devpost.com/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-26T20:37:54.293002+00:00"
+  },
+  "37dad42cc51e7e": {
+    "summary": "ACX 2026 Prediction Contest adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $10,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 18:00 UTC",
+      "Periode jadwal: 2027-01-01"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/ACX2026/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:01.400677+00:00"
+  },
+  "d7593c1c96678a": {
+    "summary": "Metaculus Cup Fall 2026 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 23:59 UTC",
+      "Periode jadwal: 2027-01-04"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/metaculus-cup-fall-2026/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:01.492850+00:00"
+  },
+  "d8cd5e59a8f33c": {
+    "summary": "Market Pulse Challenge 26Q4 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $7,500 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $7,500 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $7,500 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 18:00 UTC",
+      "Periode jadwal: 2027-01-06"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/market-pulse-26q4/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:01.596049+00:00"
+  },
+  "a1196d3d2c63b7": {
+    "summary": "Climate Tipping Points adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Mar 2027, 12:00 UTC",
+      "Periode jadwal: 2027-03-01"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/climate/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:01.711484+00:00"
+  },
+  "748c203210466d": {
+    "summary": "Fall 2026 FutureEval Bot Tournament adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $50,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 05 Mar 2027, 23:59 UTC",
+      "Periode jadwal: 2027-03-05"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/fall-futureeval-2026/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:01.801104+00:00"
+  },
+  "3ee2c6c1933f0c": {
+    "summary": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh MIRACL.ai (AP-HP), Health Data Hub (via Independent) dengan total hadiah $27,000 (Cash). Fokus utama tantangan ini meliputi: \"From January 11 to March 31, 2027. Registration is open.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $27,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Mar 2027, 23:59 UTC"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "MIRACL.ai (AP-HP), Health Data Hub"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.aphp-data-challenges.org/en/myocardia/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:02.570729+00:00"
+  },
+  "d8a55be2918f35": {
+    "summary": "Forecasting Our World in Data adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $20,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 May 2027, 14:34 UTC",
+      "Periode jadwal: 2027-05-01"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/forecasting-Our-World-in-Data/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:02.672197+00:00"
+  },
+  "07e0a0d9c0fded": {
+    "summary": "Flucasting Tournament 2026/27 adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $5,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $5,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Oct 2027, 23:59 UTC",
+      "Periode jadwal: 2027-10-31"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/flucasting-2026/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T22:29:02.788279+00:00"
   }
 }
