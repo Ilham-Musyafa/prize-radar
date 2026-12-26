@@ -7836,7 +7836,18 @@
     "detail_status": "complete",
     "resolved_url": "https://aifilmcontests.com/contests/free",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T15:54:21.246690+00:00"
+    "enriched_at": "2026-12-17T15:54:21.246690+00:00",
+    "required_tools": [
+      "ElevenLabs",
+      "Runway"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "aifilmcontests.com"
+    ]
   },
   "88a7e75b9ffcfa": {
     "summary": "Video Game Grants: Funding for Indie DevelopersUnity for Humanity: Grant Application & Program FAQs | UnityIndie Game Grants 2027: adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh startgrants.com (via startgrants.com) dengan total hadiah $200,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Find legitimate video game grants and non-recoupable funding for indie developers, including current Epic, Xbox, Unity, NEA, and NSF opportunities.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -10246,7 +10257,18 @@
     "detail_status": "complete",
     "resolved_url": "https://www.pocketgamer.biz/global-game-jam-and-zoud-launch-financial-literacy-jam-with-140k-prize-pool/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-20T04:01:11.596807+00:00"
+    "enriched_at": "2026-12-20T04:01:11.596807+00:00",
+    "required_tools": [
+      "Kling AI"
+    ],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "pocketgamer.biz"
+    ]
   },
   "e52e3219178b13": {
     "summary": "BountyOS — GitHub Bounty Radar | Algora, Opire, IssueHunt Alerts adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh bountyos.rovidev.com (via bountyos.rovidev.com) dengan total hadiah $18,900 (Cash). Fokus utama tantangan ini meliputi: \"Anti-fraud radar for GitHub bounties: only bounties verified against the platform, 0-115 scoring and alerts when a new one appears. Algora, Opire, IssueHunt.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -12488,5 +12510,72 @@
     "resolved_url": "https://hacklist.io/hackathon/f5837059-f9ce-4c06-ad40-b4ec40d8dec2",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-25T21:48:45.392423+00:00"
+  },
+  "10614a6adc3dc7": {
+    "summary": "NoahAI Nitro 07: Build Onchain Businesses adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh NoahAI (via HackList) dengan total hadiah $10,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"A 7-day holiday hackathon (Dec 24–31) to build and launch an onchain business on Solana with NoahAI. Submit any time during the week at trynoah.ai/hackathon. Judges pick\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 23:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "NoahAI"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/30a9da67-ff92-439e-bd77-c7044ed325b6",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T04:59:45.841309+00:00"
+  },
+  "c4ed4aef1da12d": {
+    "summary": "In Development and Asterisk announce $10,000 essay contest on AI in developing countries adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Digg (via Google News (Digg)) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Digg"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MYnVJUmcwWDdtcTdGVnFDWkdWX00xM1BYRV80OWExYVI5WGZKVWJtNGk4d3VuV01yckVsMUg2SENfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T04:59:45.972187+00:00"
   }
 }
