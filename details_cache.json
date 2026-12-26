@@ -316,7 +316,16 @@
     "resolved_url": "https://silicon-valley-buildathon.devpost.com/",
     "enriched_at": "2026-12-09T19:36:55.382082+00:00",
     "difficulty": "Easy",
-    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code."
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Silicon Hacks Team"
+    ]
   },
   "9bde41002b45c2": {
     "summary": "Long Tail: Seeker Mobile Apps with Coingecko Data adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh Coingecko (via Superteam Earn) dengan total hadiah $125,000 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Hackathon on Superteam Earn | Coingecko is seeking freelancers and builders to work on Long Tail: Seeker Mobile Apps with Coingecko Data\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -12577,5 +12586,76 @@
     "resolved_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9MYnVJUmcwWDdtcTdGVnFDWkdWX00xM1BYRV80OWExYVI5WGZKVWJtNGk4d3VuV01yckVsMUg2SENfdw?oc=5&hl=en-US&gl=US&ceid=US:en",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-26T04:59:45.972187+00:00"
+  },
+  "379096c23b0c69": {
+    "summary": "virtax Holiday Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh boxd (virtax) (via HackList) dengan total hadiah $15,000 (Cash). Fokus utama tantangan ini meliputi: \"Build anything that runs on virtax, an open-source virtualization platform with fast microVMs, orchestration, storage and networking under one API. You run it on your own\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st $10,000, 2nd $3,000, 3rd $2,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 02 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 2, 2027"
+    ],
+    "required_tools": [
+      "Google Cloud",
+      "AWS / Bedrock",
+      "Python"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "boxd (virtax)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/6e8fb64d-d59d-448e-94c6-372b0ddeb2ae",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T20:37:54.194805+00:00"
+  },
+  "a608ecde9db51d": {
+    "summary": "HackCWRU2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh HackCWRU (via Devpost) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Enterprise, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Sears Think[box].",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 24 Jan 2027, 23:59 UTC",
+      "Periode jadwal: Jan 22 - 24, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "HackCWRU"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://hackcwru2027.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-26T20:37:54.293002+00:00"
   }
 }
