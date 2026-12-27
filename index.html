@@ -2662,24 +2662,55 @@
         return "ai";
       }
 
+      const WIB_TIMEZONE = "Asia/Jakarta";
+
       function parseDeadlineMs(isoStr) {
         if (!isoStr) return null;
         const ms = Date.parse(isoStr);
         return Number.isFinite(ms) ? ms : null;
       }
 
+      function isDeadlineExpired(isoStr, nowMs = Date.now()) {
+        const ms = parseDeadlineMs(isoStr);
+        return ms !== null && ms <= nowMs;
+      }
+
+      function formatWibDateTime(ms, includeYear = true) {
+        const d = new Date(ms);
+        const datePart = d.toLocaleDateString("id-ID", {
+          timeZone: WIB_TIMEZONE,
+          day: "numeric",
+          month: "short",
+          ...(includeYear ? { year: "numeric" } : {}),
+        });
+        const timePart = d.toLocaleTimeString("id-ID", {
+          timeZone: WIB_TIMEZONE,
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }).replace(".", ":");
+        return `${datePart}, ${timePart} WIB`;
+      }
+
       function formatCountdown(isoStr) {
         const ms = parseDeadlineMs(isoStr);
-        if (ms === null) return { text: "Tanggal belum pasti", cls: "unknown", pct: 22 };
+        if (ms === null) return { text: "Tanggal belum pasti", cls: "unknown", pct: 22, expired: false, wibLabel: "" };
         const diffMs = ms - Date.now();
-        if (diffMs <= 0) return { text: "Berakhir hari ini", cls: "urgent", pct: 98 };
+        const wibFull = formatWibDateTime(ms, true);
+        const wibShort = formatWibDateTime(ms, false);
+        if (diffMs <= 0) return { text: `Sudah berakhir (${wibShort})`, cls: "urgent", pct: 100, expired: true, wibLabel: wibFull };
+        const totalMins = Math.max(1, Math.floor(diffMs / 60000));
         const days = Math.floor(diffMs / 86400000);
         const hours = Math.floor((diffMs % 86400000) / 3600000);
-        const dateLabel = new Date(ms).toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" });
-        if (days < 3) return { text: `${days}h ${hours}j lagi (${dateLabel})`, cls: "urgent", pct: 92 };
-        if (days <= 10) return { text: `${days} hari lagi (${dateLabel})`, cls: "soon", pct: 74 };
+        const mins = Math.floor((diffMs % 3600000) / 60000);
+        if (days === 0) {
+          const leftStr = hours > 0 ? `${hours}j ${mins}m lagi` : `${totalMins}m lagi`;
+          return { text: `${leftStr} (${wibShort})`, cls: "urgent", pct: 95, expired: false, wibLabel: wibFull };
+        }
+        if (days < 3) return { text: `${days}h ${hours}j lagi (${wibShort})`, cls: "urgent", pct: 90, expired: false, wibLabel: wibFull };
+        if (days <= 10) return { text: `${days} hari lagi (${wibFull})`, cls: "soon", pct: 74, expired: false, wibLabel: wibFull };
         const pct = Math.max(20, Math.min(62, Math.round(68 - days * 0.6)));
-        return { text: `${days} hari lagi (${dateLabel})`, cls: "safe", pct };
+        return { text: `${days} hari lagi (${wibFull})`, cls: "safe", pct, expired: false, wibLabel: wibFull };
       }
 
       function escapeHtml(str) {
@@ -2868,7 +2899,7 @@
           soonCandidates.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
           pool = soonCandidates.slice(0, 5);
         } else {
-          const allActive = state.items.filter((it) => it.category !== "Free Training" && state.userStatus[it.id] !== "Hide");
+          const allActive = state.items.filter((it) => it.category !== "Free Training" && state.userStatus[it.id] !== "Hide" && !isDeadlineExpired(it.deadline_iso, now));
           allActive.sort((a, b) => (b.prize_usd || 0) - (a.prize_usd || 0));
           pool = allActive.slice(0, 5);
         }
@@ -3042,7 +3073,7 @@
           `- **Tool Wajib Digunakan:** ${reqTools}`,
           `- **Tool yang Bisa Dipakai:** ${allowTools}`,
           `- **Hadiah:** ${item.prize_display || formatUSD(item.prize_usd)} (${det.prize_type || "Cash"})`,
-          `- **Deadline:** ${cd.text}${item.deadline_iso ? ` (${item.deadline_iso.slice(0, 10)})` : ""}`,
+          `- **Deadline:** ${cd.text}`,
           `- **Tingkat Kesulitan:** ${item.difficulty || det.difficulty || "Medium"}${item.match_score ? ` (Match Score: ${item.match_score}%)` : ""}`,
           `- **Link Resmi:** ${url}`,
           ``,
@@ -3185,6 +3216,7 @@
 
           const uSt = state.userStatus[item.id] || "";
           if (uSt === "Hide" && !state.showHidden) return false;
+          if (!isTraining && isDeadlineExpired(item.deadline_iso, nowMs) && !state.onlyTarget && !state.showHidden) return false;
           if (state.onlyNew && !item.is_new) return false;
 
           if (state.mode === "training") {
@@ -3228,9 +3260,9 @@
               const dMs = parseDeadlineMs(item.deadline_iso);
               if (dMs === null) return false;
               const daysLeft = (dMs - nowMs) / dayMs;
-              if (state.deadlineFilter === "3d" && !(daysLeft >= -0.5 && daysLeft <= 3)) return false;
-              if (state.deadlineFilter === "7d" && !(daysLeft >= -0.5 && daysLeft <= 7)) return false;
-              if (state.deadlineFilter === "30d" && !(daysLeft >= -0.5 && daysLeft <= 30)) return false;
+              if (state.deadlineFilter === "3d" && !(daysLeft > 0 && daysLeft <= 3)) return false;
+              if (state.deadlineFilter === "7d" && !(daysLeft > 0 && daysLeft <= 7)) return false;
+              if (state.deadlineFilter === "30d" && !(daysLeft > 0 && daysLeft <= 30)) return false;
               if (state.deadlineFilter === "gt30d" && !(daysLeft > 30)) return false;
             }
           }
@@ -3283,14 +3315,14 @@
         const visiblePrize = visible.reduce((acc, x) => acc + (Number(x.prize_usd) || 0), 0);
         const modeTotal = state.mode === "training"
           ? state.items.filter((x) => x.category === "Free Training").length
-          : state.items.filter((x) => x.category !== "Free Training").length;
+          : state.items.filter((x) => x.category !== "Free Training" && !isDeadlineExpired(x.deadline_iso)).length;
         elEmpty.hidden = visible.length > 0;
         if (state.mode === "training") {
           elShowing.textContent = `Menampilkan ${visible.length} dari ${modeTotal} program gratis`;
           elStatus.textContent = `Menampilkan ${visible.length} program pelatihan gratis.`;
         } else {
           elShowing.textContent = `Menampilkan ${visible.length} dari ${modeTotal} · ${formatUSD(visiblePrize)}`;
-          elStatus.textContent = `Menampilkan ${visible.length} lomba dengan total hadiah ${formatUSD(visiblePrize)}.`;
+          elStatus.textContent = `Menampilkan ${visible.length} lomba aktif dengan total hadiah ${formatUSD(visiblePrize)} (waktu WIB).`;
         }
       }
 
@@ -3333,7 +3365,7 @@
           elTableBody.append(row);
         }
 
-        const compItems = state.items.filter((x) => x.category !== "Free Training");
+        const compItems = state.items.filter((x) => x.category !== "Free Training" && !isDeadlineExpired(x.deadline_iso));
         const trainItems = state.items.filter((x) => x.category === "Free Training");
         const totalActive = compItems.length;
         const newCount = compItems.filter((x) => x.is_new).length;

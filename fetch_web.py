@@ -46,25 +46,34 @@ def clean_html(text: str | None) -> str:
     return BeautifulSoup(str(text), "html.parser").get_text(" ", strip=True)
 
 
+WIB_TZ = timezone(timedelta(hours=7))
+_HAS_CLOCK_TIME_RE = re.compile(r"(?:T\d{1,2}:\d{2}|\b\d{1,2}:\d{2}|\b\d{1,2}\s*(?:am|pm)\b)", re.I)
+
+
 def parse_date_iso(date_str: str | None) -> str | None:
-    """Parse a single date string into an end-of-day UTC ISO timestamp."""
+    """Parse a single date string into a UTC ISO timestamp.
+    Preserves exact clock times; date-only strings default conservatively to 23:59:59 WIB (16:59:59 UTC)
+    so competitions never appear active in WIB after their calendar end date has passed."""
     if not date_str:
         return None
+    raw = str(date_str).strip()
     try:
-        dt = dateparser.parse(str(date_str).strip(), fuzzy=True)
+        dt = dateparser.parse(raw, fuzzy=True)
         if not dt:
             return None
-        if dt.tzinfo is None:
+        has_time = bool(_HAS_CLOCK_TIME_RE.search(raw))
+        if not has_time and dt.hour == 0 and dt.minute == 0 and dt.second == 0:
+            dt = dt.replace(hour=23, minute=59, second=59, tzinfo=WIB_TZ)
+        elif dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
-        if dt.hour == 0 and dt.minute == 0 and dt.second == 0:
-            dt = dt.replace(hour=23, minute=59, second=59)
         return dt.astimezone(timezone.utc).isoformat()
     except Exception:
         return None
 
 
 def parse_end_date_from_range(range_str: str | None) -> str | None:
-    """Parse end date from strings like 'Oct 27 - Dec 22, 2026', 'Dec 01 - 31, 2026', or 'Nov 03, 2026 - Feb 01, 2027'."""
+    """Parse end date from strings like 'Oct 27 - Dec 22, 2026', 'Dec 01 - 31, 2026', or 'Nov 03, 2026 - Feb 01, 2027'.
+    Defaults date-only ranges conservatively to 23:59:59 WIB (16:59:59 UTC)."""
     if not range_str:
         return None
     s = re.sub(r"\s+", " ", range_str).strip()
@@ -89,17 +98,34 @@ def parse_end_date_from_range(range_str: str | None) -> str | None:
         23,
         59,
         59,
-        tzinfo=timezone.utc,
+        tzinfo=WIB_TZ,
     )
     try:
         dt = dateparser.parse(end_part, default=default_dt, fuzzy=True)
         if dt:
             if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=timezone.utc)
-            return dt.isoformat()
+                dt = dt.replace(tzinfo=WIB_TZ)
+            return dt.astimezone(timezone.utc).isoformat()
     except Exception:
         pass
     return None
+
+
+def parse_devpost_deadline(sub_dates: str | None, time_left_str: str | None) -> str | None:
+    """Compute accurate UTC deadline for Devpost using time_left_to_submission when hours/minutes are given."""
+    tl = (time_left_str or "").strip().lower()
+    if any(w in tl for w in ("closed", "ended", "submission period ended")):
+        return None
+    now_now = datetime.now(timezone.utc)
+    if "less than a minute" in tl:
+        return (now_now + timedelta(minutes=1)).replace(second=0, microsecond=0).isoformat()
+    m_min = re.search(r"\b(\d+)\s*minutes?\b", tl)
+    if m_min and "hour" not in tl and "day" not in tl:
+        return (now_now + timedelta(minutes=int(m_min.group(1)))).replace(second=0, microsecond=0).isoformat()
+    m_hr = re.search(r"\b(\d+)\s*hours?\b", tl)
+    if m_hr and "day" not in tl:
+        return (now_now + timedelta(hours=int(m_hr.group(1)))).replace(minute=0, second=0, microsecond=0).isoformat()
+    return parse_end_date_from_range(sub_dates)
 
 
 def make_item(
@@ -173,7 +199,10 @@ def fetch_devpost(max_pages: int = 14) -> list[dict[str, Any]]:
                     continue
                 prize_raw = clean_html(h.get("prize_amount"))
                 sub_dates = h.get("submission_period_dates") or ""
-                deadline_iso = parse_end_date_from_range(sub_dates)
+                time_left_str = h.get("time_left_to_submission") or ""
+                if any(w in time_left_str.lower() for w in ("closed", "ended")):
+                    continue
+                deadline_iso = parse_devpost_deadline(sub_dates, time_left_str)
                 themes = [t.get("name", "") for t in (h.get("themes") or []) if t.get("name")]
                 loc = (h.get("displayed_location") or {}).get("location", "Online")
                 items.append(
