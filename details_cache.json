@@ -6915,7 +6915,16 @@
     "detail_status": "partial",
     "resolved_url": "https://lumahacks.devpost.com/",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-17T01:16:38.875655+00:00"
+    "enriched_at": "2026-12-17T01:16:38.875655+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Society of Asian Scientists and Engineer"
+    ]
   },
   "12159b2b03b2eb": {
     "summary": "Tech to Treasure Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh bin to better (via Devpost) dengan total hadiah $450 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Education, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -12921,5 +12930,134 @@
     "resolved_url": "https://www.metaculus.com/tournament/flucasting-2026/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-26T22:29:02.788279+00:00"
+  },
+  "5e5986f9f17bef": {
+    "summary": "Larpable Pitch Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Larpable (via Devpost) dengan total hadiah $150 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Low/No Code, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $150 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Feb 2027, 23:59 UTC",
+      "Periode jadwal: Jan 25 - Feb 01, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Larpable"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://larpable-pitch-competition.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T04:49:13.232866+00:00"
+  },
+  "6fd359c3403243": {
+    "summary": "Cybersecurity & AI Global Challenge 2.0 (2027) adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $249 (Cash). Fokus utama tantangan ini meliputi: \"Cybersecurity,AI,Machine Learning,Ethical Hacking,Phishing Detection,LLM Security,FinTech,Cloud Security, Python,OpenAI,n8n,Azure,Linux\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $249 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 10 May 2027, 04:30 UTC",
+      "Periode jadwal: 1809923400"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "OpenAI API",
+      "Microsoft Azure",
+      "Python",
+      "n8n"
+    ],
+    "sponsors": [],
+    "detail_status": "partial",
+    "resolved_url": "https://dorahacks.io/hackathon/sshackerteam/detail",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T04:49:14.014238+00:00"
+  },
+  "78b4cfd9bd453c": {
+    "summary": "First Look: Understanding the Governor’s 2026-27 May Revision adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh calbudgetcenter.org (via calbudgetcenter.org) dengan total hadiah $500 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Stronger-than-expected revenues do not solve all of the state’s challenges. The 2026–27 budget is Governor Newsom’s last opportunity to fully respond to the harmful feder\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $500 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "calbudgetcenter.org"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://calbudgetcenter.org/resources/first-look-understanding-the-governors-2026-27-may-revision/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T04:49:14.232298+00:00"
+  },
+  "4e24b96cd511d0": {
+    "summary": "GOVERNOR JOSH SHAPIRO adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh pa.gov (via pa.gov) dengan total hadiah $9 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Due to overwhelming response and success, the 2026-27 proposed budget includes a $9 million increase for the Agricultural Innovation program, including an additional $7 m\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $9 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "pa.gov"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/budget/documents/publications-and-reports/commonwealthbudget/2026-27-budget-documents/2026-27+budget+in+brief.final.web.v.2.pdf",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T04:49:14.373647+00:00"
   }
 }
