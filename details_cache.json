@@ -13059,5 +13059,253 @@
     "resolved_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/budget/documents/publications-and-reports/commonwealthbudget/2026-27-budget-documents/2026-27+budget+in+brief.final.web.v.2.pdf",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-27T04:49:14.373647+00:00"
+  },
+  "b61c73fefb2b71": {
+    "summary": "50+ Machine Learning Resources for Self Study in 2027 adalah kompetisi internasional yang diselenggarakan oleh analyticsvidhya.com (via analyticsvidhya.com) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Explore top-notch 50+ Machine Learning resources for self-study in 2025. From courses to tutorials, find everything you need today!\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Python",
+      "TensorFlow"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "analyticsvidhya.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.analyticsvidhya.com/blog/2026/01/machine-learning-resources-for-self-study/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:28.705420+00:00"
+  },
+  "bc8d115c217be6": {
+    "summary": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build, evaluate, and deploy machine learning models, from regression to deep learning.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "AWS / Bedrock",
+      "Docker",
+      "Python"
+    ],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "datatalks.club"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://datatalks.club/courses/ml-zoomcamp",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:28.828586+00:00"
+  },
+  "ca10866f75c3f5": {
+    "summary": "Agentic AI Hackathon: AWS Community Day Bay Area 2026 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $3,200 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Agentic AI Hackathon at AWS Community Day Bay Area 2026 Build an agent that does real work on AWS. Two weeks. One track. Eight teams demo live on stage at AWS…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "First 25 teams to be formed will each get $50",
+      "1st place gets $500",
+      "2nd place gets $300",
+      "$300 per team member (up to 4)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "AWS / Bedrock"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/acba26102",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:28.971300+00:00"
+  },
+  "75bad87145aeb5": {
+    "summary": "Polyester Audit Competition | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $25,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Dates, rewards pool and rules for the Polyester audit competition on Immunefi, with a $25,000 rewards pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Ethereum."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Ethereum / Solidity",
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "Immunefi"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://immunefi.com/audit-competition/audit-comp-polyester/information/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:29.368434+00:00"
+  },
+  "89ecc21829a6e3": {
+    "summary": "Intmax V3 Audit Competition | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $21,000 (Cash). Fokus utama tantangan ini meliputi: \"Dates, rewards pool and rules for the Intmax V3 audit competition on Immunefi, with a $21,000 rewards pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $21,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Ethereum."
+    ],
+    "deliverables": [
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Ethereum / Solidity",
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "Immunefi"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:29.786136+00:00"
+  },
+  "51dd75c594ee2b": {
+    "summary": "Base Everest Audit Competition | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $250,000 (Cash). Fokus utama tantangan ini meliputi: \"Dates, rewards pool and rules for the Base Everest audit competition on Immunefi, with a $250,000 rewards pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $250,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Base",
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "Immunefi"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://immunefi.com/audit-competition/audit-comp-base-everest/information/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:30.104220+00:00"
+  },
+  "53100d80bf6675": {
+    "summary": "The Spacecoin Writing Contest | by Spacecoin & HackerNoon adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh HackerNoon (via HackerNoon) dengan total hadiah $15,000 USDT (Cash + Credits). Fokus utama tantangan ini meliputi: \"1st place - 1,000 USDT 2nd place - 500 USDT #blockchain-use-case Best story - 500 USDT\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "1st place - 1,000 USDT 2nd place - 500 USDT #blockchain-use-case Best story - 500 USD",
+      "Total Prize Pool: 15,000 USDT"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Submissions close October 7, 2025"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "HackerNoon"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://contests.hackernoon.com/spacecoin-writing-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-27T21:15:30.925631+00:00"
   }
 }
