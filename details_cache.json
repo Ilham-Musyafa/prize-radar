@@ -13307,5 +13307,140 @@
     "resolved_url": "https://contests.hackernoon.com/spacecoin-writing-contest",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-27T21:15:30.925631+00:00"
+  },
+  "f5932ed059a49c": {
+    "summary": "Indie Grants adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Fulcrum Science (via HackList) dengan total hadiah $15,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Fulcrum Science offers Indie Grants for undergrad juniors and seniors, graduate students and postdocs building science businesses. The Survey Grant provides $5,000 to val\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: General.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 03 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 3, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Fulcrum Science"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/4614355d-22f1-4a1f-b229-1a39b698f81b",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-28T05:12:50.912956+00:00"
+  },
+  "77385810ff55d1": {
+    "summary": "Digital Prosperity Awards 2nd Edition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Digital Cooperation Organization (DCO) (via HackList) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"An awards programme recognising existing work in the digital economy, not a build competition. Three flagship prizes (DCO Member State, International, and Bridging the Ga\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $400,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 4, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Digital Cooperation Organization (DCO)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/67f418b6-5744-4388-8948-93c8d8cf1546",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-28T05:12:51.645129+00:00"
+  },
+  "0d3f0bb2568982": {
+    "summary": "Pi Next Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Pi Network (Pi Foundation) (via HackList) dengan total hadiah $200,000 USDT (Token/Crypto). Fokus utama tantangan ini meliputi: \"Pi Network's open-ended hackathon: build an app on Pi's Developer Web Console, which supports AI coding agents via MCP, or a self-hosted SoloHost app for Pi Desktop's 420\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($200,000) dengan persaingan global ketat.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1st 25,000, 2nd 15,000, 3rd 10,000 USD",
+      "150,000 USDT for up to 2 teams, based on real user engagement and retention"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder.",
+      "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 5, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "MCP",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Pi Network (Pi Foundation)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/d96e5cac-a998-4f35-ab91-6c2fd1e1ef6e",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-28T05:12:52.255482+00:00"
+  },
+  "fa62349dc5ae87": {
+    "summary": "Stupid Ideas Hackathon (NYC W27) adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh stupid ideas hackathon (via Devpost) dengan total hadiah $375 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $375 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: New York, NY, USA.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 17, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "stupid ideas hackathon"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://stupideas-nyc-w27.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-28T05:12:52.346883+00:00"
   }
 }
