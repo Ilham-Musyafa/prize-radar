@@ -13783,5 +13783,171 @@
     "resolved_url": "https://bifu.co/blog/bifu-ai-video-contest-round-2",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-29T06:19:34.698925+00:00"
+  },
+  "2a32edbf862a6a": {
+    "summary": "BeyondTomorrow Summit adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh beyond Tomorrow Summit (via Devpost) dengan total hadiah $1,750 (Cash). Fokus utama tantangan ini meliputi: \"Enterprise, Fintech, Health\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,750 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 03 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Dec 29, 2026 - Jan 03, 2027 (5 days left)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "beyond Tomorrow Summit"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://beyondtomorrow-summit.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T22:35:10.314530+00:00"
+  },
+  "de586d71d289a9": {
+    "summary": "Higgsfield Active 27d 21h left ANIMATION CONTEST $500,000 Animation Contest View details adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Higgsfield AI (via Higgsfield) dengan total hadiah $500,000 (Cash). Fokus utama tantangan ini meliputi: \"Make a 3–20 minute animated film in any style, genre or theme. 4 weeks, 25 awards and a $500,000 prize pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($500,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st place $150,000",
+      "2nd place $75,000",
+      "3rd place $55,000"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: platform Higgsfield."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Submissions close Jan 26 – Feb 9",
+      "runner 3"
+    ],
+    "required_tools": [
+      "Higgsfield"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Higgsfield AI"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://higgsfield.ai/contests/animation-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T22:35:12.014133+00:00"
+  },
+  "800159b1e2bae2": {
+    "summary": "Build for the Future Hackathon 2026 by OutSystems - Prizes ... adalah kompetisi internasional yang diselenggarakan oleh Taikai (via Taikai) dengan total hadiah $5,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build for the Future Hackathon 2026 is a hackathon event promoted by OutSystems - prizes\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "2nd Prize - $5000 USD and OutSystems ODC license* 🥉3rd Prize - $ 2500 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://taikai.network/en/outsystems/hackathons/build-for-the-future-2026/prizes",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T22:35:12.813530+00:00"
+  },
+  "bb837df726b7d8": {
+    "summary": "AKOOL Influencer Contest | Create with AI adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh akool.com (via akool.com) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"Join the AKOOL Influencer Contest. Create AI-powered content with AKOOL, share it with your audience and see how to enter.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "akool.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://akool.com/creator-clash",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T22:35:12.972623+00:00"
+  },
+  "3fd0667af476f1": {
+    "summary": "Audit Competitions | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $6,548 (Cash). Fokus utama tantangan ini meliputi: \"Audit competitions find 6.2 serious bugs per competition against 1.5 per tier-1 audit, 4x the rate, at $6,548 per critical or high.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan analisis keamanan / red teaming mendalam dan bukti eksploitasi (PoC) yang terverifikasi.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "$6,548 per critical or high",
+      "$100,000 per report"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Laporan kerentanan (PoC / exploit / audit report) yang valid sesuai ruang lingkup kompetisi."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Foundry / Hardhat",
+      "Slither / Echidna",
+      "Python PoC"
+    ],
+    "sponsors": [
+      "Immunefi"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://immunefi.com/audit-competitions/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T22:35:13.200153+00:00"
   }
 }
