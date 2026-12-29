@@ -13442,5 +13442,237 @@
     "resolved_url": "https://stupideas-nyc-w27.devpost.com/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-28T05:12:52.346883+00:00"
+  },
+  "27958d1106a582": {
+    "summary": "VentuRISE'27 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Government of Karnataka with TiE Bangalore (via HackList) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"A global startup competition in electronics, aerospace and defence, and clean mobility, with US$300,000 in total prize money.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 16:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Government of Karnataka with TiE Bangalore"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/66ec9e71-d160-49e6-b70c-0cb96545a0c3",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:41.041880+00:00"
+  },
+  "9fc58d64f83125": {
+    "summary": "Blue Economy Accelerator adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Ocean's Oasis (via HackList) dengan total hadiah $30,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Accelerator in Costa Rica for ocean-positive startups focused on Latin America, with a US$30-50K investment, lab access and mentoring. Open to: Latin America.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Hybrid.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 16:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Ocean's Oasis"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/a20329b7-86a3-472c-bc4f-14537441de09",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:41.533916+00:00"
+  },
+  "7a8f0caa63d6d1": {
+    "summary": "BTV Accelerator 2027 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh BrokerTech Ventures (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Accelerator for insurtech startups, run by a network of insurance brokers, carriers and wholesalers.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Hybrid.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 16:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "BrokerTech Ventures"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/036fd131-7107-4810-b459-9c1e19dc1364",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:42.715085+00:00"
+  },
+  "faa359db950ee1": {
+    "summary": "Exel Gaming Accelerator adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Exel by Merak (Merak Capital) (via HackList) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"The Exel Gaming Accelerator is a 16-week in-person program in Riyadh offering early-stage gaming startups up to $300,000 in cash and in-kind investment.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($300,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Hybrid.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 16:59 UTC",
+      "Periode jadwal: Dec 31, 2026"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Exel by Merak (Merak Capital)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/4a0b8e2d-5078-4b04-baf9-568d7744e77e",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:43.108641+00:00"
+  },
+  "8f9476a6c2a820": {
+    "summary": "New Year AI Video Contest: Win up to $20 in Credits | OkayPic adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh okaypic.com (via okaypic.com) dengan total hadiah $110 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Make a New Year video in OkayPic Flow and enter by January 3, 2027. Fifteen winners share $110 in credits: $20 for first place, $10 each for 2nd to 5th, $5 each for 6th t\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "first place, $10 each for 2nd to 5th, $5",
+      "$20 for first place, $10 each for 2nd to 5th, $5 each for 6th to 15th"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Video demo proyek / presentasi singkat.",
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 03 Jan 2027, 23:59 UTC"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "okaypic.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://okaypic.com/blog/new-year-2027-ai-video-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:43.886990+00:00"
+  },
+  "5eb5399c5cb859": {
+    "summary": "Speed Demon II: Golden Gate Grand Prix adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hackathon Raptors (via Unstop) dengan total hadiah $2,000 (Cash). Fokus utama tantangan ini meliputi: \"Global online USD hackathon by Hackathon Raptors on Unstop.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Feb 2027, 15:00 UTC",
+      "Periode jadwal: 2027-02-01"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Hackathon Raptors"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:44.664346+00:00"
+  },
+  "3a272eda74f60a": {
+    "summary": "Why EY leveraged Microsoft Cloud Skills challenge for client solutions | EY - MENA adalah kompetisi internasional yang diselenggarakan oleh EY (via Google News (EY)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Cloud Console / Free Sandbox",
+      "GitHub Account",
+      "Browser / CLI"
+    ],
+    "sponsors": [
+      "EY"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3lvUnh6bGYtT2tfVWlwUEdza0lDTHNvTGttZXdyVUxmbjhQTU5PcVRfMUgwazljLS1OQ191U2FFdnJiYTdsMlVqZUdBbmNWaEVoZTY1dkI0c1hKZHFnNW5DWG80SnhUR2ZMWHlRd1c2RnJiTGs4WnlDSS15ZG4xY3ZCMl9SdTM0TTVBQWQySFRTRjlsNl8wUVRxX0hFcE1GY095ZzNvX0Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T00:54:44.884396+00:00"
   }
 }
