@@ -9102,7 +9102,16 @@
     "detail_status": "complete",
     "resolved_url": "https://itch.io/jam/slapjam-ai-4",
     "enriched_by": "heuristic",
-    "enriched_at": "2026-12-18T04:23:16.546458+00:00"
+    "enriched_at": "2026-12-18T04:23:16.546458+00:00",
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "slapjam"
+    ]
   },
   "7982cfbe269dc8": {
     "summary": "AI Browser Game Jam 6 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Focaccai (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-19 to 2027-01-04 hosted by Focaccai. AI Browser Game Jam 6 Welcome back! This is the sixth Focaccai AI Browser Game Jam. The first one had 29 entr\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -13674,5 +13683,105 @@
     "resolved_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3lvUnh6bGYtT2tfVWlwUEdza0lDTHNvTGttZXdyVUxmbjhQTU5PcVRfMUgwazljLS1OQ191U2FFdnJiYTdsMlVqZUdBbmNWaEVoZTY1dkI0c1hKZHFnNW5DWG80SnhUR2ZMWHlRd1c2RnJiTGs4WnlDSS15ZG4xY3ZCMl9SdTM0TTVBQWQySFRTRjlsNl8wUVRxX0hFcE1GY095ZzNvX0Y?oc=5&hl=en-US&gl=US&ceid=US:en",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-29T00:54:44.884396+00:00"
+  },
+  "bfc823f6f73c19": {
+    "summary": "Spring 2027 FutureEval Bot Tournament adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $50,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 15 Jul 2027, 00:00 UTC",
+      "Periode jadwal: 2027-07-15"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "Metaculus"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.metaculus.com/tournament/spring-futureeval-2027/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T06:19:33.870071+00:00"
+  },
+  "c2a05cd799a433": {
+    "summary": "2027 Annual Jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Infiland (via itch.io) dengan total hadiah $15 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-31 to 2027-12-31 hosted by Infiland. Make a game during 2027, submit it, and publish it on itch.io! Simple as that! You can make a game about anyt\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "1st Place: $15,",
+      "2nd Place: $10,",
+      "3rd Place: $5,"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Dec 2027, 22:59 UTC",
+      "Periode jadwal: 2026-12-31 23:00:00 UTC | 2027-12-31 22:59:59 UTC"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Infiland"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/2027-annual-jam",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T06:19:33.933438+00:00"
+  },
+  "cc0d37286b1cd7": {
+    "summary": "BiFu AI Video Contest Season 2: Prizes and How to Enter adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh t.co (via t.co) dengan total hadiah $54,654 USDT (Cash + Credits). Fokus utama tantangan ini meliputi: \"Enter Season 2 of the BiFu AI Video Contest, themed \"BB Boy: The Luxe Life\". Two prize pools, 54,654 USDT across 145 awards. See entry rules, scoring, and dates.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $54,654 USDT (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "t.co"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://bifu.co/blog/bifu-ai-video-contest-round-2",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-29T06:19:34.698925+00:00"
   }
 }

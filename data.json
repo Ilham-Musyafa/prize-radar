@@ -1,174 +1,36 @@
 {
-  "generated_at": "2026-12-29T00:50:10.619497+00:00",
+  "generated_at": "2026-12-29T06:15:23.614262+00:00",
   "stats": {
-    "total_active": 190,
-    "new_count": 7,
-    "total_prize_usd": 30598004.0,
+    "total_active": 192,
+    "new_count": 3,
+    "total_prize_usd": 31045233.0,
     "by_category": {
-      "AI Build": 84,
-      "Video Contest": 20,
+      "AI Build": 81,
+      "Video Contest": 22,
       "Crypto": 23,
       "Grants": 10,
       "Game Dev": 17,
       "Dev Bounties": 6,
       "Security": 4,
-      "Writing": 9,
-      "Free Training": 17
+      "Writing": 11,
+      "Free Training": 18
     },
-    "raw_web_count": 291,
-    "raw_search_count": 26,
+    "raw_web_count": 293,
+    "raw_search_count": 28,
     "raw_x_count": 5,
-    "web_fetched_at": "2026-12-29T00:50:10.609856+00:00",
-    "search_fetched_at": "2026-12-29T00:50:10.207242+00:00",
+    "web_fetched_at": "2026-12-29T06:15:23.606008+00:00",
+    "search_fetched_at": "2026-12-29T06:15:22.385951+00:00",
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 5,
-    "enriched_count": 190,
+    "enriched_count": 192,
     "by_difficulty": {
       "Easy": 63,
-      "Medium": 101,
+      "Medium": 103,
       "Hard": 26
     }
   },
   "items": [
-    {
-      "id": "edd71db4bbb1ea",
-      "title": "Silicon Valley Buildathon",
-      "category": "AI Build",
-      "prize_usd": 500.0,
-      "prize_display": "$500",
-      "deadline_iso": "2026-12-29T04:00:00+00:00",
-      "deadline_raw": "Nov 08 - Dec 28, 2026 (about 4 hours left)",
-      "status": "open",
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "organizer": "Silicon Hacks Team",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Open Ended, Beginner Friendly, Low/No Code",
-      "tags": [
-        "Open Ended",
-        "Beginner Friendly",
-        "Low/No Code"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "Silicon Valley Buildathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Silicon Hacks Team (via Devpost) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Open Ended, Beginner Friendly, Low/No Code\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "1st Place — $500 — $ 500 in cash",
-          "2nd Place",
-          "3rd Place",
-          "4th Place",
-          "5th Place",
-          "6th Place",
-          "7th Place",
-          "8th Place"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk pendaftaran tim maupun builder."
-        ],
-        "deliverables": [
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 15 Dec 2026, 23:59 UTC",
-          "Periode jadwal: Nov 08 - Dec 15, 2026 (7 days left)",
-          "results on December 21"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://silicon-valley-buildathon.devpost.com/",
-        "enriched_at": "2026-12-09T19:36:55.382082+00:00",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
-        "required_tools": [],
-        "allowed_tools": [
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "Silicon Hacks Team"
-        ]
-      },
-      "match_score": 54,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "aaba1d56befb84",
-      "title": "ConstructEd 2026",
-      "category": "AI Build",
-      "prize_usd": 500.0,
-      "prize_display": "$500",
-      "deadline_iso": "2026-12-29T05:00:00+00:00",
-      "deadline_raw": "Dec 08 - 29, 2026 (about 5 hours left)",
-      "status": "open",
-      "url": "https://constructed-2026.devpost.com/",
-      "organizer": "LeapOn",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Education, Machine Learning/AI, Open Ended",
-      "tags": [
-        "Education",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "ConstructEd 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh LeapOn (via Devpost) dengan total hadiah $500 (Cash). Fokus utama tantangan ini meliputi: \"Education, Machine Learning/AI, Open Ended\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "1st Place — $ 250 in cash",
-          "2nd Place — $ 150 in cash",
-          "3rd Place — $ 100 in cash"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Repositori kode sumber (GitHub / public repo).",
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya.",
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 23:59 UTC",
-          "Periode jadwal: Dec 08 - 29, 2026 (20 days left)"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://constructed-2026.devpost.com/",
-        "enriched_at": "2026-12-09T19:37:11.173670+00:00",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "required_tools": [],
-        "allowed_tools": [
-          "GitHub",
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "LeapOn"
-        ]
-      },
-      "match_score": 52,
-      "is_student_only": true,
-      "is_online_global": true
-    },
     {
       "id": "32220133e2c581",
       "title": "ConstructEd 2026",
@@ -193,7 +55,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -255,7 +117,7 @@
         "Grant"
       ],
       "location": "Celo",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -298,72 +160,13 @@
       "is_online_global": true
     },
     {
-      "id": "f1b02aa40e2bc6",
-      "title": "Stellar Hacks: Full Orbit",
-      "category": "Crypto",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": "2026-12-29T20:00:00+00:00",
-      "deadline_raw": "1798574400",
-      "status": "open",
-      "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-      "organizer": "DoraHacks",
-      "platform": "DoraHacks",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban",
-      "tags": [
-        "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK",
-        "Stellar,Soroban"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $10,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 20:00 UTC",
-          "Periode jadwal: 1798574400"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-        "enriched_at": "2026-12-13T10:23:39.454550+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Solana / EVM SDK",
-          "Foundry / Anchor",
-          "Next.js + TypeScript"
-        ],
-        "sponsors": []
-      },
-      "match_score": 78,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "47d9511bcdb4e7",
       "title": "CrackleHacks",
       "category": "Game Dev",
       "prize_usd": 335.0,
       "prize_display": "$335",
       "deadline_iso": "2026-12-30T16:59:59+00:00",
-      "deadline_raw": "Dec 20 - 30, 2026 (2 days left)",
+      "deadline_raw": "Dec 20 - 30, 2026 (1 day left)",
       "status": "open",
       "url": "https://cracklehacks.devpost.com/",
       "organizer": "Hyperlattice",
@@ -379,7 +182,7 @@
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -442,7 +245,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -482,13 +285,80 @@
       "is_online_global": true
     },
     {
+      "id": "9aead9fbf2db80",
+      "title": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)",
+      "category": "Game Dev",
+      "prize_usd": 500.0,
+      "prize_display": "$500",
+      "deadline_iso": "2026-12-31T15:00:00+00:00",
+      "deadline_raw": "2026-12-29 15:00:00 UTC | 2026-12-31 15:00:00 UTC",
+      "status": "open",
+      "url": "https://itch.io/jam/slapjam-ai-4",
+      "organizer": "slapjam",
+      "platform": "itch.io",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon) Hosted by slapjam, tommy, Arashi 1,395 Joined OverviewCommunity22 Submissions open from December 29th 2026 at 3:00 PM to December 31st 2026 at 3:00 PM Starts in 8 hours 42 minutes 27 seconds Join jam 🎁 Join the Slapjam Discord! 380+ game devs are already in. Win",
+      "tags": [
+        "Game Dev",
+        "Game Jam",
+        "itch.io"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh slapjam (via itch.io) dengan total hadiah $500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Slapjam #4: December 29â31, 2026 (UTC)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "1st place: $150",
+          "2nd place: $100",
+          "$125, for the highest Theme Following score"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Dec 2026, 15:00 UTC",
+          "Periode jadwal: 2026-12-29 15:00:00 UTC | 2026-12-31 15:00:00 UTC",
+          "Submissions close: December 31",
+          "ends January 7"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://itch.io/jam/slapjam-ai-4",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-18T04:23:16.546458+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "slapjam"
+        ]
+      },
+      "match_score": 56,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "3ff79065fda59a",
       "title": "Zyrelyx Global AI Hackathon",
       "category": "AI Build",
       "prize_usd": 15000.0,
       "prize_display": "$15,000",
       "deadline_iso": "2026-12-31T16:59:59+00:00",
-      "deadline_raw": "Dec 01 - 31, 2026 (3 days left)",
+      "deadline_raw": "Dec 01 - 31, 2026 (2 days left)",
       "status": "open",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "organizer": "Zyrelyx",
@@ -504,7 +374,7 @@
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -570,7 +440,7 @@
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -634,7 +504,7 @@
         "Databases"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -698,7 +568,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -763,7 +633,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -830,7 +700,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -896,7 +766,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -960,7 +830,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1025,7 +895,7 @@
         "Web3"
       ],
       "location": "Solana",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1093,8 +963,8 @@
         "AI"
       ],
       "location": "General",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "VentuRISE'27 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Government of Karnataka with TiE Bangalore (via HackList) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"A global startup competition in electronics, aerospace and defence, and clean mobility, with US$300,000 in total prize money.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1156,7 +1026,7 @@
         "Web3"
       ],
       "location": "Bug bounty",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1219,7 +1089,7 @@
         "Web3"
       ],
       "location": "Rewards Program",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1284,8 +1154,8 @@
         "AI"
       ],
       "location": "Hybrid",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
       "difficulty": "Hard",
       "details": {
         "summary": "Blue Economy Accelerator adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Ocean's Oasis (via HackList) dengan total hadiah $30,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Accelerator in Costa Rica for ocean-positive startups focused on Latin America, with a US$30-50K investment, lab access and mentoring. Open to: Latin America.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1347,8 +1217,8 @@
         "AI"
       ],
       "location": "Hybrid",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
       "difficulty": "Hard",
       "details": {
         "summary": "BTV Accelerator 2027 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh BrokerTech Ventures (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Accelerator for insurtech startups, run by a network of insurance brokers, carriers and wholesalers.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1410,8 +1280,8 @@
         "AI"
       ],
       "location": "Hybrid",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
       "difficulty": "Hard",
       "details": {
         "summary": "Exel Gaming Accelerator adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Exel by Merak (Merak Capital) (via HackList) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"The Exel Gaming Accelerator is a 16-week in-person program in Riyadh offering early-stage gaming startups up to $300,000 in cash and in-kind investment.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1476,7 +1346,7 @@
         "regression"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1538,7 +1408,7 @@
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1604,7 +1474,7 @@
         "Flova AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -1671,7 +1541,7 @@
         "USDG"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1739,7 +1609,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1796,14 +1666,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Dreamina Cash and credits Open $1M Marketing Studio Merchant Rewards $1M cash + 160M credits pool Closes Jan 1, 2027 3 days left",
+      "description": "Dreamina Cash and credits Open $1M Marketing Studio Merchant Rewards $1M cash + 160M credits pool Closes Jan 1, 2027 2 days left",
       "tags": [
         "Video Contest",
         "AI Video",
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1847,6 +1717,65 @@
       "is_online_global": true
     },
     {
+      "id": "f1b02aa40e2bc6",
+      "title": "Stellar Hacks: Full Orbit",
+      "category": "Crypto",
+      "prize_usd": 10000.0,
+      "prize_display": "$10,000",
+      "deadline_iso": "2027-01-01T17:00:00+00:00",
+      "deadline_raw": "1798822800",
+      "status": "open",
+      "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+      "organizer": "DoraHacks",
+      "platform": "DoraHacks",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban",
+      "tags": [
+        "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK",
+        "Stellar,Soroban"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $10,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 20:00 UTC",
+          "Periode jadwal: 1798574400"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
+        "enriched_at": "2026-12-13T10:23:39.454550+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Solana / EVM SDK",
+          "Foundry / Anchor",
+          "Next.js + TypeScript"
+        ],
+        "sponsors": []
+      },
+      "match_score": 88,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "37dad42cc51e7e",
       "title": "ACX 2026 Prediction Contest",
       "category": "Writing",
@@ -1869,7 +1798,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1932,7 +1861,7 @@
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1999,8 +1928,8 @@
         "Video Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "New Year AI Video Contest: Win up to $20 in Credits | OkayPic adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh okaypic.com (via okaypic.com) dengan total hadiah $110 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Make a New Year video in OkayPic Flow and enter by January 3, 2027. Fifteen winners share $110 in credits: $20 for first place, $10 each for 2nd to 5th, $5 each for 6th t\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -2064,7 +1993,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -2105,69 +2034,6 @@
       "is_online_global": true
     },
     {
-      "id": "7982cfbe269dc8",
-      "title": "AI Browser Game Jam 6",
-      "category": "Game Dev",
-      "prize_usd": 100.0,
-      "prize_display": "$100",
-      "deadline_iso": "2027-01-04T04:00:00+00:00",
-      "deadline_raw": "2026-12-19 04:00:00 UTC | 2027-01-04 04:00:00 UTC",
-      "status": "open",
-      "url": "https://itch.io/jam/ai-jam-6",
-      "organizer": "Focaccai",
-      "platform": "itch.io",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "AI Browser Game Jam 6 Hosted by Focaccai · #AIGameJam 1,664 Joined 1,297 Entries OverviewSubmissionsCommunity106Submission feed Submissions open from December 19th 2026 at 4:00 AM to January 4th 2027 at 4:00 AM Submissions due in 6 days 3 hours 7 minutes 40 seconds Join jam AI Browser Game Jam 6 Welcome back! This is t",
-      "tags": [
-        "Game Dev",
-        "Game Jam",
-        "itch.io"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "AI Browser Game Jam 6 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Focaccai (via itch.io) dengan total hadiah $100 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-19 to 2027-01-04 hosted by Focaccai. AI Browser Game Jam 6 Welcome back! This is the sixth Focaccai AI Browser Game Jam. The first one had 29 entr\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "$100 each to 3 games picked by the team at Xiolabs"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim."
-        ],
-        "deliverables": [
-          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 04:00 UTC",
-          "Periode jadwal: 2026-12-19 04:00:00 UTC | 2027-01-04 04:00:00 UTC"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://itch.io/jam/ai-jam-6",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-18T04:23:16.689474+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Godot / Unity / Unreal",
-          "Phaser / Three.js",
-          "WebGL / itch.io"
-        ],
-        "sponsors": [
-          "Focaccai"
-        ]
-      },
-      "match_score": 80,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "eaf6121a6a27fd",
       "title": "TokenPocket Holiday Creator Challenge 🎁",
       "category": "Crypto",
@@ -2191,7 +2057,7 @@
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2268,7 +2134,7 @@
         "measurable"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2334,7 +2200,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2458,7 +2324,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -2520,7 +2386,7 @@
         "C#,.NET,Algorithmic Trading"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2582,7 +2448,7 @@
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2628,70 +2494,6 @@
       "is_online_global": true
     },
     {
-      "id": "8f257c5e6c6571",
-      "title": "$40 Unremarkable Game Jam 3",
-      "category": "Game Dev",
-      "prize_usd": 40.0,
-      "prize_display": "$40",
-      "deadline_iso": "2027-01-10T06:59:59+00:00",
-      "deadline_raw": "2026-12-26 18:59:59 UTC | 2027-01-10 06:59:59 UTC",
-      "status": "open",
-      "url": "https://itch.io/jam/unremarkable-game-jam-3",
-      "organizer": "Unremarkable1",
-      "platform": "itch.io",
-      "sources": [
-        "Search",
-        "Web"
-      ],
-      "x_url": null,
-      "description": "$40 Unremarkable Game Jam 3 Hosted by Unremarkable1 · #UnremarkableGameJam 323 Joined 3 Entries OverviewSubmissionsCommunity8Submission feed Submissions open from December 26th 2026 at 6:59 PM to January 10th 2027 at 6:59 AM Submissions due in 12 days 6 hours 7 minutes 47 seconds Join jam Introduction Hello! My name is",
-      "tags": [
-        "Game Dev",
-        "Game Jam",
-        "itch.io"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "$40 Unremarkable Game Jam 3 - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $40 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-26 to 2027-01-10 hosted by Unremarkable1. Hello! My name is Mark, and I'm just some indie game developer trying to host my third Game Jam! And jus\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "5 winners will get a 1-year CraftPix membership and the very 1st winner will get $40"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://itch.io/jam/unremarkable-game-jam-3",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:23.635441+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Godot / Unity / Unreal",
-          "Phaser / Three.js",
-          "WebGL / itch.io"
-        ],
-        "sponsors": [
-          "Unremarkable1"
-        ]
-      },
-      "match_score": 55,
-      "is_student_only": true,
-      "is_online_global": true
-    },
-    {
       "id": "99e1e24ad34aae",
       "title": "checkpoint 1 — games for good",
       "category": "Game Dev",
@@ -2714,7 +2516,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2830,14 +2632,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes Hosted by Game Dev Club Club · #gamedevclubclub 219 Joined OverviewCommunity2 Submissions open from January 3rd 2027 at 6:00 PM to January 10th 2027 at 6:00 PM Starts in 5 days 17 hours 7 minutes 46 seconds Join jam In Collaboration With We at Game Dev Club Club are s",
+      "description": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes Hosted by Game Dev Club Club · #gamedevclubclub 220 Joined OverviewCommunity2 Submissions open from January 3rd 2027 at 6:00 PM to January 10th 2027 at 6:00 PM Starts in 5 days 11 hours 42 minutes 33 seconds Join jam In Collaboration With We at Game Dev Club Club are",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -2885,7 +2687,7 @@
       "prize_usd": 10000.0,
       "prize_display": "$10,000",
       "deadline_iso": "2027-01-11T16:59:59+00:00",
-      "deadline_raw": "Nov 11, 2026 - Jan 11, 2027 (14 days left)",
+      "deadline_raw": "Nov 11, 2026 - Jan 11, 2027 (13 days left)",
       "status": "open",
       "url": "https://cognizant-agenticweb.devpost.com/",
       "organizer": "Cognizant",
@@ -2901,7 +2703,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2971,7 +2773,7 @@
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3038,7 +2840,7 @@
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3100,14 +2902,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 341 Joined OverviewCommunity11 Submissions open from January 9th 2027 at 2:00 AM to January 13th 2027 at 6:00 AM Starts in 11 days 1 hour 7 minutes 47 seconds Join jam There are no cows on Mars. The colonists still want burgers. Your mission: ma",
+      "description": "MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 349 Joined OverviewCommunity12 Submissions open from January 9th 2027 at 2:00 AM to January 13th 2027 at 6:00 AM Starts in 10 days 19 hours 42 minutes 34 seconds Join jam There are no cows on Mars. The colonists still want burgers. Your mission:",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3173,7 +2975,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -3230,14 +3032,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 179 Joined OverviewCommunity14 Submissions open from January 2nd 2027 at 6:00 PM to January 16th 2027 at 6:00 PM Starts in 4 days 17 hours 7 minutes 45 seconds Join jam Bring your fighter. Forbidden Fruit",
+      "description": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 188 Joined OverviewCommunity15 Submissions open from January 2nd 2027 at 6:00 PM to January 16th 2027 at 6:00 PM Starts in 4 days 11 hours 42 minutes 33 seconds Join jam Bring your fighter. Forbidden Fruit",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3300,7 +3102,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3361,7 +3163,7 @@
         "QVAC, VisionPsy2"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3422,7 +3224,7 @@
         "Beginner Friendly"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3485,7 +3287,7 @@
         "Robotic Process Automation"
       ],
       "location": "San Francisco, California, USA",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3548,7 +3350,7 @@
         "Social Good"
       ],
       "location": "UC Santa Cruz - Stevenson Event Center",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3611,7 +3413,7 @@
         "Social Good"
       ],
       "location": "New York, NY, USA",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3674,7 +3476,7 @@
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3731,14 +3533,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 1,035 Joined OverviewCommunity21 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:00 PM Starts in 11 days 19 hours 7 minutes 48 seconds Join jam Overview Welcome to the 2nd annual Queble Jam - a week-long game jam, hosted by Quebl",
+      "description": "Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 1,051 Joined OverviewCommunity22 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:00 PM Starts in 11 days 13 hours 42 minutes 35 seconds Join jam Overview Welcome to the 2nd annual Queble Jam - a week-long game jam, hosted by Queb",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3801,7 +3603,7 @@
         "Education"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3873,7 +3675,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3937,7 +3739,7 @@
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4012,7 +3814,7 @@
         "science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -4076,7 +3878,7 @@
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4142,7 +3944,7 @@
         "Blockchain,Artificial Intelligence"
       ],
       "location": "The LNM Institute Of Information Technology",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4203,7 +4005,7 @@
         "Health"
       ],
       "location": "University of California - Jacobs Hall",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4266,7 +4068,7 @@
         "Social Good"
       ],
       "location": "Sears Think[box]",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4329,7 +4131,7 @@
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4396,7 +4198,7 @@
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4460,7 +4262,7 @@
         "Voice skills"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4534,7 +4336,7 @@
         "Design"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4594,7 +4396,7 @@
         "Solana,Solieum"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4651,14 +4453,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY Hosted by Bezi · #bezijam 75 Joined OverviewCommunity2 Submissions open from January 22nd 2027 at 7:00 AM to January 26th 2027 at 6:59 AM Starts in 24 days 6 hours 7 minutes 44 seconds Join jam Welcome! Bezi Jam 16 is here, and it fits in your pocket. We are heading to PG Connect",
+      "description": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY Hosted by Bezi · #bezijam 77 Joined OverviewCommunity2 Submissions open from January 22nd 2027 at 7:00 AM to January 26th 2027 at 6:59 AM Starts in 24 days 0 hours 42 minutes 32 seconds Join jam Welcome! Bezi Jam 16 is here, and it fits in your pocket. We are heading to PG Connec",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4724,7 +4526,7 @@
         "MLContests"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -4788,7 +4590,7 @@
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4845,14 +4647,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "[$100,000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 719 Joined OverviewCommunity19 Submissions open from December 31st 2026 at 4:00 PM to January 31st 2027 at 3:59 PM Starts in 2 days 15 hours 7 minutes 42 seconds Join jam 💡Every Great Game Starts Somewhere💡 Bui",
+      "description": "[$100,000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 735 Joined OverviewCommunity21 Submissions open from December 31st 2026 at 4:00 PM to January 31st 2027 at 3:59 PM Starts in 2 days 9 hours 42 minutes 30 seconds Join jam 💡Every Great Game Starts Somewhere💡 Bui",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4915,7 +4717,7 @@
         "Social Good"
       ],
       "location": "RPI DCC",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4978,7 +4780,7 @@
         "Open Ended"
       ],
       "location": "iSchool Hub, 4th Floor",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5041,8 +4843,8 @@
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
-      "is_new": true,
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Speed Demon II: Golden Gate Grand Prix adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hackathon Raptors (via Unstop) dengan total hadiah $2,000 (Cash). Fokus utama tantangan ini meliputi: \"Global online USD hackathon by Hackathon Raptors on Unstop.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
@@ -5104,7 +4906,7 @@
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -5175,7 +4977,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5244,7 +5046,7 @@
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5307,7 +5109,7 @@
         "DevOps"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5370,7 +5172,7 @@
         "Enterprise"
       ],
       "location": "Pennovation Works",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5433,7 +5235,7 @@
         "Machine Learning/AI"
       ],
       "location": "Santa Clara Convention Center + Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5502,7 +5304,7 @@
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5565,7 +5367,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5627,7 +5429,7 @@
         "Machine Learning/AI"
       ],
       "location": "Singapore",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5691,7 +5493,7 @@
         "USDG"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5753,7 +5555,7 @@
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -5815,7 +5617,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5877,7 +5679,7 @@
         "Web"
       ],
       "location": "University of Nevada Las Vegas, SEB 1311",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5940,7 +5742,7 @@
         "Web"
       ],
       "location": "Boston University- CDS",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6003,7 +5805,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6064,7 +5866,7 @@
         "Open Ended"
       ],
       "location": "Austin, TX, USA",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6128,7 +5930,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6192,7 +5994,7 @@
         "Curious Refuge"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6317,7 +6119,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6381,7 +6183,7 @@
         "CrunchDAO"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6446,7 +6248,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6510,7 +6312,7 @@
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6574,7 +6376,7 @@
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6636,7 +6438,7 @@
         "Social Good"
       ],
       "location": "Orlando, FL, USA",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6699,7 +6501,7 @@
         "Social Good"
       ],
       "location": "Tully Community Branch Library",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6762,7 +6564,7 @@
         "Robotic Process Automation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6825,7 +6627,7 @@
         "Social Good"
       ],
       "location": "Florida Gulf Coast University",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6888,7 +6690,7 @@
         "Productivity"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6951,7 +6753,7 @@
         "Curious Refuge"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7015,7 +6817,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -7079,7 +6881,7 @@
         "Social Good"
       ],
       "location": "True North International School",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7142,7 +6944,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -7204,7 +7006,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7266,7 +7068,7 @@
         "Open Ended"
       ],
       "location": "BASIS Independent Silicon Valley",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7327,7 +7129,7 @@
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7391,7 +7193,7 @@
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7457,7 +7259,7 @@
         "measurable"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7503,8 +7305,8 @@
       "category": "AI Build",
       "prize_usd": 3000000.0,
       "prize_display": "$3,000,000",
-      "deadline_iso": "2027-04-05T23:59:00+00:00",
-      "deadline_raw": "97 days left (Enter)",
+      "deadline_iso": "2027-04-04T23:59:00+00:00",
+      "deadline_raw": "96 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/GHPPATHS",
       "organizer": "American-Made Program",
@@ -7520,7 +7322,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7582,7 +7384,7 @@
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7645,7 +7447,7 @@
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7708,7 +7510,7 @@
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7770,7 +7572,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -7832,7 +7634,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7894,7 +7696,7 @@
         "Python,OpenAI,n8n,Azure,Linux"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7956,7 +7758,7 @@
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8018,7 +7820,7 @@
         "Machine Learning/AI"
       ],
       "location": "Meadowlands Exposition Center + Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8059,6 +7861,69 @@
       "is_online_global": true
     },
     {
+      "id": "bfc823f6f73c19",
+      "title": "Spring 2027 FutureEval Bot Tournament",
+      "category": "Writing",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-07-15T00:00:00+00:00",
+      "deadline_raw": "2027-07-15",
+      "status": "open",
+      "url": "https://www.metaculus.com/tournament/spring-futureeval-2027/",
+      "organizer": "Metaculus",
+      "platform": "Metaculus",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Global USD forecasting tournament on Metaculus with $50,000 prize pool.",
+      "tags": [
+        "Metaculus",
+        "Forecasting",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Spring 2027 FutureEval Bot Tournament adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $50,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $50,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $50,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 15 Jul 2027, 00:00 UTC",
+          "Periode jadwal: 2027-07-15"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "Metaculus"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.metaculus.com/tournament/spring-futureeval-2027/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-29T06:19:33.870071+00:00"
+      },
+      "match_score": 87,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "a8596ec1d3eae9",
       "title": "Optimal Square Packing",
       "category": "AI Build",
@@ -8083,7 +7948,7 @@
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -8147,7 +8012,7 @@
         "Machine Learning/AI"
       ],
       "location": "Santa Clara Convention Center and Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8210,7 +8075,7 @@
         "Quantum"
       ],
       "location": "Watt Family Innovation Center",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8273,7 +8138,7 @@
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8336,7 +8201,7 @@
         "Web"
       ],
       "location": "Vancouver, Canada",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8377,6 +8242,71 @@
       "is_online_global": true
     },
     {
+      "id": "c2a05cd799a433",
+      "title": "2027 Annual Jam",
+      "category": "Game Dev",
+      "prize_usd": 15.0,
+      "prize_display": "$15",
+      "deadline_iso": "2027-12-31T22:59:59+00:00",
+      "deadline_raw": "2026-12-31 23:00:00 UTC | 2027-12-31 22:59:59 UTC",
+      "status": "open",
+      "url": "https://itch.io/jam/2027-annual-jam",
+      "organizer": "Infiland",
+      "platform": "itch.io",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "2027 Annual Jam Hosted by Infiland · #2027jam 1,453 Joined OverviewCommunity69 Submissions open from December 31st 2026 at 11:00 PM to December 31st 2027 at 10:59 PM Starts in 2 days 16 hours 42 minutes 28 seconds Join jam Make a game during 2027, submit it, and publish it on itch.io! Simple as that! You can make a gam",
+      "tags": [
+        "Game Dev",
+        "Game Jam",
+        "itch.io"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
+      "is_new": true,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "2027 Annual Jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Infiland (via itch.io) dengan total hadiah $15 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-31 to 2027-12-31 hosted by Infiland. Make a game during 2027, submit it, and publish it on itch.io! Simple as that! You can make a game about anyt\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "1st Place: $15,",
+          "2nd Place: $10,",
+          "3rd Place: $5,"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Dec 2027, 22:59 UTC",
+          "Periode jadwal: 2026-12-31 23:00:00 UTC | 2027-12-31 22:59:59 UTC"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Infiland"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://itch.io/jam/2027-annual-jam",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-29T06:19:33.933438+00:00"
+      },
+      "match_score": 74,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "56df130f29f85f",
       "title": "United Hacks V10",
       "category": "AI Build",
@@ -8399,7 +8329,7 @@
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8463,7 +8393,7 @@
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8528,7 +8458,7 @@
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8592,7 +8522,7 @@
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -8656,7 +8586,7 @@
         "ROCm"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8721,7 +8651,7 @@
         "AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8785,7 +8715,7 @@
         "Hands-On Labs"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8850,7 +8780,7 @@
         "Vertex AI"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8914,7 +8844,7 @@
         "Cert"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8979,7 +8909,7 @@
         "CUDA"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9044,7 +8974,7 @@
         "MCP"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9100,6 +9030,7 @@
       "organizer": "Oracle",
       "platform": "Oracle University",
       "sources": [
+        "Search",
         "Web"
       ],
       "x_url": null,
@@ -9111,7 +9042,7 @@
         "Cert"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9176,7 +9107,7 @@
         "RAG"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9242,7 +9173,7 @@
         "Backend"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9309,7 +9240,7 @@
         "DevOps"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9374,7 +9305,7 @@
         "Happywan"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9440,7 +9371,7 @@
         "Global"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -9510,7 +9441,7 @@
         "CrunchDAO"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9574,7 +9505,7 @@
         "Developer Challenge"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9637,7 +9568,7 @@
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9701,7 +9632,7 @@
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9755,14 +9686,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 425 joined $380,000 in prizes 8 weeks left",
+      "description": "CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 426 joined $380,000 in prizes 8 weeks left",
       "tags": [
         "DrivenData",
         "AI",
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -9818,14 +9749,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Science AI & Social Science Prediction League A multi-round prediction league to forecast the results of forthcoming social science randomized controlled trials (RCTs). #Science #Development 518 joined $500,000 in prizes 1 year left",
+      "description": "Science AI & Social Science Prediction League A multi-round prediction league to forecast the results of forthcoming social science randomized controlled trials (RCTs). #Science #Development 536 joined $500,000 in prizes 1 year left",
       "tags": [
         "DrivenData",
         "AI",
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9867,7 +9798,7 @@
     },
     {
       "id": "6a19ccbc2a0838",
-      "title": "Higgsfield Active 8d 21h left $50,000 Arena Zero View details",
+      "title": "Higgsfield Active 8d 15h left $50,000 Arena Zero View details",
       "category": "Video Contest",
       "prize_usd": 1000000.0,
       "prize_display": "$1,000,000",
@@ -9881,14 +9812,14 @@
         "Web"
       ],
       "x_url": null,
-      "description": "Active 8d 21h left $50,000 Arena Zero View details",
+      "description": "Active 8d 15h left $50,000 Arena Zero View details",
       "tags": [
         "AI Video",
         "Higgsfield",
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9955,7 +9886,7 @@
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10019,7 +9950,7 @@
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10083,7 +10014,7 @@
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10152,7 +10083,7 @@
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -10216,7 +10147,7 @@
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10277,7 +10208,7 @@
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10337,7 +10268,7 @@
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10398,7 +10329,7 @@
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10453,13 +10384,13 @@
         "Web"
       ],
       "x_url": null,
-      "description": "NEW Crypto World's Fair Ecosystem Report Read → Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 420 Start building Crypto World's Fair winners →",
+      "description": "NEW Crypto World's Fair Ecosystem Report Read → Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 421 Start building Crypto World's Fair winners →",
       "tags": [
         "Colosseum",
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.609856+00:00",
+      "posted_at": "2026-12-29T06:15:23.606008+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -10503,33 +10434,33 @@
       "is_online_global": true
     },
     {
-      "id": "b0ee89340b0549",
-      "title": "Data Engineering Zoomcamp 2027: Free 12-Week Data Engineering ...",
+      "id": "edbb97bac832bf",
+      "title": "Free Oracle 2027 New Certifications — oracle-mosc",
       "category": "Free Training",
       "prize_usd": 0.0,
       "prize_display": "Free Training / Cert",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://datatalks.club/courses/de-zoomcamp",
-      "organizer": "datatalks.club",
-      "platform": "datatalks.club",
+      "url": "https://community.oracle.com/mosc/discussion/4600350/free-oracle-2027-new-certifications",
+      "organizer": "Oracle University",
+      "platform": "Oracle University",
       "sources": [
         "Search"
       ],
       "x_url": null,
-      "description": "Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience. The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration.",
+      "description": "Jul 31, 2026 · Oracle University just released their 2026 free certification lineup, focusing heavily on Agentic AI and Cloud Infrastructure.",
       "tags": [
         "Web Search",
-        "datatalks.club",
+        "Oracle University",
         "Free Training"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
-        "summary": "Data Engineering Zoomcamp 2027: Free 12-Week Data Engineering ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "Free Oracle 2027 New Certifications — oracle-mosc adalah kompetisi internasional yang diselenggarakan oleh Oracle University (via Oracle University) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Jul 31, 2026 · Oracle University just released their 2026 free certification lineup, focusing heavily on Agentic AI and Cloud Infrastructure.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
         "difficulty": "Easy",
         "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
         "prize_type": "Credits/Grants",
@@ -10538,7 +10469,8 @@
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
         ],
         "deliverables": [
           "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
@@ -10546,71 +10478,8 @@
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Docker",
-          "Python"
-        ],
-        "sponsors": [
-          "datatalks.club"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://datatalks.club/courses/de-zoomcamp",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-25T05:01:16.965569+00:00"
-      },
-      "match_score": 54,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "bc8d115c217be6",
-      "title": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ...",
-      "category": "Free Training",
-      "prize_usd": 0.0,
-      "prize_display": "Free Training / Cert",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://datatalks.club/courses/ml-zoomcamp",
-      "organizer": "datatalks.club",
-      "platform": "datatalks.club",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Sep 14, 2026 · Machine Learning Zoomcamp is a free course on machine learning engineering. You learn regression, classification, and model evaluation, then tree-based models and deep learning.",
-      "tags": [
-        "Web Search",
-        "datatalks.club",
-        "Free Training"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build, evaluate, and deploy machine learning models, from regression to deep learning.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
-        "prize_type": "Credits/Grants",
-        "prize_breakdown": [
-          "Total Prize Pool: Free Training / Cert (Credits/Grants)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
         "required_tools": [
-          "AWS / Bedrock",
-          "Docker",
-          "Python"
+          "Oracle Cloud (OCI)"
         ],
         "allowed_tools": [
           "Cloud Console / Free Sandbox",
@@ -10618,15 +10487,15 @@
           "Browser / CLI"
         ],
         "sponsors": [
-          "datatalks.club"
+          "Oracle University"
         ],
-        "detail_status": "complete",
-        "resolved_url": "https://datatalks.club/courses/ml-zoomcamp",
+        "detail_status": "partial",
+        "resolved_url": "https://community.oracle.com/mosc/discussion/4600350/free-oracle-2027-new-certifications",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-27T21:15:28.828586+00:00"
+        "enriched_at": "2026-12-24T05:18:07.232409+00:00"
       },
-      "match_score": 54,
-      "is_student_only": false,
+      "match_score": 36,
+      "is_student_only": true,
       "is_online_global": true
     },
     {
@@ -10652,7 +10521,7 @@
         "Free Training"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -10698,6 +10567,265 @@
       "is_online_global": true
     },
     {
+      "id": "bc8d115c217be6",
+      "title": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ...",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Training / Cert",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://datatalks.club/courses/ml-zoomcamp",
+      "organizer": "datatalks.club",
+      "platform": "datatalks.club",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Sep 14, 2026 · Machine Learning Zoomcamp is a free course on machine learning engineering. You learn regression, classification, and model evaluation, then tree-based models and deep learning.",
+      "tags": [
+        "Web Search",
+        "datatalks.club",
+        "Free Training"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build, evaluate, and deploy machine learning models, from regression to deep learning.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [
+          "AWS / Bedrock",
+          "Docker",
+          "Python"
+        ],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "datatalks.club"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://datatalks.club/courses/ml-zoomcamp",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-27T21:15:28.828586+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "b0ee89340b0549",
+      "title": "Data Engineering Zoomcamp 2027: Free 12-Week Data Engineering ...",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Training / Cert",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://datatalks.club/courses/de-zoomcamp",
+      "organizer": "datatalks.club",
+      "platform": "datatalks.club",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Data Engineering Zoomcamp is a free course that takes you from data engineering basics to building your own data pipelines. You don't need previous data engineering experience. The course runs for twelve weeks. You start with Python and SQL, ingestion, and workflow orchestration.",
+      "tags": [
+        "Web Search",
+        "datatalks.club",
+        "Free Training"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Data Engineering Zoomcamp 2027: Free 12-Week Data Engineering ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Learn data engineering from scratch and build pipelines that move data from sources to a warehouse.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: Free Training / Cert (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Docker",
+          "Python"
+        ],
+        "sponsors": [
+          "datatalks.club"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://datatalks.club/courses/de-zoomcamp",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-25T05:01:16.965569+00:00"
+      },
+      "match_score": 54,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "5a4fef52e9d803",
+      "title": "Eazo AI 2026 Global Hackathon: Silicon Valley | $300K Prize ...",
+      "category": "Video Contest",
+      "prize_usd": 300000.0,
+      "prize_display": "$300,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://luma.com/frw43jmv",
+      "organizer": "Luma",
+      "platform": "Luma",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "May 23, 2026 · On May 23 & 24 2026, creators around the world will come together to turn everyday ideas into real, live apps. Not mockups. Not pitch decks. Not “maybe one day” ideas. This Luma page is for the San Francisco Mountain View in-person hackathon only.",
+      "tags": [
+        "Web Search",
+        "Luma",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Eazo AI 2026 Global Hackathon: Silicon Valley | $300K Prize ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Have an app idea? Build it this weekend🥳 On May 23 & 24 2026, creators around the world will come together to turn everyday ideas into real, live apps. Not…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $300,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo).",
+          "Karya video / film AI sesuai tema dan durasi lomba.",
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [],
+        "detail_status": "complete",
+        "resolved_url": "https://luma.com/frw43jmv",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-24T05:18:08.319656+00:00"
+      },
+      "match_score": 67,
+      "is_student_only": true,
+      "is_online_global": true
+    },
+    {
+      "id": "ca10866f75c3f5",
+      "title": "Agentic AI Hackathon: AWS Community Day Bay Area 2026",
+      "category": "Video Contest",
+      "prize_usd": 3200.0,
+      "prize_display": "$3,200",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://luma.com/acba26102",
+      "organizer": "Luma",
+      "platform": "Luma",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Sep 30, 2026 · Agentic AI Hackathon at AWS Community Day Bay Area 2026. Build an agent that does real work on AWS. Two weeks. One track. Eight teams demo live on stage at AWS Community Day in front of 500+ builders. Up to $3,200 in AWS credits for the winners. First 25 teams to be formed will each get $50 AWS credits t",
+      "tags": [
+        "Web Search",
+        "Luma",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Agentic AI Hackathon: AWS Community Day Bay Area 2026 adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $3,200 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Agentic AI Hackathon at AWS Community Day Bay Area 2026 Build an agent that does real work on AWS. Two weeks. One track. Eight teams demo live on stage at AWS…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "First 25 teams to be formed will each get $50",
+          "1st place gets $500",
+          "2nd place gets $300",
+          "$300 per team member (up to 4)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo).",
+          "Video demo proyek / presentasi singkat.",
+          "Karya video / film AI sesuai tema dan durasi lomba.",
+          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [
+          "AWS / Bedrock"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
+          "CapCut / DaVinci Resolve"
+        ],
+        "sponsors": [],
+        "detail_status": "complete",
+        "resolved_url": "https://luma.com/acba26102",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-27T21:15:28.971300+00:00"
+      },
+      "match_score": 66,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "4dd702b255bbc1",
       "title": "SCBC Hackathon 2026 - Devfolio",
       "category": "Crypto",
@@ -10720,7 +10848,7 @@
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10785,7 +10913,7 @@
         "Video Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10829,44 +10957,42 @@
       "is_online_global": true
     },
     {
-      "id": "e3814f2fa31586",
-      "title": "Free AI Film Contests",
+      "id": "cc0d37286b1cd7",
+      "title": "BiFu AI Video Contest Season 2: Prizes and How to Enter",
       "category": "Video Contest",
-      "prize_usd": 30000.0,
-      "prize_display": "$30,000",
+      "prize_usd": 54654.0,
+      "prize_display": "$54,654 USDT",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://aifilmcontests.com/contests/free",
-      "organizer": "aifilmcontests.com",
-      "platform": "aifilmcontests.com",
+      "url": "https://bifu.co/blog/bifu-ai-video-contest-round-2",
+      "organizer": "t.co",
+      "platform": "t.co",
       "sources": [
         "Search"
       ],
       "x_url": null,
-      "description": "Oct 16, 2026 · Dobogó AI Series Awards 2027 Fanaai, Inc. (Dobogó) $30,000 prize pool for AI-made drama series — one of the larger episodic-AI purses out there. Submit a pilot episode (4+ min per episode, 16:9, 1080p+) and synopsis in any of nine genres; any AI tool, any language.",
+      "description": "Dec 8, 2026 · Enter Season 2 of the BiFu AI Video Contest, themed \"BB Boy: The Luxe Life\". Two prize pools, 54,654 USDT across 145 awards. See entry rules, scoring, and dates.",
       "tags": [
         "Web Search",
-        "aifilmcontests.com",
+        "t.co",
         "Video Contest"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
       "details": {
-        "summary": "Free AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Open AI film competitions with no entry fee. Verified daily.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+        "summary": "BiFu AI Video Contest Season 2: Prizes and How to Enter adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh t.co (via t.co) dengan total hadiah $54,654 USDT (Cash + Credits). Fokus utama tantangan ini meliputi: \"Enter Season 2 of the BiFu AI Video Contest, themed \"BB Boy: The Luxe Life\". Two prize pools, 54,654 USDT across 145 awards. See entry rules, scoring, and dates.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
         "prize_type": "Cash + Credits",
         "prize_breakdown": [
-          "Total Prize Pool: $3,000 (Cash + Credits)"
+          "Total Prize Pool: $54,654 USDT (Cash + Credits)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Wajib menggunakan / berintegrasi dengan: Runway, ElevenLabs API.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
         ],
         "deliverables": [
           "Karya video / film AI sesuai tema dan durasi lomba."
@@ -10874,24 +11000,22 @@
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
-        "detail_status": "complete",
-        "resolved_url": "https://aifilmcontests.com/contests/free",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:21.246690+00:00",
-        "required_tools": [
-          "ElevenLabs",
-          "Runway"
-        ],
+        "required_tools": [],
         "allowed_tools": [
           "Runway / Kling / Veo / PixVerse",
+          "ElevenLabs",
           "CapCut / DaVinci Resolve"
         ],
         "sponsors": [
-          "aifilmcontests.com"
-        ]
+          "t.co"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://bifu.co/blog/bifu-ai-video-contest-round-2",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-29T06:19:34.698925+00:00"
       },
-      "match_score": 53,
-      "is_student_only": true,
+      "match_score": 73,
+      "is_student_only": false,
       "is_online_global": true
     },
     {
@@ -10917,7 +11041,7 @@
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -10961,130 +11085,6 @@
       "is_online_global": true
     },
     {
-      "id": "be7b467ca5a533",
-      "title": "Veritas AI International High School Hackathon | Free 48-Hour ...",
-      "category": "AI Build",
-      "prize_usd": 75000.0,
-      "prize_display": "$75,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://highschoolhackathon.org/",
-      "organizer": "highschoolhackathon.org",
-      "platform": "highschoolhackathon.org",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Free 48-hour virtual AI hackathon for high school students worldwide, March 13–14, 2027. Win an AI internship at OpenGraphAI and scholarships from a $75,000+ prize pool.",
-      "tags": [
-        "Web Search",
-        "highschoolhackathon.org",
-        "AI Build"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Veritas AI International High School Hackathon | Free 48-Hour ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh highschoolhackathon.org (via highschoolhackathon.org) dengan total hadiah $75,000 (Cash). Fokus utama tantangan ini meliputi: \"Free 48-hour virtual AI hackathon for high school students worldwide, Nov 14â15, 2026. Win an AI internship and scholarships from a $75,000+ prize pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Top prize: an internship with a real AI team. See the prize â"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "runs March 6"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://highschoolhackathon.org/",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T18:06:36.978276+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "highschoolhackathon.org"
-        ]
-      },
-      "match_score": 69,
-      "is_student_only": true,
-      "is_online_global": true
-    },
-    {
-      "id": "cd3bed40a2f9bf",
-      "title": "Games for Change Student Challenge Game Jam (January Edition)",
-      "category": "Game Dev",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
-      "organizer": "itch.io",
-      "platform": "itch.io",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Dec 15, 2026 · This jam is your launchpad for the 2026–2027 Games for Change Student Challenge, a global game design competition where young people make games for impact: games that explore real-world issues and inspire people to think, feel or act differently. There's a $10,000 top prize and other rewards. How it work",
-      "tags": [
-        "Web Search",
-        "itch.io",
-        "Game Dev"
-      ],
-      "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "Games for Change Student Challenge Game Jam 2026–2027 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Games for Change Student Challenge Game Jam (January Edition)\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, ditujukan untuk pelajar/mahasiswa.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "Total Prize Pool: $10,000 (Cash + Credits)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Dapat diikuti secara individu (solo) maupun tim.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T15:54:23.858566+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Godot / Unity / Unreal",
-          "Phaser / Three.js",
-          "WebGL / itch.io"
-        ],
-        "sponsors": []
-      },
-      "match_score": 50,
-      "is_student_only": true,
-      "is_online_global": true
-    },
-    {
       "id": "c62a9b7c93ad3a",
       "title": "Anna Game Jam 2026 — $600 Prize Pool, Existing Games Welcome ...",
       "category": "Game Dev",
@@ -11107,7 +11107,7 @@
         "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11169,7 +11169,7 @@
         "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11231,7 +11231,7 @@
         "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11271,66 +11271,67 @@
       "is_online_global": true
     },
     {
-      "id": "89ecc21829a6e3",
-      "title": "Intmax V3 Audit Competition | Immunefi",
-      "category": "Security",
-      "prize_usd": 21000.0,
-      "prize_display": "$21,000",
+      "id": "c30ff49a925aa6",
+      "title": "Global Game Jam and Zoud launch financial literacy jam with ...",
+      "category": "Game Dev",
+      "prize_usd": 140000.0,
+      "prize_display": "$140,000",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/",
-      "organizer": "Immunefi",
-      "platform": "Immunefi",
+      "url": "https://www.pocketgamer.biz/global-game-jam-and-zoud-launch-financial-literacy-jam-with-140k-prize-pool/",
+      "organizer": "pocketgamer.biz",
+      "platform": "pocketgamer.biz",
       "sources": [
         "Search"
       ],
       "x_url": null,
-      "description": "Dates, rewards pool and rules for the Intmax V3 audit competition on Immunefi, with a $21,000 rewards pool.",
+      "description": "Sep 2, 2026 · With up to $140,000 in prizes and development support available, a pre-jam learning programme will begin on September 15th, providing financial literacy resources, expert sessions and game development guidance.",
       "tags": [
         "Web Search",
-        "Immunefi",
-        "Security"
+        "pocketgamer.biz",
+        "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
-      "difficulty": "Hard",
+      "difficulty": "Medium",
       "details": {
-        "summary": "Intmax V3 Audit Competition | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $21,000 (Cash). Fokus utama tantangan ini meliputi: \"Dates, rewards pool and rules for the Intmax V3 audit competition on Immunefi, with a $21,000 rewards pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "summary": "Global Game Jam and Zoud launch financial literacy jam with ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh pocketgamer.biz (via pocketgamer.biz) dengan total hadiah $140,000 (Cash). Fokus utama tantangan ini meliputi: \"Global Game Jam (GGJ) and Zoud have launched Zoud GameLab, an international game jam challenging developers and creators to build games around financial literacy.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "Total Prize Pool: $21,000 (Cash)"
+          "Total Prize Pool: $140,000 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
           "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Wajib menggunakan / berintegrasi dengan: ekosistem Ethereum."
+          "Wajib menggunakan / berintegrasi dengan: Kling AI."
         ],
         "deliverables": [
-          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
         ],
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
-        "required_tools": [],
+        "detail_status": "complete",
+        "resolved_url": "https://www.pocketgamer.biz/global-game-jam-and-zoud-launch-financial-literacy-jam-with-140k-prize-pool/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-20T04:01:11.596807+00:00",
+        "required_tools": [
+          "Kling AI"
+        ],
         "allowed_tools": [
-          "Ethereum / Solidity",
-          "Foundry / Hardhat",
-          "Slither / Echidna",
-          "Python PoC"
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
         ],
         "sponsors": [
-          "Immunefi"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-27T21:15:29.786136+00:00"
+          "pocketgamer.biz"
+        ]
       },
-      "match_score": 75,
+      "match_score": 87,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -11357,7 +11358,7 @@
         "Security"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -11400,6 +11401,70 @@
       "is_online_global": true
     },
     {
+      "id": "89ecc21829a6e3",
+      "title": "Intmax V3 Audit Competition | Immunefi",
+      "category": "Security",
+      "prize_usd": 21000.0,
+      "prize_display": "$21,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/",
+      "organizer": "Immunefi",
+      "platform": "Immunefi",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Dates, rewards pool and rules for the Intmax V3 audit competition on Immunefi, with a $21,000 rewards pool.",
+      "tags": [
+        "Web Search",
+        "Immunefi",
+        "Security"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Intmax V3 Audit Competition | Immunefi adalah kompetisi audit keamanan / AI red teaming / CTF yang diselenggarakan oleh Immunefi (via Immunefi) dengan total hadiah $21,000 (Cash). Fokus utama tantangan ini meliputi: \"Dates, rewards pool and rules for the Intmax V3 audit competition on Immunefi, with a $21,000 rewards pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $21,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+          "Wajib menggunakan / berintegrasi dengan: ekosistem Ethereum."
+        ],
+        "deliverables": [
+          "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Ethereum / Solidity",
+          "Foundry / Hardhat",
+          "Slither / Echidna",
+          "Python PoC"
+        ],
+        "sponsors": [
+          "Immunefi"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-27T21:15:29.786136+00:00"
+      },
+      "match_score": 75,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "51dd75c594ee2b",
       "title": "Base Everest Audit Competition | Immunefi",
       "category": "Security",
@@ -11422,7 +11487,7 @@
         "Security"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11485,7 +11550,7 @@
         "Grants"
       ],
       "location": "Online",
-      "posted_at": "2026-12-29T00:50:10.207242+00:00",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11521,6 +11586,69 @@
         "enriched_at": "2026-12-27T04:49:14.232298+00:00"
       },
       "match_score": 56,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "53100d80bf6675",
+      "title": "The Spacecoin Writing Contest | by Spacecoin & HackerNoon",
+      "category": "Writing",
+      "prize_usd": 15000.0,
+      "prize_display": "$15,000 USDT",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://contests.hackernoon.com/spacecoin-writing-contest",
+      "organizer": "HackerNoon",
+      "platform": "HackerNoon",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Spacecoin, a Decentralized Physical Infrastructure Network (DePIN) powered by satellites, has partnered with HackerNoon to launch the Spacecoin Writing Contest, featuring a 15,000 USDT prize pool spread across 3 rounds and up to 15 writers.",
+      "tags": [
+        "Web Search",
+        "HackerNoon",
+        "Writing"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-29T06:15:22.385951+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "The Spacecoin Writing Contest | by Spacecoin & HackerNoon adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh HackerNoon (via HackerNoon) dengan total hadiah $15,000 USDT (Cash + Credits). Fokus utama tantangan ini meliputi: \"1st place - 1,000 USDT 2nd place - 500 USDT #blockchain-use-case Best story - 500 USDT\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "1st place - 1,000 USDT 2nd place - 500 USDT #blockchain-use-case Best story - 500 USD",
+          "Total Prize Pool: 15,000 USDT"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Submissions close October 7, 2025"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Markdown / MDX",
+          "Diagrams & Code Snippets",
+          "Live Demo / GitHub"
+        ],
+        "sponsors": [
+          "HackerNoon"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://contests.hackernoon.com/spacecoin-writing-contest",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-27T21:15:30.925631+00:00"
+      },
+      "match_score": 68,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -12196,7 +12324,7 @@
       ],
       "location": "Online",
       "posted_at": "2021-01-21T08:00:00+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "Why EY leveraged Microsoft Cloud Skills challenge for client solutions | EY - MENA adalah kompetisi internasional yang diselenggarakan oleh EY (via Google News (EY)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
