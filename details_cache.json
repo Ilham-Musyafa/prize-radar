@@ -14082,5 +14082,108 @@
     "resolved_url": "https://aifilmcontests.com/topics/ai-film-festivals-in-usa-2026",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-30T05:25:26.234558+00:00"
+  },
+  "50345dadd40b5c": {
+    "summary": "Steel City Codes Healthcare Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Steel City Codes (via Devpost) dengan total hadiah $680 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Health, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $680 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 15 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 01 - 15, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Steel City Codes"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://scc-healthcare-hackathon.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T23:47:35.664276+00:00"
+  },
+  "d741a23ef01cf6": {
+    "summary": "DEV New Year Challenge adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh DEV.to (via DEV.to) dengan total hadiah $1,000 (Cash). Fokus utama tantangan ini meliputi: \"DEV New Year Challenge - DEV Challenge — DEV Community\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo).",
+      "Video demo proyek / presentasi singkat.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya.",
+      "Tautan aplikasi/prototipe aktif (Live URL) dan deskripsi proyek di form pendaftaran."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 17 Jan 2027, 16:59 UTC",
+      "Periode jadwal: January 17, 2027",
+      "Winners announced: January 28, 2027",
+      "Close out 20"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana",
+      "GitHub",
+      "Snowflake"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://dev.to/challenges/new-year-2026-12-30",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T23:47:35.772902+00:00"
+  },
+  "4da23a7f75db14": {
+    "summary": "Students in AI Build Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Students in AI (via Devpost) dengan total hadiah $73,026 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Machine Learning/AI, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $73,026 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Feb 2027, 16:59 UTC",
+      "Periode jadwal: Jan 09 - Feb 01, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Students in AI"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://students-in-ai-build-challenge.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T23:47:35.844709+00:00"
   }
 }
