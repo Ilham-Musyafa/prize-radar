@@ -13949,5 +13949,138 @@
     "resolved_url": "https://immunefi.com/audit-competitions/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-29T22:35:13.200153+00:00"
+  },
+  "7f52e1a8cefe14": {
+    "summary": "NSF AgTech Engine Startup Seed Fund adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh NSF AgTech Engine in North Dakota (NDSU / NDeavor) (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"This program provides up to $50,000 in non-dilutive, milestone-based funding for early-stage agtech startups to validate, de-risk, and advance promising... Open to: Unite\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: General.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 1, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "NSF AgTech Engine in North Dakota (NDSU / NDeavor)"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/f51fe7b2-724f-4c7a-8a74-dfd7a5035ca0",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T05:25:25.671429+00:00"
+  },
+  "ab026e8f45f02a": {
+    "summary": "Halluminate Research Fellowship adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Halluminate (via HackList) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Remote 4 to 6 month fellowship to build a benchmark, method or tool for AI agents in knowledge work, especially finance.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $20,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 1, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Halluminate"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/ba290f5e-2852-4157-ae93-f241c8ea0c8c",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T05:25:26.000774+00:00"
+  },
+  "f42920b4d999bf": {
+    "summary": "QuantHacks adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh QuantHacks (via Devpost) dengan total hadiah $5,040 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Fintech, Machine Learning/AI\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $5,040 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 10 Feb 2027, 16:59 UTC",
+      "Periode jadwal: Jan 10 - Feb 10, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "QuantHacks"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://quanthacks.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T05:25:26.067966+00:00"
+  },
+  "a84745d15c27ca": {
+    "summary": "AI Film Festivals in the USA 2026: Every Open American ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,500,000 (Cash). Fokus utama tantangan ini meliputi: \"AI Film Contests › Topics › AI Film Festivals in the USA 2026: Every Open American Contest, Deadline and Prize\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,500,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Runway."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway",
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "aifilmcontests.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/topics/ai-film-festivals-in-usa-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-30T05:25:26.234558+00:00"
   }
 }
