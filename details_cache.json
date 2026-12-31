@@ -14538,5 +14538,472 @@
     "resolved_url": "https://ai.google.dev/",
     "detail_status": "partial",
     "source_mode": "manual_poster"
+  },
+  "2c738b20065b36": {
+    "summary": "Chroma Awards Season 2 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Chroma Awards (via Chroma Awards) dengan total hadiah $450,000 (Cash). Fokus utama tantangan ini meliputi: \"A Film, Music, and Games competition to unite creators, communities, and companies across the world.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $450,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Kling AI."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 07 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 7, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Kling AI",
+      "PixVerse"
+    ],
+    "sponsors": [
+      "Chroma Awards"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://chromaawards.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:35.468131+00:00"
+  },
+  "767a77e33219ff": {
+    "summary": "Micro Jam 073: Anomaly ($350+ Prizes) adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh tommy (via itch.io) dengan total hadiah $350 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2027-01-09 to 2027-01-11 hosted by tommy & SeeOne. ð¡ WHAT IS MICRO JAM? Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.i\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $350 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 11 Jan 2027, 01:00 UTC",
+      "Periode jadwal: 2027-01-09 01:00:00 UTC | 2027-01-11 01:00:00 UTC"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "tommy"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/micro-jam-073",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:35.661254+00:00"
+  },
+  "317fda044aebf3": {
+    "summary": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha. adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh RaptorX Labs (via Superteam Earn) dengan total hadiah $350 (Token/Crypto). Fokus utama tantangan ini meliputi: \"Superteam Earn bounty by RaptorX Labs\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
+    "prize_type": "Token/Crypto",
+    "prize_breakdown": [
+      "1: 200 USDC",
+      "2: 100 USDC",
+      "3: 50 USDC"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: ekosistem Solana."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 26 Jan 2027, 04:59 UTC",
+      "Periode jadwal: 2027-01-26T04:59:59.000Z"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana",
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "RaptorX Labs"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:36.522032+00:00"
+  },
+  "5f30c2c09e018e": {
+    "summary": "AMD Physical AI Behavioral Safety Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AMD & Zindi (via Zindi) dengan total hadiah $10,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Can you predict how a robot’s next action could affect the safety of people nearby? Join 1535 AI builders. ~2 months left\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 31 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 31, 2027",
+      "ends Mar 30"
+    ],
+    "required_tools": [
+      "AMD ROCm / Instinct"
+    ],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "AMD & Zindi",
+      "AMD and powered by Zindi"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:37.382902+00:00"
+  },
+  "fc1025142b9b73": {
+    "summary": "NIH ARISE-HIV LAUNCH Challenge adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh NASA Tournament Lab (via HeroX) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by NASA Tournament Lab — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Feb 2027, 23:59 UTC",
+      "Periode jadwal: 56 days left (Enter)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "NASA Tournament Lab"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.herox.com/NIHARISE-HIVLAUNCH",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:37.383256+00:00"
+  },
+  "0378b418f26f23": {
+    "summary": "NOV 3 - 8 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh lablab.ai / Starfield Labs (via lablab.ai) dengan total hadiah $15,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Explore the recap of Vultr: Agent Rush Hackathon by VULTR. Browse winning projects, submissions, and results from this free AI hackathon on lablab.build.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $15,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "lablab.ai / Starfield Labs"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://lablab.build/ai-hackathons/vultr-hackathon",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:37.920993+00:00"
+  },
+  "dc257ee46853cd": {
+    "summary": "Waken Robotics Hackathon · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"$3,000 cash prize. Founding engineering role. Access to frontier hardware Waken Robotics (EF F26) is hosting a global, simulation-based robotics hackathon…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $3,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/6qznfiij",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:38.126932+00:00"
+  },
+  "52d09d5b161a98": {
+    "summary": "Flow state Hackathon by AIQ · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Flow State is ArmorIQ's week-long online hackathon for people building AI agents and MCP servers. Seven days, a $1,000 prize pool, and as much deep-focus…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim.",
+      "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "MCP",
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/tttqkw24",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:38.336299+00:00"
+  },
+  "db736fa4b28245": {
+    "summary": "AI Film Contests With Cash Prizes in 2026: Every Verified ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,500,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AI Film Contests › Topics › AI Film Contests With Cash Prizes in 2026: Every Verified Payout, Ranked\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "third place at a 60-second Berlin competition to the $3,500,000",
+      "second with a $1,",
+      "$1,000 for third place at a 60-second Berlin competition to the $3,500,000 F",
+      "$3,500,000 for optimistic science-fiction shorts, closing August 15, 2026, with"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Runway.",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway",
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "aifilmcontests.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/topics/ai-film-contests-with-cash-prizes",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:38.615264+00:00"
+  },
+  "a4fa043e0df2be": {
+    "summary": "Grant: EPIC MegaGrants adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh communities.grantsoffice.com (via communities.grantsoffice.com) dengan total hadiah $150,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"On average, grants range from $5,000 to $75,000, with some extraordinary projects receiving up to $150,000. No matter the grant size, you will retain ownership of your IP\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $150,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "communities.grantsoffice.com"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://communities.grantsoffice.com/s/grant/a0B0b00000OaZl5EAF/epic-megagrants",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:39.226215+00:00"
+  },
+  "3187a90c597934": {
+    "summary": "Micro Jam 071: Coffee ($300+ Prizes!) - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $300 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-12 to 2026-12-14 hosted by tommy. ð¡ WHAT IS MICRO JAM? Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.io. Every\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/micro-jam-071",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:39.464367+00:00"
+  },
+  "868dad8823430f": {
+    "summary": "Algora & GitHub Bounty Board: 1 Open Bounties ($91) adalah bounty open-source berbayar per Pull Request / task yang diselenggarakan oleh bountyos.rovidev.com (via bountyos.rovidev.com) dengan total hadiah $91 (Cash). Fokus utama tantangan ini meliputi: \"Live GitHub bounty board: 1 verified open bounty across Algora, Opire, IssueHunt, BountyHub and TaskBounty worth $91, 0 posted in the last 48 hours. Updated hourly.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu memahami codebase open-source terkait dan mengirimkan Pull Request yang bersih serta teruji.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $91 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "GitHub"
+    ],
+    "allowed_tools": [
+      "GitHub PR / Git",
+      "TypeScript / Python / Rust",
+      "Unit Tests"
+    ],
+    "sponsors": [
+      "bountyos.rovidev.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://bountyos.rovidev.com/en/github-bounty-board/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:40.162385+00:00"
+  },
+  "2cb8e6d7a567cd": {
+    "summary": "Picsart x Wan 3.0: Game Worlds AI Video Challenge, Winners adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Picsart (via Picsart) dengan total hadiah $25,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"See the winners and the best entries of the Picsart x Wan 3.0: Game Worlds AI video challenge on Picsart.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "5 winners, each receiving $5,000 USD from a $25,000 USD"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Picsart"
+    ],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Picsart"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://picsart.com/challenges/picsart-x-wan-30-game-worlds-6afebe8b8e46bb0d467aaec0/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:40.797277+00:00"
+  },
+  "212bde03fe8f39": {
+    "summary": "\"Think you can make a better game than Concord?\": Asmongold launches $100,000 AI game jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Inven Global (via Google News (Inven Global)) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "Inven Global"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFJYT1ViWWpKaFJGeFJzc3FTT1lId0xZUnUta3dQd3pVTVJCanhnblg4aTNsSmg4eGo0eC1xTmxWZV8tTGw1T2ZGa3NiTGZwQm8wRlVIcmtuSWc1aWFGdUJkemFGejVadWhqYjFsR196QlVEZURtSHlJczR0Y19LYnZhdXJ0R1lBTEtoNmd4QzlGSXZVQmtfaE5XMkYwNEpLcl9Ia0lvdGpUbHhKWWgtaWg1dW9sVkN4UEFkNW9YT0REbTlS?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T22:30:41.101145+00:00"
   }
 }
