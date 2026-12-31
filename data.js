@@ -1,10 +1,10 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2026-12-31T08:35:48.284285+00:00",
+  "generated_at": "2026-12-31T15:49:02.266263+00:00",
   "stats": {
-    "total": 194,
+    "total": 195,
     "by_category": {
       "AI Build": 88,
-      "Game Dev": 17,
+      "Game Dev": 18,
       "Crypto": 23,
       "Grants": 10,
       "Security": 1,
@@ -13,10 +13,10 @@ window.PRIZE_RADAR_DATA = {
       "Free Training": 15,
       "Dev Bounties": 6
     },
-    "enriched_count": 194,
+    "enriched_count": 195,
     "by_difficulty": {
       "Easy": 65,
-      "Medium": 104,
+      "Medium": 105,
       "Hard": 25
     }
   },
@@ -6918,7 +6918,7 @@ window.PRIZE_RADAR_DATA = {
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-26T22:29:01.711484+00:00"
       },
-      "match_score": 82,
+      "match_score": 86,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -12477,7 +12477,86 @@ window.PRIZE_RADAR_DATA = {
       "match_score": 54,
       "is_student_only": false,
       "is_online_global": true
+    },
+    {
+      "id": "7c5d559133f260",
+      "title": "Asmongold AI Game Jam + Combos Fun Bonus Rewards",
+      "category": "Game Dev",
+      "prize_usd": 120000.0,
+      "prize_display": "$120,000",
+      "deadline_iso": "2027-01-28T16:59:59+00:00",
+      "deadline_raw": "Jan 28, 2027 (build) / Feb 1, 2027 (live finals)",
+      "status": "open",
+      "url": "https://joinaigamejam.com/",
+      "x_url": "https://x.com/CombosFun_AI/status/2138544107530133817",
+      "organizer": "Asmongold x Combos Fun",
+      "platform": "Combos Fun / X",
+      "sources": [
+        "X",
+        "Web"
+      ],
+      "description": "Asmongold AI Game Jam ($100K cash) + bonus rewards dari Combos Fun: Top 1 +$5,000, Top 30 finalists +$500 each, 10 creator picks split 100K Credits. Publish di Combos & share link di X tag @CombosFun_AI @asmongold.",
+      "tags": [
+        "Game Dev",
+        "AI Game Jam",
+        "Combos Fun",
+        "Asmongold",
+        "X Radar"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T15:49:02.266263+00:00",
+      "is_online_global": true,
+      "is_student_only": false,
+      "difficulty": "Medium",
+      "is_new": true,
+      "details": {
+        "clean_title": "Asmongold AI Game Jam + Combos Fun Bonus Rewards",
+        "summary": "Kompetisi game dev AI global yang digagas Asmongold dengan total hadiah utama $100,000 cash (build 1–28 Jan 2027, voting trailer 29–31 Jan, final live 1 Feb 2027) ditambah bonus reward eksklusif dari Combos Fun by Converge.AI sebesar $20,000+ cash & 100K credits bagi peserta yang mem-publish gamenya di Combos dan share di X.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Bebas memakai AI tools apa pun (maupun tanpa AI), waktu pengerjaan cukup panjang (28 hari), namun persaingan global ketat karena hadiah sangat besar.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "Main Jam — Community Vote #1: $50,000 cash",
+          "Main Jam — Community Vote #2: $25,000 cash",
+          "Main Jam — Community Vote #3: $15,000 cash",
+          "Main Jam — Judges Award: $10,000 cash",
+          "Bonus Combos Fun — Top 1: +$5,000 cash",
+          "Bonus Combos Fun — Top 30 Finalists: +$500 masing-masing ($15,000 total)",
+          "Bonus Combos Fun — 10 Creator Picks: split 100,000 Credits"
+        ],
+        "requirements": [
+          "Daftar dan ikuti Asmongold AI Game Jam (joinaigamejam.com)",
+          "Game baru dibuat dalam periode build 1–28 Januari 2027",
+          "Wajib mencantumkan daftar AI tools yang dipakai (boleh semua tool atau tanpa AI)",
+          "Untuk bonus Combos: publish game di Combos Fun & share link game di X dengan tag @CombosFun_AI @asmongold (#CombosFun #CombosRewards #AIGameJam)"
+        ],
+        "deliverables": [
+          "Game playable yang disubmit ke Asmongold AI Game Jam",
+          "Trailer game (untuk voting komunitas 29–31 Jan 2027)",
+          "Daftar tool AI yang digunakan",
+          "Post X berisi link game di Combos Fun (untuk klaim bonus Combos)"
+        ],
+        "key_dates": [
+          "Build Window: 1 – 28 Januari 2027",
+          "Voting Trailer: 29 – 31 Januari 2027",
+          "Live Finals: 1 Februari 2027"
+        ],
+        "required_tools": [
+          "Combos Fun (untuk bonus track)"
+        ],
+        "allowed_tools": [
+          "Bebas (semua AI game/code/art/audio tools diizinkan)"
+        ],
+        "sponsors": [
+          "Asmongold",
+          "Combos Fun by Converge.AI"
+        ],
+        "resolved_url": "https://x.com/CombosFun_AI/status/2138544107530133817",
+        "detail_status": "complete",
+        "source_mode": "manual_verified"
+      },
+      "match_score": 86
     }
   ],
-  "total": 194
+  "total": 195
 };
