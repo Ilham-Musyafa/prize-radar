@@ -130,6 +130,15 @@ X_QUERIES = [
         ),
     },
     {
+        "name": "ai_build_radar",
+        "label": "Query AI Build Platforms & Agent Hackathons",
+        "default_category": "AI Build",
+        "query": (
+            '(from:lablabai OR from:hacknation_ai OR from:hacksterio OR from:zindi_africa OR from:DrivenDataOrg OR from:mlcontests OR from:replicate OR from:mistralai) '
+            '(hackathon OR challenge OR competition OR bounty OR "$") -filter:replies lang:en'
+        ),
+    },
+    {
         "name": "free_training",
         "label": "Query Free Global Developer Training, Cert Vouchers & Cloud Credits",
         "default_category": "Free Training",

@@ -923,24 +923,34 @@ def fetch_lablab(context: BrowserContext, max_events: int = 12) -> list[dict[str
     items: list[dict[str, Any]] = []
     page = context.new_page()
     try:
-        page.goto("https://lablab.ai/event", wait_until="domcontentloaded", timeout=30000)
-        page.wait_for_timeout(4500)
-        cards = page.evaluate(
-            """() => {
-                const out = [];
-                const seen = new Set();
-                const anchors = Array.from(document.querySelectorAll('a[href]'));
-                for (const a of anchors) {
-                    const href = (a.href || '').split('#')[0].split('?')[0];
-                    if (!/\\/ai-hackathons\\/[^\\/]+$/i.test(href)) continue;
-                    const text = (a.innerText || '').trim();
-                    if (!text || text.length < 5 || seen.has(href)) continue;
-                    seen.add(href);
-                    out.push({ href, text: text.slice(0, 400) });
-                }
-                return out;
-            }"""
-        )
+        cards: list[dict[str, str]] = []
+        for list_url in ("https://lablab.build/ai-hackathons", "https://lablab.ai/event"):
+            try:
+                page.goto(list_url, wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(4000)
+                batch = page.evaluate(
+                    """() => {
+                        const out = [];
+                        const seen = new Set();
+                        const anchors = Array.from(document.querySelectorAll('a[href]'));
+                        for (const a of anchors) {
+                            const href = (a.href || '').split('#')[0].split('?')[0];
+                            if (!/\\/(?:ai-hackathons|event)\\/[^\\/]+$/i.test(href)) continue;
+                            const text = (a.innerText || '').trim();
+                            if (!text || text.length < 5 || seen.has(href)) continue;
+                            seen.add(href);
+                            out.push({ href, text: text.slice(0, 400) });
+                        }
+                        return out;
+                    }"""
+                )
+                seen_h = {x["href"] for x in cards}
+                for item in batch:
+                    if item["href"] not in seen_h:
+                        seen_h.add(item["href"])
+                        cards.append(item)
+            except Exception:
+                continue
         for c in cards[:max_events]:
             lines = [ln.strip() for ln in c["text"].splitlines() if ln.strip()]
             if not lines:
@@ -2727,6 +2737,227 @@ def fetch_hn_hackathons(days_back: int = 21) -> list[dict[str, Any]]:
     return items
 
 
+def fetch_agentdeadlines() -> list[dict[str, Any]]:
+    """Fetch curated active Online/Hybrid AI competitions & hackathons from agentdeadlines.com."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+
+    r = requests.get("https://agentdeadlines.com/ai-competitions", headers=HTTP_HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+
+    for a in soup.find_all("a", href=True):
+        if "Apply" not in a.get_text(" ", strip=True):
+            continue
+        url = (a.get("href") or "").strip()
+        if not url.startswith("http") or url in seen:
+            continue
+        parent = a.find_parent(["article", "li", "tr", "div"])
+        for _ in range(3):
+            if parent and ("$" in parent.get_text() or "S$" in parent.get_text()):
+                break
+            if parent and parent.parent:
+                parent = parent.parent
+        raw_text = re.sub(r"\s+", " ", parent.get_text(" | ", strip=True)) if parent else ""
+        if not raw_text or len(raw_text) > 700:
+            continue
+        # Skip purely in-person competitions
+        if re.search(r"\|\s*In-person\s*\|", raw_text, re.I) and not re.search(r"\b(Online|Hybrid)\b", raw_text, re.I):
+            continue
+
+        # Parse prize (USD only, skip non-USD like S$ unless $ USD)
+        prize_usd = 0.0
+        prize_raw = ""
+        m_p = re.search(r"(?<![A-Za-z])(\$\s*[\d,]+(?:\.\d+)?\s*[kKmM]?)", raw_text)
+        if m_p:
+            prize_raw = m_p.group(1).strip()
+            m_num = re.search(r"([\d,]+(?:\.\d+)?)\s*([kKmM])?", prize_raw)
+            if m_num:
+                prize_usd = float(m_num.group(1).replace(",", ""))
+                suf = (m_num.group(2) or "").lower()
+                if suf == "k":
+                    prize_usd *= 1_000
+                elif suf == "m":
+                    prize_usd *= 1_000_000
+        if prize_usd <= 0:
+            continue
+
+        # Parse deadline
+        dl_m = re.search(
+            r"\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s*202[6-7])\b",
+            raw_text,
+            re.I,
+        )
+        dl_raw = dl_m.group(1) if dl_m else ""
+        dl_iso = parse_date_iso(dl_raw) if dl_raw else None
+        if dl_iso:
+            try:
+                if datetime.fromisoformat(dl_iso.replace("Z", "+00:00")) < now_utc:
+                    continue
+            except Exception:
+                continue
+
+        # Extract clean title & organizer from pipe-delimited card text
+        parts = [p.strip() for p in raw_text.split("|") if p.strip()]
+        # Drop leading countdown tokens like 'D-', '17', 'Later', '1'
+        while parts and re.match(r"^(?:D-?|Later|\d+)$", parts[0], re.I):
+            parts.pop(0)
+        if not parts:
+            continue
+        title = parts[0][:130]
+        organizer = parts[1][:80] if len(parts) > 1 else "AgentDeadlines"
+        desc_parts = [p for p in parts[2:] if p not in ("·", "#", "Apply →") and not p.startswith("#")]
+        desc = " ".join(desc_parts)[:320]
+        low = f"{title} {desc}".lower()
+        cat = "Video Contest" if any(k in low for k in ("ai film", "ai-video", "chroma awards", "music video")) else "AI Build"
+
+        from urllib.parse import urlparse
+        host = (urlparse(url).netloc or "").lower().removeprefix("www.")
+        platform = "AgentDeadlines"
+        for dom, label in (
+            ("devpost.com", "Devpost"),
+            ("kaggle.com", "Kaggle"),
+            ("zindi.world", "Zindi"),
+            ("hackster.io", "Hackster.io"),
+            ("dorahacks.io", "DoraHacks"),
+            ("chromaawards.com", "Chroma Awards"),
+            ("hackmas.dev", "Hackmas"),
+        ):
+            if host == dom or host.endswith("." + dom):
+                platform = label
+                break
+
+        seen.add(url)
+        items.append(
+            make_item(
+                source_site=platform,
+                title=title,
+                url=url,
+                prize_raw=prize_raw,
+                prize_usd=prize_usd,
+                currency="USD",
+                deadline_iso=dl_iso,
+                deadline_raw=dl_raw,
+                status="open",
+                organizer=organizer,
+                description=desc or f"Active online AI competition listed on AgentDeadlines ({platform}).",
+                tags=["AgentDeadlines", platform, cat],
+                default_category=cat,
+                location="Hybrid" if "hybrid" in raw_text.lower() else "Online",
+            )
+        )
+    return items
+
+
+def fetch_ainave(max_events: int = 16) -> list[dict[str, Any]]:
+    """Fetch active Online AI hackathons from ainave.com/events/hackathons/online."""
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    now_utc = datetime.now(timezone.utc)
+
+    r = requests.get("https://ainave.com/events/hackathons/online", headers=HTTP_HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+
+    detail_urls: list[tuple[str, str]] = []
+    skip_slugs = {"online", "EU", "NA", "AS", "AF", "OC", "SA"}
+    for a in soup.select("a[href^='/events/hackathons/']"):
+        href = (a.get("href") or "").split("?")[0].split("#")[0].rstrip("/")
+        slug = href.rsplit("/", 1)[-1]
+        if not slug or slug in skip_slugs:
+            continue
+        full = f"https://ainave.com{href}"
+        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        if full in seen or len(title) < 4:
+            continue
+        if title.lower().startswith(("live now", "mon,", "tue,", "wed,", "thu,", "fri,", "sat,", "sun,")):
+            continue
+        seen.add(full)
+        detail_urls.append((full, title))
+
+    for detail_url, title in detail_urls[:max_events]:
+        try:
+            dr = requests.get(detail_url, headers=HTTP_HEADERS, timeout=12)
+            if dr.status_code != 200:
+                continue
+            dsoup = BeautifulSoup(dr.text, "html.parser")
+            txt = re.sub(r"\s+", " ", dsoup.get_text(" ", strip=True))
+        except Exception:
+            continue
+
+        # Must mention a USD prize amount
+        prize_usd = 0.0
+        prize_raw = ""
+        for num_s, mult in re.findall(r"\$\s*([\d,]+(?:\.\d+)?)(?:[ \t]*([kKmM])\b)?", txt):
+            try:
+                val = float(num_s.replace(",", ""))
+                if mult and mult.lower() == "k":
+                    val *= 1_000
+                elif mult and mult.lower() == "m":
+                    val *= 1_000_000
+                if 100 <= val <= 2_000_000 and val > prize_usd:
+                    prize_usd = val
+                    prize_raw = f"${val:,.0f}"
+            except ValueError:
+                continue
+        if prize_usd <= 0:
+            continue
+
+        # Parse external registration URL if available (prefer Devpost/official site over AINave wrapper)
+        reg_url = detail_url
+        for a in dsoup.find_all("a", href=True):
+            h = (a.get("href") or "").strip()
+            if h.startswith("http") and "ainave.com" not in h and any(
+                k in a.get_text(" ", strip=True).lower() or k in h.lower()
+                for k in ("register", "visit", "website", "devpost", "dorahacks", "lu.ma", "luma.com")
+            ):
+                reg_url = re.sub(r"[?&]ref=ainave\b", "", h).rstrip("?&")
+                break
+
+        # Parse future deadline date
+        date_matches = re.findall(
+            r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}(?:,?\s*202[6-7])?",
+            txt,
+        )
+        future_dts = []
+        for dm in date_matches[:20]:
+            cand = dm if re.search(r"202[6-7]", dm) else f"{dm}, {now_utc.year + (1 if now_utc.month == 12 and dm.lower().startswith('jan') else 0)}"
+            iso = parse_date_iso(cand)
+            if iso:
+                try:
+                    dt = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+                    if dt >= now_utc:
+                        future_dts.append((dt, iso, dm))
+                except Exception:
+                    pass
+        if not future_dts:
+            continue
+        future_dts.sort(key=lambda x: x[0])
+        dl_iso = future_dts[-1][1]
+        dl_raw = future_dts[-1][2]
+
+        items.append(
+            make_item(
+                source_site="AINave",
+                title=title[:130],
+                url=reg_url,
+                prize_raw=prize_raw,
+                prize_usd=prize_usd,
+                currency="USD",
+                deadline_iso=dl_iso,
+                deadline_raw=dl_raw,
+                status="open",
+                organizer="AINave",
+                description=txt[:300],
+                tags=["AINave", "AI Build", "Hackathon"],
+                default_category="AI Build",
+                location="Online",
+            )
+        )
+    return items
+
+
 def run_all() -> dict[str, Any]:
     all_items: list[dict[str, Any]] = []
     summary: dict[str, Any] = {}
@@ -2739,6 +2970,8 @@ def run_all() -> dict[str, Any]:
         ("Superteam Earn", fetch_superteam),
         ("Superteam Grants", fetch_superteam_grants),
         ("HackList", fetch_hacklist),
+        ("AgentDeadlines AI", fetch_agentdeadlines),
+        ("AINave AI Hackathons", fetch_ainave),
         ("MLContests AI/ML", fetch_mlcontests),
         ("Metaculus Forecasting", fetch_metaculus),
         ("Hacker News Radar", fetch_hn_hackathons),

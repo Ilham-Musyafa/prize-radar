@@ -1,32 +1,22 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2026-12-31T05:23:42.485830+00:00",
+  "generated_at": "2026-12-31T08:35:48.284285+00:00",
   "stats": {
-    "total_active": 190,
-    "new_count": 4,
-    "total_prize_usd": 29889394.0,
+    "total": 194,
     "by_category": {
-      "AI Build": 84,
-      "Video Contest": 22,
+      "AI Build": 88,
+      "Game Dev": 17,
       "Crypto": 23,
       "Grants": 10,
-      "Game Dev": 17,
-      "Dev Bounties": 6,
       "Security": 1,
+      "Video Contest": 22,
       "Writing": 12,
-      "Free Training": 15
+      "Free Training": 15,
+      "Dev Bounties": 6
     },
-    "raw_web_count": 293,
-    "raw_search_count": 20,
-    "raw_x_count": 5,
-    "web_fetched_at": "2026-12-31T05:23:42.475921+00:00",
-    "search_fetched_at": "2026-12-31T05:23:42.099290+00:00",
-    "x_fetched_at": null,
-    "x_auth_required": false,
-    "x_preserved_from_prev": 5,
-    "enriched_count": 190,
+    "enriched_count": 194,
     "by_difficulty": {
-      "Easy": 64,
-      "Medium": 101,
+      "Easy": 65,
+      "Medium": 104,
       "Hard": 25
     }
   },
@@ -1976,6 +1966,68 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "300ce4ba41293f",
+      "title": "Infineon Boss Battle",
+      "category": "AI Build",
+      "prize_usd": 2000.0,
+      "prize_display": "$2,000",
+      "deadline_iso": "2027-01-03T16:59:59+00:00",
+      "deadline_raw": "Jan 3, 2027",
+      "status": "open",
+      "url": "https://www.hackster.io/contests/infineon-boss-battle",
+      "organizer": "Infineon & Hackster",
+      "platform": "Hackster.io",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Jan 3, 2027 Online $2,000 + hardware competition edge-AI hardware Edge AI builds on the PSOC Edge 84 board.",
+      "tags": [
+        "AgentDeadlines",
+        "Hackster.io",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T08:35:45.399777+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Infineon Boss Battle adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Infineon & Hackster (via Hackster.io) dengan total hadiah $2,000 (Cash). Fokus utama tantangan ini meliputi: \"Jan 3, 2027 Online $2,000 + hardware competition edge-AI hardware Edge AI builds on the PSOC Edge 84 board.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $2,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 03 Jan 2027, 16:59 UTC",
+          "Periode jadwal: Jan 3, 2027"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Infineon & Hackster"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.hackster.io/contests/infineon-boss-battle",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-31T08:35:49.770382+00:00"
+      },
+      "match_score": 84,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "8f9476a6c2a820",
       "title": "New Year AI Video Contest: Win up to $20 in Credits | OkayPic",
       "category": "Video Contest",
@@ -2810,6 +2862,68 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 86,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "cede0d24b20e40",
+      "title": "Lamp Hackathon",
+      "category": "AI Build",
+      "prize_usd": 999.0,
+      "prize_display": "$999",
+      "deadline_iso": "2027-01-10T16:59:59+00:00",
+      "deadline_raw": "Jan 10, 2027",
+      "status": "open",
+      "url": "https://www.autonomous.ai/lamp-hackathon",
+      "organizer": "Autonomous",
+      "platform": "AgentDeadlines",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Jan 10, 2027 Online Lamp Pro robot ($999 value) hackathon robotics simulation Tell an AI agent how a robot lamp should act in a browser simulator; the highest total score across four environments wins. No hardware needed.",
+      "tags": [
+        "AgentDeadlines",
+        "AgentDeadlines",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T08:35:45.399777+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Lamp Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Autonomous (via AgentDeadlines) dengan total hadiah $999 (Cash). Fokus utama tantangan ini meliputi: \"Jan 10, 2027 Online Lamp Pro robot ($999 value) hackathon robotics simulation Tell an AI agent how a robot lamp should act in a browser simulator; the highest total score\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $999 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 10 Jan 2027, 16:59 UTC",
+          "Periode jadwal: Jan 10, 2027"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Autonomous"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://robot.autonomous.ai/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-31T08:35:50.548086+00:00"
+      },
+      "match_score": 89,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -4313,6 +4427,68 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "2052b7fa7720cf",
+      "title": "Hackmas 2026",
+      "category": "AI Build",
+      "prize_usd": 70000.0,
+      "prize_display": "$70,000",
+      "deadline_iso": "2027-01-20T16:59:59+00:00",
+      "deadline_raw": "Jan 20, 2027",
+      "status": "open",
+      "url": "https://hackmas.dev/",
+      "organizer": "Context.dev",
+      "platform": "Hackmas",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Jan 20, 2027 Online $70,000 hackathon indie product Build a new digital product with Context.dev and sell it; the top 15 by verified profit split the pool. Solo or teams of up to 3. Work done before Dec 20 disqualifies the entry.",
+      "tags": [
+        "AgentDeadlines",
+        "Hackmas",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T08:35:45.399777+00:00",
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Hackmas 2026 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Context.dev (via Hackmas) dengan total hadiah $70,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Join Context.dev’s free online Christmas hackathon. Launch a product, make your first sale and compete for $70,000 in cash prizes from Dec 20 to Jan 20.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "first sale and compete for $70,000"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 20 Jan 2027, 16:59 UTC",
+          "Periode jadwal: Jan 20, 2027"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Context.dev"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://hackmas.dev/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-31T08:35:51.118075+00:00"
+      },
+      "match_score": 86,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "be95673ffed268",
       "title": "HackTheFashion Global'26",
       "category": "AI Build",
@@ -5021,6 +5197,73 @@ window.PRIZE_RADAR_DATA = {
         ]
       },
       "match_score": 91,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "30965e2e99a783",
+      "title": "Callin.io Hackathon: January 2027 Edition",
+      "category": "AI Build",
+      "prize_usd": 1000.0,
+      "prize_display": "$1,000",
+      "deadline_iso": "2027-01-29T16:59:59+00:00",
+      "deadline_raw": "Jan 29",
+      "status": "open",
+      "url": "https://callin.io/it/hackathon",
+      "organizer": "AINave",
+      "platform": "AINave",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Callin.io Hackathon: January 2027 Edition - AINave Products For AI builders Surprise me with a product Browse products New AI tools every day, each with its best alternatives. Categories Find tools by the job: writing, video, coding, agents and more. Launching something? Submit a product Listing is",
+      "tags": [
+        "AINave",
+        "AI Build",
+        "Hackathon"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T08:35:45.399777+00:00",
+      "difficulty": "Easy",
+      "details": {
+        "summary": "Callin.io Hackathon: January 2027 Edition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh AINave (via AINave) dengan total hadiah $1,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Hackathon online di 48 ore organizzato da Callin.io. Costruisci agenti telefonici AI e vinci fino a 1.000 $, crediti e gadget.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat, ditujukan untuk pelajar/mahasiswa.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "Total Prize Pool: $1,000 (Cash + Credits)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo).",
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 29 Jan 2027, 16:59 UTC",
+          "Periode jadwal: Jan 29"
+        ],
+        "required_tools": [
+          "MCP"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "AINave"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://callin.io/it/hackathon",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-31T08:35:51.423790+00:00"
+      },
+      "match_score": 77,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -12235,5 +12478,6 @@ window.PRIZE_RADAR_DATA = {
       "is_student_only": false,
       "is_online_global": true
     }
-  ]
+  ],
+  "total": 194
 };
