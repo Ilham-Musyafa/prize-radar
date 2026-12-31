@@ -14185,5 +14185,139 @@
     "resolved_url": "https://students-in-ai-build-challenge.devpost.com/",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-30T23:47:35.844709+00:00"
+  },
+  "6c96cb7b9b5728": {
+    "summary": "PicLumen × HappyWan Creator Challenge: $1,500 AI Video Grand ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh onlinevideocontests.com (via onlinevideocontests.com) dengan total hadiah $2,250 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Enter a HappyWan video made on PicLumen by January 14, 2027. The free challenge offers $2,250 in cash and 190,000 Lumens.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "grand prize is $1,500"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: model HappyWan / Topview."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 14 Jan 2027, 23:59 UTC",
+      "winners receive 10"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "onlinevideocontests.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://www.onlinevideocontests.com/post/piclumen-happywan-ai-video-creator-challenge-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T05:27:58.212120+00:00"
+  },
+  "b24f98781a34ec": {
+    "summary": "Marina Winter STEM Challenge 2027 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Hack Club Marina Chapter (via Devpost) dengan total hadiah $25 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Design, Open Ended\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $25 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 20 Mar 2027, 16:59 UTC",
+      "Periode jadwal: Jan 01 - Mar 20, 2027 (Upcoming)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "Hack Club Marina Chapter"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://marina-stem-winter-2027.devpost.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T05:27:58.308748+00:00"
+  },
+  "0251bcf8668bcb": {
+    "summary": "Runway AI Festival 2026 - AI Film Contests adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $50,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Runway AI Festival 2026 by Runway. The world's largest AI film competition. Grand Prix $50K + 1M Runway credits. Films 3–15 min with generative video required. Screenings\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Wajib menggunakan / berintegrasi dengan: Runway, ElevenLabs API."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Runway"
+    ],
+    "allowed_tools": [
+      "ElevenLabs",
+      "Runway / Kling / Veo / PixVerse",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "aifilmcontests.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://aifilmcontests.com/contests/runway-aif-2026",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T05:27:58.560518+00:00"
+  },
+  "a3b9145660a3dd": {
+    "summary": "jei on X: \"@emergentlabs source: dyor https://t.co/RW8xbhEO9b\" adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh x.com (via x.com) dengan total hadiah $25,000 (Cash). Fokus utama tantangan ini meliputi: \"Dec 9, 2026 · Join Richard Rawlings in the Emergent AI Video Fest, a free AI video contest. Make a video with Video Agent, post it, and win from a $25K prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $25,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "x.com"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://x.com/0xjei_/status/2130671428169076758",
+    "enriched_by": "heuristic",
+    "enriched_at": "2026-12-31T05:27:58.561188+00:00"
   }
 }
