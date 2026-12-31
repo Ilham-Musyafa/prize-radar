@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T15:49:02.266263+00:00",
+  "generated_at": "2026-12-31T17:26:15.055623+00:00",
   "stats": {
-    "total": 195,
+    "total": 196,
     "by_category": {
-      "AI Build": 88,
+      "AI Build": 89,
       "Game Dev": 18,
       "Crypto": 23,
       "Grants": 10,
@@ -13,10 +13,10 @@
       "Free Training": 15,
       "Dev Bounties": 6
     },
-    "enriched_count": 195,
+    "enriched_count": 196,
     "by_difficulty": {
       "Easy": 65,
-      "Medium": 105,
+      "Medium": 106,
       "Hard": 25
     }
   },
@@ -1831,7 +1831,7 @@
           "Hyperlattice"
         ]
       },
-      "match_score": 80,
+      "match_score": 70,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1894,7 +1894,7 @@
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-29T22:35:10.314530+00:00"
       },
-      "match_score": 84,
+      "match_score": 74,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1961,7 +1961,7 @@
           "PixVerse"
         ]
       },
-      "match_score": 74,
+      "match_score": 64,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -2023,7 +2023,7 @@
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-31T08:35:49.770382+00:00"
       },
-      "match_score": 84,
+      "match_score": 74,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -5908,7 +5908,7 @@
           "IWU"
         ]
       },
-      "match_score": 86,
+      "match_score": 95,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -6982,7 +6982,7 @@
           "Eric and Wendy Schmidt Center"
         ]
       },
-      "match_score": 84,
+      "match_score": 88,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -7048,7 +7048,7 @@
           "Kaggle"
         ]
       },
-      "match_score": 78,
+      "match_score": 82,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -12556,7 +12556,74 @@
         "source_mode": "manual_verified"
       },
       "match_score": 86
+    },
+    {
+      "id": "33859a33ff441d",
+      "title": "Build the future with the Gemini API — New Year Virtual Hackathon",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-01-10T16:59:59+00:00",
+      "deadline_raw": "Thu Dec 31, 2026 – Sun Jan 10, 2027",
+      "status": "open",
+      "url": "https://ai.google.dev/",
+      "organizer": "Google DeepMind × Antigravity",
+      "platform": "Google DeepMind",
+      "sources": [
+        "Web"
+      ],
+      "description": "New Year Virtual Hackathon oleh Antigravity & Google DeepMind (31 Des 2026 – 10 Jan 2027). Hadiah $50,000 cash prizes. Bangun masa depan dengan Gemini API. (Tautan pendaftaran resmi menyusul).",
+      "tags": [
+        "AI Build",
+        "Gemini API",
+        "Google DeepMind",
+        "Antigravity",
+        "Hackathon"
+      ],
+      "location": "Online",
+      "posted_at": "2026-12-31T17:26:15.055623+00:00",
+      "is_online_global": true,
+      "is_student_only": false,
+      "difficulty": "Medium",
+      "is_new": true,
+      "details": {
+        "clean_title": "Build the future with the Gemini API (New Year Virtual Hackathon)",
+        "summary": "Hackathon virtual Tahun Baru resmi dari Antigravity & Google DeepMind dengan total hadiah $50,000 cash prizes. Berlangsung selama 10 hari (31 Desember 2026 – 10 Januari 2027) dengan fokus membangun masa depan menggunakan Gemini API.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tersedia waktu build 10 hari menggunakan Gemini API & ekosistem Google Antigravity, dengan hadiah tunai besar ($50,000) yang menarik peserta global.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total hadiah: $50,000 in cash prizes (rincian per juara belum tertera di poster)"
+        ],
+        "requirements": [
+          "Membangun proyek menggunakan Gemini API",
+          "Mengikuti periode hackathon: Kamis 31 Des 2026 – Minggu 10 Jan 2027",
+          "Cek tautan pendaftaran & aturan resmi terbaru (belum terindeks di Google/Devpost)"
+        ],
+        "deliverables": [
+          "Aplikasi / prototipe berbasis Gemini API (rincian deliverables lengkap menyusul halaman resmi)"
+        ],
+        "key_dates": [
+          "Mulai: Kamis, 31 Desember 2026",
+          "Deadline: Minggu, 10 Januari 2027"
+        ],
+        "required_tools": [
+          "Gemini API"
+        ],
+        "allowed_tools": [
+          "Google Antigravity",
+          "Google AI Studio"
+        ],
+        "sponsors": [
+          "Google DeepMind",
+          "Google Antigravity"
+        ],
+        "resolved_url": "https://ai.google.dev/",
+        "detail_status": "partial",
+        "source_mode": "manual_poster"
+      },
+      "match_score": 100
     }
   ],
-  "total": 195
+  "total": 196
 }
