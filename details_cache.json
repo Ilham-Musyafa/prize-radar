@@ -15304,5 +15304,140 @@
     "resolved_url": "https://beebom.com/asmongold-100k-ai-game-jam-challenge/",
     "enriched_by": "heuristic",
     "enriched_at": "2027-01-01T05:49:39.335448+00:00"
+  },
+  "7155ad5dac13bb": {
+    "summary": "2027 Hydropower Collegiate Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $245,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $245,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 23:59 UTC",
+      "Periode jadwal: 24 days left (Enter)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.herox.com/hydropower-collegiate-competition-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T22:34:19.650291+00:00"
+  },
+  "8d1754e3eebfd0": {
+    "summary": "The 2027 Marine Energy Collegiate Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $470,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $470,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 23 Feb 2027, 23:59 UTC",
+      "Periode jadwal: 53 days left (Enter)"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "American-Made Program"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://www.herox.com/marine-energy-collegiate-competition-2027",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T22:34:19.650578+00:00"
+  },
+  "de857d93f8c9ae": {
+    "summary": "Win $1M: Meta Global AI Developer Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh dev.meta.ai (via dev.meta.ai) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Ten days, access to Meta's newest models and $1M in prizes. The Meta Global AI Developer Hackathon is virtual, worldwide and free to enter if selected.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $1,000,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "dev.meta.ai"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://dev.meta.ai/events/global-hackathon",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T22:34:21.341812+00:00"
+  },
+  "6c94abfd4045a1": {
+    "summary": "Global AI Hackathon | RedPinAI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh redpinai.com (via redpinai.com) dengan total hadiah $4,100 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Join the RedPinAI Global AI Hackathon online on January 6, 2027. Apply by 11:59 PM IST that day. 100 teams, $4,100 in prizes and $100 in API credits per team. Free to app\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "$29 per team"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Repositori kode sumber (GitHub / public repo)."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "OpenAI API",
+      "Claude / Anthropic"
+    ],
+    "allowed_tools": [
+      "GitHub",
+      "Gemini / Claude / OpenAI API",
+      "Python / Next.js",
+      "Vercel / Cloud Run"
+    ],
+    "sponsors": [
+      "redpinai.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://redpinai.com/hackathon",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T22:34:21.619466+00:00"
   }
 }

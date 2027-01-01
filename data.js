@@ -1,417 +1,36 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2027-01-01T05:45:43.795349+00:00",
+  "generated_at": "2027-01-01T22:29:53.462791+00:00",
   "stats": {
-    "total_active": 187,
-    "new_count": 9,
-    "total_prize_usd": 30985409.0,
+    "total_active": 180,
+    "new_count": 4,
+    "total_prize_usd": 28897774.0,
     "by_category": {
-      "AI Build": 85,
-      "Video Contest": 21,
-      "Crypto": 20,
-      "Grants": 10,
-      "Game Dev": 19,
+      "AI Build": 88,
+      "Video Contest": 15,
+      "Crypto": 19,
+      "Grants": 9,
+      "Game Dev": 18,
       "Dev Bounties": 7,
       "Security": 0,
-      "Writing": 11,
+      "Writing": 10,
       "Free Training": 14
     },
-    "raw_web_count": 309,
-    "raw_search_count": 23,
+    "raw_web_count": 311,
+    "raw_search_count": 14,
     "raw_x_count": 6,
-    "web_fetched_at": "2027-01-01T05:45:43.788422+00:00",
-    "search_fetched_at": "2027-01-01T05:45:43.278287+00:00",
+    "web_fetched_at": "2027-01-01T22:29:53.455168+00:00",
+    "search_fetched_at": "2027-01-01T22:29:53.304839+00:00",
     "x_fetched_at": null,
     "x_auth_required": false,
     "x_preserved_from_prev": 6,
-    "enriched_count": 187,
+    "enriched_count": 180,
     "by_difficulty": {
-      "Easy": 63,
-      "Medium": 98,
+      "Easy": 62,
+      "Medium": 92,
       "Hard": 26
     }
   },
   "items": [
-    {
-      "id": "b686ae0d045434",
-      "title": "Fly.io Hack-mas",
-      "category": "AI Build",
-      "prize_usd": 6500.0,
-      "prize_display": "$6,500",
-      "deadline_iso": "2027-01-01T16:59:59+00:00",
-      "deadline_raw": "Jan 1, 2027",
-      "status": "open",
-      "url": "https://hacklist.io/hackathon/f5837059-f9ce-4c06-ad40-b4ec40d8dec2",
-      "organizer": "Fly.io",
-      "platform": "HackList",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Build a personal agent that runs on a Fly.io Sprite (a hardware-isolated Linux computer) and uses at least one Sprites connector, which lets the agent call a service while keeping the key off the Sprite. Compute is free on Fly's Free plan, and every Sprite comes with Claude Code, Codex, Gemini CLI, Cursor, Copilot and ",
-      "tags": [
-        "HackList",
-        "Hackathon",
-        "AI",
-        "Free to enter"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Fly.io Hack-mas adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Fly.io (via HackList) dengan total hadiah $6,500 (Cash). Fokus utama tantangan ini meliputi: \"Build a personal agent that runs on a Fly.io Sprite (a hardware-isolated Linux computer) and uses at least one Sprites connector, which lets the agent call a service whil\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Grand Prize $2,500, Second Place $1,500, Ugliest Sweater Award $1,000,"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
-          "Periode jadwal: Jan 1, 2027",
-          "Winners announced Jan 4"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Gemini API",
-          "Claude / Anthropic",
-          "Cursor"
-        ],
-        "sponsors": [
-          "Fly.io"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://hacklist.io/hackathon/f5837059-f9ce-4c06-ad40-b4ec40d8dec2",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-25T21:48:45.392423+00:00"
-      },
-      "match_score": 78,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "b8468a350038db",
-      "title": "Telegraph Season II Hackathon: Part 2",
-      "category": "AI Build",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": "2027-01-01T16:59:59+00:00",
-      "deadline_raw": "Jan 1, 2027",
-      "status": "open",
-      "url": "https://hacklist.io/hackathon/ff01aff9-33e8-4db4-b59d-2d3329c54074",
-      "organizer": "Telegraph Protocol",
-      "platform": "HackList",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Part 2 of Telegraph's $10,000 Season II hackathon, with $3,000 in remaining prizes across 18 missions and eight awards. Telegraph is a network that turns intelligence into a graded commodity. Connect existing models, APIs, datasets and specialist tools as Miners, build Evaluator adapters, or contribute evaluation pool ",
-      "tags": [
-        "HackList",
-        "Hackathon",
-        "AI",
-        "Free to enter"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Telegraph Season II Hackathon: Part 2 adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Telegraph Protocol (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Part 2 of Telegraph's $10,000 Season II hackathon, with $3,000 in remaining prizes across 18 missions and eight awards. Telegraph is a network that turns intelligence int\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $10,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Wajib menggunakan / berintegrasi dengan: API atau MCP Server."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 23:59 UTC",
-          "Periode jadwal: Jan 1, 2027"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://hacklist.io/hackathon/ff01aff9-33e8-4db4-b59d-2d3329c54074",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-23T05:09:08.118401+00:00",
-        "required_tools": [
-          "MCP"
-        ],
-        "allowed_tools": [
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "Telegraph Protocol"
-        ]
-      },
-      "match_score": 78,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "7f52e1a8cefe14",
-      "title": "NSF AgTech Engine Startup Seed Fund",
-      "category": "Grants",
-      "prize_usd": 50000.0,
-      "prize_display": "$50,000",
-      "deadline_iso": "2027-01-01T16:59:59+00:00",
-      "deadline_raw": "Jan 1, 2027",
-      "status": "open",
-      "url": "https://hacklist.io/grant/f51fe7b2-724f-4c7a-8a74-dfd7a5035ca0",
-      "organizer": "NSF AgTech Engine in North Dakota (NDSU / NDeavor)",
-      "platform": "HackList",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "This program provides up to $50,000 in non-dilutive, milestone-based funding for early-stage agtech startups to validate, de-risk, and advance promising... Open to: United States.",
-      "tags": [
-        "HackList",
-        "Grant",
-        "AI"
-      ],
-      "location": "General",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "NSF AgTech Engine Startup Seed Fund adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh NSF AgTech Engine in North Dakota (NDSU / NDeavor) (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"This program provides up to $50,000 in non-dilutive, milestone-based funding for early-stage agtech startups to validate, de-risk, and advance promising... Open to: Unite\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
-        "prize_type": "Credits/Grants",
-        "prize_breakdown": [
-          "Total Prize Pool: $50,000 (Credits/Grants)"
-        ],
-        "requirements": [
-          "Lokasi / cakupan: General.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 16:59 UTC",
-          "Periode jadwal: Jan 1, 2027"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Open-Source Stack",
-          "GitHub Repo",
-          "Live Web Demo"
-        ],
-        "sponsors": [
-          "NSF AgTech Engine in North Dakota (NDSU / NDeavor)"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://hacklist.io/grant/f51fe7b2-724f-4c7a-8a74-dfd7a5035ca0",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-30T05:25:25.671429+00:00"
-      },
-      "match_score": 61,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "ab026e8f45f02a",
-      "title": "Halluminate Research Fellowship",
-      "category": "Grants",
-      "prize_usd": 20000.0,
-      "prize_display": "$20,000",
-      "deadline_iso": "2027-01-01T16:59:59+00:00",
-      "deadline_raw": "Jan 1, 2027",
-      "status": "open",
-      "url": "https://hacklist.io/program/ba290f5e-2852-4157-ae93-f241c8ea0c8c",
-      "organizer": "Halluminate",
-      "platform": "HackList",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Remote 4 to 6 month fellowship to build a benchmark, method or tool for AI agents in knowledge work, especially finance.",
-      "tags": [
-        "HackList",
-        "Program",
-        "AI",
-        "Fellowship"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Halluminate Research Fellowship adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Halluminate (via HackList) dengan total hadiah $20,000 (Cash). Fokus utama tantangan ini meliputi: \"Remote 4 to 6 month fellowship to build a benchmark, method or tool for AI agents in knowledge work, especially finance.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $20,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 16:59 UTC",
-          "Periode jadwal: Jan 1, 2027"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Open-Source Stack",
-          "GitHub Repo",
-          "Live Web Demo"
-        ],
-        "sponsors": [
-          "Halluminate"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://hacklist.io/program/ba290f5e-2852-4157-ae93-f241c8ea0c8c",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-30T05:25:26.000774+00:00"
-      },
-      "match_score": 78,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "f1b02aa40e2bc6",
-      "title": "Stellar Hacks: Full Orbit",
-      "category": "Crypto",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": "2027-01-01T17:00:00+00:00",
-      "deadline_raw": "1798822800",
-      "status": "open",
-      "url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-      "organizer": "DoraHacks",
-      "platform": "DoraHacks",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban",
-      "tags": [
-        "Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK",
-        "Stellar,Soroban"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Stellar Hacks: Full Orbit adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh DoraHacks (via DoraHacks) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Blockchain,Soroban,Rust,DeFi,Payments,Stablecoins,AI Agents,ZK, Stellar,Soroban\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pemahaman dasar Web3/API blockchain dan pengiriman prototipe/konten yang solid.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $10,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 29 Dec 2026, 20:00 UTC",
-          "Periode jadwal: 1798574400"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail",
-        "enriched_at": "2026-12-13T10:23:39.454550+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Solana / EVM SDK",
-          "Foundry / Anchor",
-          "Next.js + TypeScript"
-        ],
-        "sponsors": []
-      },
-      "match_score": 78,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "37dad42cc51e7e",
-      "title": "ACX 2026 Prediction Contest",
-      "category": "Writing",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": "2027-01-01T18:00:00+00:00",
-      "deadline_raw": "2027-01-01",
-      "status": "open",
-      "url": "https://www.metaculus.com/tournament/ACX2026/",
-      "organizer": "Metaculus",
-      "platform": "Metaculus",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Global USD forecasting tournament on Metaculus with $10,000 prize pool.",
-      "tags": [
-        "Metaculus",
-        "Forecasting",
-        "Writing"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "ACX 2026 Prediction Contest adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh Metaculus (via Metaculus) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Global USD forecasting tournament on Metaculus with $10,000 prize pool.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $10,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Artikel teknis / tutorial / thread yang dipublikasikan sesuai tema dan tag resmi kontes."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 01 Jan 2027, 18:00 UTC",
-          "Periode jadwal: 2027-01-01"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Markdown / MDX",
-          "Diagrams & Code Snippets",
-          "Live Demo / GitHub"
-        ],
-        "sponsors": [
-          "Metaculus"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://www.metaculus.com/tournament/ACX2026/",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-26T22:29:01.400677+00:00"
-      },
-      "match_score": 76,
-      "is_student_only": false,
-      "is_online_global": true
-    },
     {
       "id": "379096c23b0c69",
       "title": "virtax Holiday Hackathon",
@@ -436,7 +55,7 @@ window.PRIZE_RADAR_DATA = {
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -488,7 +107,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 335.0,
       "prize_display": "$335",
       "deadline_iso": "2027-01-03T16:59:59+00:00",
-      "deadline_raw": "Dec 20, 2026 - Jan 03, 2027 (3 days left)",
+      "deadline_raw": "Dec 20, 2026 - Jan 03, 2027 (2 days left)",
       "status": "open",
       "url": "https://cracklehacks.devpost.com/",
       "organizer": "Hyperlattice",
@@ -504,7 +123,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -551,7 +170,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 1750.0,
       "prize_display": "$1,750",
       "deadline_iso": "2027-01-03T16:59:59+00:00",
-      "deadline_raw": "Dec 29, 2026 - Jan 03, 2027 (3 days left)",
+      "deadline_raw": "Dec 29, 2026 - Jan 03, 2027 (2 days left)",
       "status": "open",
       "url": "https://beyondtomorrow-summit.devpost.com/",
       "organizer": "beyond Tomorrow Summit",
@@ -567,7 +186,7 @@ window.PRIZE_RADAR_DATA = {
         "Health"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -629,7 +248,7 @@ window.PRIZE_RADAR_DATA = {
         "Grant"
       ],
       "location": "General",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -692,7 +311,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -755,7 +374,7 @@ window.PRIZE_RADAR_DATA = {
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -822,7 +441,7 @@ window.PRIZE_RADAR_DATA = {
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -878,14 +497,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "AI Browser Game Jam 6 Hosted by Focaccai · #AIGameJam 2,041 Joined 1,908 Entries OverviewSubmissionsCommunity142Submission feed Submissions open from December 19th 2026 at 4:00 AM to January 4th 2027 at 4:00 AM Submissions due in 2 days 22 hours 12 minutes 17 seconds Join jam AI Browser Game Jam 6 Welcome back! This is",
+      "description": "AI Browser Game Jam 6 Hosted by Focaccai · #AIGameJam 2,110 Joined 2,018 Entries OverviewSubmissionsCommunity145Submission feed Submissions open from December 19th 2026 at 4:00 AM to January 4th 2027 at 4:00 AM Submissions due in 2 days 5 hours 27 minutes 46 seconds Join jam AI Browser Game Jam 6 Welcome back! This is",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -949,7 +568,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -996,7 +615,7 @@ window.PRIZE_RADAR_DATA = {
           "TokenPocket_TP"
         ]
       },
-      "match_score": 70,
+      "match_score": 60,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1024,7 +643,7 @@ window.PRIZE_RADAR_DATA = {
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1060,7 +679,7 @@ window.PRIZE_RADAR_DATA = {
         "enriched_by": "heuristic",
         "enriched_at": "2026-12-28T05:12:51.645129+00:00"
       },
-      "match_score": 91,
+      "match_score": 81,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1087,8 +706,8 @@ window.PRIZE_RADAR_DATA = {
         "AI"
       ],
       "location": "General",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": true,
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "MIT Climate & Energy Prize 2026-2027 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh MIT Climate & Energy Prize (via HackList) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Competition for student-led climate and energy startups worldwide, with $100,000+ in non-dilutive prize money and mentoring.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1124,7 +743,7 @@ window.PRIZE_RADAR_DATA = {
         "enriched_by": "heuristic",
         "enriched_at": "2027-01-01T05:49:37.527729+00:00"
       },
-      "match_score": 73,
+      "match_score": 63,
       "is_student_only": true,
       "is_online_global": true
     },
@@ -1151,8 +770,8 @@ window.PRIZE_RADAR_DATA = {
         "AI"
       ],
       "location": "Hybrid",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": true,
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Hangar Mulheres Acceleration adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Itaipu Parquetec with Itaipu Binacional and BRDE (via HackList) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"The Hangar Mulheres program offers acceleration and financial support of up to R$ 100,000 for women-led startups in Brazil. Open to: Brazil.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1187,7 +806,7 @@ window.PRIZE_RADAR_DATA = {
         "enriched_by": "heuristic",
         "enriched_at": "2027-01-01T05:49:37.948918+00:00"
       },
-      "match_score": 91,
+      "match_score": 81,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1215,8 +834,8 @@ window.PRIZE_RADAR_DATA = {
         "Fellowship"
       ],
       "location": "Hybrid",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": true,
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
       "difficulty": "Easy",
       "details": {
         "summary": "Lab2Market Launch adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh HackList (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Lab2Market Launch is a 16-week program designed to help entrepreneurial students and research teams turn innovative ideas into scalable technology-based ventures. Open to\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1249,7 +868,7 @@ window.PRIZE_RADAR_DATA = {
         "enriched_by": "heuristic",
         "enriched_at": "2027-01-01T05:49:38.349533+00:00"
       },
-      "match_score": 86,
+      "match_score": 76,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -1276,7 +895,7 @@ window.PRIZE_RADAR_DATA = {
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -1342,8 +961,8 @@ window.PRIZE_RADAR_DATA = {
         "AI"
       ],
       "location": "General",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": true,
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
       "difficulty": "Hard",
       "details": {
         "summary": "Global Quantum Pitch Competition (QAC 2027) adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Quantum Australia (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Pitch competition with an A$50,000 prize for pre-seed and seed quantum startups. Finalists pitch in person in Sydney on 18 February 2027.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -1408,7 +1027,71 @@ window.PRIZE_RADAR_DATA = {
         "measurable"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
+      "difficulty": "Hard",
+      "details": {
+        "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $400,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-13T22:26:07.809840+00:00",
+        "required_tools": [
+          "Kaggle"
+        ],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Kaggle"
+        ]
+      },
+      "match_score": 82,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "2010533964d8f9",
+      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
+      "category": "AI Build",
+      "prize_usd": 400000.0,
+      "prize_display": "$400,000",
+      "deadline_iso": "2027-01-05T23:59:00+00:00",
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "organizer": "Kaggle",
+      "platform": "Kaggle",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks Featured · Hackathon · 750 Teams · 4 days to go $400,000",
+      "tags": [
+        "Kaggle",
+        "AI",
+        "Machine Learning"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -1474,7 +1157,7 @@ window.PRIZE_RADAR_DATA = {
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -1598,7 +1281,7 @@ window.PRIZE_RADAR_DATA = {
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1639,70 +1322,6 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "2010533964d8f9",
-      "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
-      "category": "AI Build",
-      "prize_usd": 400000.0,
-      "prize_display": "$400,000",
-      "deadline_iso": "2027-01-06T23:59:00+00:00",
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
-      "organizer": "Kaggle",
-      "platform": "Kaggle",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks Featured · Hackathon · 716 Teams · 5 days to go $400,000",
-      "tags": [
-        "Kaggle",
-        "AI",
-        "Machine Learning"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Hard",
-      "details": {
-        "summary": "Google - Agent Harness on Physical-Engineering's Last Exam adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Kaggle (via Kaggle) dengan total hadiah $400,000 (Cash). Fokus utama tantangan ini meliputi: \"Build autonomous agent harnesses to solve real-world structural, civil, electrical, and mechanical engineering tasks\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), mencakup arsitektur produksi / smart contract / multi-agent.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $400,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 23:59 UTC"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-13T22:26:07.809840+00:00",
-        "required_tools": [
-          "Kaggle"
-        ],
-        "allowed_tools": [
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "Kaggle"
-        ]
-      },
-      "match_score": 82,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "5447173f275b61",
       "title": "Bytex Open-Source Trading Engine Hackathon",
       "category": "Crypto",
@@ -1724,7 +1343,7 @@ window.PRIZE_RADAR_DATA = {
         "C#,.NET,Algorithmic Trading"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1786,7 +1405,7 @@ window.PRIZE_RADAR_DATA = {
         "Video Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1842,14 +1461,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "$40 Unremarkable Game Jam 3 Hosted by Unremarkable1 · #UnremarkableGameJam 335 Joined 5 Entries OverviewSubmissionsCommunity9Submission feed Submissions open from December 26th 2026 at 6:59 PM to January 10th 2027 at 6:59 AM Submissions due in 9 days 1 hour 12 minutes 26 seconds Join jam Introduction Hello! My name is",
+      "description": "$40 Unremarkable Game Jam 3 Hosted by Unremarkable1 · #UnremarkableGameJam 339 Joined 3 Entries OverviewSubmissionsCommunity9Submission feed Submissions open from December 26th 2026 at 6:59 PM to January 10th 2027 at 6:59 AM Submissions due in 8 days 8 hours 27 minutes 55 seconds Join jam Introduction Hello! My name is",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -1912,7 +1531,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -1975,7 +1594,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2077,10 +1696,10 @@ window.PRIZE_RADAR_DATA = {
     },
     {
       "id": "d8e756d54d520d",
-      "title": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes",
+      "title": "Club Club Jam Jam 2 | $6,400+ in prizes, GDC Passes",
       "category": "Game Dev",
-      "prize_usd": 5800.0,
-      "prize_display": "$5,800",
+      "prize_usd": 6400.0,
+      "prize_display": "$6,400",
       "deadline_iso": "2027-01-10T18:00:00+00:00",
       "deadline_raw": "2027-01-03 18:00:00 UTC | 2027-01-10 18:00:00 UTC",
       "status": "open",
@@ -2091,14 +1710,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes Hosted by Game Dev Club Club · #gamedevclubclub 275 Joined OverviewCommunity2 Submissions open from January 3rd 2027 at 6:00 PM to January 10th 2027 at 6:00 PM Starts in 2 days 12 hours 12 minutes 24 seconds Join jam In Collaboration With We at Game Dev Club Club are",
+      "description": "Club Club Jam Jam 2 | $6,400+ in prizes, GDC Passes Hosted by Game Dev Club Club · #gamedevclubclub 291 Joined OverviewCommunity3 Submissions open from January 3rd 2027 at 6:00 PM to January 10th 2027 at 6:00 PM Starts in 1 day 19 hours 27 minutes 53 seconds Join jam In Collaboration With We at Game Dev Club Club are s",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -2155,14 +1774,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Micro Jam 073: Anomaly ($350+ Prizes) Hosted by tommy, SeeOne · #microjam 64 Joined OverviewCommunity Submissions open from January 9th 2027 at 1:00 AM to January 11th 2027 at 1:00 AM Starts in 7 days 19 hours 12 minutes 20 seconds Join jam 💡 WHAT IS MICRO JAM? Micro Jam is a bi-weekly Game Jam (game development compet",
+      "description": "Micro Jam 073: Anomaly ($350+ Prizes) Hosted by tommy, SeeOne · #microjam 72 Joined OverviewCommunity1 Submissions open from January 9th 2027 at 1:00 AM to January 11th 2027 at 1:00 AM Starts in 7 days 2 hours 27 minutes 50 seconds Join jam 💡 WHAT IS MICRO JAM? Micro Jam is a bi-weekly Game Jam (game development compet",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2225,7 +1844,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2295,7 +1914,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2346,7 +1965,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 25000.0,
       "prize_display": "$25,000",
       "deadline_iso": "2027-01-12T16:59:59+00:00",
-      "deadline_raw": "Nov 17, 2026 - Jan 12, 2027 (12 days left)",
+      "deadline_raw": "Nov 17, 2026 - Jan 12, 2027 (11 days left)",
       "status": "open",
       "url": "https://cloud9.devpost.com/",
       "organizer": "Cloud9",
@@ -2362,7 +1981,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2424,14 +2043,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 410 Joined OverviewCommunity17 Submissions open from January 9th 2027 at 2:00 AM to January 13th 2027 at 6:00 AM Starts in 7 days 20 hours 12 minutes 25 seconds Join jam There are no cows on Mars. The colonists still want burgers. Your mission:",
+      "description": "MEAT on MARS ($1000 in prizes) Hosted by Clean Meat Alliance · #meatonmars 425 Joined OverviewCommunity18 Submissions open from January 9th 2027 at 2:00 AM to January 13th 2027 at 6:00 AM Starts in 7 days 3 hours 27 minutes 54 seconds Join jam There are no cows on Mars. The colonists still want burgers. Your mission: m",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2494,7 +2113,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2558,7 +2177,7 @@ window.PRIZE_RADAR_DATA = {
         "Flova AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -2602,77 +2221,13 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "6c96cb7b9b5728",
-      "title": "PicLumen × HappyWan Creator Challenge: $1,500 AI Video Grand ...",
-      "category": "Video Contest",
-      "prize_usd": 2250.0,
-      "prize_display": "$2,250",
-      "deadline_iso": "2027-01-14T23:59:00+00:00",
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.onlinevideocontests.com/post/piclumen-happywan-ai-video-creator-challenge-2027",
-      "organizer": "onlinevideocontests.com",
-      "platform": "onlinevideocontests.com",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "6 days ago · Enter a HappyWan video made on PicLumen by January 14, 2027. The free challenge offers $2,250 in cash and 190,000 Lumens.",
-      "tags": [
-        "Web Search",
-        "onlinevideocontests.com",
-        "Video Contest"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "PicLumen × HappyWan Creator Challenge: $1,500 AI Video Grand ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh onlinevideocontests.com (via onlinevideocontests.com) dengan total hadiah $2,250 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Enter a HappyWan video made on PicLumen by January 14, 2027. The free challenge offers $2,250 in cash and 190,000 Lumens.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "grand prize is $1,500"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Wajib menggunakan / berintegrasi dengan: model HappyWan / Topview."
-        ],
-        "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 14 Jan 2027, 23:59 UTC",
-          "winners receive 10"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
-        ],
-        "sponsors": [
-          "onlinevideocontests.com"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://www.onlinevideocontests.com/post/piclumen-happywan-ai-video-creator-challenge-2027",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-31T05:27:58.212120+00:00"
-      },
-      "match_score": 79,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "50345dadd40b5c",
       "title": "Steel City Codes Healthcare Hackathon",
       "category": "AI Build",
       "prize_usd": 680.0,
       "prize_display": "$680",
       "deadline_iso": "2027-01-15T16:59:59+00:00",
-      "deadline_raw": "Jan 01 - 15, 2027 (15 days left)",
+      "deadline_raw": "Jan 01 - 15, 2027 (14 days left)",
       "status": "open",
       "url": "https://scc-healthcare-hackathon.devpost.com/",
       "organizer": "Steel City Codes",
@@ -2688,7 +2243,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -2741,18 +2296,17 @@ window.PRIZE_RADAR_DATA = {
       "organizer": "Forbidden Fruit Productions",
       "platform": "itch.io",
       "sources": [
-        "Search",
         "Web"
       ],
       "x_url": null,
-      "description": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 245 Joined OverviewCommunity18 Submissions open from January 2nd 2027 at 6:00 PM to January 16th 2027 at 6:00 PM Starts in 1 day 12 hours 12 minutes 23 seconds Join jam Bring your fighter. Forbidden Fruit",
+      "description": "$100 in Prizes | Forbidden Finds Jam #1: Fighting Games Hosted by Forbidden Fruit Productions · #ForbiddenFindsJam 263 Joined OverviewCommunity21 Submissions open from January 2nd 2027 at 6:00 PM to January 16th 2027 at 6:00 PM Starts in 19 hours 27 minutes 52 seconds Join jam Bring your fighter. Forbidden Fruit Produc",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2815,7 +2369,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2876,7 +2430,7 @@ window.PRIZE_RADAR_DATA = {
         "QVAC, VisionPsy2"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -2937,7 +2491,7 @@ window.PRIZE_RADAR_DATA = {
         "Beginner Friendly"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3000,7 +2554,7 @@ window.PRIZE_RADAR_DATA = {
         "Robotic Process Automation"
       ],
       "location": "San Francisco, California, USA",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3063,7 +2617,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "UC Santa Cruz - Stevenson Event Center",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3126,7 +2680,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "New York, NY, USA",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3189,7 +2743,7 @@ window.PRIZE_RADAR_DATA = {
         "Developer Challenge"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3256,7 +2810,7 @@ window.PRIZE_RADAR_DATA = {
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3310,18 +2864,17 @@ window.PRIZE_RADAR_DATA = {
       "organizer": "Queble",
       "platform": "itch.io",
       "sources": [
-        "Search",
         "Web"
       ],
       "x_url": null,
-      "description": "Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 1,301 Joined OverviewCommunity26 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:00 PM Starts in 8 days 14 hours 12 minutes 26 seconds Join jam Overview Welcome to the 2nd annual Queble Jam - a week-long game jam, hosted by Quebl",
+      "description": "Queble's Jam - 2027 ($100 prize) Hosted by Queble · #queblejam 1,381 Joined OverviewCommunity28 Submissions open from January 9th 2027 at 8:00 PM to January 17th 2027 at 8:00 PM Starts in 7 days 21 hours 27 minutes 55 seconds Join jam Overview Welcome to the 2nd annual Queble Jam - a week-long game jam, hosted by Quebl",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3368,7 +2921,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 1700.0,
       "prize_display": "$1,700",
       "deadline_iso": "2027-01-18T16:59:59+00:00",
-      "deadline_raw": "Dec 19, 2026 - Jan 18, 2027 (18 days left)",
+      "deadline_raw": "Dec 19, 2026 - Jan 18, 2027 (17 days left)",
       "status": "open",
       "url": "https://cosmohacks.devpost.com/",
       "organizer": "Cosmo Hacks",
@@ -3384,7 +2937,7 @@ window.PRIZE_RADAR_DATA = {
         "Education"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3456,7 +3009,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3520,7 +3073,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3592,7 +3145,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3658,7 +3211,7 @@ window.PRIZE_RADAR_DATA = {
         "science"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -3706,7 +3259,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 5000.0,
       "prize_display": "$5,000",
       "deadline_iso": "2027-01-21T16:59:59+00:00",
-      "deadline_raw": "Dec 08, 2026 - Jan 21, 2027 (21 days left)",
+      "deadline_raw": "Dec 08, 2026 - Jan 21, 2027 (20 days left)",
       "status": "open",
       "url": "https://hackthefashion-global-26.devpost.com/",
       "organizer": "AI SKILLS LAB KIET",
@@ -3722,7 +3275,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3788,7 +3341,7 @@ window.PRIZE_RADAR_DATA = {
         "Blockchain,Artificial Intelligence"
       ],
       "location": "The LNM Institute Of Information Technology",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3849,7 +3402,7 @@ window.PRIZE_RADAR_DATA = {
         "Health"
       ],
       "location": "University of California - Jacobs Hall",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -3912,7 +3465,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Sears Think[box]",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -3975,7 +3528,7 @@ window.PRIZE_RADAR_DATA = {
         "Greenroll"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4026,7 +3579,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 30000.0,
       "prize_display": "$30,000",
       "deadline_iso": "2027-01-25T16:59:59+00:00",
-      "deadline_raw": "Dec 01, 2026 - Jan 25, 2027 (25 days left)",
+      "deadline_raw": "Dec 01, 2026 - Jan 25, 2027 (24 days left)",
       "status": "open",
       "url": "https://twilio.devpost.com/",
       "organizer": "Twilio",
@@ -4043,7 +3596,7 @@ window.PRIZE_RADAR_DATA = {
         "Voice skills"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4101,7 +3654,7 @@ window.PRIZE_RADAR_DATA = {
       "prize_usd": 2500.0,
       "prize_display": "$2,500",
       "deadline_iso": "2027-01-25T16:59:59+00:00",
-      "deadline_raw": "Dec 22, 2026 - Jan 25, 2027 (25 days left)",
+      "deadline_raw": "Dec 22, 2026 - Jan 25, 2027 (24 days left)",
       "status": "open",
       "url": "https://learn-specs.devpost.com/",
       "organizer": "Devpost",
@@ -4117,7 +3670,7 @@ window.PRIZE_RADAR_DATA = {
         "Design"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4177,7 +3730,7 @@ window.PRIZE_RADAR_DATA = {
         "Solana,Solieum"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4219,6 +3772,69 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "7155ad5dac13bb",
+      "title": "2027 Hydropower Collegiate Competition",
+      "category": "AI Build",
+      "prize_usd": 245000.0,
+      "prize_display": "$245,000",
+      "deadline_iso": "2027-01-25T23:59:00+00:00",
+      "deadline_raw": "24 days left (Enter)",
+      "status": "open",
+      "url": "https://www.herox.com/hydropower-collegiate-competition-2027",
+      "organizer": "American-Made Program",
+      "platform": "HeroX",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "HeroX Global Challenge by American-Made Program — Stage: Enter",
+      "tags": [
+        "HeroX",
+        "Global Challenge",
+        "Innovation"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "2027 Hydropower Collegiate Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $245,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $245,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 25 Jan 2027, 23:59 UTC",
+          "Periode jadwal: 24 days left (Enter)"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.herox.com/hydropower-collegiate-competition-2027",
+        "enriched_by": "heuristic",
+        "enriched_at": "2027-01-01T22:34:19.650291+00:00"
+      },
+      "match_score": 100,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "317fda044aebf3",
       "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.",
       "category": "Crypto",
@@ -4242,7 +3858,7 @@ window.PRIZE_RADAR_DATA = {
         "USDC"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4302,14 +3918,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY Hosted by Bezi · #bezijam 98 Joined OverviewCommunity2 Submissions open from January 22nd 2027 at 7:00 AM to January 26th 2027 at 6:59 AM Starts in 21 days 1 hour 12 minutes 23 seconds Join jam Welcome! Bezi Jam 16 is here, and it fits in your pocket. We are heading to PG Connect",
+      "description": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY Hosted by Bezi · #bezijam 104 Joined OverviewCommunity2 Submissions open from January 22nd 2027 at 7:00 AM to January 26th 2027 at 6:59 AM Starts in 20 days 8 hours 27 minutes 51 seconds Join jam Welcome! Bezi Jam 16 is here, and it fits in your pocket. We are heading to PG Conne",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4372,7 +3988,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -4436,7 +4052,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4489,18 +4105,17 @@ window.PRIZE_RADAR_DATA = {
       "organizer": "Tripoai",
       "platform": "itch.io",
       "sources": [
-        "Search",
         "Web"
       ],
       "x_url": null,
-      "description": "[$100,000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 927 Joined 6 Entries OverviewSubmissionsCommunity26Submission feed Submissions open from December 31st 2026 at 4:00 PM to January 31st 2027 at 3:59 PM Submissions due in 1 month 0 days 10 hours 12 minutes Join",
+      "description": "[$100,000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero Hosted by Tripoai · #TripothonGameJam 956 Joined 17 Entries OverviewSubmissionsCommunity29Submission feed Submissions open from December 31st 2026 at 4:00 PM to January 31st 2027 at 3:59 PM Submissions due in 29 days 17 hours 27 minutes 47 seconds",
       "tags": [
         "Game Dev",
         "Game Jam",
         "itch.io"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4563,7 +4178,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "RPI DCC",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4626,7 +4241,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "iSchool Hub, 4th Floor",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -4689,7 +4304,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -4756,7 +4371,7 @@ window.PRIZE_RADAR_DATA = {
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4819,7 +4434,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -4890,7 +4505,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -4959,7 +4574,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5022,7 +4637,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5087,7 +4702,7 @@ window.PRIZE_RADAR_DATA = {
       ],
       "location": "Online",
       "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": true,
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Asmongold’s AI Game Jam · 2027 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh joinaigamejam.com (via joinaigamejam.com) dengan total hadiah $120,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build a game in 28 days. Compete for $100,000 in cash prizes and 5,000 gifted subscriptions. January 1 â February 1, 2027.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -5148,7 +4763,7 @@ window.PRIZE_RADAR_DATA = {
         "DevOps"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5211,7 +4826,7 @@ window.PRIZE_RADAR_DATA = {
         "Enterprise"
       ],
       "location": "Pennovation Works",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5274,7 +4889,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5337,7 +4952,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Santa Clara Convention Center + Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5406,7 +5021,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5468,7 +5083,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Singapore",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5532,7 +5147,7 @@ window.PRIZE_RADAR_DATA = {
         "USDG"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5577,8 +5192,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 2400000.0,
       "prize_display": "$2,400,000",
-      "deadline_iso": "2027-02-17T23:59:00+00:00",
-      "deadline_raw": "47 days left (Enter)",
+      "deadline_iso": "2027-02-16T23:59:00+00:00",
+      "deadline_raw": "46 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/DigitizingUtilitiesPrizeRound3",
       "organizer": "American-Made Program",
@@ -5594,7 +5209,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5656,7 +5271,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "University of Nevada Las Vegas, SEB 1311",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5719,7 +5334,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Boston University- CDS",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5760,6 +5375,69 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "8d1754e3eebfd0",
+      "title": "The 2027 Marine Energy Collegiate Competition",
+      "category": "AI Build",
+      "prize_usd": 470000.0,
+      "prize_display": "$470,000",
+      "deadline_iso": "2027-02-23T23:59:00+00:00",
+      "deadline_raw": "53 days left (Enter)",
+      "status": "open",
+      "url": "https://www.herox.com/marine-energy-collegiate-competition-2027",
+      "organizer": "American-Made Program",
+      "platform": "HeroX",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "HeroX Global Challenge by American-Made Program — Stage: Enter",
+      "tags": [
+        "HeroX",
+        "Global Challenge",
+        "Innovation"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "The 2027 Marine Energy Collegiate Competition adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh American-Made Program (via HeroX) dengan total hadiah $470,000 (Cash). Fokus utama tantangan ini meliputi: \"HeroX Global Challenge by American-Made Program — Stage: Enter\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $470,000 (Cash)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 23 Feb 2027, 23:59 UTC",
+          "Periode jadwal: 53 days left (Enter)"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "American-Made Program"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://www.herox.com/marine-energy-collegiate-competition-2027",
+        "enriched_by": "heuristic",
+        "enriched_at": "2027-01-01T22:34:19.650578+00:00"
+      },
+      "match_score": 91,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "155555b2585930",
       "title": "Launchly Project Sprint",
       "category": "AI Build",
@@ -5782,7 +5460,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -5828,8 +5506,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 1000000.0,
       "prize_display": "$1,000,000",
-      "deadline_iso": "2027-02-26T23:59:00+00:00",
-      "deadline_raw": "56 days left (Enter)",
+      "deadline_iso": "2027-02-25T23:59:00+00:00",
+      "deadline_raw": "55 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/NIHARISE-HIVLAUNCH",
       "organizer": "NASA Tournament Lab",
@@ -5845,7 +5523,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -5906,7 +5584,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Austin, TX, USA",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -5969,7 +5647,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6033,7 +5711,7 @@ window.PRIZE_RADAR_DATA = {
         "Curious Refuge"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6158,7 +5836,7 @@ window.PRIZE_RADAR_DATA = {
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6222,7 +5900,7 @@ window.PRIZE_RADAR_DATA = {
         "CrunchDAO"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6287,7 +5965,7 @@ window.PRIZE_RADAR_DATA = {
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6351,7 +6029,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6415,7 +6093,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6477,7 +6155,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Orlando, FL, USA",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6540,7 +6218,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Tully Community Branch Library",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6603,7 +6281,7 @@ window.PRIZE_RADAR_DATA = {
         "Robotic Process Automation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6666,7 +6344,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Florida Gulf Coast University",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6729,7 +6407,7 @@ window.PRIZE_RADAR_DATA = {
         "Productivity"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -6792,7 +6470,7 @@ window.PRIZE_RADAR_DATA = {
         "Curious Refuge"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -6853,7 +6531,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -6895,77 +6573,14 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "f3de0fefbe410e",
-      "title": "checkpoint journeys — hanoi",
-      "category": "AI Build",
-      "prize_usd": 9934.0,
-      "prize_display": "$9,934",
-      "deadline_iso": "2027-03-20T16:59:59+00:00",
-      "deadline_raw": "Mar 19 - 20, 2027 (Upcoming)",
-      "status": "upcoming",
-      "url": "https://checkpoint-journeys-hanoi.devpost.com/",
-      "organizer": "Checkpoint",
-      "platform": "Devpost",
-      "sources": [
-        "Web"
-      ],
-      "x_url": null,
-      "description": "Beginner Friendly, Open Ended, Social Good",
-      "tags": [
-        "Beginner Friendly",
-        "Open Ended",
-        "Social Good"
-      ],
-      "location": "True North International School",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "checkpoint journeys — hanoi adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $9,934 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $9,934 (Cash)"
-        ],
-        "requirements": [
-          "Lokasi / cakupan: True North International School.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Batas akhir pengumpulan (Deadline): 20 Mar 2027, 23:59 UTC",
-          "Periode jadwal: Mar 19 - 20, 2027 (Upcoming)"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://checkpoint-journeys-hanoi.devpost.com/",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-17T01:16:39.218710+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Gemini / Claude / OpenAI API",
-          "Python / Next.js",
-          "Vercel / Cloud Run"
-        ],
-        "sponsors": [
-          "Checkpoint"
-        ]
-      },
-      "match_score": 82,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "b24f98781a34ec",
       "title": "Marina Winter STEM Challenge 2027",
       "category": "AI Build",
       "prize_usd": 25.0,
       "prize_display": "$25",
       "deadline_iso": "2027-03-20T16:59:59+00:00",
-      "deadline_raw": "Jan 01 - Mar 20, 2027 (Upcoming)",
-      "status": "upcoming",
+      "deadline_raw": "Jan 01 - Mar 20, 2027 (3 months left)",
+      "status": "open",
       "url": "https://marina-stem-winter-2027.devpost.com/",
       "organizer": "Hack Club Marina Chapter",
       "platform": "Devpost",
@@ -6980,7 +6595,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7021,13 +6636,76 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "f3de0fefbe410e",
+      "title": "checkpoint journeys — hanoi",
+      "category": "AI Build",
+      "prize_usd": 9934.0,
+      "prize_display": "$9,934",
+      "deadline_iso": "2027-03-20T16:59:59+00:00",
+      "deadline_raw": "Mar 19 - 20, 2027 (Upcoming)",
+      "status": "upcoming",
+      "url": "https://checkpoint-journeys-hanoi.devpost.com/",
+      "organizer": "Checkpoint",
+      "platform": "Devpost",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "Beginner Friendly, Open Ended, Social Good",
+      "tags": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "location": "True North International School",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "checkpoint journeys — hanoi adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh Checkpoint (via Devpost) dengan total hadiah $9,934 (Cash). Fokus utama tantangan ini meliputi: \"Beginner Friendly, Open Ended, Social Good\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Total Prize Pool: $9,934 (Cash)"
+        ],
+        "requirements": [
+          "Lokasi / cakupan: True North International School.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 20 Mar 2027, 23:59 UTC",
+          "Periode jadwal: Mar 19 - 20, 2027 (Upcoming)"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://checkpoint-journeys-hanoi.devpost.com/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T01:16:39.218710+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "Checkpoint"
+        ]
+      },
+      "match_score": 82,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "459546ca4d169c",
       "title": "Complement-ARIE NAMs Reduction to Practice Challenge",
       "category": "AI Build",
       "prize_usd": 7000000.0,
       "prize_display": "$7,000,000",
-      "deadline_iso": "2027-03-24T23:59:00+00:00",
-      "deadline_raw": "82 days left (Enter)",
+      "deadline_iso": "2027-03-23T23:59:00+00:00",
+      "deadline_raw": "81 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/Complement-ARIE-RTP",
       "organizer": "NASA Tournament Lab",
@@ -7043,7 +6721,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -7105,7 +6783,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7167,7 +6845,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "BASIS Independent Silicon Valley",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7228,7 +6906,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7292,7 +6970,7 @@ window.PRIZE_RADAR_DATA = {
         "Free to enter"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7358,7 +7036,7 @@ window.PRIZE_RADAR_DATA = {
         "measurable"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7421,7 +7099,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7483,7 +7161,7 @@ window.PRIZE_RADAR_DATA = {
         "Social Good"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7546,7 +7224,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7609,7 +7287,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7671,7 +7349,7 @@ window.PRIZE_RADAR_DATA = {
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7722,8 +7400,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 100000.0,
       "prize_display": "$100,000",
-      "deadline_iso": "2027-04-30T23:59:00+00:00",
-      "deadline_raw": "119 days left (Enter)",
+      "deadline_iso": "2027-04-29T23:59:00+00:00",
+      "deadline_raw": "118 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/KidneyAI",
       "organizer": "NASA Tournament Lab",
@@ -7739,7 +7417,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -7801,7 +7479,7 @@ window.PRIZE_RADAR_DATA = {
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -7863,7 +7541,7 @@ window.PRIZE_RADAR_DATA = {
         "Python,OpenAI,n8n,Azure,Linux"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7908,8 +7586,8 @@ window.PRIZE_RADAR_DATA = {
       "category": "AI Build",
       "prize_usd": 2700000.0,
       "prize_display": "$2,700,000",
-      "deadline_iso": "2027-05-13T23:59:00+00:00",
-      "deadline_raw": "132 days left (Enter)",
+      "deadline_iso": "2027-05-12T23:59:00+00:00",
+      "deadline_raw": "131 days left (Enter)",
       "status": "open",
       "url": "https://www.herox.com/PRIMEPrize",
       "organizer": "American-Made Program",
@@ -7925,7 +7603,7 @@ window.PRIZE_RADAR_DATA = {
         "Innovation"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -7987,7 +7665,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Meadowlands Exposition Center + Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8050,7 +7728,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8115,7 +7793,7 @@ window.PRIZE_RADAR_DATA = {
         "Kaggle"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -8179,7 +7857,7 @@ window.PRIZE_RADAR_DATA = {
         "Machine Learning/AI"
       ],
       "location": "Santa Clara Convention Center and Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8242,7 +7920,7 @@ window.PRIZE_RADAR_DATA = {
         "Quantum"
       ],
       "location": "Watt Family Innovation Center",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8305,7 +7983,7 @@ window.PRIZE_RADAR_DATA = {
         "Writing"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8368,7 +8046,7 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "location": "Vancouver, Canada",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8409,6 +8087,71 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
+      "id": "c2a05cd799a433",
+      "title": "2027 Annual Jam",
+      "category": "Game Dev",
+      "prize_usd": 15.0,
+      "prize_display": "$15",
+      "deadline_iso": "2027-12-31T22:59:59+00:00",
+      "deadline_raw": "2026-12-31 23:00:00 UTC | 2027-12-31 22:59:59 UTC",
+      "status": "open",
+      "url": "https://itch.io/jam/2027-annual-jam",
+      "organizer": "Infiland",
+      "platform": "itch.io",
+      "sources": [
+        "Web"
+      ],
+      "x_url": null,
+      "description": "2027 Annual Jam Hosted by Infiland · #2027jam 1,966 Joined 7 Entries OverviewSubmissionsCommunity91Submission feed Submissions open from December 31st 2026 at 11:00 PM to December 31st 2027 at 10:59 PM Submissions due in 12 months 4 days 0 hours 27 minutes Join jam Make a game during 2027, submit it, and publish it on",
+      "tags": [
+        "Game Dev",
+        "Game Jam",
+        "itch.io"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
+      "is_new": false,
+      "difficulty": "Easy",
+      "details": {
+        "summary": "2027 Annual Jam adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh Infiland (via itch.io) dengan total hadiah $15 (Cash). Fokus utama tantangan ini meliputi: \"A game jam from 2026-12-31 to 2027-12-31 hosted by Infiland. Make a game during 2027, submit it, and publish it on itch.io! Simple as that! You can make a game about anyt\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Easy",
+        "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "1st Place: $15,",
+          "2nd Place: $10,",
+          "3rd Place: $5,"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk pendaftaran tim maupun builder."
+        ],
+        "deliverables": [
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+        ],
+        "key_dates": [
+          "Batas akhir pengumpulan (Deadline): 31 Dec 2027, 22:59 UTC",
+          "Periode jadwal: 2026-12-31 23:00:00 UTC | 2027-12-31 22:59:59 UTC"
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Godot / Unity / Unreal",
+          "Phaser / Three.js",
+          "WebGL / itch.io"
+        ],
+        "sponsors": [
+          "Infiland"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://itch.io/jam/2027-annual-jam",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-29T06:19:33.933438+00:00"
+      },
+      "match_score": 74,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
       "id": "56df130f29f85f",
       "title": "United Hacks V10",
       "category": "AI Build",
@@ -8431,7 +8174,7 @@ window.PRIZE_RADAR_DATA = {
         "Open Ended"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8495,7 +8238,7 @@ window.PRIZE_RADAR_DATA = {
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8560,7 +8303,7 @@ window.PRIZE_RADAR_DATA = {
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -8624,7 +8367,7 @@ window.PRIZE_RADAR_DATA = {
         "Rolling"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -8688,7 +8431,7 @@ window.PRIZE_RADAR_DATA = {
         "ROCm"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8753,7 +8496,7 @@ window.PRIZE_RADAR_DATA = {
         "AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8817,7 +8560,7 @@ window.PRIZE_RADAR_DATA = {
         "Hands-On Labs"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8882,7 +8625,7 @@ window.PRIZE_RADAR_DATA = {
         "Vertex AI"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -8946,7 +8689,7 @@ window.PRIZE_RADAR_DATA = {
         "Cert"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9011,7 +8754,7 @@ window.PRIZE_RADAR_DATA = {
         "CUDA"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9076,7 +8819,7 @@ window.PRIZE_RADAR_DATA = {
         "MCP"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9132,7 +8875,6 @@ window.PRIZE_RADAR_DATA = {
       "organizer": "Oracle",
       "platform": "Oracle University",
       "sources": [
-        "Search",
         "Web"
       ],
       "x_url": null,
@@ -9144,7 +8886,7 @@ window.PRIZE_RADAR_DATA = {
         "Cert"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9209,7 +8951,7 @@ window.PRIZE_RADAR_DATA = {
         "RAG"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9275,7 +9017,7 @@ window.PRIZE_RADAR_DATA = {
         "Backend"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9342,7 +9084,7 @@ window.PRIZE_RADAR_DATA = {
         "DevOps"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9407,7 +9149,7 @@ window.PRIZE_RADAR_DATA = {
         "Global"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -9477,7 +9219,7 @@ window.PRIZE_RADAR_DATA = {
         "CrunchDAO"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9540,7 +9282,7 @@ window.PRIZE_RADAR_DATA = {
         "CrunchDAO"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9604,7 +9346,7 @@ window.PRIZE_RADAR_DATA = {
         "Developer Challenge"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -9667,7 +9409,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9731,7 +9473,7 @@ window.PRIZE_RADAR_DATA = {
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9785,14 +9527,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 460 joined $380,000 in prizes 7 weeks left",
+      "description": "CONCEPT COMPETITION Competition Data to Discovery: Advancing Space Crops & Astronaut Health Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability. 469 joined $380,000 in prizes 7 weeks left",
       "tags": [
         "DrivenData",
         "AI",
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -9848,14 +9590,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Science AI & Social Science Prediction League A multi-round prediction league to forecast the results of forthcoming social science randomized controlled trials (RCTs). #Science #Development 709 joined $500,000 in prizes 1 year left",
+      "description": "Science AI & Social Science Prediction League A multi-round prediction league to forecast the results of forthcoming social science randomized controlled trials (RCTs). #Science #Development 750 joined $500,000 in prizes 1 year left",
       "tags": [
         "DrivenData",
         "AI",
         "Data Science"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -9897,7 +9639,7 @@ window.PRIZE_RADAR_DATA = {
     },
     {
       "id": "de586d71d289a9",
-      "title": "Higgsfield Live 25d 16h left $500,000 Animation Contest View details",
+      "title": "Higgsfield Live 24d 23h left $500,000 Animation Contest View details",
       "category": "Video Contest",
       "prize_usd": 500000.0,
       "prize_display": "$500,000",
@@ -9911,14 +9653,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Live 25d 16h left $500,000 Animation Contest View details",
+      "description": "Live 24d 23h left $500,000 Animation Contest View details",
       "tags": [
         "AI Video",
         "Higgsfield",
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -9965,7 +9707,7 @@ window.PRIZE_RADAR_DATA = {
     },
     {
       "id": "6a19ccbc2a0838",
-      "title": "Higgsfield Live 5d 16h left $50,000 Arena Zero View details",
+      "title": "Higgsfield Live 4d 23h left $50,000 Arena Zero View details",
       "category": "Video Contest",
       "prize_usd": 50000.0,
       "prize_display": "$50,000",
@@ -9979,14 +9721,14 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "Live 5d 16h left $50,000 Arena Zero View details",
+      "description": "Live 4d 23h left $50,000 Arena Zero View details",
       "tags": [
         "AI Video",
         "Higgsfield",
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10053,7 +9795,7 @@ window.PRIZE_RADAR_DATA = {
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10117,7 +9859,7 @@ window.PRIZE_RADAR_DATA = {
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10181,7 +9923,7 @@ window.PRIZE_RADAR_DATA = {
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10250,7 +9992,7 @@ window.PRIZE_RADAR_DATA = {
         "Contest"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -10315,7 +10057,7 @@ window.PRIZE_RADAR_DATA = {
         "Hackathon"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10376,7 +10118,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10437,7 +10179,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10497,7 +10239,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10558,7 +10300,7 @@ window.PRIZE_RADAR_DATA = {
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -10613,13 +10355,13 @@ window.PRIZE_RADAR_DATA = {
         "Web"
       ],
       "x_url": null,
-      "description": "NEW Crypto World's Fair Ecosystem Report Read → Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 437 Start building",
+      "description": "NEW Crypto World's Fair Ecosystem Report Read → Enter the Arena The proving ground for crypto’s best builders. Compete in our global hackathons to earn a place in Colosseum’s accelerator and $250,000 in pre-seed funding. COLOSSEUM ETERNAL LIVE BUILDERS IN THE ARENA 446 Start building",
       "tags": [
         "Colosseum",
         "Crypto"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.788422+00:00",
+      "posted_at": "2027-01-01T22:29:53.455168+00:00",
       "is_new": false,
       "difficulty": "Hard",
       "details": {
@@ -10663,191 +10405,68 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "5a4fef52e9d803",
-      "title": "Eazo AI 2026 Global Hackathon: Silicon Valley | $300K Prize ...",
-      "category": "Video Contest",
-      "prize_usd": 300000.0,
-      "prize_display": "$300,000",
+      "id": "bc8d115c217be6",
+      "title": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ...",
+      "category": "Free Training",
+      "prize_usd": 0.0,
+      "prize_display": "Free Training / Cert",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://luma.com/frw43jmv",
-      "organizer": "Luma",
-      "platform": "Luma",
+      "url": "https://datatalks.club/courses/ml-zoomcamp",
+      "organizer": "datatalks.club",
+      "platform": "datatalks.club",
       "sources": [
         "Search"
       ],
       "x_url": null,
-      "description": "May 23, 2026 · 🏆 Compete for a $300,000 prize pool 🤝 Meet other creative builders in SF NYC / Shanghai online If you have an idea, this is your weekend to it.🚀 Join EAZO Global Hackathon 2026 Where imagination ships. 🗓 Basic Schedule 🕕 Networking & Check-In (Sat) Meet fellow builders, judges, and partners over snacks a",
+      "description": "Sep 14, 2026 · Machine Learning Zoomcamp is a free course on machine learning engineering. You learn regression, classification, and model evaluation, then tree-based models and deep learning.",
       "tags": [
         "Web Search",
-        "Luma",
-        "AI Build"
+        "datatalks.club",
+        "Free Training"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
-        "summary": "Eazo AI 2026 Global Hackathon: Silicon Valley | $300K Prize ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Have an app idea? Build it this weekend🥳 On May 23 & 24 2026, creators around the world will come together to turn everyday ideas into real, live apps. Not…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "summary": "ML Zoomcamp 2026: Free Machine Learning Engineering Course ... adalah kompetisi internasional yang diselenggarakan oleh datatalks.club (via datatalks.club) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Build, evaluate, and deploy machine learning models, from regression to deep learning.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
         "difficulty": "Easy",
-        "difficulty_reason": "Cocok untuk pemula: berlabel ramah pemula / no-code, format konten kreatif / tulisan / prompt tanpa coding berat.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $300,000 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk pendaftaran tim maupun builder.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Repositori kode sumber (GitHub / public repo).",
-          "Karya video / film AI sesuai tema dan durasi lomba.",
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
-        ],
-        "sponsors": [],
-        "detail_status": "complete",
-        "resolved_url": "https://luma.com/frw43jmv",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-24T05:18:08.319656+00:00"
-      },
-      "match_score": 67,
-      "is_student_only": true,
-      "is_online_global": true
-    },
-    {
-      "id": "612731de7989f1",
-      "title": "Merry Shipmas | +U$10,000 in prizes | Online · Luma",
-      "category": "Video Contest",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://luma.com/26pn0mh3",
-      "organizer": "Luma",
-      "platform": "Luma",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Dec 12, 2026 · MERRY SHIPMAS 🎄 The nerdiest Christmas hackathon. This is the online edition. Saturday 12 to Saturday 19 December, from anywhere. Register to get the…",
-      "tags": [
-        "Web Search",
-        "Luma",
-        "AI Build"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": true,
-      "difficulty": "Hard",
-      "details": {
-        "summary": "Merry Shipmas | +U$10,000 in prizes | Online · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $10,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"MERRY SHIPMAS 🎄 The nerdiest Christmas hackathon. This is the online edition. Saturday 12 to Saturday 19 December, from anywhere. Register to get the…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Hard",
-        "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
         "prize_type": "Credits/Grants",
         "prize_breakdown": [
-          "1st U$1,000 · 2nd U$500",
-          "1st U$1,500 · 2nd U$500",
-          "1st U$400 · 2nd U$300 · 3rd U$100",
-          "$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk pendaftaran tim maupun builder."
-        ],
-        "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "OpenAI API",
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
-        ],
-        "sponsors": [
-          "Fetch"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://luma.com/26pn0mh3",
-        "enriched_by": "heuristic",
-        "enriched_at": "2027-01-01T05:49:38.982546+00:00"
-      },
-      "match_score": 55,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "dc257ee46853cd",
-      "title": "Waken Robotics Hackathon · Luma",
-      "category": "Video Contest",
-      "prize_usd": 3000.0,
-      "prize_display": "$3,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://luma.com/6qznfiij",
-      "organizer": "Luma",
-      "platform": "Luma",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "$3,000 cash prize. Founding engineering role. Access to frontier hardware Waken Robotics (EF F26) is hosting a global, simulation-based robotics hackathon inspired by real engineering challenges we're solving in manufacturing automation.",
-      "tags": [
-        "Web Search",
-        "Luma",
-        "AI Build"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Waken Robotics Hackathon · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $3,000 (Cash). Fokus utama tantangan ini meliputi: \"$3,000 cash prize. Founding engineering role. Access to frontier hardware Waken Robotics (EF F26) is hosting a global, simulation-based robotics hackathon…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $3,000 (Cash)"
+          "Total Prize Pool: Free Training / Cert (Credits/Grants)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
           "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
         ],
         "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
+          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
         ],
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
+        "required_tools": [
+          "AWS / Bedrock",
+          "Docker",
+          "Python"
         ],
-        "sponsors": [],
+        "allowed_tools": [
+          "Cloud Console / Free Sandbox",
+          "GitHub Account",
+          "Browser / CLI"
+        ],
+        "sponsors": [
+          "datatalks.club"
+        ],
         "detail_status": "complete",
-        "resolved_url": "https://luma.com/6qznfiij",
+        "resolved_url": "https://datatalks.club/courses/ml-zoomcamp",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-31T22:30:38.126932+00:00"
+        "enriched_at": "2026-12-27T21:15:28.828586+00:00"
       },
-      "match_score": 80,
+      "match_score": 54,
       "is_student_only": false,
       "is_online_global": true
     },
@@ -10874,7 +10493,7 @@ window.PRIZE_RADAR_DATA = {
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
       "is_new": false,
       "difficulty": "Easy",
       "details": {
@@ -10914,133 +10533,257 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "5a72ef47d0f4d2",
-      "title": "Global Hackfest 2026 - Virtual Hackathon · Luma",
-      "category": "Video Contest",
-      "prize_usd": 10000.0,
-      "prize_display": "$10,000",
+      "id": "de857d93f8c9ae",
+      "title": "Win $1M: Meta Global AI Developer Hackathon",
+      "category": "AI Build",
+      "prize_usd": 1000000.0,
+      "prize_display": "$1,000,000",
       "deadline_iso": null,
       "deadline_raw": "",
       "status": "open",
-      "url": "https://luma.com/vniqj3eg",
-      "organizer": "Luma",
-      "platform": "Luma",
+      "url": "https://dev.meta.ai/events/global-hackathon",
+      "organizer": "dev.meta.ai",
+      "platform": "dev.meta.ai",
       "sources": [
         "Search"
       ],
       "x_url": null,
-      "description": "Mar 24, 2026 · You're Invited to: Global Hackfest 2026 - Virtual Hackathon Build Without Limits. Launch on Conflux. 🗓 Date: March 23rd – April 20th, 2026 📍 Location: Virtual 💰 Prize Pool: $10,000+ Join developers and builders from around the world for Global Hackfest 2026! Four-week virtual hackathon on Conflux. No fix",
+      "description": "Ten days, access to Meta's newest models and $1M in prizes. The Meta Global AI Developer Hackathon is virtual, worldwide and free to enter if selected.",
       "tags": [
         "Web Search",
-        "Luma",
+        "dev.meta.ai",
         "AI Build"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
       "is_new": true,
-      "difficulty": "Medium",
+      "difficulty": "Hard",
       "details": {
-        "summary": "Global Hackfest 2026 - Virtual Hackathon · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"You're Invited to: Global Hackfest 2026 - Virtual Hackathon Build Without Limits. Launch on Conflux. 🗓 Date: March 23rd – April 20th, 2026 📍 Location:…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+        "summary": "Win $1M: Meta Global AI Developer Hackathon adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh dev.meta.ai (via dev.meta.ai) dengan total hadiah $1,000,000 (Cash). Fokus utama tantangan ini meliputi: \"Ten days, access to Meta's newest models and $1M in prizes. The Meta Global AI Developer Hackathon is virtual, worldwide and free to enter if selected.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Hard",
+        "difficulty_reason": "Tingkat Pro: mencakup arsitektur produksi / smart contract / multi-agent, prize pool besar ($1,000,000) dengan persaingan global ketat.",
         "prize_type": "Cash",
         "prize_breakdown": [
-          "3rd – April 20th, 2026 📍 Location: Virtual 💰 Prize Pool: $10,000",
-          "$1,500 each ​ Extra Category Awards"
+          "Total Prize Pool: $1,000,000 (Cash)"
         ],
         "requirements": [
           "Terbuka secara global / online untuk peserta internasional.",
           "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
         ],
         "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
-        ],
-        "key_dates": [
-          "Winners Announced: April 27",
-          "Submissions Close: April 20"
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
-        ],
-        "sponsors": [],
-        "detail_status": "complete",
-        "resolved_url": "https://luma.com/vniqj3eg",
-        "enriched_by": "heuristic",
-        "enriched_at": "2027-01-01T05:49:39.136211+00:00"
-      },
-      "match_score": 84,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "db736fa4b28245",
-      "title": "AI Film Contests With Cash Prizes in 2026: Every Verified ...",
-      "category": "Video Contest",
-      "prize_usd": 3500000.0,
-      "prize_display": "$3,500,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://aifilmcontests.com/topics/ai-film-contests-with-cash-prizes",
-      "organizer": "aifilmcontests.com",
-      "platform": "aifilmcontests.com",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Which AI film contest has the biggest cash prize in 2026? The Future Vision XPRIZE has the largest pool: over $3,500,000 for optimistic science-fiction shorts, closing August 15, 2026, with free entry (a 3-minute film plus a 12-page treatment is required). The Astana AI Film Festival is second with a $1,000,000 fund di",
-      "tags": [
-        "Web Search",
-        "aifilmcontests.com",
-        "Video Contest"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "AI Film Contests With Cash Prizes in 2026: Every Verified ... adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh aifilmcontests.com (via aifilmcontests.com) dengan total hadiah $3,500,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"AI Film Contests › Topics › AI Film Contests With Cash Prizes in 2026: Every Verified Payout, Ranked\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "third place at a 60-second Berlin competition to the $3,500,000",
-          "second with a $1,",
-          "$1,000 for third place at a 60-second Berlin competition to the $3,500,000 F",
-          "$3,500,000 for optimistic science-fiction shorts, closing August 15, 2026, with"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
-          "Wajib menggunakan / berintegrasi dengan: Runway.",
-          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
-        ],
-        "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba."
+          "Repositori kode sumber (GitHub / public repo)."
         ],
         "key_dates": [
           "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
         ],
         "required_tools": [],
         "allowed_tools": [
-          "Runway",
-          "Runway / Kling / Veo / PixVerse",
-          "ElevenLabs",
-          "CapCut / DaVinci Resolve"
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
         ],
         "sponsors": [
-          "aifilmcontests.com"
+          "dev.meta.ai"
         ],
         "detail_status": "complete",
-        "resolved_url": "https://aifilmcontests.com/topics/ai-film-contests-with-cash-prizes",
+        "resolved_url": "https://dev.meta.ai/events/global-hackathon",
         "enriched_by": "heuristic",
-        "enriched_at": "2026-12-31T22:30:38.615264+00:00"
+        "enriched_at": "2027-01-01T22:34:21.341812+00:00"
       },
-      "match_score": 55,
+      "match_score": 78,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "be7b467ca5a533",
+      "title": "Veritas AI International High School Hackathon | Free 48-Hour ...",
+      "category": "AI Build",
+      "prize_usd": 75000.0,
+      "prize_display": "$75,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://highschoolhackathon.org/",
+      "organizer": "highschoolhackathon.org",
+      "platform": "highschoolhackathon.org",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Free 48-hour virtual AI hackathon for high school students worldwide, March 13–14, 2027. Win an AI internship at OpenGraph AI and scholarships from a $75,000+ prize pool.",
+      "tags": [
+        "Web Search",
+        "highschoolhackathon.org",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Veritas AI International High School Hackathon | Free 48-Hour ... adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh highschoolhackathon.org (via highschoolhackathon.org) dengan total hadiah $75,000 (Cash). Fokus utama tantangan ini meliputi: \"Free 48-hour virtual AI hackathon for high school students worldwide, Nov 14â15, 2026. Win an AI internship and scholarships from a $75,000+ prize pool.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "Top prize: an internship with a real AI team. See the prize â"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim.",
+          "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+        ],
+        "deliverables": [
+          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
+        ],
+        "key_dates": [
+          "runs March 6"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://highschoolhackathon.org/",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-17T18:06:36.978276+00:00",
+        "required_tools": [],
+        "allowed_tools": [
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "highschoolhackathon.org"
+        ]
+      },
+      "match_score": 69,
       "is_student_only": true,
+      "is_online_global": true
+    },
+    {
+      "id": "6c94abfd4045a1",
+      "title": "Global AI Hackathon | RedPinAI",
+      "category": "AI Build",
+      "prize_usd": 4100.0,
+      "prize_display": "$4,100",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://redpinai.com/hackathon",
+      "organizer": "redpinai.com",
+      "platform": "redpinai.com",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "Global AI Hackathon Join 100 teams on January 6, 2027. Build a working AI demo and compete for $4,100 in prizes.",
+      "tags": [
+        "Web Search",
+        "redpinai.com",
+        "AI Build"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
+      "is_new": true,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Global AI Hackathon | RedPinAI adalah kompetisi pengembangan AI / hackathon yang diselenggarakan oleh redpinai.com (via redpinai.com) dengan total hadiah $4,100 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Join the RedPinAI Global AI Hackathon online on January 6, 2027. Apply by 11:59 PM IST that day. 100 teams, $4,100 in prizes and $100 in API credits per team. Free to app\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: perlu membangun prototipe aplikasi atau agen AI fungsional dengan integrasi API/SDK.",
+        "prize_type": "Cash + Credits",
+        "prize_breakdown": [
+          "$29 per team"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Dapat diikuti secara individu (solo) maupun tim."
+        ],
+        "deliverables": [
+          "Repositori kode sumber (GitHub / public repo)."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [
+          "OpenAI API",
+          "Claude / Anthropic"
+        ],
+        "allowed_tools": [
+          "GitHub",
+          "Gemini / Claude / OpenAI API",
+          "Python / Next.js",
+          "Vercel / Cloud Run"
+        ],
+        "sponsors": [
+          "redpinai.com"
+        ],
+        "detail_status": "complete",
+        "resolved_url": "https://redpinai.com/hackathon",
+        "enriched_by": "heuristic",
+        "enriched_at": "2027-01-01T22:34:21.619466+00:00"
+      },
+      "match_score": 66,
+      "is_student_only": false,
+      "is_online_global": true
+    },
+    {
+      "id": "a4fa043e0df2be",
+      "title": "Grant: EPIC MegaGrants",
+      "category": "Grants",
+      "prize_usd": 150000.0,
+      "prize_display": "$150,000",
+      "deadline_iso": null,
+      "deadline_raw": "",
+      "status": "open",
+      "url": "https://communities.grantsoffice.com/s/grant/a0B0b00000OaZl5EAF/epic-megagrants",
+      "organizer": "communities.grantsoffice.com",
+      "platform": "communities.grantsoffice.com",
+      "sources": [
+        "Search"
+      ],
+      "x_url": null,
+      "description": "On average, grants range from $5,000 to $75,000, with some extraordinary projects receiving up to $150,000. No matter the grant size, you will retain ownership of your IP and remain free to publish however you wish. This program is open to all groups, entities, and individuals.",
+      "tags": [
+        "Web Search",
+        "communities.grantsoffice.com",
+        "Grants"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
+      "is_new": false,
+      "difficulty": "Medium",
+      "details": {
+        "summary": "Grant: EPIC MegaGrants adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh communities.grantsoffice.com (via communities.grantsoffice.com) dengan total hadiah $150,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"On average, grants range from $5,000 to $75,000, with some extraordinary projects receiving up to $150,000. No matter the grant size, you will retain ownership of your IP\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+        "prize_type": "Credits/Grants",
+        "prize_breakdown": [
+          "Total Prize Pool: $150,000 (Credits/Grants)"
+        ],
+        "requirements": [
+          "Terbuka secara global / online untuk peserta internasional.",
+          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+        ],
+        "deliverables": [
+          "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+        ],
+        "key_dates": [
+          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+        ],
+        "required_tools": [],
+        "allowed_tools": [
+          "Open-Source Stack",
+          "GitHub Repo",
+          "Live Web Demo"
+        ],
+        "sponsors": [
+          "communities.grantsoffice.com"
+        ],
+        "detail_status": "partial",
+        "resolved_url": "https://communities.grantsoffice.com/s/grant/a0B0b00000OaZl5EAF/epic-megagrants",
+        "enriched_by": "heuristic",
+        "enriched_at": "2026-12-31T22:30:39.226215+00:00"
+      },
+      "match_score": 67,
+      "is_student_only": false,
       "is_online_global": true
     },
     {
@@ -11066,7 +10809,7 @@ window.PRIZE_RADAR_DATA = {
         "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11126,8 +10869,8 @@ window.PRIZE_RADAR_DATA = {
         "Game Dev"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": true,
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
+      "is_new": false,
       "difficulty": "Medium",
       "details": {
         "summary": "Pixel Forge MEGA JAM | $30k Prizes + Cash - Cash ! - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $30,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A game jam from 2026-11-28 to 2026-12-11 hosted by PIXEL FORGE. Welcome to the Pixel Forge MEGA Jam, a 10-day game jam where developers, artists, designers, and creators\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
@@ -11168,132 +10911,6 @@ window.PRIZE_RADAR_DATA = {
       "is_online_global": true
     },
     {
-      "id": "522f66f57fe138",
-      "title": "Like Building Games with AI? Asmongold Is Giving Away $100K ...",
-      "category": "Game Dev",
-      "prize_usd": 100000.0,
-      "prize_display": "$100,000",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://beebom.com/asmongold-100k-ai-game-jam-challenge/",
-      "organizer": "beebom.com",
-      "platform": "beebom.com",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "1 day ago · In Short Asmongold has announced a 28-day AI Game Jam starting January 1, 2027. The competition offers $100,000 in cash prizes alongside 5,000 gifted Twitch subscriptions. Community voting will determine the top three winners, with the 30 highest-ranked games advancing to the February 1 finals.",
-      "tags": [
-        "Web Search",
-        "beebom.com",
-        "Game Dev"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": true,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Like Building Games with AI? Asmongold Is Giving Away $100K ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh beebom.com (via beebom.com) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Asmongold announces a 28-day AI Game Jam with $100,000 in cash prizes and 5,000 gifted Twitch subscriptions. Here's how you can participate.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
-        "prize_type": "Cash + Credits",
-        "prize_breakdown": [
-          "Total Prize Pool: $100,000 (Cash + Credits)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Karya video / film AI sesuai tema dan durasi lomba.",
-          "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Roblox Studio",
-          "Godot / Unity / Unreal",
-          "Phaser / Three.js",
-          "WebGL / itch.io"
-        ],
-        "sponsors": [
-          "beebom.com"
-        ],
-        "detail_status": "complete",
-        "resolved_url": "https://beebom.com/asmongold-100k-ai-game-jam-challenge/",
-        "enriched_by": "heuristic",
-        "enriched_at": "2027-01-01T05:49:39.335448+00:00"
-      },
-      "match_score": 73,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "c62a9b7c93ad3a",
-      "title": "Anna Game Jam 2026 — $600 Prize Pool, Existing Games Welcome ...",
-      "category": "Game Dev",
-      "prize_usd": 600.0,
-      "prize_display": "$600",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
-      "organizer": "indiedb.com",
-      "platform": "indiedb.com",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Dec 16, 2026 · We’re excited to announce the Anna Game Jam 2026, inviting developers, indie game creators, AI builders, and creative minds from around the world to build, publish, and showcase their games on Anna. No fixed theme. No genre restrictions. Core gameplay must be 100% free to play.",
-      "tags": [
-        "Web Search",
-        "indiedb.com",
-        "Game Dev"
-      ],
-      "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
-      "is_new": false,
-      "difficulty": "Medium",
-      "details": {
-        "summary": "Anna Game Jam 2026 — $600 Prize Pool, Existing Games Welcome ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh indiedb.com (via indiedb.com) dengan total hadiah $600 (Cash). Fokus utama tantangan ini meliputi: \"5 days ago · We’re excited to announce the Anna Game Jam 2026, inviting developers, indie game creators, AI builders, and creative minds from around the world to build, p\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Medium",
-        "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
-        "prize_type": "Cash",
-        "prize_breakdown": [
-          "Total Prize Pool: $600 (Cash)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://www.indiedb.com/forum/thread/anna-game-jam-2026-600-prize-pool-existing-games-welcome",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-21T04:30:02.779538+00:00",
-        "required_tools": [],
-        "allowed_tools": [
-          "Godot / Unity / Unreal",
-          "Phaser / Three.js",
-          "WebGL / itch.io"
-        ],
-        "sponsors": [
-          "indiedb.com"
-        ]
-      },
-      "match_score": 76,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
       "id": "868dad8823430f",
       "title": "Algora & GitHub Bounty Board: 1 Open Bounties ($91)",
       "category": "Dev Bounties",
@@ -11309,14 +10926,14 @@ window.PRIZE_RADAR_DATA = {
         "Search"
       ],
       "x_url": null,
-      "description": "1 day ago · What is a GitHub bounty board? A list of GitHub issues with a cash reward attached, funded through platforms like Algora, Opire, IssueHunt, BountyHub and TaskBounty.",
+      "description": "What is a GitHub bounty board? A list of GitHub issues with a cash reward attached, funded through platforms like Algora, Opire, IssueHunt, BountyHub and TaskBounty.",
       "tags": [
         "Web Search",
         "bountyos.rovidev.com",
         "Dev Bounties"
       ],
       "location": "Online",
-      "posted_at": "2027-01-01T05:45:43.278287+00:00",
+      "posted_at": "2027-01-01T22:29:53.304839+00:00",
       "is_new": false,
       "difficulty": "Medium",
       "details": {
@@ -11415,67 +11032,6 @@ window.PRIZE_RADAR_DATA = {
         "enriched_at": "2026-12-26T04:59:45.972187+00:00"
       },
       "match_score": 82,
-      "is_student_only": false,
-      "is_online_global": true
-    },
-    {
-      "id": "09994254c9d5de",
-      "title": "Hodi launches African Cloud Certified, offering free certification to 300 African cloud professionals",
-      "category": "Free Training",
-      "prize_usd": 0.0,
-      "prize_display": "Free Training / Cert",
-      "deadline_iso": null,
-      "deadline_raw": "",
-      "status": "open",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUVVwN3VPdDlyNkt4MFRwRHVSeVhxRHB5dDlHSjRndHppUVhiSTVxSnFUQWhKVWFGajJFZ2hHeGpaMEpWLUVsem1yVHB0Z3U2eVI5QkFJdEpVaUttRVhyNjRSUlJTbGVEd0NUSFRKZFdYT014VmJlRVUzN0lYMEE?oc=5",
-      "organizer": "Techpoint Africa",
-      "platform": "Google News (Techpoint Africa)",
-      "sources": [
-        "Search"
-      ],
-      "x_url": null,
-      "description": "Hodi launches African Cloud Certified, offering free certification to 300 African cloud professionals Techpoint Africa",
-      "tags": [
-        "Google News",
-        "Free Training"
-      ],
-      "location": "Online",
-      "posted_at": "2026-11-11T08:00:00+00:00",
-      "is_new": false,
-      "difficulty": "Easy",
-      "details": {
-        "summary": "Hodi launches African Cloud Certified, offering free certification to 300 African cloud professionals adalah kompetisi internasional yang diselenggarakan oleh Techpoint Africa (via Google News (Techpoint Africa)) dengan total hadiah Free Training / Cert (Credits/Grants). Fokus utama tantangan ini meliputi: \"Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
-        "difficulty": "Easy",
-        "difficulty_reason": "Ramah pemula hingga menengah: materi pelatihan resmi terstruktur, gratis diakses global, dan bisa dikerjakan mandiri sesuai kecepatan sendiri.",
-        "prize_type": "Credits/Grants",
-        "prize_breakdown": [
-          "Total Prize Pool: Free Training / Cert (Credits/Grants)"
-        ],
-        "requirements": [
-          "Terbuka secara global / online untuk peserta internasional.",
-          "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
-        ],
-        "deliverables": [
-          "Aplikasi/agen AI fungsional, video demo, serta repositori kode atau live URL."
-        ],
-        "key_dates": [
-          "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
-        ],
-        "required_tools": [],
-        "allowed_tools": [
-          "Cloud Console / Free Sandbox",
-          "GitHub Account",
-          "Browser / CLI"
-        ],
-        "sponsors": [
-          "Techpoint Africa"
-        ],
-        "detail_status": "partial",
-        "resolved_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUVVwN3VPdDlyNkt4MFRwRHVSeVhxRHB5dDlHSjRndHppUVhiSTVxSnFUQWhKVWFGajJFZ2hHeGpaMEpWLUVsem1yVHB0Z3U2eVI5QkFJdEpVaUttRVhyNjRSUlJTbGVEd0NUSFRKZFdYT014VmJlRVUzN0lYMEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "enriched_by": "heuristic",
-        "enriched_at": "2026-12-24T05:18:08.939283+00:00"
-      },
-      "match_score": 54,
       "is_student_only": false,
       "is_online_global": true
     },
