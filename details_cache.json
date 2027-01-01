@@ -15005,5 +15005,304 @@
     "resolved_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFJYT1ViWWpKaFJGeFJzc3FTT1lId0xZUnUta3dQd3pVTVJCanhnblg4aTNsSmg4eGo0eC1xTmxWZV8tTGw1T2ZGa3NiTGZwQm8wRlVIcmtuSWc1aWFGdUJkemFGejVadWhqYjFsR196QlVEZURtSHlJczR0Y19LYnZhdXJ0R1lBTEtoNmd4QzlGSXZVQmtfaE5XMkYwNEpLcl9Ia0lvdGpUbHhKWWgtaWg1dW9sVkN4UEFkNW9YT0REbTlS?oc=5&hl=en-US&gl=US&ceid=US:en",
     "enriched_by": "heuristic",
     "enriched_at": "2026-12-31T22:30:41.101145+00:00"
+  },
+  "4dc93712446245": {
+    "summary": "MIT Climate & Energy Prize 2026-2027 adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh MIT Climate & Energy Prize (via HackList) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Competition for student-led climate and energy startups worldwide, with $100,000+ in non-dilutive prize money and mentoring.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Perhatikan syarat status peserta (terdapat ketentuan pelajar/mahasiswa pada halaman lomba)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 4, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "MIT Climate & Energy Prize"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/ab3f400d-b0bc-4911-b30a-07faf449cfee",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:37.527729+00:00"
+  },
+  "d98676af516a75": {
+    "summary": "Hangar Mulheres Acceleration adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Itaipu Parquetec with Itaipu Binacional and BRDE (via HackList) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"The Hangar Mulheres program offers acceleration and financial support of up to R$ 100,000 for women-led startups in Brazil. Open to: Brazil.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan proposal proyek yang jelas, rencana eksekusi/milestone, dan bukti kemampuan teknis (MVP/repo).",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Hybrid.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 4, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Itaipu Parquetec with Itaipu Binacional and BRDE"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/105a2ab8-47a8-4f5e-801a-5aec7d7c84cf",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:37.948918+00:00"
+  },
+  "296e9f0ab52703": {
+    "summary": "Lab2Market Launch adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh HackList (via HackList) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"Lab2Market Launch is a 16-week program designed to help entrepreneurial students and research teams turn innovative ideas into scalable technology-based ventures. Open to\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: ditujukan untuk pelajar/mahasiswa.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $10,000 (Cash)"
+    ],
+    "requirements": [
+      "Lokasi / cakupan: Hybrid.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 04 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 4, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/program/06531096-966f-477a-845b-cce0460845ad",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:38.349533+00:00"
+  },
+  "011be6e605e9b5": {
+    "summary": "Global Quantum Pitch Competition (QAC 2027) adalah program dana hibah (grant) pengembangan proyek yang diselenggarakan oleh Quantum Australia (via HackList) dengan total hadiah $50,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"Pitch competition with an A$50,000 prize for pre-seed and seed quantum startups. Finalists pitch in person in Sydney on 18 February 2027.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "Total Prize Pool: $50,000 (Credits/Grants)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Proposal proyek, roadmap/milestone, estimasi dana, serta prototipe atau repositori GitHub."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 05 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 5, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Open-Source Stack",
+      "GitHub Repo",
+      "Live Web Demo"
+    ],
+    "sponsors": [
+      "Quantum Australia"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/grant/4c47f4df-c4d0-46be-9337-de2aabb5c09c",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:38.744316+00:00"
+  },
+  "20f6b69edc78c4": {
+    "summary": "Asmongold’s AI Game Jam · 2027 adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh joinaigamejam.com (via joinaigamejam.com) dengan total hadiah $120,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Build a game in 28 days. Compete for $100,000 in cash prizes and 5,000 gifted subscriptions. January 1 â February 1, 2027.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $120,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 01 Feb 2027, 23:59 UTC"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "joinaigamejam.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://joinaigamejam.com/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:38.791255+00:00"
+  },
+  "612731de7989f1": {
+    "summary": "Merry Shipmas | +U$10,000 in prizes | Online · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $10,000 (Credits/Grants). Fokus utama tantangan ini meliputi: \"MERRY SHIPMAS 🎄 The nerdiest Christmas hackathon. This is the online edition. Saturday 12 to Saturday 19 December, from anywhere. Register to get the…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks).",
+    "prize_type": "Credits/Grants",
+    "prize_breakdown": [
+      "1st U$1,000 · 2nd U$500",
+      "1st U$1,500 · 2nd U$500",
+      "1st U$400 · 2nd U$300 · 3rd U$100",
+      "$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk pendaftaran tim maupun builder."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "OpenAI API",
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [
+      "Fetch"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/26pn0mh3",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:38.982546+00:00"
+  },
+  "5a72ef47d0f4d2": {
+    "summary": "Global Hackfest 2026 - Virtual Hackathon · Luma adalah kontes video & film kreatif berbasis AI yang diselenggarakan oleh Luma (via Luma) dengan total hadiah $10,000 (Cash). Fokus utama tantangan ini meliputi: \"You're Invited to: Global Hackfest 2026 - Virtual Hackathon Build Without Limits. Launch on Conflux. 🗓 Date: March 23rd – April 20th, 2026 📍 Location:…\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu produksi video/film AI yang rapi, storytelling kuat, dan penguasaan tool generatif.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "3rd – April 20th, 2026 📍 Location: Virtual 💰 Prize Pool: $10,000",
+      "$1,500 each ​ Extra Category Awards"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Winners Announced: April 27",
+      "Submissions Close: April 20"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Runway / Kling / Veo / PixVerse",
+      "ElevenLabs",
+      "CapCut / DaVinci Resolve"
+    ],
+    "sponsors": [],
+    "detail_status": "complete",
+    "resolved_url": "https://luma.com/vniqj3eg",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:39.136211+00:00"
+  },
+  "c1378c32b40664": {
+    "summary": "Pixel Forge MEGA JAM | $30k Prizes + Cash - Cash ! - itch.io adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh itch.io (via itch.io) dengan total hadiah $30,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"A game jam from 2026-11-28 to 2026-12-11 hosted by PIXEL FORGE. Welcome to the Pixel Forge MEGA Jam, a 10-day game jam where developers, artists, designers, and creators\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $30,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Dapat diikuti secara individu (solo) maupun tim."
+    ],
+    "deliverables": [
+      "Build game yang bisa dimainkan (WebGL/PC/itch.io), video gameplay singkat, serta deskripsi/kode sumber."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [
+      "Atlassian Forge"
+    ],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "PIXEL FORGE"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://itch.io/jam/pixel-forge-mega-jam",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:39.291784+00:00"
+  },
+  "522f66f57fe138": {
+    "summary": "Like Building Games with AI? Asmongold Is Giving Away $100K ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh beebom.com (via beebom.com) dengan total hadiah $100,000 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Asmongold announces a 28-day AI Game Jam with $100,000 in cash prizes and 5,000 gifted Twitch subscriptions. Here's how you can participate.\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash + Credits)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba.",
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Roblox Studio",
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "beebom.com"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://beebom.com/asmongold-100k-ai-game-jam-challenge/",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-01T05:49:39.335448+00:00"
   }
 }
