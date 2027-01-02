@@ -15439,5 +15439,138 @@
     "resolved_url": "https://redpinai.com/hackathon",
     "enriched_by": "heuristic",
     "enriched_at": "2027-01-01T22:34:21.619466+00:00"
+  },
+  "f9398d5261ca0b": {
+    "summary": "X Layer Post-Quantum Ecosystem Hackathon adalah kompetisi / bounty ekosistem Web3 & kripto yang diselenggarakan oleh X Layer (via HackList) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"Online hackathon co-hosted by X Layer and Pump.fun for developers to build products on X Layer mainnet using post-quantum capabilities. Open to individuals and teams who\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Hard",
+    "difficulty_reason": "Tingkat Pro: membutuhkan keahlian teknis mendalam (protokol/ML/sistem kompleks), prize pool besar ($100,000) dengan persaingan global ketat.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $100,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules).",
+      "Peserta minimal berusia 18 tahun (atau sesuai batas usia legal di negara masing-masing)."
+    ],
+    "deliverables": [
+      "Prototipe / smart contract / produk Web3 beserta link demo dan repositori."
+    ],
+    "key_dates": [
+      "Batas akhir pengumpulan (Deadline): 06 Jan 2027, 16:59 UTC",
+      "Periode jadwal: Jan 6, 2027"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Solana / EVM SDK",
+      "Foundry / Anchor",
+      "Next.js + TypeScript"
+    ],
+    "sponsors": [
+      "X Layer",
+      "X Layer and Pump"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://hacklist.io/hackathon/c8d1269a-4ccb-4762-a3ba-a57595a52be5",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-02T05:15:31.941228+00:00"
+  },
+  "360126378cbf12": {
+    "summary": "Asmongold's $100,000 AI Game Jam Challenges Devs to Beat ... adalah game jam / kompetisi pengembangan game berhadiah yang diselenggarakan oleh x.com (via x.com) dengan total hadiah $100,000 (Cash). Fokus utama tantangan ini meliputi: \"2 days ago · The jam runs from January 1 to 28, 2027, open to all devs using any tools, including optional AI that must be disclosed. Games need 30 minutes of playable co\". Sebagian detail diambil dari ringkasan post/sumber utama karena halaman detail dibatasi; silakan cek tautan resmi untuk aturan lengkap.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: membutuhkan pengembangan game playable (Unity/Godot/Unreal/WebGL) yang rapi sesuai tema jam/kontes.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "$50,000 for first place decided mostly by public trailer votes and a February"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Karya video / film AI sesuai tema dan durasi lomba."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Godot / Unity / Unreal",
+      "Phaser / Three.js",
+      "WebGL / itch.io"
+    ],
+    "sponsors": [
+      "x.com"
+    ],
+    "detail_status": "partial",
+    "resolved_url": "https://x.com/i/trending/2138538252852240588",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-02T05:15:31.942040+00:00"
+  },
+  "454fcf7122a835": {
+    "summary": "The AI Writing Contest | by Bright Data & HackerNoon adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh HackerNoon (via HackerNoon) dengan total hadiah $2,500 (Cash + Credits). Fokus utama tantangan ini meliputi: \"Prize breakdown for the AI writing contest\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Easy",
+    "difficulty_reason": "Cocok untuk pemula: format konten kreatif / tulisan / prompt tanpa coding berat.",
+    "prize_type": "Cash + Credits",
+    "prize_breakdown": [
+      "Total Prize Pool: $2,500"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Results announced after 3",
+      "Submissions close December 1, 2024"
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "HackerNoon",
+      "Bright Data and HackerNoon"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://contests.hackernoon.com/ai-writing-contest",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-02T05:15:32.131011+00:00"
+  },
+  "c5117c3a774370": {
+    "summary": "Do you pay your writers? - help.hackernoon.com adalah kontes penulisan teknis, tutorial developer, atau forecasting yang diselenggarakan oleh HackerNoon (via HackerNoon) dengan total hadiah $300,000 (Cash). Fokus utama tantangan ini meliputi: \"Learn More about How to get paid via HackerNoon Writing Contests !\". Detail hadiah, syarat, dan jadwal telah diekstrak dari halaman resmi kompetisi.",
+    "difficulty": "Medium",
+    "difficulty_reason": "Tingkat lanjut: perlu penulisan teknis yang terstruktur, contoh kode/demo nyata, dan penyajian yang jelas.",
+    "prize_type": "Cash",
+    "prize_breakdown": [
+      "Total Prize Pool: $300,000 (Cash)"
+    ],
+    "requirements": [
+      "Terbuka secara global / online untuk peserta internasional.",
+      "Terbuka untuk kreator/developer individu maupun tim (cek batas anggota di rules)."
+    ],
+    "deliverables": [
+      "Publikasi thread/post di X atau artikel sesuai instruksi, lalu kirim tautannya."
+    ],
+    "key_dates": [
+      "Tanggal deadline pasti belum tercantum — cek pengumuman terbaru di halaman resmi."
+    ],
+    "required_tools": [],
+    "allowed_tools": [
+      "Markdown / MDX",
+      "Diagrams & Code Snippets",
+      "Live Demo / GitHub"
+    ],
+    "sponsors": [
+      "HackerNoon"
+    ],
+    "detail_status": "complete",
+    "resolved_url": "https://help.hackernoon.com/do-you-pay-your-writers",
+    "enriched_by": "heuristic",
+    "enriched_at": "2027-01-02T05:15:32.284113+00:00"
   }
 }
