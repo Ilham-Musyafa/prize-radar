@@ -1,32 +1,22 @@
 window.PRIZE_RADAR_DATA = {
-  "generated_at": "2027-01-02T05:11:06.792671+00:00",
+  "generated_at": "2027-01-02T12:11:21.595472+00:00",
   "stats": {
-    "total_active": 183,
-    "new_count": 4,
-    "total_prize_usd": 28451722.0,
+    "total": 184,
     "by_category": {
-      "AI Build": 85,
-      "Video Contest": 15,
-      "Crypto": 20,
-      "Grants": 9,
+      "AI Build": 86,
       "Game Dev": 19,
-      "Dev Bounties": 7,
-      "Security": 2,
+      "Grants": 9,
+      "Video Contest": 15,
       "Writing": 12,
-      "Free Training": 14
+      "Crypto": 20,
+      "Free Training": 14,
+      "Dev Bounties": 7,
+      "Security": 2
     },
-    "raw_web_count": 312,
-    "raw_search_count": 23,
-    "raw_x_count": 6,
-    "web_fetched_at": "2027-01-02T05:11:06.783656+00:00",
-    "search_fetched_at": "2027-01-02T05:11:06.410572+00:00",
-    "x_fetched_at": null,
-    "x_auth_required": false,
-    "x_preserved_from_prev": 6,
-    "enriched_count": 183,
+    "enriched_count": 184,
     "by_difficulty": {
       "Easy": 62,
-      "Medium": 94,
+      "Medium": 95,
       "Hard": 27
     }
   },
@@ -11752,6 +11742,79 @@ window.PRIZE_RADAR_DATA = {
       "match_score": 80,
       "is_student_only": false,
       "is_online_global": true
+    },
+    {
+      "id": "54d669d2016f5e",
+      "title": "Build the future with the Gemini API: New Year Virtual Hackathon",
+      "category": "AI Build",
+      "prize_usd": 50000.0,
+      "prize_display": "$50,000",
+      "deadline_iso": "2027-01-11T07:59:59+00:00",
+      "deadline_raw": "Dec 31, 9:00 AM – Jan 10, 11:59 PM (PST)",
+      "status": "open",
+      "url": "https://cerebralvalley.ai/e/gemini-new-year-hackathon",
+      "organizer": "Google DeepMind & Cerebral Valley",
+      "platform": "Cerebral Valley",
+      "sources": [
+        "Web"
+      ],
+      "description": "Hackathon virtual resmi Google DeepMind & Cerebral Valley. Hadiah $50,000 USD cash (#1 $25K, #2 $10K, #3 $5K, 5× HM $2K). Terbuka untuk semua developer, bangun dengan Gemini API sebelum 11 Jan 2027 14:59 WIB.",
+      "tags": [
+        "AI Build",
+        "Gemini API",
+        "Google DeepMind",
+        "Cerebral Valley",
+        "Hackathon"
+      ],
+      "location": "Online",
+      "posted_at": "2027-01-02T12:11:21.595472+00:00",
+      "is_online_global": true,
+      "is_student_only": false,
+      "difficulty": "Medium",
+      "is_new": true,
+      "details": {
+        "clean_title": "Build the future with the Gemini API: New Year Virtual Hackathon",
+        "summary": "Hackathon virtual resmi dari Google DeepMind & Cerebral Valley (31 Des 2026 – 10 Jan 2027 PST / 11 Jan 2027, 14:59 WIB) dengan total hadiah $50,000 USD cash murni (8 pemenang). Terbuka untuk semua developer di segala level pengalaman untuk membangun proyek dengan Gemini API yang bermanfaat bagi kemanusiaan.",
+        "difficulty": "Medium",
+        "difficulty_reason": "Terbuka untuk semua level developer dengan Gemini API, waktu build 10 hari (masih tersisa ~9 hari), namun persaingan global cukup ketat karena hadiah tunai $50,000.",
+        "prize_type": "Cash",
+        "prize_breakdown": [
+          "1st Place — $25,000 USD cash",
+          "2nd Place — $10,000 USD cash",
+          "3rd Place — $5,000 USD cash",
+          "5× Honorable Mentions — $2,000 USD cash masing-masing ($10,000 total)"
+        ],
+        "requirements": [
+          "Daftar melalui halaman resmi Cerebral Valley (approval dilakukan per batch setelah cek eligibility)",
+          "Setelah disetujui, baca detail aturan lengkap di https://cerebralvalley.ai/e/gemini-new-year-hackathon/details",
+          "Membangun proyek menggunakan Gemini API dengan tema AI yang bermanfaat bagi kemanusiaan",
+          "Terbuka untuk semua developer di segala level pengalaman (online/remote)"
+        ],
+        "deliverables": [
+          "Aplikasi / proyek kerja berbasis Gemini API (rincian submit di halaman /details setelah registrasi disetujui)"
+        ],
+        "key_dates": [
+          "Mulai: 31 Des 2026, 09:00 PST (1 Jan 2027, 00:00 WIB)",
+          "Deadline: 10 Jan 2027, 23:59 PST (11 Jan 2027, 14:59 WIB)"
+        ],
+        "required_tools": [
+          "Gemini API"
+        ],
+        "allowed_tools": [
+          "Google Antigravity",
+          "Google AI Studio",
+          "Bebas stack web/mobile/backend"
+        ],
+        "sponsors": [
+          "Google DeepMind",
+          "Cerebral Valley"
+        ],
+        "resolved_url": "https://cerebralvalley.ai/e/gemini-new-year-hackathon",
+        "detail_status": "complete",
+        "source_mode": "manual_verified"
+      },
+      "match_score": 100
     }
-  ]
+  ],
+  "total": 184
 };
